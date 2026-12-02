@@ -1,0 +1,10 @@
+__pycache__/
+# sheet photographs and silhouette files are not distributed
+archive
+# derived from the sheet photographs
+masks
+out/
+!cutout/out/
+cutout/out/*
+!cutout/out/scores.csv
+*_private.*

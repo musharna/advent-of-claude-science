@@ -1,0 +1,16 @@
+planted    Feayana1     strict 0.937  [folds 1, cm from planted point [0.3], marks snapped 0.1 cm]
+off        Feayana1     strict 0.638  []
+misplaced  Feayana1     strict 0.579  [fold forced 3.2 cm from planted point]
+straight   Feayana1     strict 0.950  [folds 0]
+planted    Canbyi1      strict 0.609  [folds 1, cm from planted point [1.2], marks snapped 0.1 cm]
+off        Canbyi1      strict 0.468  []
+misplaced  Canbyi1      strict 0.542  [fold forced 4.1 cm from planted point]
+straight   Canbyi1      strict 0.882  [folds 0]
+planted    Cardinalis2  strict 0.873  [folds 1, cm from planted point [0.6], marks snapped 0.0 cm]
+off        Cardinalis2  strict 0.717  []
+misplaced  Cardinalis2  strict 0.682  [fold forced 3.3 cm from planted point]
+straight   Cardinalis2  strict 0.999  [folds 0]
+control 1 failed for Canbyi1: folds 1, strict 0.609
+control 2 failed for Canbyi1: folds 0, strict 0.882
+control 1 failed for Cardinalis2: folds 1, strict 0.873
+FAIL
