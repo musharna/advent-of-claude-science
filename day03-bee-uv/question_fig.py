@@ -9,17 +9,12 @@ from PIL import Image, ImageDraw, ImageFont
 from scipy import ndimage
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-# the hidden one is from the outside test set; uv4plants gives no species names
-SHOW = [
-    "c_Ranunculus_acris_Meadow_buttercup_Vis_UV_IR_comparison",
-    "c_Jacobaea_maritima_Silver_Ragwort_flowers_Vis_UV_IR_compariso",
-    "u_touko14a03",
-]
-NAMES = ["meadow buttercup", "silver ragwort", "and this one?"]
+# full-resolution uv4plants photos (the Commons panels are 320 px); uv4plants gives no species names
+SHOW = ["u_touko14a13", "u_elo14a04", "u_touko14a03"]
+NAMES = ["plain yellow", "pink", "and this one?"]
 CREDIT = [
-    "Photos cropped, UV in gray. Buttercup and ragwort: Dave Kennard, Wikimedia Commons, "
-    "CC BY-SA 4.0 and 3.0.",
-    "Right: Lasse Ylianttila, uv4plants.org, CC BY-SA 4.0. This picture: CC BY-SA 4.0.",
+    "Photos cropped, UV in gray: Lasse Ylianttila, uv4plants.org, CC BY-SA 4.0.",
+    "This picture: CC BY-SA 4.0.",
 ]
 CELL, PAD, BG, INK = 420, 18, (251, 250, 247), (27, 27, 27)
 FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
@@ -45,7 +40,9 @@ def crop_square(pid, kind, margin=0.15):
     side = min(side, im.width, bottom)
     x0 = int(np.clip(cx - side / 2, 0, im.width - side))
     y0 = int(np.clip(cy - side / 2, 0, bottom - side))
-    return im.crop((x0, y0, x0 + int(side), y0 + int(side))).resize((CELL, CELL), Image.LANCZOS)
+    return im.crop((x0, y0, x0 + int(side), y0 + int(side))).resize(
+        (CELL, CELL), Image.LANCZOS
+    )
 
 
 def main():
@@ -74,7 +71,9 @@ def main():
                 anchor="mm",
             )
     d.text((PAD, 60 + CELL / 2), "what we see", font=f, fill=INK, anchor="lm")
-    d.text((PAD, 60 + CELL + PAD + CELL / 2), "ultraviolet", font=f, fill=INK, anchor="lm")
+    d.text(
+        (PAD, 60 + CELL + PAD + CELL / 2), "ultraviolet", font=f, fill=INK, anchor="lm"
+    )
     for k, line in enumerate(CREDIT):
         d.text((PAD, H - 58 + 30 * k), line, font=fs, fill=(80, 80, 80), anchor="lm")
     out.save(os.path.join(HERE, "out", "question.png"))

@@ -1,5 +1,6 @@
 """Answer picture: outside-test flowers as people see them, their real UV pattern and the model's
-guess. Inputs: out/data.npz, out/pred/A/<id>.npy, out/scores.csv. Output: out/answer.png.
+guess, at the photos' full resolution (the 256 px guess enlarged onto its crop).
+Inputs: pairs/<id>_{vis,uv,mask}.png, out/pred/A/<id>.npy, out/scores.csv. Output: out/answer.png.
 Usage: python answer_fig.py"""
 
 import os
@@ -10,15 +11,17 @@ from PIL import Image, ImageDraw, ImageFont
 from scipy import ndimage
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-# of the 13 outside-test flowers by model score: median (hidden in question.png), 2nd best, worst
+# of the 13 outside-test flowers by model score: the median (hidden in the first post), 2nd best,
+# worst
 ROWS = [
-    ("u_touko14a03", "the one\nfrom before"),
+    ("u_touko14a03", "the primrose\nfrom post 1"),
     ("u_touko14a17", "a daisy-like\nflower"),
     ("u_kukka02", "a pansy"),
 ]
 COLS = ["what we see", "real UV", "model's guess"]
 CREDIT = [
-    "UV and guess: each flower stretched from its darkest to brightest spot.",
+    "UV and guess: each flower stretched from its darkest to brightest spot; real UV lightly"
+    " smoothed.",
     "Photos cropped: Lasse Ylianttila, uv4plants.org, CC BY-SA 4.0. This picture: CC BY-SA 4.0.",
 ]
 CELL, PAD, BG, INK = 400, 18, (251, 250, 247), (27, 27, 27)
@@ -26,7 +29,8 @@ FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
 
 
 def pattern(a, m):
-    """UV pattern in the flower as scored (standardized, shown over +-2.5 sd); background black."""
+    """UV pattern within the flower, as scored (standardized, shown over +-2.5 sd); background
+    black."""
     z = np.clip(((a - a[m].mean()) / (a[m].std() + 1e-6) + 2.5) / 5, 0, 1)
     z[~m] = 0
     return Image.fromarray((z * 255).astype(np.uint8)).convert("RGB")
@@ -56,10 +60,41 @@ def view_box(vis, m):
     return (x0, y0, x0 + int(side), y0 + int(side)), keep
 
 
+def full_res(pid):
+    """Photo, UV, flower mask at full size, and the model's guess placed back on the crop it was
+    made from (the same square as train.prepare: mask bounding box x 1.2, centered)."""
+    p = os.path.join(HERE, "pairs", pid)
+    vis = (
+        np.asarray(Image.open(p + "_vis.png").convert("RGB"), np.float32).transpose(
+            2, 0, 1
+        )
+        / 255
+    )
+    uv = np.asarray(Image.open(p + "_uv.png").convert("RGB"), np.float32).mean(2) / 255
+    m = np.asarray(Image.open(p + "_mask.png")) > 127
+    cut = int(0.92 * m.shape[0])  # copyright line
+    m[cut:] = False
+    ys, xs = np.where(m)
+    side = int(max(ys.max() + 1 - ys.min(), xs.max() + 1 - xs.min()) * 1.2)
+    cy, cx = (ys.min() + ys.max() + 1) // 2, (xs.min() + xs.max() + 1) // 2
+    g = np.load(os.path.join(HERE, "out", "pred", "A", pid + ".npy")).astype(np.float32)
+    g = np.asarray(Image.fromarray(g, mode="F").resize((side, side), Image.BICUBIC))
+    guess = np.zeros(m.shape, np.float32)
+    y0, x0 = cy - side // 2, cx - side // 2
+    ya, xa = max(y0, 0), max(x0, 0)
+    yb, xb = min(y0 + side, m.shape[0]), min(x0 + side, m.shape[1])
+    guess[ya:yb, xa:xb] = g[ya - y0 : yb - y0, xa - x0 : xb - x0]
+    shown = vis.copy()
+    shown[:, cut:] = 0  # keeps the view box above the copyright line
+    return vis, shown, uv, m, guess
+
+
 def main():
-    z = np.load(os.path.join(HERE, "out", "data.npz"))
-    ids = list(z["ids"])
-    sc = pd.read_csv(os.path.join(HERE, "out", "scores.csv")).query("run == 'A'").set_index("id")
+    sc = (
+        pd.read_csv(os.path.join(HERE, "out", "scores.csv"))
+        .query("run == 'A'")
+        .set_index("id")
+    )
     f, fs = ImageFont.truetype(FONT, 30), ImageFont.truetype(FONT, 22)
     lw = 230
     W = lw + 3 * CELL + 4 * PAD
@@ -75,14 +110,13 @@ def main():
             anchor="mm",
         )
     for i, (pid, label) in enumerate(ROWS):
-        k = ids.index(pid)
-        vis, uv, m = z["vis"][k], z["uv"][k], z["mask"][k]
-        guess = np.load(os.path.join(HERE, "out", "pred", "A", pid + ".npy")).astype(np.float32)
-        box, keep = view_box(vis, m)
+        vis, shown, uv, m, guess = full_res(pid)
+        box, keep = view_box(shown, m)
         # stretch over the whole scored mask, show only the flowers in view
         tiles = [
             Image.fromarray((vis.transpose(1, 2, 0) * 255).astype(np.uint8)),
-            masked(pattern(uv, m), keep),
+            # display only: a 7 px median (full-size pixels) takes out JPEG blocks and specks
+            masked(pattern(ndimage.median_filter(uv, size=7), m), keep),
             masked(pattern(guess, m), keep),
         ]
         y = 60 + i * (CELL + PAD)
