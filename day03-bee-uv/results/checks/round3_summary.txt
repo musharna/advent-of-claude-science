@@ -1,0 +1,12 @@
+== knn ==
+planted, 15 yellow test flowers: added-pattern r 0.99 (passes the 0.5 gate); r 0.99 vs brightness 0.89, wins 13/15
+knn Test A: r 0.37 vs brightness 0.38, wins 1/13 (sign test p 0.003); added-pattern r -0.02
+knn Test B: r 0.51 vs brightness 0.50, wins 14/45 (sign test p 0.016); added-pattern r 0.05
+knn_shuffled Test B: r 0.48 vs brightness 0.50, wins 12/45 (sign test p 0.002); added-pattern r 0.06
+FLIP: no
+== ridge ==
+planted, 15 yellow test flowers: added-pattern r 0.99 (passes the 0.5 gate); r 0.99 vs brightness 0.89, wins 15/15
+ridge Test A: r 0.40 vs brightness 0.38, wins 5/13 (sign test p 0.581); added-pattern r 0.03
+ridge Test B: r 0.49 vs brightness 0.50, wins 17/45 (sign test p 0.135); added-pattern r 0.04
+ridge_shuffled Test B: r 0.50 vs brightness 0.50, wins 20/45 (sign test p 0.551); added-pattern r 0.03
+FLIP: no

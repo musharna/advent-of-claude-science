@@ -1,0 +1,27 @@
+== base (3 seeds) ==
+Test A: 13 photos; median r model 0.28, brightness 0.38, color 0.35, position 0.03; model beats brightness 3/13; seed medians 0.27-0.29
+  original rule: does not (margin -0.10, beats all 2/9)
+  bullseye sign agrees (9 photos with a clear center-rim difference): unet 6, brightness 5, color_only 3, position_only 8
+Test B: 45 photos; median r model 0.44, brightness 0.50, color 0.45, position 0.08; model beats brightness 15/45; seed medians 0.42-0.45
+  original rule: does not (margin -0.06, beats all 11/30)
+  bullseye sign agrees (37 photos with a clear center-rim difference): unet 31, brightness 29, color_only 28, position_only 24
+FLIP: no
+
+== residual (3 seeds) ==
+Test A: 13 photos; median r model 0.45, brightness 0.38, color 0.35, position 0.03; model beats brightness 6/13; seed medians 0.42-0.45
+  original rule: does not (margin +0.06, beats all 5/9)
+  bullseye sign agrees (9 photos with a clear center-rim difference): unet 6, brightness 5, color_only 3, position_only 8
+Test B: 45 photos; median r model 0.42, brightness 0.50, color 0.45, position 0.08; model beats brightness 18/45; seed medians 0.43-0.46
+  original rule: does not (margin -0.08, beats all 13/30)
+  bullseye sign agrees (37 photos with a clear center-rim difference): unet 30, brightness 29, color_only 28, position_only 24
+FLIP: no
+
+== lighting (3 seeds) ==
+Test A: 13 photos; median r model 0.25, brightness 0.38, color 0.35, position 0.03; model beats brightness 3/13; seed medians 0.18-0.38
+  original rule: does not (margin -0.13, beats all 2/9)
+  bullseye sign agrees (9 photos with a clear center-rim difference): unet 5, brightness 5, color_only 3, position_only 8
+Test B: 45 photos; median r model 0.43, brightness 0.50, color 0.45, position 0.08; model beats brightness 15/45; seed medians 0.42-0.42
+  original rule: does not (margin -0.06, beats all 13/30)
+  bullseye sign agrees (37 photos with a clear center-rim difference): unet 29, brightness 29, color_only 28, position_only 24
+FLIP: no
+

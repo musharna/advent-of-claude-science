@@ -8,3 +8,6 @@ out/
 cutout/out/*
 !cutout/out/scores.csv
 *_private.*
+# photos downloaded by day03-bee-uv/fetch_photos.py, and pairs made from them
+day03-bee-uv/raw/
+day03-bee-uv/pairs/
