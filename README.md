@@ -8,6 +8,7 @@ Each day has its own folder with the code, the checks and their results, and the
 | Day | Question | Result |
 |---|---|---|
 | [1](day01-lobelia-silhouettes/) | Can code redo hand-restored silhouettes of pressed *Lobelia*, including the folded ones? | Mostly for straight plants (22 of 24); 5 of 7 bent plants once the fold angle is left free |
+| [2](day02-orchid-albas/) | Does an orchid ID model trained only on species names set rare white (alba) flowers apart, and can that find them in other species? | Yes: albas confirmed by eye in 118 species across 37 genera |
 
 Jaret Arnold. Code and analysis written by Claude (Anthropic) in Claude Code, directed and checked by
 Jaret Arnold.
