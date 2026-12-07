@@ -1,0 +1,25 @@
+pair,side,name,dE,uv,human,bee
+1,left,Lupinus polyphyllus,0.73,2.9,#715879,#2d450e
+1,right,Pulmonaria mollis,0.73,23.4,#72587a,#2e4e65
+2,left,Ornithogalum neurostegium,0.92,23.2,#c7cbc4,#faeb7e
+2,right,Prunus ursina,0.92,5.6,#c7c9c3,#f6d71f
+3,left,Justicia brandegeana,1.14,22.5,#c2bfaa,#dbb170
+3,right,Symphytum officinale,1.14,3.4,#c3bda8,#d79d14
+4,left,Hypericum maculatum,1.2,28.6,#c3a01e,#991b6d
+4,right,Melampyrum pratense,1.2,1.7,#c6a11f,#9d1809
+5,left,Convolvulus althaeoides,1.46,11.9,#a8619c,#438145
+5,right,Erodium crassifolium,1.46,32.2,#aa64a0,#468c90
+6,left,Sinapis arvensis,1.54,25.2,#cbbd19,#d62061
+6,right,Urospermum picroides,1.54,1.8,#c8bb0c,#cf1c08
+7,left,Hieracium alpinum,1.62,2.5,#d5ba00,#d4150b
+7,right,Potentilla anserina,1.62,17.6,#d7bc00,#d81944
+8,left,Dalbergia ecastaphyllum,2.0,27.8,#b6a13c,#99256d
+8,right,Rhinanthus angustifolius,2.0,4.4,#b8a138,#992114
+9,left,Tillandsia vernicosa,2.16,17.4,#adacab,#b0ac5b
+9,right,Conyza canadensis,2.16,2.4,#a8a9a5,#a89812
+10,left,Dentaria bulbifera,2.32,0.7,#9f83ae,#679c08
+10,right,Moricandia nitens,2.32,16.8,#9e7fad,#63a55a
+11,left,Erysimum strictum,2.68,1.4,#cdb100,#bc1207
+11,right,Arctotis sp.,2.68,16.8,#d2b300,#c4153e
+12,left,Biscutella laevigata,2.93,2.8,#beb321,#bb1d0c
+12,right,Hirschfeldia incana,2.93,23.1,#bbaf25,#b41f59

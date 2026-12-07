@@ -1,0 +1,23 @@
+old data: 3032 spectra, 120 families
+band picked on old data: 480 nm / FWHM 10 (inner r 0.529)
+               parsed  kept  species  families
+set                                           
+Coetzee           103   103       62         1
+Dalrymple2014     100    70        7         7
+KempEllis         160   158       60         1
+LeCroy            512   451       48        25
+Ohashi          10245  7766      162        59
+Shrestha2016      152    11        9         8
+
+POOLED new data: 8559 spectra, 68 families; r XYZ 0.514, +band 0.633, spectrum 0.637
+1. spectrum - XYZ +0.122 (95% +0.004 to +0.224) PASS
+2. band - XYZ +0.118 (95% +0.008 to +0.216) PASS
+3. gap closed 0.97 PASS
+
+per set (reported, not gated): old-trained r XYZ / +band / spectrum; within-set leave-family-out XYZ / spectrum
+  LeCroy        n   451 fam  25: 0.19 / 0.38 / 0.41;  within -0.19 / 0.33
+  Shrestha2016: 11 spectra, pooled only
+  KempEllis     n   158 fam   1: 0.31 / 0.66 / 0.73;  within nan / nan
+  Coetzee       n   103 fam   1: 0.04 / 0.19 / 0.25;  within nan / nan
+  Dalrymple2014 n    70 fam   7: 0.73 / 0.70 / 0.71;  within nan / nan
+  Ohashi        n  7766 fam  59: 0.53 / 0.64 / 0.64;  within 0.49 / 0.55

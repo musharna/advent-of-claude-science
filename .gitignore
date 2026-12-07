@@ -11,3 +11,7 @@ cutout/out/*
 # photos downloaded by day03-bee-uv/fetch_photos.py, and pairs made from them
 day03-bee-uv/raw/
 day03-bee-uv/pairs/
+# spectra downloaded by day05-uv-spectra/fred_fetch.py, dryad_fetch.sh and by hand (see its README)
+day05-uv-spectra/raw/fred/csv/
+day05-uv-spectra/raw/extra/
+day05-uv-spectra/raw/dryad/

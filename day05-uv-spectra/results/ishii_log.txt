@@ -1,0 +1,9 @@
+spectra 300-700 complete: 676 of 676; with family: 676; families 56
+UV median 3.5%, range 0.0-56.5
+a_brightness  r = 0.107; null median -0.155, 95th -0.005; p = 0.005
+b_xyz         r = 0.539; null median -0.130, 95th 0.034; p = 0.005
+c_spectrum    r = 0.573; null median -0.072, 95th 0.045; p = 0.005
+c_spectrum - b_xyz: +0.034 (95% family bootstrap -0.021 to +0.160)
+b_xyz - a_brightness: +0.431 (95% family bootstrap +0.264 to +0.553)
+spectrum from 450 nm: r = 0.556; keeps +0.017 of the +0.034 gain
+Spearman: a_brightness 0.088, b_xyz 0.296, c_spectrum 0.426

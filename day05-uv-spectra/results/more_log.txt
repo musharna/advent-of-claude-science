@@ -1,0 +1,43 @@
+# A. Fourth test
+Dorin rows 221 -> 221; Shrestha rows 73 -> 73 (family found, finite)
+== Dorin + Shrestha pooled (gated): 294 spectra, 57 families, UV median 2.6%
+a_brightness  r = 0.253; null 95th 0.040; p = 0.005
+b_xyz         r = 0.367; null 95th 0.052; p = 0.005
+c_spectrum    r = 0.605; null 95th 0.090; p = 0.005
+spectrum - xyz: +0.238 (95% family bootstrap +0.128 to +0.327)
+spectrum from 450 nm: r = 0.546
+== Dorin alone: 221 spectra, 40 families, UV median 2.7%
+a_brightness  r = 0.276
+b_xyz         r = 0.520
+c_spectrum    r = 0.699
+spectrum - xyz: +0.180 (95% family bootstrap +0.077 to +0.275)
+spectrum from 450 nm: r = 0.598
+== Shrestha alone: 73 spectra, 30 families, UV median 2.2%
+a_brightness  r = -0.546
+b_xyz         r = -0.548
+c_spectrum    r = 0.065
+spectrum - xyz: +0.614 (95% family bootstrap +0.289 to +1.167)
+spectrum from 450 nm: r = -0.125
+
+# B. Diagnostics
+== FReD all (positive control: must match fred_fit 0.163/0.239/0.538): 1946 spectra, 94 families, UV median 3.7%
+a_brightness  r = 0.163
+b_xyz         r = 0.239
+c_spectrum    r = 0.538
+spectrum - xyz: +0.300 (95% family bootstrap +0.197 to +0.414)
+spectrum from 450 nm: r = 0.439
+== B1 FReD collector Chittka: 1242 spectra, 78 families, UV median 3.5%
+a_brightness  r = 0.091
+b_xyz         r = 0.261
+c_spectrum    r = 0.501
+spectrum - xyz: +0.240 (95% family bootstrap +0.133 to +0.370)
+spectrum from 450 nm: r = 0.449
+== B1 FReD collector Menzel: 409 spectra, 47 families, UV median 5.0%
+a_brightness  r = 0.122
+b_xyz         r = 0.233
+c_spectrum    r = 0.521
+spectrum - xyz: +0.288 (95% family bootstrap +0.119 to +0.432)
+spectrum from 450 nm: r = 0.309
+B2 train FReD -> predict Ishii: a_brightness 0.198, b_xyz 0.326, c_spectrum 0.590
+B2 train Ishii -> predict FReD: a_brightness 0.193, b_xyz 0.199, c_spectrum 0.397
+B3 FReD subsampled to 676 (20 draws): spectrum - xyz median +0.294, range +0.219 to +0.379  (Ishii +0.034, FReD full +0.300)
