@@ -1,0 +1,4 @@
+site,n,slope_other_cities,err_uncal,err_other_cities,ratio_under5m,n_under5m,ratio_over20m,n_over20m,inv_ratio_under5m
+vt,166,0.806,0.225,0.295,1.43,49,0.72,10,1.24
+wl,132,0.99,0.252,0.251,1.88,20,0.77,11,1.39
+pdx,180,1.002,0.282,0.324,1.59,40,0.72,39,1.18

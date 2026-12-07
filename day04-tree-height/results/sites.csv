@@ -1,0 +1,4 @@
+site,name,trees,with_photo,pool,rho_ref,rho,rho_lo,rho_hi,slope,slope_lo,slope_hi,err_uncal,bias_uncal,err_cal20,err_base20,pct_draws_beat,lidar_max,lidar_min
+vt,Blacksburg VA (VT campus),800,266,166,0.966,0.856,0.774,0.911,0.696,0.635,0.758,0.225,0.122,0.196,0.581,100.0,28.3,1.4
+wl,Springfield OR (Willamalane),799,248,132,0.934,0.742,0.621,0.838,0.724,0.603,1.011,0.252,0.079,0.252,0.459,85.0,31.4,1.9
+pdx,Portland OR (parks),1212,261,180,0.966,0.803,0.705,0.878,0.726,0.646,0.849,0.282,-0.108,0.265,0.472,90.5,39.4,1.5

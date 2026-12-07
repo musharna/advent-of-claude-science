@@ -10,6 +10,7 @@ Each day has its own folder with the code, the checks and their results, and the
 | [1](day01-lobelia-silhouettes/) | Can code redo hand-restored silhouettes of pressed *Lobelia*, including the folded ones? | Mostly for straight plants (22 of 24); 5 of 7 bent plants once the fold angle is left free |
 | [2](day02-orchid-albas/) | Does an orchid ID model trained only on species names set rare white (alba) flowers apart, and can that find them in other species? | Yes: albas confirmed by eye in 118 species across 37 genera |
 | [3](day03-bee-uv/) | Can a model see a flower's ultraviolet pattern in an ordinary photo? | Not from 45 training photos: brightness alone matched the real UV better (median r 0.38 vs 0.27 on 13 photos by another photographer) |
+| [4](day04-tree-height/) | How tall is a tree, from one photo? | Ranks trees well against airborne LiDAR (rank correlation 0.74 to 0.86, 478 trees, 3 cities), but small trees read tall and tall trees short; typical error 25 to 33% |
 
 Jaret Arnold. Code and analysis written by Claude (Anthropic) in Claude Code, directed and checked by
 Jaret Arnold.
