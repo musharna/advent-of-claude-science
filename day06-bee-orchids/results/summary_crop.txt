@@ -1,0 +1,12 @@
+== bioclip2  photos: ophrys 1092 (39 spp), orchid ctrl 296, insect 342
+control insect vs orchid AUC 0.997 [0.989, 1.000]
+Q1 ophrys vs orchid AUC (image) 0.736 [0.563, 0.862]
+Q1 ophrys vs orchid AUC (text p_insect) 0.849 [0.768, 0.906]
+Q3 wasp-pollinated species with photos: 2 (Ophrys insectifera, Ophrys speculum)
+Q3b Andrena-only 11 spp, Eucera-only 11 spp; own-minus-other mean +0.0285 / -0.0147; perm p 0.0019
+== clip_l14  photos: ophrys 1092 (39 spp), orchid ctrl 296, insect 342
+control insect vs orchid AUC 1.000 [1.000, 1.000]
+Q1 ophrys vs orchid AUC (image) 0.852 [0.767, 0.919]
+Q1 ophrys vs orchid AUC (text p_insect) 0.775 [0.740, 0.809]
+Q3 wasp-pollinated species with photos: 2 (Ophrys insectifera, Ophrys speculum)
+Q3b Andrena-only 11 spp, Eucera-only 11 spp; own-minus-other mean -0.0093 / +0.0131; perm p 0.0253

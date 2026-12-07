@@ -1,0 +1,41 @@
+insect: ophrys 0.494 (316/640, 26 spp)  control 0.117 (35/298, 10 genera)  ratio 4.20 [2.74, 7.07]  CLAIM (lower > 2)
+bee: ophrys 0.266 (170/640, 26 spp)  control 0.094 (28/298, 10 genera)  ratio 2.83 [1.77, 4.82]
+                                          n  insect   bee
+group          taxon                                     
+ophrys         Ophrys apifera          30.0    0.67  0.60
+               Ophrys araneola         29.0    0.45  0.17
+               Ophrys argolica         30.0    0.30  0.13
+               Ophrys bertolonii       29.0    0.45  0.14
+               Ophrys bilunulata       15.0    0.33  0.00
+               Ophrys bombyliflora     28.0    0.79  0.43
+               Ophrys cretica          29.0    1.00  0.62
+               Ophrys exaltata         28.0    0.46  0.14
+               Ophrys ferrum-equinum   12.0    0.17  0.00
+               Ophrys fuciflora        21.0    0.33  0.14
+               Ophrys fusca            29.0    0.14  0.03
+               Ophrys insectifera      24.0    0.58  0.25
+               Ophrys iricolor          1.0    1.00  0.00
+               Ophrys lutea            30.0    0.37  0.23
+               Ophrys mammosa          29.0    0.34  0.10
+               Ophrys murbeckii        16.0    0.19  0.06
+               Ophrys oestrifera       30.0    0.73  0.60
+               Ophrys omegaifera       30.0    0.33  0.10
+               Ophrys provincialis      3.0    0.00  0.00
+               Ophrys reinholdii       26.0    0.81  0.23
+               Ophrys scolopax         30.0    0.73  0.43
+               Ophrys sicula           28.0    0.32  0.21
+               Ophrys speculum         24.0    0.62  0.29
+               Ophrys sphegodes        30.0    0.30  0.17
+               Ophrys tenthredinifera  30.0    0.27  0.33
+               Ophrys umbilicata       29.0    0.83  0.55
+orchid_control Anacamptis              30.0    0.07  0.13
+               Cephalanthera           30.0    0.07  0.07
+               Dactylorhiza            29.0    0.07  0.07
+               Himantoglossum          30.0    0.03  0.00
+               Orchis                  29.0    0.24  0.21
+               Serapias                30.0    0.03  0.07
+orchid_new     Epipactis               30.0    0.07  0.03
+               Gymnadenia              30.0    0.20  0.10
+               Neotinea                30.0    0.13  0.10
+               Platanthera             30.0    0.27  0.17
+Blind check (Jaret, 2026-12-07, species hidden): real insects in 0 of 60 random held-out Ophrys photos with a SAM 3 "insect" hit (95% upper bound about 5%, rule of three).

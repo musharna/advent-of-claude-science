@@ -1,0 +1,7 @@
+owl threshold 0.5450 (finds an insect in 90% of first-set insect photos)
+gdino threshold 0.5348 (finds an insect in 90% of first-set insect photos)
+owl: ophrys 0.044 (28/640)  control 0.003 (1/298)  ratio 13.04 [2.88, nan]  PASS
+gdino: ophrys 0.377 (241/640)  control 0.534 (159/298)  ratio 0.71 [0.58, 0.87]  no claim
+qwen: ophrys 0.070 (45/640)  control 0.027 (8/298)  ratio 2.62 [1.32, 5.45]  no claim
+bioclip2: ophrys 0.408 (261/640)  control 0.121 (36/298)  ratio 3.38 [1.64, 11.00]  no claim
+clip_l14: ophrys 0.108 (69/640)  control 0.003 (1/298)  ratio 32.13 [9.19, nan]  PASS
