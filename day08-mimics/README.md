@@ -19,7 +19,7 @@ mimics, and on hoverflies, where people have rated how wasp-like each species lo
 - Human wasp likeness: Penney et al., Nature 483: 461-464 (2012), doi:10.1038/nature10961, Fig. 3,
   read off the figure by `digitize_penney.py` (`penney_fidelity.csv`: `bar_px`, bar length;
   `fidelity_hr_scaled`, 0 = least, 1 = most wasp-like of the 31 species).
-- `panel/examples.csv`: the 12 photos in the panel figure, with credits.
+- `panel/examples.csv`, `hoverflies/examples.csv`: the photos shown in the figures, with credits.
 
 ## Files (same in `panel/` and `hoverflies/`)
 
@@ -34,7 +34,7 @@ mimics, and on hoverflies, where people have rated how wasp-like each species lo
 | `panel/results/rates.csv` | Per mimic and model: call rate for `target`, `relative`, `mimic_rate`; `ratio`, `lo`, `hi` (mimic vs relative, 95% CI); `gate_lo`; `verdict` |
 | `panel/results/calls.csv` | Per photo, each model's call |
 | `hoverflies/results/species_rates.csv` | Per taxon, each model's "wasp" rate, `fidelity_px`, `n` |
-| `fig_panel.py`, `fig_hoverflies.py` | Figures (photos needed for the panel figure) |
+| `fig_panel.py`, `fig_hoverflies.py` | Figures (photos needed) |
 
 ## Methods
 

@@ -1,6 +1,6 @@
 # Post figure 2: per wasp-mimic hoverfly species, human-rated wasp likeness (Penney et al. 2012) against the share
-# of its photos CLIP calls a wasp, with real wasps and non-mimic flies for reference.
-# Input: hoverflies/results/species_rates.csv, hoverflies/penney_fidelity.csv, hoverflies/photos/.
+# of its photos CLIP calls a wasp, with real wasps and non-mimic flies for reference, and example photos.
+# Input: hoverflies/results/species_rates.csv, hoverflies/penney_fidelity.csv, hoverflies/examples.csv, photos/.
 # Output: figures/hoverflies.png. Usage: python fig_hoverflies.py
 import pandas as pd
 from PIL import Image, ImageDraw, ImageFont
@@ -22,21 +22,44 @@ fid = (
 )
 M = S[S.group == "wasp_mimic"].assign(fid=lambda d: d.taxon.map(fid))
 ref = {g: S[S.group == g].clip_l14.mean() for g in ("wasp", "fly")}
-P = pd.read_csv("hoverflies/photos.csv")
-# label offset from the point and text anchor, placed by hand to avoid other points and lines
-LABEL = {
-    "Spilomyia longicornis": ((-30, -8), "rm"),
-    "Temnostoma alternans": ((10, 28), "lt"),
-    "Spilomyia sayi": ((-30, 0), "rm"),
-    "Sphaerophoria scripta": ((30, 0), "lm"),
-    "Syritta pipiens": ((0, 30), "mt"),
-}
+EX = pd.read_csv("hoverflies/examples.csv")
 pct = lambda v: f"{int(100 * v + 0.5)}%"  # half up: 0.925 -> 93%
 
-W, H = 1800, 1260
-x0, x1, y0, y1 = 200, 1700, 1080, 330  # plot box: y0 is 0%, y1 is 100%
+W, H, D = 1900, 1270, 150  # D: photo diameter
+x0, x1, y0, y1 = 200, 1640, 1080, 360  # plot box: y0 is 0%, y1 is 100%
 X = lambda v: x0 + 40 + (x1 - x0 - 80) * v  # padded so end dots stay inside
 Y = lambda v: y0 - (y0 - y1) * v
+# photo center offset from the point, and where its name goes; placed by hand to avoid points and lines
+PHOTO = {
+    "Syritta pipiens": ((40, -215), "above"),
+    "Sphaerophoria scripta": ((215, 10), "right"),
+    "Spilomyia longicornis": ((-110, 200), "below"),
+}
+TEXT = {"Spilomyia sayi": ((-30, 0), "rm"), "Temnostoma alternans": ((0, 28), "mt")}
+
+
+def disc(f, ring):
+    im = Image.open("hoverflies/" + f).convert("RGB")
+    w, h = im.size
+    c = min(w, h)
+    im = im.crop(((w - c) // 2, (h - c) // 2, (w - c) // 2 + c, (h - c) // 2 + c))
+    im = im.resize((D * 4, D * 4))
+    mask = Image.new("L", im.size, 0)
+    ImageDraw.Draw(mask).ellipse([0, 0, D * 4, D * 4], fill=255)
+    out = Image.new("RGB", (D * 4 + 32, D * 4 + 32), ring)
+    m2 = Image.new("L", out.size, 0)
+    ImageDraw.Draw(m2).ellipse([0, 0, D * 4 + 32, D * 4 + 32], fill=255)
+    out.paste(im, (16, 16), mask)
+    return out.resize((D + 8, D + 8), Image.LANCZOS), m2.resize(
+        (D + 8, D + 8), Image.LANCZOS
+    )
+
+
+def put(file, cx, cy, ring):
+    p, m = disc(file, ring)
+    im.paste(p, (int(cx - (D + 8) / 2), int(cy - (D + 8) / 2)), m)
+
+
 im = Image.new("RGB", (W, H), BG)
 dr = ImageDraw.Draw(im)
 dr.text(
@@ -49,35 +72,49 @@ dr.text(
     font=F("Regular", 36),
     fill=MUTED,
 )
+dr.text(
+    (70, y1 - 75), "share of photos CLIP calls “wasp”", font=F("SemiBold", 32), fill=INK
+)
 for p in (0, 25, 50, 75, 100):
     if p:
         dr.line([x0, Y(p / 100), x1, Y(p / 100)], fill=GRID, width=2)
     dr.text(
         (x0 - 20, Y(p / 100)), f"{p}%", font=F("Regular", 30), fill=MUTED, anchor="rm"
     )
-for g, name in (("wasp", "real wasps"), ("fly", "flies that don't mimic")):
+# reference lines end in a photo of the group, in the right margin
+cx = x1 + 125
+for g, name, up in (("wasp", "real wasps", False), ("fly", "non-mimic flies", True)):
     y = Y(ref[g])
-    for x in range(x0, x1, 28):
-        dr.line([x, y, x + 14, y], fill=GRAY, width=4)
+    for x in range(x0, cx - D // 2, 28):
+        dr.line([x, y, min(x + 14, cx - D // 2), y], fill=GRAY, width=4)
+    put(EX.file[EX.group == g].iloc[0], cx, y, GRAY)
+    ty = y - D / 2 - 12 if up else y + D / 2 + 12
     dr.text(
-        (x1, y - 12) if g == "fly" else (x0 + 10, y - 12),
+        (cx, ty),
         f"{name} {pct(ref[g])}",
-        font=F("SemiBold", 30),
+        font=F("SemiBold", 28),
         fill=GRAY,
-        anchor="rb" if g == "fly" else "lb",
+        anchor="mb" if up else "mt",
     )
-for _, r in M.iterrows():
-    x, y = X(r.fid), Y(r.clip_l14)
+pts = {r.taxon: (X(r.fid), Y(r.clip_l14)) for _, r in M.iterrows()}
+for t, ((dx, dy), side) in PHOTO.items():
+    x, y = pts[t]
+    dr.line([x, y, x + dx, y + dy], fill=GRAY, width=3)
+for x, y in pts.values():
     dr.ellipse([x - 18, y - 18, x + 18, y + 18], fill=ORANGE)
-    if r.taxon in LABEL:
-        (dx, dy), a = LABEL[r.taxon]
-        dr.text(
-            (x + dx, y + dy),
-            r.taxon,
-            font=F("Regular", 30),
-            fill=INK,
-            anchor=a,
-        )
+for t, ((dx, dy), side) in PHOTO.items():
+    x, y = pts[t]
+    px, py = x + dx, y + dy
+    put(EX.file[EX.taxon == t].iloc[0], px, py, ORANGE)
+    xy, a = {
+        "above": ((px, py - D / 2 - 14), "mb"),
+        "below": ((px, py + D / 2 + 14), "mt"),
+        "right": ((px + D / 2 + 18, py), "lm"),
+    }[side]
+    dr.text(xy, t, font=F("Regular", 30), fill=INK, anchor=a)
+for t, ((dx, dy), a) in TEXT.items():
+    x, y = pts[t]
+    dr.text((x + dx, y + dy), t, font=F("Regular", 30), fill=INK, anchor=a)
 dr.text(
     (x0, y0 + 30), "least wasp-like", font=F("Regular", 30), fill=MUTED, anchor="lt"
 )
@@ -90,11 +127,8 @@ dr.text(
     anchor="mt",
 )
 dr.text(
-    (70, y1 - 60), "share of photos CLIP calls “wasp”", font=F("SemiBold", 32), fill=INK
-)
-dr.text(
     (70, H - 60),
-    "x: human rating score, Penney et al., Nature 2012, least to most wasp-like of 31 species. Photos: iNaturalist.",
+    "x: human wasp-likeness score, Penney et al., Nature 2012 (scaled over their 31 species). 31 to 40 iNaturalist photos per species.",
     font=F("Regular", 28),
     fill=MUTED,
 )
