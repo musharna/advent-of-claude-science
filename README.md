@@ -13,7 +13,7 @@ Each day has its own folder with the code, the checks and their results, and the
 | [4](day04-tree-height/) | How tall is a tree, from one photo? | Ranks trees well against airborne LiDAR (rank correlation 0.74 to 0.86, 478 trees, 3 cities), but small trees read tall and tall trees short; typical error 25 to 33% |
 | [5](day05-uv-spectra/) | Does a flower's visible color predict how much UV it reflects, and what would a camera need to see it? | Partly: the visible spectrum beats a camera's three colors (r 0.64 vs 0.51 on 8,559 new spectra), and one extra 480 nm filter gets nearly all of that (0.63) |
 | [6](day06-bee-orchids/) | Bee orchids look like insects to bees; do they to AI models? | Yes for SAM 3: an "insect" in 49% of new bee orchid photos vs 12% of other orchids (4.2 times, 95% CI 2.7 to 7.1), no real insect in 60 checked; 3 of 6 models pass the same bar |
-| [7](day07-white-coats/) | Does a "white" direction in BioCLIP 2, built only from white vs normal gray squirrels, find white birds too? | Yes: a white animal outranks a normal one of its species 85 to 98% of the time in 5 species (pooled 0.905, 95% CI 0.886 to 0.923); it also ranks black squirrels high, so part of it means "unusual coat" |
+| [7](day07-white-coats/) | Does a "white" direction in BioCLIP 2, built only from white vs normal gray squirrels, find white birds too? | Yes: a white animal outranks a normal one of its species 85 to 98% of the time in 5 species (pooled 0.905, 95% CI 0.886 to 0.923); it also ranks melanistic (black) squirrels high, so part of it means "unusual coat" |
 
 Jaret Arnold. Code and analysis written by Claude (Anthropic) in Claude Code, directed and checked by
 Jaret Arnold.

@@ -1,7 +1,7 @@
 # Day 7: one direction for white animals, learned from squirrels
 
 Day 2 found white orchids by a direction in an orchid model's embedding. This asks the same of animals:
-does the average white (leucistic) gray squirrel minus the average normal one, in BioCLIP 2's image
+does the average white or pale (color-aberrant) gray squirrel minus the average normal one, in BioCLIP 2's image
 embedding, also rank white robins, hawks, sparrows and crows above normal ones?
 
 ![Five species, a normal and a white animal each, and how often the white one ranks higher](figures/cover.png)
@@ -16,6 +16,8 @@ embedding, also rank white robins, hawks, sparrows and crows above normal ones?
   labeled by eye on contact sheets blind to scores before scoring (`data/labels_b.json`, sha256 in
   `labels_b.sha256`; Y = visibly white, N = looks normal, U = can't tell). Observers who built w are
   excluded.
+- "White" means pale by eye, not a diagnosis: it may be leucism, albinism, or (in birds) the brown or ino
+  mutations (van Grouw 2021, doi:10.25226/bboc.v141i3.2021.a5); no photo was diagnosed.
 - Photos are not included; manifests list observation, photo, license and URL. Figures use only
   CC BY and CC0 photos, licenses checked live on iNaturalist.
 
@@ -30,7 +32,7 @@ embedding, also rank white robins, hawks, sparrows and crows above normal ones?
 | American crow | 30 / 150 | 0.853 |
 
 Pooled within-species AUC 0.905 (95% CI 0.886 to 0.923). AUC = how often a white animal scores above a
-normal one of its species; chance is 0.5. Black squirrels also score above normal ones on w (0.840).
+normal one of its species; chance is 0.5. Melanistic (black) squirrels also score above normal ones on w (0.840).
 A black direction b built the same way tells black from white (0.926), and w tells white from black
 (0.969); cos(w, b) = 0.47. Details: `RESULTS.md` (pilot), `RESULTS_B.md` (test set), `RESULTS_C.md`
 (white vs black), with the plans written before each run (`PREREG*.md`).
@@ -50,7 +52,7 @@ A black direction b built the same way tells black from white (0.926), and w tel
 
 ## Known issues
 
-- w is not purely "white": it also ranks black squirrels high and, uncentered, naturally white species
+- w is not purely "white": it also ranks melanistic squirrels high and, uncentered, naturally white species
   (egrets, swans). Scores are centered on each species' normal median.
 - The test set keeps only visibly white animals; with the pilot's minor leucism included, AUCs are
   lower (crow 0.73).
