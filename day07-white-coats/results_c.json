@@ -1,0 +1,20 @@
+{
+ "n": {
+  "build_white": 346,
+  "build_black": 57,
+  "build_normal": 202,
+  "test_white": 63,
+  "test_black": 75,
+  "test_normal": 198
+ },
+ "control_min_cos": 0.9999997615814209,
+ "cos_w_b": 0.47285372018814087,
+ "cos_b_bother": 0.9607215523719788,
+ "t1_w_white_vs_black": 0.9691005291005291,
+ "t2_b_black_vs_white": 0.9255026455026455,
+ "t3_b_white_vs_normal": 0.8426326759660093,
+ "t3_w_black_vs_normal": 0.8400673400673401,
+ "w_white_vs_normal": 0.9810806477473144,
+ "b_black_vs_normal": 0.9177104377104377,
+ "verdict": "SEPARATE TRAITS with a shared part"
+}

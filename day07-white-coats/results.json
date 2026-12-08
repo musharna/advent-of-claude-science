@@ -1,0 +1,251 @@
+{
+ "sanity_nc_acc": 0.9728442115292997,
+ "t1": {
+  "auc": 0.9619258487453329,
+  "nA": [
+   346,
+   202
+  ],
+  "nB": [
+   349,
+   198
+  ],
+  "auc_B_brightness": 0.45170906775491304,
+  "auc_B_maskwhite": 0.8687902294107939
+ },
+ "t2_t3": [
+  {
+   "species": "Odocoileus virginianus",
+   "n_white": 150,
+   "n_norm": 150,
+   "auc_w": 0.844,
+   "null_pct": 100.0,
+   "null_max": 0.7587111111111111,
+   "auc_bright": 0.4428,
+   "mask_cov": 0.9266666666666666,
+   "n_white_masked": 149,
+   "auc_w_masked": 0.8723791686176577,
+   "auc_maskwhite": 0.795354039852245,
+   "d_w_mw_ci": [
+    0.012621611778783669,
+    0.14245486707247282
+   ],
+   "auc_w_nominor": 0.844337899543379,
+   "auc_mw_nominor": 0.7972467254744721,
+   "passed": true
+  },
+  {
+   "species": "Procyon lotor",
+   "n_white": 150,
+   "n_norm": 149,
+   "auc_w": 0.8367785234899329,
+   "null_pct": 100.0,
+   "null_max": 0.8200894854586129,
+   "auc_bright": 0.35619686800894856,
+   "mask_cov": 0.8327759197324415,
+   "n_white_masked": 149,
+   "auc_w_masked": 0.8921476510067115,
+   "auc_maskwhite": 0.594496644295302,
+   "d_w_mw_ci": [
+    0.2293791946308725,
+    0.3726845637583893
+   ],
+   "auc_w_nominor": 0.8396517322691819,
+   "auc_mw_nominor": 0.5921768707482993,
+   "passed": true
+  },
+  {
+   "species": "Tamias striatus",
+   "n_white": 20,
+   "n_norm": 150,
+   "auc_w": 0.9033333333333333,
+   "null_pct": 100.0,
+   "null_max": 0.884,
+   "auc_bright": 0.375,
+   "mask_cov": 0.9294117647058824,
+   "n_white_masked": 20,
+   "auc_w_masked": 0.9112318840579711,
+   "auc_maskwhite": 0.8695652173913043,
+   "d_w_mw_ci": [
+    -0.02934782608695652,
+    0.10838768115942018
+   ],
+   "auc_w_nominor": 0.9433333333333334,
+   "auc_mw_nominor": 0.9290890269151139,
+   "passed": true
+  },
+  {
+   "species": "Turdus migratorius",
+   "n_white": 150,
+   "n_norm": 150,
+   "auc_w": 0.8151111111111111,
+   "null_pct": 100.0,
+   "null_max": 0.7792888888888889,
+   "auc_bright": 0.48386666666666667,
+   "mask_cov": 0.86,
+   "n_white_masked": 134,
+   "auc_w_masked": 0.8489407799711122,
+   "auc_maskwhite": 0.8264925373134329,
+   "d_w_mw_ci": [
+    -0.038035628310062575,
+    0.0822911651420318
+   ],
+   "auc_w_nominor": 0.8378694158075601,
+   "auc_mw_nominor": 0.8610493140526511,
+   "passed": true
+  },
+  {
+   "species": "Buteo jamaicensis",
+   "n_white": 67,
+   "n_norm": 150,
+   "auc_w": 0.962089552238806,
+   "null_pct": 100.0,
+   "null_max": 0.8286567164179105,
+   "auc_bright": 0.3990049751243781,
+   "mask_cov": 0.9170506912442397,
+   "n_white_masked": 58,
+   "auc_w_masked": 0.9598923942284177,
+   "auc_maskwhite": 0.8481291269258987,
+   "d_w_mw_ci": [
+    0.04719980435314264,
+    0.18341892883345556
+   ],
+   "auc_w_nominor": 0.9802222222222222,
+   "auc_mw_nominor": 0.8523153942428036,
+   "passed": true
+  },
+  {
+   "species": "Passer domesticus",
+   "n_white": 119,
+   "n_norm": 150,
+   "auc_w": 0.8513725490196078,
+   "null_pct": 100.0,
+   "null_max": 0.7819047619047619,
+   "auc_bright": 0.4446498599439776,
+   "mask_cov": 0.6059479553903345,
+   "n_white_masked": 73,
+   "auc_w_masked": 0.8983257229832572,
+   "auc_maskwhite": 0.7375951293759513,
+   "d_w_mw_ci": [
+    0.09006849315068488,
+    0.24246955859969552
+   ],
+   "auc_w_nominor": 0.901060606060606,
+   "auc_mw_nominor": 0.7760536398467432,
+   "passed": true
+  },
+  {
+   "species": "Corvus brachyrhynchos",
+   "n_white": 117,
+   "n_norm": 150,
+   "auc_w": 0.7282621082621082,
+   "null_pct": 97.0,
+   "null_max": 0.7825071225071225,
+   "auc_bright": 0.466951566951567,
+   "mask_cov": 0.8951310861423221,
+   "n_white_masked": 108,
+   "auc_w_masked": 0.7469607011591745,
+   "auc_maskwhite": 0.8252049759683348,
+   "d_w_mw_ci": [
+    -0.1416595985298275,
+    -0.010665818490245975
+   ],
+   "auc_w_nominor": 0.8504109589041096,
+   "auc_mw_nominor": 0.9023349797934441,
+   "passed": false
+  },
+  {
+   "species": "Plethodon cinereus",
+   "n_white": 6,
+   "n_norm": 150,
+   "auc_w": 0.32222222222222224,
+   "null_pct": 20.0,
+   "null_max": 0.9033333333333333,
+   "auc_bright": 0.6933333333333334,
+   "mask_cov": 0.03205128205128205,
+   "n_white_masked": 0,
+   "auc_w_masked": NaN,
+   "auc_maskwhite": NaN,
+   "d_w_mw_ci": [
+    NaN,
+    NaN
+   ],
+   "auc_w_nominor": 0.32222222222222224,
+   "auc_mw_nominor": NaN,
+   "passed": false
+  }
+ ],
+ "t2_pass_count": 6,
+ "t4": {
+  "auc_w": 0.6156688227684347,
+  "auc_w_masked": 0.6458070908596487,
+  "auc_maskwhite": 0.457414521165369,
+  "auc_bright": 0.49553686934023283,
+  "per_hardneg": {
+   "Ardea alba": {
+    "w_median_pctile_in_transfer_whites": 0.7761966364812419,
+    "mw_median_pctile_in_transfer_whites": 43.56005788712012,
+    "w_median_pctile_in_transfer_normals": 6.291706387035272,
+    "mask_cov": 0.97
+   },
+   "Egretta thula": {
+    "w_median_pctile_in_transfer_whites": 63.518758085381634,
+    "mw_median_pctile_in_transfer_whites": 86.5412445730825,
+    "w_median_pctile_in_transfer_normals": 97.52144899904671,
+    "mask_cov": 0.9
+   },
+   "Cygnus olor": {
+    "w_median_pctile_in_transfer_whites": 52.78137128072446,
+    "mw_median_pctile_in_transfer_whites": 86.5412445730825,
+    "w_median_pctile_in_transfer_normals": 93.99428026692088,
+    "mask_cov": 0.96
+   },
+   "Lepus americanus": {
+    "w_median_pctile_in_transfer_whites": 44.89003880983182,
+    "mw_median_pctile_in_transfer_whites": 20.69464544138929,
+    "w_median_pctile_in_transfer_normals": 90.37178265014299,
+    "mask_cov": 0.95
+   },
+   "Vulpes lagopus": {
+    "w_median_pctile_in_transfer_whites": 16.81759379042691,
+    "mw_median_pctile_in_transfer_whites": 46.164978292329955,
+    "w_median_pctile_in_transfer_normals": 43.8512869399428,
+    "mask_cov": 0.85
+   }
+  }
+ },
+ "t5": {
+  "w": {
+   "raw": 0.7337455120651224,
+   "centered": 0.8326032653040771
+  },
+  "bright": {
+   "raw": 0.44988754586066043,
+   "centered": 0.43634419234710536
+  },
+  "w_masked": {
+   "raw": 0.7637822810868351,
+   "centered": 0.8610687123634748
+  },
+  "bright_masked": {
+   "raw": 0.44426165330189715,
+   "centered": 0.4489242936759641
+  },
+  "maskwhite": {
+   "raw": 0.6521356872336027,
+   "centered": 0.7637124514491574
+  },
+  "primary_d_w_minus_mw_ci": [
+   0.0714466199156326,
+   0.1231896803891985
+  ],
+  "d_w_minus_bright_ci": [
+   0.3793081587409111,
+   0.4412067166214332
+  ],
+  "loso_mw": 0.7303701740572449,
+  "loso_mw_w": 0.8680032902405659,
+  "loso_mw_bright": 0.7379134244454317,
+  "verdict": "ADDS"
+ }
+}

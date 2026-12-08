@@ -1,0 +1,10 @@
+{
+ "Sciurus carolinensis melanistic": {
+  "n": 113,
+  "auc_vs_normal": 0.8555019218736033
+ },
+ "Odocoileus virginianus melanistic": {
+  "n": 56,
+  "auc_vs_normal": 0.5927380952380953
+ }
+}
