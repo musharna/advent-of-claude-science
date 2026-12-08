@@ -1,0 +1,13 @@
+mimic,role,file,species,license,credit,url
+ant_spider,mimic,photos/ant_spider/mimic/Myrmarachne/1998010_2430799.jpg,Myrmarachne macleayana,cc-by,"(c) Lek Khauv, some rights reserved (CC BY)",https://www.inaturalist.org/observations/1998010
+ant_spider,target,photos/ant_spider/target/Formica/164495603_284616165.jpg,Formica rufa,cc0,no rights reserved,https://www.inaturalist.org/observations/164495603
+clearwing,mimic,photos/clearwing/mimic/Pennisetia/186550905_326032346.jpg,Pennisetia marginatum,cc-by,"(c) Linda Watson, some rights reserved (CC BY)",https://www.inaturalist.org/observations/186550905
+clearwing,target,photos/clearwing/target/Vespula/33940104_53361586.jpg,Vespula germanica,cc-by,"(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY)",https://www.inaturalist.org/observations/33940104
+orchid_mantis,mimic,photos/orchid_mantis/mimic/Hymenopus_coronatus/200389511_353541305.jpg,Hymenopus coronatus,cc0,no rights reserved,https://www.inaturalist.org/observations/200389511
+orchid_mantis,target,photos/orchid_mantis/target/Hibiscus/211984513_374641219.jpg,Hibiscus phoeniceus,cc-by,"(c) Alex Doyle, some rights reserved (CC BY)",https://www.inaturalist.org/observations/211984513
+dracula,mimic,photos/dracula/mimic/Dracula/161912707_279896968.jpg,Dracula exasperata,cc-by,"(c) Nolan Exe, some rights reserved (CC BY)",https://www.inaturalist.org/observations/161912707
+dracula,target,photos/dracula/target/Russula/142193003_243745630.jpg,Russula americana,cc-by,"(c) Alan Rockefeller, some rights reserved (CC BY)",https://www.inaturalist.org/observations/142193003
+coral_mimic,mimic,photos/coral_mimic/mimic/Lampropeltis_pyromelana/80171314_131373806.jpg,Lampropeltis pyromelana infralabialis,cc-by,"(c) technoendo, some rights reserved (CC BY)",https://www.inaturalist.org/observations/80171314
+coral_mimic,target,photos/coral_mimic/target/Micrurus_tener/85506626_140695293.jpg,Micrurus tener,cc-by,"(c) Ricardo Jaimes-López, some rights reserved (CC BY)",https://www.inaturalist.org/observations/85506626
+owl_butterfly,mimic,photos/owl_butterfly/mimic/Caligo/59124333_94448631.jpg,Caligo illioneus,cc-by,"(c) Helio Lourencini, some rights reserved (CC BY)",https://www.inaturalist.org/observations/59124333
+owl_butterfly,target,photos/owl_butterfly/target/Strix/2646329_2970421.jpg,Strix occidentalis caurina,cc-by,"(c) Nigel Voaden, some rights reserved (CC BY)",https://www.inaturalist.org/observations/2646329
