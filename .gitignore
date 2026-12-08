@@ -17,3 +17,5 @@ day05-uv-spectra/raw/extra/
 day05-uv-spectra/raw/dryad/
 # photos downloaded by day08-mimics/*/fetch_inat.py
 day08-mimics/*/photos
+# photo crops with masks made by day08-mimics/panel/anim_masks.py
+day08-mimics/panel/anim/
