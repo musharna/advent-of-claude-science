@@ -1,0 +1,126 @@
+Sciurus/normal@0.15: alt 1 skipped (no animal)
+Sciurus/normal@0.15: alt 2
+Sciurus/normal@0.5: alt 1
+Sciurus/normal@0.85: alt 1 skipped (small)
+Sciurus/normal@0.85: alt 2 skipped (no animal)
+Sciurus/normal@0.85: alt 3 skipped (animal dark and blurred, unclear)
+Sciurus/normal@0.85: alt 4 skipped (no animal)
+Sciurus/normal@0.85: alt 5 skipped (small)
+Sciurus/normal@0.85: alt 6 skipped (small)
+Sciurus/normal@0.85: alt 7 skipped (nearer another slot)
+Sciurus/normal@0.85: alt 8 skipped (nearer another slot)
+Sciurus/normal@0.85: EMPTY
+Sciurus/white@0.2: alt 1
+Sciurus/white@0.5: alt 1 skipped (small)
+Sciurus/white@0.5: alt 2 skipped (small)
+Sciurus/white@0.5: alt 3
+Sciurus/white@0.8: alt 1 skipped (small)
+Sciurus/white@0.8: alt 2 skipped (small)
+Sciurus/white@0.8: alt 3 skipped (small)
+Sciurus/white@0.8: alt 4
+Turdus/normal@0.15: alt 1
+Turdus/normal@0.5: alt 1 skipped (small)
+Turdus/normal@0.5: alt 2 skipped (nearer another slot)
+Turdus/normal@0.5: alt 3
+Turdus/normal@0.85: alt 1 skipped (small)
+Turdus/normal@0.85: alt 2 skipped (two birds (parent feeding))
+Turdus/normal@0.85: alt 3 skipped (no animal)
+Turdus/normal@0.85: alt 4 skipped (no animal)
+Turdus/normal@0.85: alt 5 skipped (small)
+Turdus/normal@0.85: alt 6 skipped (no animal)
+Turdus/normal@0.85: alt 7 skipped (used)
+Turdus/normal@0.85: alt 8 skipped (small)
+Turdus/normal@0.85: EMPTY
+Turdus/white@0.2: alt 1 skipped (small)
+Turdus/white@0.2: alt 2 skipped (small)
+Turdus/white@0.2: alt 3 skipped (looks like a normal robin (white only on head))
+Turdus/white@0.2: alt 4 skipped (head only, looks like a normal robin)
+Turdus/white@0.2: alt 5 skipped (small)
+Turdus/white@0.2: alt 6 skipped (nearer another slot)
+Turdus/white@0.2: alt 7 skipped (nearer another slot)
+Turdus/white@0.2: alt 8 skipped (small)
+Turdus/white@0.2: EMPTY
+Turdus/white@0.5: alt 1
+Turdus/white@0.8: alt 1 skipped (small)
+Turdus/white@0.8: alt 2 skipped (small)
+Turdus/white@0.8: alt 3 skipped (small)
+Turdus/white@0.8: alt 4
+Buteo/normal@0.15: alt 1 skipped (screen overlay icon)
+Buteo/normal@0.15: alt 2 skipped (small)
+Buteo/normal@0.15: alt 3 skipped (small)
+Buteo/normal@0.15: alt 4 skipped (small)
+Buteo/normal@0.15: alt 5 skipped (small)
+Buteo/normal@0.15: alt 6
+Buteo/normal@0.5: alt 1
+Buteo/normal@0.85: alt 1 skipped (two birds)
+Buteo/normal@0.85: alt 2 skipped (small)
+Buteo/normal@0.85: alt 3
+Buteo/white@0.2: alt 1 skipped (small)
+Buteo/white@0.2: alt 2 skipped (small)
+Buteo/white@0.2: alt 3 skipped (looks like a normal red-tail)
+Buteo/white@0.2: alt 4
+Buteo/white@0.5: alt 1 skipped (small)
+Buteo/white@0.5: alt 2 skipped (looks like a normal red-tail)
+Buteo/white@0.5: alt 3 skipped (small)
+Buteo/white@0.5: alt 4 skipped (small)
+Buteo/white@0.5: alt 5 skipped (nearer another slot)
+Buteo/white@0.5: alt 6 skipped (small)
+Buteo/white@0.5: alt 7 skipped (small)
+Buteo/white@0.5: alt 8 skipped (used)
+Buteo/white@0.5: EMPTY
+Buteo/white@0.8: alt 1
+Passer/normal@0.15: alt 1 skipped (small)
+Passer/normal@0.15: alt 2
+Passer/normal@0.5: alt 1 skipped (no animal)
+Passer/normal@0.5: alt 2 skipped (no animal)
+Passer/normal@0.5: alt 3 skipped (no animal)
+Passer/normal@0.5: alt 4 skipped (no animal)
+Passer/normal@0.5: alt 5 skipped (used)
+Passer/normal@0.5: alt 6 skipped (small)
+Passer/normal@0.5: alt 7 skipped (small)
+Passer/normal@0.5: alt 8 skipped (small)
+Passer/normal@0.5: EMPTY
+Passer/normal@0.85: alt 1 skipped (small)
+Passer/normal@0.85: alt 2 skipped (small)
+Passer/normal@0.85: alt 3 skipped (small)
+Passer/normal@0.85: alt 4 skipped (no animal)
+Passer/normal@0.85: alt 5 skipped (no animal)
+Passer/normal@0.85: alt 6 skipped (no animal)
+Passer/normal@0.85: alt 7 skipped (no animal)
+Passer/normal@0.85: alt 8 skipped (used)
+Passer/normal@0.85: EMPTY
+Passer/white@0.2: alt 1 skipped (small)
+Passer/white@0.2: alt 2 skipped (no animal)
+Passer/white@0.2: alt 3 skipped (no animal)
+Passer/white@0.2: alt 4 skipped (no animal)
+Passer/white@0.2: alt 5 skipped (nearer another slot)
+Passer/white@0.2: alt 6 skipped (no animal)
+Passer/white@0.2: alt 7 skipped (no animal)
+Passer/white@0.2: alt 8 skipped (small)
+Passer/white@0.2: EMPTY
+Passer/white@0.5: alt 1 skipped (no animal)
+Passer/white@0.5: alt 2 skipped (small)
+Passer/white@0.5: alt 3
+Passer/white@0.8: alt 1
+Corvus/normal@0.15: alt 1 skipped (small)
+Corvus/normal@0.15: alt 2
+Corvus/normal@0.5: alt 1
+Corvus/normal@0.85: alt 1
+Corvus/white@0.2: alt 1 skipped (small)
+Corvus/white@0.2: alt 2 skipped (no white visible)
+Corvus/white@0.2: alt 3
+Corvus/white@0.5: alt 1
+Corvus/white@0.8: alt 1
+Sciurus/black@0.2: alt 1 skipped (animal partly hidden behind tree)
+Sciurus/black@0.2: alt 2 skipped (small)
+Sciurus/black@0.2: alt 3
+Sciurus/black@0.5: alt 1 skipped (two squirrels)
+Sciurus/black@0.5: alt 2 skipped (small)
+Sciurus/black@0.5: alt 3 skipped (no animal)
+Sciurus/black@0.5: alt 4 skipped (used)
+Sciurus/black@0.5: alt 5 skipped (small)
+Sciurus/black@0.5: alt 6 skipped (animal partly hidden behind tree)
+Sciurus/black@0.5: alt 7 skipped (nearer another slot)
+Sciurus/black@0.5: alt 8 skipped (small)
+Sciurus/black@0.5: EMPTY
+Sciurus/black@0.8: alt 1

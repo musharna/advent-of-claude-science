@@ -1,0 +1,7732 @@
+[
+{
+"taxon_id": 42223,
+"name": "Odocoileus virginianus",
+"common": "White-tailed Deer",
+"iconic": "Mammalia",
+"n_white": 1036,
+"leucistic": 824,
+"minor leucistic": 26,
+"albinistic": 186
+},
+{
+"taxon_id": 46017,
+"name": "Sciurus carolinensis",
+"common": "Eastern Gray Squirrel",
+"iconic": "Mammalia",
+"n_white": 976,
+"leucistic": 500,
+"minor leucistic": 69,
+"albinistic": 407
+},
+{
+"taxon_id": 46020,
+"name": "Sciurus niger",
+"common": "Eastern Fox Squirrel",
+"iconic": "Mammalia",
+"n_white": 309,
+"leucistic": 232,
+"minor leucistic": 49,
+"albinistic": 28
+},
+{
+"taxon_id": 41663,
+"name": "Procyon lotor",
+"common": "Common Raccoon",
+"iconic": "Mammalia",
+"n_white": 304,
+"leucistic": 265,
+"minor leucistic": 2,
+"albinistic": 37
+},
+{
+"taxon_id": 12727,
+"name": "Turdus migratorius",
+"common": "American Robin",
+"iconic": "Aves",
+"n_white": 278,
+"leucistic": 166,
+"minor leucistic": 98,
+"albinistic": 14
+},
+{
+"taxon_id": 42220,
+"name": "Odocoileus hemionus",
+"common": "Mule Deer",
+"iconic": "Mammalia",
+"n_white": 240,
+"leucistic": 222,
+"minor leucistic": 1,
+"albinistic": 17
+},
+{
+"taxon_id": 12716,
+"name": "Turdus merula",
+"common": "Eurasian Blackbird",
+"iconic": "Aves",
+"n_white": 206,
+"leucistic": 117,
+"minor leucistic": 85,
+"albinistic": 4
+},
+{
+"taxon_id": 7089,
+"name": "Branta canadensis",
+"common": "Canada Goose",
+"iconic": "Aves",
+"n_white": 201,
+"leucistic": 90,
+"minor leucistic": 108,
+"albinistic": 3
+},
+{
+"taxon_id": 180007,
+"name": "Otospermophilus beecheyi",
+"common": "California Ground Squirrel",
+"iconic": "Mammalia",
+"n_white": 198,
+"leucistic": 194,
+"minor leucistic": 2,
+"albinistic": 2
+},
+{
+"taxon_id": 3017,
+"name": "Columba livia",
+"common": "Rock Pigeon",
+"iconic": "Aves",
+"n_white": 196,
+"leucistic": 148,
+"minor leucistic": 19,
+"albinistic": 29
+},
+{
+"taxon_id": 47014,
+"name": "Scalopus aquaticus",
+"common": "Eastern Mole",
+"iconic": "Mammalia",
+"n_white": 153,
+"leucistic": 17,
+"minor leucistic": 136,
+"albinistic": 0
+},
+{
+"taxon_id": 13858,
+"name": "Passer domesticus",
+"common": "House Sparrow",
+"iconic": "Aves",
+"n_white": 149,
+"leucistic": 103,
+"minor leucistic": 40,
+"albinistic": 6
+},
+{
+"taxon_id": 336399,
+"name": "Coloeus monedula",
+"common": "Eurasian Jackdaw",
+"iconic": "Aves",
+"n_white": 132,
+"leucistic": 67,
+"minor leucistic": 64,
+"albinistic": 1
+},
+{
+"taxon_id": 8021,
+"name": "Corvus brachyrhynchos",
+"common": "American Crow",
+"iconic": "Aves",
+"n_white": 131,
+"leucistic": 78,
+"minor leucistic": 50,
+"albinistic": 3
+},
+{
+"taxon_id": 10094,
+"name": "Junco hyemalis",
+"common": "Dark-eyed Junco",
+"iconic": "Aves",
+"n_white": 110,
+"leucistic": 71,
+"minor leucistic": 38,
+"albinistic": 1
+},
+{
+"taxon_id": 1453431,
+"name": "Notamacropus rufogriseus",
+"common": "Red-necked Wallaby",
+"iconic": "Mammalia",
+"n_white": 82,
+"leucistic": 10,
+"minor leucistic": 0,
+"albinistic": 72
+},
+{
+"taxon_id": 5212,
+"name": "Buteo jamaicensis",
+"common": "Red-tailed Hawk",
+"iconic": "Aves",
+"n_white": 78,
+"leucistic": 66,
+"minor leucistic": 8,
+"albinistic": 4
+},
+{
+"taxon_id": 6930,
+"name": "Anas platyrhynchos",
+"common": "Mallard",
+"iconic": "Aves",
+"n_white": 75,
+"leucistic": 65,
+"minor leucistic": 9,
+"albinistic": 1
+},
+{
+"taxon_id": 42652,
+"name": "Didelphis virginiana",
+"common": "Virginia Opossum",
+"iconic": "Mammalia",
+"n_white": 71,
+"leucistic": 62,
+"minor leucistic": 0,
+"albinistic": 9
+},
+{
+"taxon_id": 199840,
+"name": "Haemorhous mexicanus",
+"common": "House Finch",
+"iconic": "Aves",
+"n_white": 65,
+"leucistic": 51,
+"minor leucistic": 11,
+"albinistic": 3
+},
+{
+"taxon_id": 9083,
+"name": "Cardinalis cardinalis",
+"common": "Northern Cardinal",
+"iconic": "Aves",
+"n_white": 59,
+"leucistic": 30,
+"minor leucistic": 28,
+"albinistic": 1
+},
+{
+"taxon_id": 43111,
+"name": "Sylvilagus floridanus",
+"common": "Eastern Cottontail",
+"iconic": "Mammalia",
+"n_white": 57,
+"leucistic": 40,
+"minor leucistic": 9,
+"albinistic": 8
+},
+{
+"taxon_id": 2038,
+"name": "Alectura lathami",
+"common": "Australian Brushturkey",
+"iconic": "Aves",
+"n_white": 55,
+"leucistic": 30,
+"minor leucistic": 25,
+"albinistic": 0
+},
+{
+"taxon_id": 143853,
+"name": "Pica hudsonia",
+"common": "Black-billed Magpie",
+"iconic": "Aves",
+"n_white": 50,
+"leucistic": 47,
+"minor leucistic": 3,
+"albinistic": 0
+},
+{
+"taxon_id": 8010,
+"name": "Corvus corax",
+"common": "Common Raven",
+"iconic": "Aves",
+"n_white": 50,
+"leucistic": 20,
+"minor leucistic": 29,
+"albinistic": 1
+},
+{
+"taxon_id": 9602,
+"name": "Quiscalus quiscula",
+"common": "Common Grackle",
+"iconic": "Aves",
+"n_white": 48,
+"leucistic": 26,
+"minor leucistic": 21,
+"albinistic": 1
+},
+{
+"taxon_id": 43997,
+"name": "Myocastor coypus",
+"common": "Coypu",
+"iconic": "Mammalia",
+"n_white": 45,
+"leucistic": 16,
+"minor leucistic": 4,
+"albinistic": 25
+},
+{
+"taxon_id": 214128,
+"name": "Argopecten gibbus",
+"common": "Atlantic Calico Scallop",
+"iconic": "Mollusca",
+"n_white": 43,
+"leucistic": 41,
+"minor leucistic": 0,
+"albinistic": 2
+},
+{
+"taxon_id": 42069,
+"name": "Vulpes vulpes",
+"common": "Red Fox",
+"iconic": "Mammalia",
+"n_white": 38,
+"leucistic": 7,
+"minor leucistic": 29,
+"albinistic": 2
+},
+{
+"taxon_id": 42184,
+"name": "Capreolus capreolus",
+"common": "Western Roe Deer",
+"iconic": "Mammalia",
+"n_white": 37,
+"leucistic": 21,
+"minor leucistic": 0,
+"albinistic": 16
+},
+{
+"taxon_id": 41880,
+"name": "Mephitis mephitis",
+"common": "Striped Skunk",
+"iconic": "Mammalia",
+"n_white": 33,
+"leucistic": 10,
+"minor leucistic": 17,
+"albinistic": 6
+},
+{
+"taxon_id": 42808,
+"name": "Trichosurus vulpecula",
+"common": "Common Brushtail Possum",
+"iconic": "Mammalia",
+"n_white": 31,
+"leucistic": 30,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 144815,
+"name": "Poecile atricapillus",
+"common": "Black-capped Chickadee",
+"iconic": "Aves",
+"n_white": 30,
+"leucistic": 24,
+"minor leucistic": 6,
+"albinistic": 0
+},
+{
+"taxon_id": 14850,
+"name": "Sturnus vulgaris",
+"common": "European Starling",
+"iconic": "Aves",
+"n_white": 30,
+"leucistic": 15,
+"minor leucistic": 10,
+"albinistic": 5
+},
+{
+"taxon_id": 9744,
+"name": "Agelaius phoeniceus",
+"common": "Red-winged Blackbird",
+"iconic": "Aves",
+"n_white": 29,
+"leucistic": 21,
+"minor leucistic": 8,
+"albinistic": 0
+},
+{
+"taxon_id": 41541,
+"name": "Grampus griseus",
+"common": "Risso's Dolphin",
+"iconic": "Mammalia",
+"n_white": 27,
+"leucistic": 25,
+"minor leucistic": 0,
+"albinistic": 2
+},
+{
+"taxon_id": 204496,
+"name": "Corvus corone",
+"common": "Carrion Crow",
+"iconic": "Aves",
+"n_white": 27,
+"leucistic": 21,
+"minor leucistic": 6,
+"albinistic": 0
+},
+{
+"taxon_id": 906,
+"name": "Meleagris gallopavo",
+"common": "Wild Turkey",
+"iconic": "Aves",
+"n_white": 26,
+"leucistic": 23,
+"minor leucistic": 2,
+"albinistic": 1
+},
+{
+"taxon_id": 891696,
+"name": "Pica pica",
+"common": "Eurasian Magpie",
+"iconic": "Aves",
+"n_white": 26,
+"leucistic": 23,
+"minor leucistic": 1,
+"albinistic": 2
+},
+{
+"taxon_id": 3454,
+"name": "Zenaida macroura",
+"common": "Mourning Dove",
+"iconic": "Aves",
+"n_white": 26,
+"leucistic": 17,
+"minor leucistic": 8,
+"albinistic": 1
+},
+{
+"taxon_id": 46217,
+"name": "Tamias striatus",
+"common": "Eastern Chipmunk",
+"iconic": "Mammalia",
+"n_white": 26,
+"leucistic": 12,
+"minor leucistic": 6,
+"albinistic": 8
+},
+{
+"taxon_id": 46095,
+"name": "Marmota monax",
+"common": "Groundhog",
+"iconic": "Mammalia",
+"n_white": 24,
+"leucistic": 10,
+"minor leucistic": 1,
+"albinistic": 13
+},
+{
+"taxon_id": 144757,
+"name": "Corvus cornix",
+"common": "Hooded Crow",
+"iconic": "Aves",
+"n_white": 22,
+"leucistic": 17,
+"minor leucistic": 5,
+"albinistic": 0
+},
+{
+"taxon_id": 42283,
+"name": "Antidorcas marsupialis",
+"common": "Springbok",
+"iconic": "Mammalia",
+"n_white": 21,
+"leucistic": 21,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 18209,
+"name": "Melanerpes formicivorus",
+"common": "Acorn Woodpecker",
+"iconic": "Aves",
+"n_white": 21,
+"leucistic": 19,
+"minor leucistic": 2,
+"albinistic": 0
+},
+{
+"taxon_id": 482,
+"name": "Fulica atra",
+"common": "Eurasian Coot",
+"iconic": "Aves",
+"n_white": 20,
+"leucistic": 17,
+"minor leucistic": 3,
+"albinistic": 0
+},
+{
+"taxon_id": 9607,
+"name": "Quiscalus mexicanus",
+"common": "Great-tailed Grackle",
+"iconic": "Aves",
+"n_white": 20,
+"leucistic": 15,
+"minor leucistic": 5,
+"albinistic": 0
+},
+{
+"taxon_id": 46260,
+"name": "Tamiasciurus hudsonicus",
+"common": "American Red Squirrel",
+"iconic": "Mammalia",
+"n_white": 20,
+"leucistic": 13,
+"minor leucistic": 2,
+"albinistic": 5
+},
+{
+"taxon_id": 63113,
+"name": "Blarina brevicauda",
+"common": "Northern Short-tailed Shrew",
+"iconic": "Mammalia",
+"n_white": 20,
+"leucistic": 11,
+"minor leucistic": 5,
+"albinistic": 4
+},
+{
+"taxon_id": 7107,
+"name": "Aix sponsa",
+"common": "Wood Duck",
+"iconic": "Aves",
+"n_white": 19,
+"leucistic": 18,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 204113,
+"name": "Cervus elaphus",
+"common": "Red Deer",
+"iconic": "Mammalia",
+"n_white": 19,
+"leucistic": 17,
+"minor leucistic": 0,
+"albinistic": 2
+},
+{
+"taxon_id": 1204,
+"name": "Pavo cristatus",
+"common": "Indian Peafowl",
+"iconic": "Aves",
+"n_white": 19,
+"leucistic": 14,
+"minor leucistic": 3,
+"albinistic": 2
+},
+{
+"taxon_id": 8575,
+"name": "Gymnorhina tibicen",
+"common": "Australian Magpie",
+"iconic": "Aves",
+"n_white": 18,
+"leucistic": 17,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 473,
+"name": "Fulica americana",
+"common": "American Coot",
+"iconic": "Aves",
+"n_white": 17,
+"leucistic": 15,
+"minor leucistic": 2,
+"albinistic": 0
+},
+{
+"taxon_id": 145310,
+"name": "Spinus tristis",
+"common": "American Goldfinch",
+"iconic": "Aves",
+"n_white": 16,
+"leucistic": 12,
+"minor leucistic": 4,
+"albinistic": 0
+},
+{
+"taxon_id": 47776,
+"name": "Ariolimax columbianus",
+"common": "Pacific Banana Slug",
+"iconic": "Mollusca",
+"n_white": 16,
+"leucistic": 9,
+"minor leucistic": 0,
+"albinistic": 7
+},
+{
+"taxon_id": 4981,
+"name": "Nycticorax nycticorax",
+"common": "Black-crowned Night Heron",
+"iconic": "Aves",
+"n_white": 16,
+"leucistic": 7,
+"minor leucistic": 9,
+"albinistic": 0
+},
+{
+"taxon_id": 44026,
+"name": "Erethizon dorsatum",
+"common": "North American Porcupine",
+"iconic": "Mammalia",
+"n_white": 16,
+"leucistic": 7,
+"minor leucistic": 0,
+"albinistic": 9
+},
+{
+"taxon_id": 8029,
+"name": "Corvus frugilegus",
+"common": "Rook",
+"iconic": "Aves",
+"n_white": 16,
+"leucistic": 6,
+"minor leucistic": 10,
+"albinistic": 0
+},
+{
+"taxon_id": 522193,
+"name": "Alces alces",
+"common": "Moose",
+"iconic": "Mammalia",
+"n_white": 15,
+"leucistic": 14,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 4756,
+"name": "Cathartes aura",
+"common": "Turkey Vulture",
+"iconic": "Aves",
+"n_white": 15,
+"leucistic": 12,
+"minor leucistic": 2,
+"albinistic": 1
+},
+{
+"taxon_id": 145245,
+"name": "Setophaga coronata",
+"common": "Yellow-rumped Warbler",
+"iconic": "Aves",
+"n_white": 15,
+"leucistic": 11,
+"minor leucistic": 4,
+"albinistic": 0
+},
+{
+"taxon_id": 42416,
+"name": "Antilope cervicapra",
+"common": "Blackbuck",
+"iconic": "Mammalia",
+"n_white": 14,
+"leucistic": 14,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 9184,
+"name": "Zonotrichia albicollis",
+"common": "White-throated Sparrow",
+"iconic": "Aves",
+"n_white": 14,
+"leucistic": 13,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 2969,
+"name": "Streptopelia decaocto",
+"common": "Eurasian Collared-Dove",
+"iconic": "Aves",
+"n_white": 14,
+"leucistic": 10,
+"minor leucistic": 4,
+"albinistic": 0
+},
+{
+"taxon_id": 41673,
+"name": "Nasua narica",
+"common": "White-nosed Coati",
+"iconic": "Mammalia",
+"n_white": 14,
+"leucistic": 9,
+"minor leucistic": 0,
+"albinistic": 5
+},
+{
+"taxon_id": 9100,
+"name": "Melospiza melodia",
+"common": "Song Sparrow",
+"iconic": "Aves",
+"n_white": 14,
+"leucistic": 7,
+"minor leucistic": 5,
+"albinistic": 2
+},
+{
+"taxon_id": 118663,
+"name": "Sarpa salpa",
+"common": "Salema Porgy",
+"iconic": "Actinopterygii",
+"n_white": 14,
+"leucistic": 0,
+"minor leucistic": 14,
+"albinistic": 0
+},
+{
+"taxon_id": 6317,
+"name": "Calypte anna",
+"common": "Anna's Hummingbird",
+"iconic": "Aves",
+"n_white": 13,
+"leucistic": 13,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 9176,
+"name": "Zonotrichia leucophrys",
+"common": "White-crowned Sparrow",
+"iconic": "Aves",
+"n_white": 13,
+"leucistic": 12,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 8229,
+"name": "Cyanocitta cristata",
+"common": "Blue Jay",
+"iconic": "Aves",
+"n_white": 13,
+"leucistic": 11,
+"minor leucistic": 2,
+"albinistic": 0
+},
+{
+"taxon_id": 59220,
+"name": "Branta hutchinsii",
+"common": "Cackling Goose",
+"iconic": "Aves",
+"n_white": 13,
+"leucistic": 9,
+"minor leucistic": 4,
+"albinistic": 0
+},
+{
+"taxon_id": 46023,
+"name": "Sciurus griseus",
+"common": "Western Gray Squirrel",
+"iconic": "Mammalia",
+"n_white": 13,
+"leucistic": 8,
+"minor leucistic": 0,
+"albinistic": 5
+},
+{
+"taxon_id": 42275,
+"name": "Damaliscus pygargus",
+"common": "Bontebok/Blesbok",
+"iconic": "Mammalia",
+"n_white": 12,
+"leucistic": 12,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 10325,
+"name": "Euphagus cyanocephalus",
+"common": "Brewer's Blackbird",
+"iconic": "Aves",
+"n_white": 12,
+"leucistic": 10,
+"minor leucistic": 2,
+"albinistic": 0
+},
+{
+"taxon_id": 42051,
+"name": "Canis latrans",
+"common": "Coyote",
+"iconic": "Mammalia",
+"n_white": 12,
+"leucistic": 8,
+"minor leucistic": 4,
+"albinistic": 0
+},
+{
+"taxon_id": 9156,
+"name": "Passerella iliaca",
+"common": "Fox Sparrow",
+"iconic": "Aves",
+"n_white": 11,
+"leucistic": 11,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 9135,
+"name": "Spizella passerina",
+"common": "Chipping Sparrow",
+"iconic": "Aves",
+"n_white": 11,
+"leucistic": 9,
+"minor leucistic": 2,
+"albinistic": 0
+},
+{
+"taxon_id": 11901,
+"name": "Hirundo rustica",
+"common": "Barn Swallow",
+"iconic": "Aves",
+"n_white": 11,
+"leucistic": 8,
+"minor leucistic": 1,
+"albinistic": 2
+},
+{
+"taxon_id": 9601,
+"name": "Quiscalus major",
+"common": "Boat-tailed Grackle",
+"iconic": "Aves",
+"n_white": 11,
+"leucistic": 3,
+"minor leucistic": 8,
+"albinistic": 0
+},
+{
+"taxon_id": 3808,
+"name": "Pygoscelis papua",
+"common": "Gentoo Penguin",
+"iconic": "Aves",
+"n_white": 10,
+"leucistic": 10,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 5305,
+"name": "Haliaeetus leucocephalus",
+"common": "Bald Eagle",
+"iconic": "Aves",
+"n_white": 10,
+"leucistic": 10,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 7106,
+"name": "Aix galericulata",
+"common": "Mandarin Duck",
+"iconic": "Aves",
+"n_white": 10,
+"leucistic": 10,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 41751,
+"name": "Arctocephalus gazella",
+"common": "Antarctic Fur Seal",
+"iconic": "Mammalia",
+"n_white": 10,
+"leucistic": 10,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 7018,
+"name": "Anser anser",
+"common": "Greylag Goose",
+"iconic": "Aves",
+"n_white": 10,
+"leucistic": 8,
+"minor leucistic": 2,
+"albinistic": 0
+},
+{
+"taxon_id": 9183,
+"name": "Zonotrichia capensis",
+"common": "Rufous-collared Sparrow",
+"iconic": "Aves",
+"n_white": 10,
+"leucistic": 8,
+"minor leucistic": 0,
+"albinistic": 2
+},
+{
+"taxon_id": 10373,
+"name": "Molothrus ater",
+"common": "Brown-headed Cowbird",
+"iconic": "Aves",
+"n_white": 10,
+"leucistic": 7,
+"minor leucistic": 3,
+"albinistic": 0
+},
+{
+"taxon_id": 7101,
+"name": "Branta leucopsis",
+"common": "Barnacle Goose",
+"iconic": "Aves",
+"n_white": 9,
+"leucistic": 9,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 27186,
+"name": "Plethodon cinereus",
+"common": "Eastern Red-backed Salamander",
+"iconic": "Amphibia",
+"n_white": 9,
+"leucistic": 9,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 42888,
+"name": "Macropus giganteus",
+"common": "Eastern Grey Kangaroo",
+"iconic": "Mammalia",
+"n_white": 9,
+"leucistic": 9,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 1286964,
+"name": "Larus brachyrhynchus",
+"common": "Short-billed Gull",
+"iconic": "Aves",
+"n_white": 9,
+"leucistic": 9,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 981,
+"name": "Phasianus colchicus",
+"common": "Ring-necked Pheasant",
+"iconic": "Aves",
+"n_white": 9,
+"leucistic": 8,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 201282,
+"name": "Gallinula chloropus",
+"common": "Eurasian Moorhen",
+"iconic": "Aves",
+"n_white": 9,
+"leucistic": 7,
+"minor leucistic": 2,
+"albinistic": 0
+},
+{
+"taxon_id": 9420,
+"name": "Pipilo maculatus",
+"common": "Spotted Towhee",
+"iconic": "Aves",
+"n_white": 8,
+"leucistic": 8,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 12738,
+"name": "Turdus rufiventris",
+"common": "Rufous-bellied Thrush",
+"iconic": "Aves",
+"n_white": 8,
+"leucistic": 8,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 106306,
+"name": "Mycteroperca fusca",
+"common": "Island Grouper",
+"iconic": "Actinopterygii",
+"n_white": 8,
+"leucistic": 8,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 144479,
+"name": "Gallinula galeata",
+"common": "Common Gallinule",
+"iconic": "Aves",
+"n_white": 8,
+"leucistic": 8,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 204114,
+"name": "Cervus canadensis",
+"common": "Wapiti",
+"iconic": "Mammalia",
+"n_white": 8,
+"leucistic": 8,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 4205,
+"name": "Podiceps nigricollis",
+"common": "Eared Grebe",
+"iconic": "Aves",
+"n_white": 8,
+"leucistic": 7,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 4765,
+"name": "Coragyps atratus",
+"common": "Black Vulture",
+"iconic": "Aves",
+"n_white": 8,
+"leucistic": 3,
+"minor leucistic": 0,
+"albinistic": 5
+},
+{
+"taxon_id": 4848,
+"name": "Haematopus unicolor",
+"common": "Variable Oystercatcher",
+"iconic": "Aves",
+"n_white": 7,
+"leucistic": 7,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 6951,
+"name": "Anas bahamensis",
+"common": "White-cheeked Pintail",
+"iconic": "Aves",
+"n_white": 7,
+"leucistic": 7,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 72486,
+"name": "Alopochen aegyptiaca",
+"common": "Egyptian Goose",
+"iconic": "Aves",
+"n_white": 7,
+"leucistic": 7,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 957855,
+"name": "Pavo cristatus \u00d7 muticus",
+"common": "Spalding Peafowl",
+"iconic": "Aves",
+"n_white": 7,
+"leucistic": 7,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 4817,
+"name": "Charadrius semipalmatus",
+"common": "Semipalmated Plover",
+"iconic": "Aves",
+"n_white": 7,
+"leucistic": 6,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 7056,
+"name": "Aythya americana",
+"common": "Redhead",
+"iconic": "Aves",
+"n_white": 7,
+"leucistic": 6,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 46086,
+"name": "Marmota flaviventris",
+"common": "Yellow-bellied Marmot",
+"iconic": "Mammalia",
+"n_white": 7,
+"leucistic": 4,
+"minor leucistic": 0,
+"albinistic": 3
+},
+{
+"taxon_id": 64968,
+"name": "Anaxyrus americanus",
+"common": "American Toad",
+"iconic": "Amphibia",
+"n_white": 7,
+"leucistic": 3,
+"minor leucistic": 1,
+"albinistic": 3
+},
+{
+"taxon_id": 1624661,
+"name": "Megascapheus bottae",
+"common": "Botta's Pocket Gopher",
+"iconic": "Mammalia",
+"n_white": 7,
+"leucistic": 3,
+"minor leucistic": 0,
+"albinistic": 4
+},
+{
+"taxon_id": 47049,
+"name": "Parascalops breweri",
+"common": "Hairy-tailed Mole",
+"iconic": "Mammalia",
+"n_white": 7,
+"leucistic": 0,
+"minor leucistic": 7,
+"albinistic": 0
+},
+{
+"taxon_id": 18205,
+"name": "Melanerpes carolinus",
+"common": "Red-bellied Woodpecker",
+"iconic": "Aves",
+"n_white": 6,
+"leucistic": 6,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 46009,
+"name": "Sciurus aureogaster",
+"common": "Red-bellied Squirrel",
+"iconic": "Mammalia",
+"n_white": 6,
+"leucistic": 6,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 7087,
+"name": "Branta bernicla",
+"common": "Brant",
+"iconic": "Aves",
+"n_white": 6,
+"leucistic": 5,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 8028,
+"name": "Corvus orru",
+"common": "Torresian Crow",
+"iconic": "Aves",
+"n_white": 6,
+"leucistic": 5,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 145304,
+"name": "Spinus pinus",
+"common": "Pine Siskin",
+"iconic": "Aves",
+"n_white": 6,
+"leucistic": 5,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 558438,
+"name": "Spatula clypeata",
+"common": "Northern Shoveler",
+"iconic": "Aves",
+"n_white": 6,
+"leucistic": 5,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 1431867,
+"name": "Tragelaphus sylvaticus",
+"common": "Southern Bushbuck",
+"iconic": "Mammalia",
+"n_white": 6,
+"leucistic": 5,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 46001,
+"name": "Sciurus vulgaris",
+"common": "Eurasian Red Squirrel",
+"iconic": "Mammalia",
+"n_white": 6,
+"leucistic": 4,
+"minor leucistic": 2,
+"albinistic": 0
+},
+{
+"taxon_id": 1264432,
+"name": "Neogale vison",
+"common": "American Mink",
+"iconic": "Mammalia",
+"n_white": 6,
+"leucistic": 4,
+"minor leucistic": 0,
+"albinistic": 2
+},
+{
+"taxon_id": 3048,
+"name": "Columba palumbus",
+"common": "Common Wood-Pigeon",
+"iconic": "Aves",
+"n_white": 6,
+"leucistic": 1,
+"minor leucistic": 5,
+"albinistic": 0
+},
+{
+"taxon_id": 4948,
+"name": "Egretta rufescens",
+"common": "Reddish Egret",
+"iconic": "Aves",
+"n_white": 6,
+"leucistic": 0,
+"minor leucistic": 6,
+"albinistic": 0
+},
+{
+"taxon_id": 6915,
+"name": "Cygnus buccinator",
+"common": "Trumpeter Swan",
+"iconic": "Aves",
+"n_white": 5,
+"leucistic": 5,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 14906,
+"name": "Toxostoma redivivum",
+"common": "California Thrasher",
+"iconic": "Aves",
+"n_white": 5,
+"leucistic": 5,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 43486,
+"name": "Cercopithecus mitis",
+"common": "Blue Monkey",
+"iconic": "Mammalia",
+"n_white": 5,
+"leucistic": 5,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 45763,
+"name": "Ondatra zibethicus",
+"common": "Muskrat",
+"iconic": "Mammalia",
+"n_white": 5,
+"leucistic": 5,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 46179,
+"name": "Cynomys ludovicianus",
+"common": "Black-tailed Prairie Dog",
+"iconic": "Mammalia",
+"n_white": 5,
+"leucistic": 5,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 144514,
+"name": "Leucophaeus atricilla",
+"common": "Laughing Gull",
+"iconic": "Aves",
+"n_white": 5,
+"leucistic": 5,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 145300,
+"name": "Acanthis flammea",
+"common": "Redpoll",
+"iconic": "Aves",
+"n_white": 5,
+"leucistic": 5,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 4270,
+"name": "Phalacrocorax carbo",
+"common": "Great Cormorant",
+"iconic": "Aves",
+"n_white": 5,
+"leucistic": 4,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 39659,
+"name": "Chelonia mydas",
+"common": "Green Sea Turtle",
+"iconic": "Reptilia",
+"n_white": 5,
+"leucistic": 4,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 73044,
+"name": "Melozone crissalis",
+"common": "California Towhee",
+"iconic": "Aves",
+"n_white": 5,
+"leucistic": 4,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 792988,
+"name": "Dryobates pubescens",
+"common": "Downy Woodpecker",
+"iconic": "Aves",
+"n_white": 5,
+"leucistic": 4,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 65982,
+"name": "Lithobates clamitans",
+"common": "North American Green Frog",
+"iconic": "Amphibia",
+"n_white": 5,
+"leucistic": 3,
+"minor leucistic": 0,
+"albinistic": 2
+},
+{
+"taxon_id": 19893,
+"name": "Strix varia",
+"common": "Barred Owl",
+"iconic": "Aves",
+"n_white": 5,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 3
+},
+{
+"taxon_id": 41708,
+"name": "Phoca vitulina",
+"common": "Harbor Seal",
+"iconic": "Mammalia",
+"n_white": 5,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 3
+},
+{
+"taxon_id": 47056,
+"name": "Condylura cristata",
+"common": "Star-nosed Mole",
+"iconic": "Mammalia",
+"n_white": 5,
+"leucistic": 2,
+"minor leucistic": 3,
+"albinistic": 0
+},
+{
+"taxon_id": 65979,
+"name": "Lithobates catesbeianus",
+"common": "American Bullfrog",
+"iconic": "Amphibia",
+"n_white": 5,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 3
+},
+{
+"taxon_id": 24259,
+"name": "Pseudacris regilla",
+"common": "Pacific chorus frog",
+"iconic": "Amphibia",
+"n_white": 5,
+"leucistic": 1,
+"minor leucistic": 1,
+"albinistic": 3
+},
+{
+"taxon_id": 4715,
+"name": "Caracara plancus",
+"common": "Crested Caracara",
+"iconic": "Aves",
+"n_white": 4,
+"leucistic": 4,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 14849,
+"name": "Sturnus unicolor",
+"common": "Spotless Starling",
+"iconic": "Aves",
+"n_white": 4,
+"leucistic": 4,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 14878,
+"name": "Mimus saturninus",
+"common": "Chalk-browed Mockingbird",
+"iconic": "Aves",
+"n_white": 4,
+"leucistic": 4,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 18911,
+"name": "Psittacula krameri",
+"common": "Rose-ringed Parakeet",
+"iconic": "Aves",
+"n_white": 4,
+"leucistic": 4,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 27427,
+"name": "Aneides lugubris",
+"common": "Arboreal Salamander",
+"iconic": "Amphibia",
+"n_white": 4,
+"leucistic": 4,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 41638,
+"name": "Ursus americanus",
+"common": "American Black Bear",
+"iconic": "Mammalia",
+"n_white": 4,
+"leucistic": 4,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 42161,
+"name": "Dama dama",
+"common": "European Fallow Deer",
+"iconic": "Mammalia",
+"n_white": 4,
+"leucistic": 4,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 52459,
+"name": "Zebrasoma flavescens",
+"common": "Yellow Tang",
+"iconic": "Actinopterygii",
+"n_white": 4,
+"leucistic": 4,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 83354,
+"name": "Dinocardium robustum",
+"common": "Giant Atlantic Cockle",
+"iconic": "Mollusca",
+"n_white": 4,
+"leucistic": 4,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 199841,
+"name": "Haemorhous purpureus",
+"common": "Purple Finch",
+"iconic": "Aves",
+"n_white": 4,
+"leucistic": 4,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 204454,
+"name": "Acridotheres tristis",
+"common": "Common Myna",
+"iconic": "Aves",
+"n_white": 4,
+"leucistic": 4,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 1455922,
+"name": "Spilopelia senegalensis",
+"common": "Laughing Dove",
+"iconic": "Aves",
+"n_white": 4,
+"leucistic": 4,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 7057,
+"name": "Aythya valisineria",
+"common": "Canvasback",
+"iconic": "Aves",
+"n_white": 4,
+"leucistic": 3,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 11275,
+"name": "Furnarius rufus",
+"common": "Rufous Hornero",
+"iconic": "Aves",
+"n_white": 4,
+"leucistic": 3,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 43239,
+"name": "Tachyglossus aculeatus",
+"common": "Short-beaked Echidna",
+"iconic": "Mammalia",
+"n_white": 4,
+"leucistic": 3,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 44576,
+"name": "Rattus norvegicus",
+"common": "Brown Rat",
+"iconic": "Mammalia",
+"n_white": 4,
+"leucistic": 3,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 48484,
+"name": "Harmonia axyridis",
+"common": "Asian Lady Beetle",
+"iconic": "Insecta",
+"n_white": 4,
+"leucistic": 3,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 112581,
+"name": "Silurus glanis",
+"common": "Wels Catfish",
+"iconic": "Actinopterygii",
+"n_white": 4,
+"leucistic": 3,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 144510,
+"name": "Chroicocephalus ridibundus",
+"common": "Black-headed Gull",
+"iconic": "Aves",
+"n_white": 4,
+"leucistic": 3,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 558433,
+"name": "Spatula discors",
+"common": "Blue-winged Teal",
+"iconic": "Aves",
+"n_white": 4,
+"leucistic": 3,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 558439,
+"name": "Mareca strepera",
+"common": "Gadwall",
+"iconic": "Aves",
+"n_white": 4,
+"leucistic": 3,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 7513,
+"name": "Thryothorus ludovicianus",
+"common": "Carolina Wren",
+"iconic": "Aves",
+"n_white": 4,
+"leucistic": 2,
+"minor leucistic": 2,
+"albinistic": 0
+},
+{
+"taxon_id": 12942,
+"name": "Sialia sialis",
+"common": "Eastern Bluebird",
+"iconic": "Aves",
+"n_white": 4,
+"leucistic": 2,
+"minor leucistic": 2,
+"albinistic": 0
+},
+{
+"taxon_id": 14995,
+"name": "Dumetella carolinensis",
+"common": "Gray Catbird",
+"iconic": "Aves",
+"n_white": 4,
+"leucistic": 2,
+"minor leucistic": 2,
+"albinistic": 0
+},
+{
+"taxon_id": 39665,
+"name": "Caretta caretta",
+"common": "Loggerhead Sea Turtle",
+"iconic": "Reptilia",
+"n_white": 4,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 2
+},
+{
+"taxon_id": 39782,
+"name": "Trachemys scripta",
+"common": "Pond Slider",
+"iconic": "Reptilia",
+"n_white": 4,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 2
+},
+{
+"taxon_id": 48284,
+"name": "Oniscus asellus",
+"common": "Common Shiny Woodlouse",
+"iconic": "Animalia",
+"n_white": 4,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 2
+},
+{
+"taxon_id": 6432,
+"name": "Archilochus colubris",
+"common": "Ruby-throated Hummingbird",
+"iconic": "Aves",
+"n_white": 4,
+"leucistic": 1,
+"minor leucistic": 2,
+"albinistic": 1
+},
+{
+"taxon_id": 56083,
+"name": "Armadillidium vulgare",
+"common": "Common Pill Woodlouse",
+"iconic": "Animalia",
+"n_white": 4,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 3
+},
+{
+"taxon_id": 13094,
+"name": "Erithacus rubecula",
+"common": "European Robin",
+"iconic": "Aves",
+"n_white": 4,
+"leucistic": 0,
+"minor leucistic": 3,
+"albinistic": 1
+},
+{
+"taxon_id": 81554,
+"name": "Ictalurus punctatus",
+"common": "Channel Catfish",
+"iconic": "Actinopterygii",
+"n_white": 4,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 4
+},
+{
+"taxon_id": 232770,
+"name": "Trachycardium egmontianum",
+"common": "Florida Prickly Cockle",
+"iconic": "Mollusca",
+"n_white": 4,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 4
+},
+{
+"taxon_id": 3469,
+"name": "Zenaida meloda",
+"common": "West Peruvian Dove",
+"iconic": "Aves",
+"n_white": 3,
+"leucistic": 3,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 3821,
+"name": "Aptenodytes patagonicus",
+"common": "King Penguin",
+"iconic": "Aves",
+"n_white": 3,
+"leucistic": 3,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 4838,
+"name": "Haematopus bachmani",
+"common": "Black Oystercatcher",
+"iconic": "Aves",
+"n_white": 3,
+"leucistic": 3,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 6898,
+"name": "Dendrocygna viduata",
+"common": "White-faced Whistling-Duck",
+"iconic": "Aves",
+"n_white": 3,
+"leucistic": 3,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 7044,
+"name": "Aythya collaris",
+"common": "Ring-necked Duck",
+"iconic": "Aves",
+"n_white": 3,
+"leucistic": 3,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 7120,
+"name": "Cairina moschata",
+"common": "Muscovy Duck",
+"iconic": "Aves",
+"n_white": 3,
+"leucistic": 3,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 7170,
+"name": "Clangula hyemalis",
+"common": "Long-tailed Duck",
+"iconic": "Aves",
+"n_white": 3,
+"leucistic": 3,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 9609,
+"name": "Quiscalus niger",
+"common": "Greater Antillean Grackle",
+"iconic": "Aves",
+"n_white": 3,
+"leucistic": 3,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 11935,
+"name": "Tachycineta bicolor",
+"common": "Tree Swallow",
+"iconic": "Aves",
+"n_white": 3,
+"leucistic": 3,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 12707,
+"name": "Turdus pilaris",
+"common": "Fieldfare",
+"iconic": "Aves",
+"n_white": 3,
+"leucistic": 3,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 14886,
+"name": "Mimus polyglottos",
+"common": "Northern Mockingbird",
+"iconic": "Aves",
+"n_white": 3,
+"leucistic": 3,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 18464,
+"name": "Sphyrapicus ruber",
+"common": "Red-breasted Sapsucker",
+"iconic": "Aves",
+"n_white": 3,
+"leucistic": 3,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 42280,
+"name": "Connochaetes taurinus",
+"common": "Common Wildebeest",
+"iconic": "Mammalia",
+"n_white": 3,
+"leucistic": 3,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 42781,
+"name": "Hemibelideus lemuroides",
+"common": "Lemuroid Ring-tailed Possum",
+"iconic": "Mammalia",
+"n_white": 3,
+"leucistic": 3,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 43436,
+"name": "Alouatta palliata",
+"common": "Mantled Howler Monkey",
+"iconic": "Mammalia",
+"n_white": 3,
+"leucistic": 3,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 45949,
+"name": "Callosciurus finlaysonii",
+"common": "Variable Squirrel",
+"iconic": "Mammalia",
+"n_white": 3,
+"leucistic": 3,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 46259,
+"name": "Tamiasciurus douglasii",
+"common": "Douglas's Squirrel",
+"iconic": "Mammalia",
+"n_white": 3,
+"leucistic": 3,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 55610,
+"name": "Pyrrhocoris apterus",
+"common": "European Firebug",
+"iconic": "Insecta",
+"n_white": 3,
+"leucistic": 3,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 116461,
+"name": "Anolis sagrei",
+"common": "Brown Anole",
+"iconic": "Reptilia",
+"n_white": 3,
+"leucistic": 3,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 144820,
+"name": "Poecile rufescens",
+"common": "Chestnut-backed Chickadee",
+"iconic": "Aves",
+"n_white": 3,
+"leucistic": 3,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 201192,
+"name": "Saxicola rubicola",
+"common": "European Stonechat",
+"iconic": "Aves",
+"n_white": 3,
+"leucistic": 3,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 356216,
+"name": "Arcte coerula",
+"common": "Ramie Moth",
+"iconic": "Insecta",
+"n_white": 3,
+"leucistic": 3,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 1650411,
+"name": "Hesperiphona vespertina",
+"common": "Evening Grosbeak",
+"iconic": "Aves",
+"n_white": 3,
+"leucistic": 3,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 1667148,
+"name": "Anser anser \u00d7 Branta canadensis",
+"common": "Greylag \u00d7 Canada Goose",
+"iconic": "Aves",
+"n_white": 3,
+"leucistic": 3,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 1668965,
+"name": "Dryophytes japonicus",
+"common": "Japanese Tree Frog",
+"iconic": "Amphibia",
+"n_white": 3,
+"leucistic": 3,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 4208,
+"name": "Podiceps cristatus",
+"common": "Great Crested Grebe",
+"iconic": "Aves",
+"n_white": 3,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 4843,
+"name": "Haematopus ostralegus",
+"common": "Eurasian Oystercatcher",
+"iconic": "Aves",
+"n_white": 3,
+"leucistic": 2,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 4954,
+"name": "Ardea cinerea",
+"common": "Grey Heron",
+"iconic": "Aves",
+"n_white": 3,
+"leucistic": 2,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 7068,
+"name": "Tadorna ferruginea",
+"common": "Ruddy Shelduck",
+"iconic": "Aves",
+"n_white": 3,
+"leucistic": 2,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 10070,
+"name": "Fringilla coelebs",
+"common": "Common Chaffinch",
+"iconic": "Aves",
+"n_white": 3,
+"leucistic": 2,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 13695,
+"name": "Motacilla alba",
+"common": "White Wagtail",
+"iconic": "Aves",
+"n_white": 3,
+"leucistic": 2,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 13851,
+"name": "Passer montanus",
+"common": "Eurasian Tree Sparrow",
+"iconic": "Aves",
+"n_white": 3,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 26575,
+"name": "Diadophis punctatus",
+"common": "Ring-necked Snake",
+"iconic": "Reptilia",
+"n_white": 3,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 43130,
+"name": "Lepus californicus",
+"common": "Black-tailed Jackrabbit",
+"iconic": "Mammalia",
+"n_white": 3,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 46970,
+"name": "Talpa europaea",
+"common": "European Mole",
+"iconic": "Mammalia",
+"n_white": 3,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 122238,
+"name": "Porcellio scaber",
+"common": "Common Rough Woodlouse",
+"iconic": "Animalia",
+"n_white": 3,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 202640,
+"name": "Apostichopus californicus",
+"common": "giant California sea cucumber",
+"iconic": "Animalia",
+"n_white": 3,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 203153,
+"name": "Parus major",
+"common": "Great Tit",
+"iconic": "Aves",
+"n_white": 3,
+"leucistic": 2,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 502899,
+"name": "Ardenna grisea",
+"common": "Sooty Shearwater",
+"iconic": "Aves",
+"n_white": 3,
+"leucistic": 2,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 503453,
+"name": "Sinistrofulgur sinistrum",
+"common": "Lightning Whelk",
+"iconic": "Mollusca",
+"n_white": 3,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 508048,
+"name": "Antigone canadensis",
+"common": "Sandhill Crane",
+"iconic": "Aves",
+"n_white": 3,
+"leucistic": 2,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 1289601,
+"name": "Nannopterum brasilianum",
+"common": "Neotropic Cormorant",
+"iconic": "Aves",
+"n_white": 3,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 4144,
+"name": "Phoebastria immutabilis",
+"common": "Laysan Albatross",
+"iconic": "Aves",
+"n_white": 3,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 2
+},
+{
+"taxon_id": 4956,
+"name": "Ardea herodias",
+"common": "Great Blue Heron",
+"iconic": "Aves",
+"n_white": 3,
+"leucistic": 1,
+"minor leucistic": 2,
+"albinistic": 0
+},
+{
+"taxon_id": 5020,
+"name": "Butorides virescens",
+"common": "Green Heron",
+"iconic": "Aves",
+"n_white": 3,
+"leucistic": 1,
+"minor leucistic": 2,
+"albinistic": 0
+},
+{
+"taxon_id": 7045,
+"name": "Aythya ferina",
+"common": "Common Pochard",
+"iconic": "Aves",
+"n_white": 3,
+"leucistic": 1,
+"minor leucistic": 2,
+"albinistic": 0
+},
+{
+"taxon_id": 9185,
+"name": "Zonotrichia atricapilla",
+"common": "Golden-crowned Sparrow",
+"iconic": "Aves",
+"n_white": 3,
+"leucistic": 1,
+"minor leucistic": 2,
+"albinistic": 0
+},
+{
+"taxon_id": 9462,
+"name": "Pyrrhula pyrrhula",
+"common": "Eurasian Bullfinch",
+"iconic": "Aves",
+"n_white": 3,
+"leucistic": 1,
+"minor leucistic": 2,
+"albinistic": 0
+},
+{
+"taxon_id": 10271,
+"name": "Pheucticus ludovicianus",
+"common": "Rose-breasted Grosbeak",
+"iconic": "Aves",
+"n_white": 3,
+"leucistic": 1,
+"minor leucistic": 2,
+"albinistic": 0
+},
+{
+"taxon_id": 12781,
+"name": "Turdus fuscater",
+"common": "Great Thrush",
+"iconic": "Aves",
+"n_white": 3,
+"leucistic": 1,
+"minor leucistic": 1,
+"albinistic": 1
+},
+{
+"taxon_id": 28362,
+"name": "Thamnophis sirtalis",
+"common": "Common Garter Snake",
+"iconic": "Reptilia",
+"n_white": 3,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 2
+},
+{
+"taxon_id": 42881,
+"name": "Macropus fuliginosus",
+"common": "Western Grey Kangaroo",
+"iconic": "Mammalia",
+"n_white": 3,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 2
+},
+{
+"taxon_id": 44705,
+"name": "Mus musculus",
+"common": "House Mouse",
+"iconic": "Mammalia",
+"n_white": 3,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 2
+},
+{
+"taxon_id": 210119,
+"name": "Armadillidium nasatum",
+"common": "Nosy Pill Woodlouse",
+"iconic": "Animalia",
+"n_white": 3,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 2
+},
+{
+"taxon_id": 42171,
+"name": "Ozotoceros bezoarticus",
+"common": "Pampas Deer",
+"iconic": "Mammalia",
+"n_white": 3,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 3
+},
+{
+"taxon_id": 1971,
+"name": "Crotophaga ani",
+"common": "Smooth-billed Ani",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 2662,
+"name": "Ceryle rudis",
+"common": "Pied Kingfisher",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 3544,
+"name": "Columbina inca",
+"common": "Inca Dove",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 3810,
+"name": "Pygoscelis adeliae",
+"common": "Adelie Penguin",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 3862,
+"name": "Calidris pusilla",
+"common": "Semipalmated Sandpiper",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 4141,
+"name": "Phoebastria nigripes",
+"common": "Black-footed Albatross",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 4209,
+"name": "Podiceps auritus",
+"common": "Horned Grebe",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 4368,
+"name": "Larus marinus",
+"common": "Great Black-backed Gull",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 4519,
+"name": "Uria aalge",
+"common": "Common Murre",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 4793,
+"name": "Charadrius vociferus",
+"common": "Killdeer",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 4857,
+"name": "Vanellus vanellus",
+"common": "Northern Lapwing",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 4867,
+"name": "Vanellus chilensis",
+"common": "Southern Lapwing",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 4892,
+"name": "Pluvialis squatarola",
+"common": "Black-bellied Plover",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 5267,
+"name": "Milvus milvus",
+"common": "Red Kite",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 6417,
+"name": "Florisuga mellivora",
+"common": "White-necked Jacobin",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 6921,
+"name": "Cygnus olor",
+"common": "Mute Swan",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 6925,
+"name": "Anas poecilorhyncha",
+"common": "Indian Spot-billed Duck",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 6993,
+"name": "Bucephala albeola",
+"common": "Bufflehead",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 7036,
+"name": "Melanitta perspicillata",
+"common": "Surf Scoter",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 7428,
+"name": "Bombycilla cedrorum",
+"common": "Cedar Waxwing",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 8143,
+"name": "Rhipidura leucophrys",
+"common": "Willie Wagtail",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 9246,
+"name": "Serinus canaria",
+"common": "Island Canary",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 9398,
+"name": "Carduelis carduelis",
+"common": "European Goldfinch",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 9943,
+"name": "Amphispiza bilineata",
+"common": "Black-throated Sparrow",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 10224,
+"name": "Passerina ciris",
+"common": "Painted Bunting",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 10470,
+"name": "Xanthocephalus xanthocephalus",
+"common": "Yellow-headed Blackbird",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 11882,
+"name": "Hirundo neoxena",
+"common": "Welcome Swallow",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 12632,
+"name": "Phylidonyris novaehollandiae",
+"common": "New Holland Honeyeater",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 12720,
+"name": "Turdus grayi",
+"common": "Clay-colored Thrush",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 12751,
+"name": "Turdus falcklandii",
+"common": "Austral Thrush",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 17013,
+"name": "Sayornis nigricans",
+"common": "Black Phoebe",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 17855,
+"name": "Dryocopus pileatus",
+"common": "Pileated Woodpecker",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 35164,
+"name": "Hydrophis platurus",
+"common": "Yellow-bellied Sea Snake",
+"iconic": "Reptilia",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 36202,
+"name": "Sceloporus olivaceus",
+"common": "Texas Spiny Lizard",
+"iconic": "Reptilia",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 39469,
+"name": "Varanus varius",
+"common": "Lace Monitor",
+"iconic": "Reptilia",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 41421,
+"name": "Hyperoodon ampullatus",
+"common": "North Atlantic Bottlenose Whale",
+"iconic": "Mammalia",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 41774,
+"name": "Eira barbara",
+"common": "Tayra",
+"iconic": "Mammalia",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 41900,
+"name": "Herpestes ichneumon",
+"common": "Egyptian Mongoose",
+"iconic": "Mammalia",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 42359,
+"name": "Madoqua guentheri",
+"common": "G\u00fcnther's Dik-dik",
+"iconic": "Mammalia",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 42973,
+"name": "Wallabia bicolor",
+"common": "Swamp Wallaby",
+"iconic": "Mammalia",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 43115,
+"name": "Sylvilagus audubonii",
+"common": "Desert Cottontail",
+"iconic": "Mammalia",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 44902,
+"name": "Sigmodon hispidus",
+"common": "Hispid Cotton Rat",
+"iconic": "Mammalia",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 46841,
+"name": "Cryptotis parvus",
+"common": "North American Least Shrew",
+"iconic": "Mammalia",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 47144,
+"name": "Canis familiaris",
+"common": "Domestic Dog",
+"iconic": "Mammalia",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 59115,
+"name": "Gambusia affinis",
+"common": "Western Mosquitofish",
+"iconic": "Actinopterygii",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 70192,
+"name": "Eurydema oleracea",
+"common": "Cabbage Bug",
+"iconic": "Insecta",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 101204,
+"name": "Gambusia holbrooki",
+"common": "Eastern Mosquitofish",
+"iconic": "Actinopterygii",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 117016,
+"name": "Phylloscopus collybita",
+"common": "Common Chiffchaff",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 131862,
+"name": "Typocerus velutinus",
+"common": "Banded Longhorn Beetle",
+"iconic": "Insecta",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 202505,
+"name": "Zosterops lateralis",
+"common": "Silvereye",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 203479,
+"name": "Trachelipus rathkii",
+"common": "Rathke's Woodlouse",
+"iconic": "Animalia",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 453109,
+"name": "Pekania pennanti",
+"common": "Fisher",
+"iconic": "Mammalia",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 474210,
+"name": "Spizelloides arborea",
+"common": "American Tree Sparrow",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 506118,
+"name": "Aphelocoma californica",
+"common": "California Scrub-Jay",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 603527,
+"name": "Philemon citreogularis",
+"common": "Little Friarbird",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 827401,
+"name": "Pica serica",
+"common": "Oriental Magpie",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 850859,
+"name": "Oxyura jamaicensis",
+"common": "Ruddy Duck",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 851954,
+"name": "Mytilus planulatus",
+"common": "Tasmanian Blue Mussel",
+"iconic": "Mollusca",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 1511713,
+"name": "Otospermophilus douglasii",
+"common": "Douglas's Ground Squirrel",
+"iconic": "Mammalia",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 1624709,
+"name": "Megascapheus laticeps",
+"common": "Northern California pocket gopher",
+"iconic": "Mammalia",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 1668899,
+"name": "Dryophytes versicolor",
+"common": "Gray Treefrog Species Complex",
+"iconic": "Amphibia",
+"n_white": 2,
+"leucistic": 2,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 1409,
+"name": "Callipepla californica",
+"common": "California Quail",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 1,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 2090,
+"name": "Ortalis vetula",
+"common": "Plain Chachalaca",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 1,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 3460,
+"name": "Zenaida asiatica",
+"common": "White-winged Dove",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 3793,
+"name": "Sula sula",
+"common": "Red-footed Booby",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 3864,
+"name": "Calidris minutilla",
+"common": "Least Sandpiper",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 1,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 4851,
+"name": "Haematopus finschi",
+"common": "South Island Pied Oystercatcher",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 1,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 6433,
+"name": "Archilochus alexandri",
+"common": "Black-chinned Hummingbird",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 1,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 6917,
+"name": "Cygnus columbianus",
+"common": "Tundra Swan",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 1,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 6937,
+"name": "Anas crecca",
+"common": "Green-winged Teal",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 8031,
+"name": "Corvus splendens",
+"common": "House Crow",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 1,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 9981,
+"name": "Passerculus sandwichensis",
+"common": "Savannah Sparrow",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 1,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 10227,
+"name": "Passerina cyanea",
+"common": "Indigo Bunting",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 1,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 10371,
+"name": "Molothrus bonariensis",
+"common": "Shiny Cowbird",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 1,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 16782,
+"name": "Tyrannus tyrannus",
+"common": "Eastern Kingbird",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 26790,
+"name": "Ambystoma maculatum",
+"common": "Spotted Salamander",
+"iconic": "Amphibia",
+"n_white": 2,
+"leucistic": 1,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 27376,
+"name": "Cemophora coccinea",
+"common": "Scarletsnake",
+"iconic": "Reptilia",
+"n_white": 2,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 28557,
+"name": "Storeria occipitomaculata",
+"common": "Red-bellied Snake",
+"iconic": "Reptilia",
+"n_white": 2,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 32055,
+"name": "Elgaria multicarinata",
+"common": "Southern Alligator Lizard",
+"iconic": "Reptilia",
+"n_white": 2,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 41521,
+"name": "Orcinus orca",
+"common": "Orca",
+"iconic": "Mammalia",
+"n_white": 2,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 41798,
+"name": "Martes americana",
+"common": "American Marten",
+"iconic": "Mammalia",
+"n_white": 2,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 41906,
+"name": "Helogale parvula",
+"common": "Common Dwarf Mongoose",
+"iconic": "Mammalia",
+"n_white": 2,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 42113,
+"name": "Pecari tajacu",
+"common": "Collared Peccary",
+"iconic": "Mammalia",
+"n_white": 2,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 42199,
+"name": "Rangifer tarandus",
+"common": "Caribou",
+"iconic": "Mammalia",
+"n_white": 2,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 42391,
+"name": "Ovis canadensis",
+"common": "Bighorn Sheep",
+"iconic": "Mammalia",
+"n_white": 2,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 42657,
+"name": "Didelphis aurita",
+"common": "Big-eared Opossum",
+"iconic": "Mammalia",
+"n_white": 2,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 43042,
+"name": "Erinaceus europaeus",
+"common": "Common Hedgehog",
+"iconic": "Mammalia",
+"n_white": 2,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 43112,
+"name": "Sylvilagus bachmani",
+"common": "Brush Rabbit",
+"iconic": "Mammalia",
+"n_white": 2,
+"leucistic": 1,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 43151,
+"name": "Oryctolagus cuniculus",
+"common": "European Rabbit",
+"iconic": "Mammalia",
+"n_white": 2,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 46005,
+"name": "Sciurus variegatoides",
+"common": "Variegated Squirrel",
+"iconic": "Mammalia",
+"n_white": 2,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 59815,
+"name": "Sorex cinereus",
+"common": "Masked Shrew",
+"iconic": "Mammalia",
+"n_white": 2,
+"leucistic": 1,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 74832,
+"name": "Papio anubis",
+"common": "Olive Baboon",
+"iconic": "Mammalia",
+"n_white": 2,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 82003,
+"name": "Arion ater",
+"common": "Black Slug",
+"iconic": "Mollusca",
+"n_white": 2,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 117002,
+"name": "Phainopepla nitens",
+"common": "Phainopepla",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 1,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 118552,
+"name": "Felis catus",
+"common": "Domestic Cat",
+"iconic": "Mammalia",
+"n_white": 2,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 145242,
+"name": "Setophaga palmarum",
+"common": "Palm Warbler",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 1,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 145291,
+"name": "Emberiza calandra",
+"common": "Corn Bunting",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 1,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 204472,
+"name": "Buteo buteo",
+"common": "Common Buzzard",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 296087,
+"name": "Porcellio laevis",
+"common": "Swift Woodlouse",
+"iconic": "Animalia",
+"n_white": 2,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 558634,
+"name": "Linaria cannabina",
+"common": "Eurasian Linnet",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 1,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 851014,
+"name": "Canis aureus",
+"common": "Golden Jackal",
+"iconic": "Mammalia",
+"n_white": 2,
+"leucistic": 1,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 1370682,
+"name": "Scapanus occultus",
+"common": "Southern Broad-footed Mole",
+"iconic": "Mammalia",
+"n_white": 2,
+"leucistic": 1,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 9600,
+"name": "Quiscalus lugubris",
+"common": "Carib Grackle",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 0,
+"minor leucistic": 2,
+"albinistic": 0
+},
+{
+"taxon_id": 15282,
+"name": "Sylvia atricapilla",
+"common": "Eurasian Blackcap",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 0,
+"minor leucistic": 2,
+"albinistic": 0
+},
+{
+"taxon_id": 43116,
+"name": "Sylvilagus aquaticus",
+"common": "Swamp Rabbit",
+"iconic": "Mammalia",
+"n_white": 2,
+"leucistic": 0,
+"minor leucistic": 2,
+"albinistic": 0
+},
+{
+"taxon_id": 578607,
+"name": "Galerida cristata",
+"common": "Crested Lark",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 0,
+"minor leucistic": 2,
+"albinistic": 0
+},
+{
+"taxon_id": 1289472,
+"name": "Curruca melanocephala",
+"common": "Sardinian Warbler",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 0,
+"minor leucistic": 2,
+"albinistic": 0
+},
+{
+"taxon_id": 13141,
+"name": "Monticola solitarius",
+"common": "Blue Rock-Thrush",
+"iconic": "Aves",
+"n_white": 2,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 1
+},
+{
+"taxon_id": 29305,
+"name": "Nerodia sipedon",
+"common": "Common Watersnake",
+"iconic": "Reptilia",
+"n_white": 2,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 1
+},
+{
+"taxon_id": 41587,
+"name": "Paradoxurus jerdoni",
+"common": "Brown Palm Civet",
+"iconic": "Mammalia",
+"n_white": 2,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 1
+},
+{
+"taxon_id": 326303,
+"name": "Kaloula pulchra",
+"common": "Asian Painted Frog",
+"iconic": "Amphibia",
+"n_white": 2,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 1
+},
+{
+"taxon_id": 26068,
+"name": "Crocodylus porosus",
+"common": "Saltwater Crocodile",
+"iconic": "Reptilia",
+"n_white": 2,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 2
+},
+{
+"taxon_id": 27446,
+"name": "Calamaria schlegeli",
+"common": "Pink-headed Reed Snake",
+"iconic": "Reptilia",
+"n_white": 2,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 2
+},
+{
+"taxon_id": 28389,
+"name": "Thamnophis ordinoides",
+"common": "Northwestern Garter Snake",
+"iconic": "Reptilia",
+"n_white": 2,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 2
+},
+{
+"taxon_id": 29044,
+"name": "Pituophis catenifer",
+"common": "Gopher Snake",
+"iconic": "Reptilia",
+"n_white": 2,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 2
+},
+{
+"taxon_id": 41301,
+"name": "Tadarida brasiliensis",
+"common": "Mexican Free-tailed Bat",
+"iconic": "Mammalia",
+"n_white": 2,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 2
+},
+{
+"taxon_id": 42183,
+"name": "Capreolus pygargus",
+"common": "Eastern Roe Deer",
+"iconic": "Mammalia",
+"n_white": 2,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 2
+},
+{
+"taxon_id": 68137,
+"name": "Chlorocebus pygerythrus",
+"common": "Vervet Monkey",
+"iconic": "Mammalia",
+"n_white": 2,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 2
+},
+{
+"taxon_id": 68492,
+"name": "Hemidactylus mabouia",
+"common": "Tropical House Gecko",
+"iconic": "Reptilia",
+"n_white": 2,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 2
+},
+{
+"taxon_id": 73887,
+"name": "Pantherophis guttatus",
+"common": "Red Cornsnake",
+"iconic": "Reptilia",
+"n_white": 2,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 2
+},
+{
+"taxon_id": 148030,
+"name": "Equus asinus",
+"common": "Donkey",
+"iconic": "Mammalia",
+"n_white": 2,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 2
+},
+{
+"taxon_id": 558849,
+"name": "Calliophis bivirgatus",
+"common": "Blue Malaysian Coralsnake",
+"iconic": "Reptilia",
+"n_white": 2,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 2
+},
+{
+"taxon_id": 162,
+"name": "Porzana carolina",
+"common": "Sora",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 436,
+"name": "Gallirallus australis",
+"common": "Weka",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 479,
+"name": "Fulica ardesiaca",
+"common": "Slate-colored Coot",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 882,
+"name": "Gallus gallus",
+"common": "Red Junglefowl",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 1406,
+"name": "Callipepla gambelii",
+"common": "Gambel's Quail",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 2966,
+"name": "Streptopelia roseogrisea",
+"common": "African Collared-Dove",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 3280,
+"name": "Leptotila verreauxi",
+"common": "White-tipped Dove",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 3439,
+"name": "Zenaida auriculata",
+"common": "Eared Dove",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 3681,
+"name": "Ocyphaps lophotes",
+"common": "Crested Pigeon",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 3740,
+"name": "Threskiornis molucca",
+"common": "Australian Ibis",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 3831,
+"name": "Megadyptes antipodes",
+"common": "Yellow-eyed Penguin",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 3855,
+"name": "Calidris mauri",
+"common": "Western Sandpiper",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 3857,
+"name": "Calidris alpina",
+"common": "Dunlin",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 3866,
+"name": "Calidris fuscicollis",
+"common": "White-rumped Sandpiper",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 3879,
+"name": "Tringa totanus",
+"common": "Common Redshank",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 3938,
+"name": "Arenaria interpres",
+"common": "Ruddy Turnstone",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 3954,
+"name": "Limosa fedoa",
+"common": "Marbled Godwit",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 3959,
+"name": "Phalaropus lobatus",
+"common": "Red-necked Phalarope",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 4105,
+"name": "Puffinus opisthomelas",
+"common": "Black-vented Shearwater",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 4196,
+"name": "Macronectes",
+"common": "Giant Petrels",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 4234,
+"name": "Aechmophorus clarkii",
+"common": "Clark's Grebe",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 4237,
+"name": "Tachybaptus ruficollis",
+"common": "Little Grebe",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 4345,
+"name": "Larus occidentalis",
+"common": "Western Gull",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 4364,
+"name": "Larus delawarensis",
+"common": "Ring-billed Gull",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 4450,
+"name": "Sterna hirundo",
+"common": "Common Tern",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 4872,
+"name": "Vanellus miles",
+"common": "Masked Lapwing",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 5268,
+"name": "Milvus migrans",
+"common": "Black Kite",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 6085,
+"name": "Chlorostilbon lucidus",
+"common": "Glittering-bellied Emerald",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 6316,
+"name": "Calypte costae",
+"common": "Costa's Hummingbird",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 6864,
+"name": "Tachornis phoenicobia",
+"common": "Antillean Palm Swift",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 6910,
+"name": "Chauna torquata",
+"common": "Southern Screamer",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 6965,
+"name": "Anas undulata",
+"common": "Yellow-billed Duck",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 6988,
+"name": "Anas georgica",
+"common": "Yellow-billed Pintail",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 7004,
+"name": "Mergus merganser",
+"common": "Common Merganser",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 7019,
+"name": "Anser albifrons",
+"common": "Greater White-fronted Goose",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 7047,
+"name": "Aythya marila",
+"common": "Greater Scaup",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 7139,
+"name": "Marmaronetta angustirostris",
+"common": "Marbled Duck",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 7182,
+"name": "Amazonetta brasiliensis",
+"common": "Brazilian Teal",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 7294,
+"name": "Eremophila alpestris",
+"common": "Horned Lark",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 7384,
+"name": "Ammomanes deserti",
+"common": "Desert Lark",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 7429,
+"name": "Bombycilla garrulus",
+"common": "Bohemian Waxwing",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 7470,
+"name": "Campylorhynchus brunneicapillus",
+"common": "Cactus Wren",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 7493,
+"name": "Polioptila caerulea",
+"common": "Blue-gray Gnatcatcher",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 7562,
+"name": "Troglodytes aedon",
+"common": "Northern House Wren",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 7647,
+"name": "Cinclus cinclus",
+"common": "White-throated Dipper",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 8001,
+"name": "Corvus ossifragus",
+"common": "Fish Crow",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 8026,
+"name": "Corvus macrorhynchos",
+"common": "Large-billed Crow",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 8040,
+"name": "Corvus coronoides",
+"common": "Australian Raven",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 8234,
+"name": "Cyanocitta stelleri",
+"common": "Steller's Jay",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 8415,
+"name": "Urocissa caerulea",
+"common": "Taiwan Blue-Magpie",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 8423,
+"name": "Strepera graculina",
+"common": "Pied Currawong",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 8425,
+"name": "Strepera versicolor",
+"common": "Grey Currawong",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 9152,
+"name": "Spizella pusilla",
+"common": "Field Sparrow",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 9182,
+"name": "Zonotrichia querula",
+"common": "Harris's Sparrow",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 9236,
+"name": "Serinus serinus",
+"common": "European Serin",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 9315,
+"name": "Icterus",
+"common": "New World Orioles",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 9424,
+"name": "Pipilo erythrophthalmus",
+"common": "Eastern Towhee",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 9469,
+"name": "Camarhynchus",
+"common": "Tree-Finches",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 9476,
+"name": "Geospiza",
+"common": "Ground-Finches and Cactus-Finches",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 9492,
+"name": "Sporophila minuta",
+"common": "Ruddy-breasted Seedeater",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 9528,
+"name": "Sturnella magna",
+"common": "Eastern Meadowlark",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 9721,
+"name": "Geothlypis trichas",
+"common": "Common Yellowthroat",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 9743,
+"name": "Agelaius tricolor",
+"common": "Tricolored Blackbird",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 9864,
+"name": "Sicalis flaveola",
+"common": "Saffron Finch",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 9921,
+"name": "Piranga olivacea",
+"common": "Scarlet Tanager",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 10274,
+"name": "Pheucticus melanocephalus",
+"common": "Black-headed Grosbeak",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 10295,
+"name": "Thraupis episcopus",
+"common": "Blue-gray Tanager",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 10322,
+"name": "Euphagus carolinus",
+"common": "Rusty Blackbird",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 10367,
+"name": "Pinaroloxias inornata",
+"common": "Cocos Finch",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 10479,
+"name": "Chondestes grammacus",
+"common": "Lark Sparrow",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 11941,
+"name": "Riparia riparia",
+"common": "Bank Swallow",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 12065,
+"name": "Malurus cyaneus",
+"common": "Superb Fairywren",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 12580,
+"name": "Prosthemadera novaeseelandiae",
+"common": "T\u016b\u012b",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 12780,
+"name": "Turdus chiguanco",
+"common": "Chiguanco Thrush",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 12803,
+"name": "Bradornis mariquensis",
+"common": "Marico Flycatcher",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 12878,
+"name": "Catharus ustulatus",
+"common": "Swainson's Thrush",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 12910,
+"name": "Saxicola caprata",
+"common": "Pied Bushchat",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 12916,
+"name": "Saxicola tectes",
+"common": "R\u00e9union Stonechat",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 13071,
+"name": "Luscinia svecica",
+"common": "Bluethroat",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 13075,
+"name": "Luscinia luscinia",
+"common": "Thrush Nightingale",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 13494,
+"name": "Gerygone igata",
+"common": "Grey Gerygone",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 13631,
+"name": "Baeolophus atricristatus",
+"common": "Black-crested Titmouse",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 13632,
+"name": "Baeolophus bicolor",
+"common": "Tufted Titmouse",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 13688,
+"name": "Motacilla cinerea",
+"common": "Grey Wagtail",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 13732,
+"name": "Anthus rubescens",
+"common": "American Pipit",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 13893,
+"name": "Lonchura punctulata",
+"common": "Scaly-breasted Munia",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 13966,
+"name": "Euplectes franciscanus",
+"common": "Northern Red Bishop",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 14588,
+"name": "Pycnonotus barbatus",
+"common": "Common Bulbul",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 14590,
+"name": "Pycnonotus leucotis",
+"common": "White-eared Bulbul",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 14593,
+"name": "Pycnonotus cafer",
+"common": "Red-vented Bulbul",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 14801,
+"name": "Sitta carolinensis",
+"common": "White-breasted Nuthatch",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 14823,
+"name": "Sitta canadensis",
+"common": "Red-breasted Nuthatch",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 14872,
+"name": "Acridotheres cristatellus",
+"common": "Crested Myna",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 14884,
+"name": "Mimus gilvus",
+"common": "Tropical Mockingbird",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 14898,
+"name": "Toxostoma rufum",
+"common": "Brown Thrasher",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 14939,
+"name": "Lamprotornis superbus",
+"common": "Superb Starling",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 16010,
+"name": "Myiarchus cinerascens",
+"common": "Ash-throated Flycatcher",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 16028,
+"name": "Myiarchus crinitus",
+"common": "Great Crested Flycatcher",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 16074,
+"name": "Contopus",
+"common": "Pewees",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 16447,
+"name": "Pyrocephalus rubinus",
+"common": "Vermilion Flycatcher",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 16611,
+"name": "Empidonax traillii",
+"common": "Willow Flycatcher",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 16714,
+"name": "Elaenia flavogaster",
+"common": "Yellow-bellied Elaenia",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 16798,
+"name": "Tyrannus dominicensis",
+"common": "Gray Kingbird",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 16842,
+"name": "Myiozetetes similis",
+"common": "Social Flycatcher",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 17008,
+"name": "Sayornis phoebe",
+"common": "Eastern Phoebe",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 18167,
+"name": "Melanerpes aurifrons",
+"common": "Golden-fronted Woodpecker",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 18204,
+"name": "Melanerpes erythrocephalus",
+"common": "Red-headed Woodpecker",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 18236,
+"name": "Colaptes auratus",
+"common": "Northern Flicker",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 18976,
+"name": "Amazona viridigenalis",
+"common": "Red-crowned Amazon",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 19339,
+"name": "Melopsittacus undulatus",
+"common": "Budgerigar",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 19587,
+"name": "Chordeiles acutipennis",
+"common": "Lesser Nighthawk",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 19609,
+"name": "Phalaenoptilus nuttallii",
+"common": "Common Poorwill",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 19890,
+"name": "Strix nebulosa",
+"common": "Great Gray Owl",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 20512,
+"name": "Rhea americana",
+"common": "Greater Rhea",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 20934,
+"name": "Phoeniculus purpureus",
+"common": "Green Woodhoopoe",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 22036,
+"name": "Limnodynastes tasmaniensis",
+"common": "Spotted Marsh Frog",
+"iconic": "Amphibia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 25078,
+"name": "Gastrophryne carolinensis",
+"common": "Eastern Narrow-mouthed Toad",
+"iconic": "Amphibia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 26699,
+"name": "Spea bombifrons",
+"common": "Plains Spadefoot",
+"iconic": "Amphibia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 26777,
+"name": "Ambystoma mexicanum",
+"common": "Axolotl",
+"iconic": "Amphibia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 27184,
+"name": "Plethodon glutinosus",
+"common": "Northern Slimy Salamander",
+"iconic": "Amphibia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 27459,
+"name": "Batrachoseps attenuatus",
+"common": "California Slender Salamander",
+"iconic": "Amphibia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 35256,
+"name": "Emydocephalus annulatus",
+"common": "Eastern Turtle-headed Sea Snake",
+"iconic": "Reptilia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 36156,
+"name": "Sceloporus woodi",
+"common": "Florida Scrub Lizard",
+"iconic": "Reptilia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 36204,
+"name": "Sceloporus occidentalis",
+"common": "Western Fence Lizard",
+"iconic": "Reptilia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 39830,
+"name": "Pseudemys concinna",
+"common": "River Cooter",
+"iconic": "Reptilia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 40416,
+"name": "Plecotus auritus",
+"common": "Brown Long-eared Bat",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 41641,
+"name": "Ursus arctos",
+"common": "Brown Bear",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 41729,
+"name": "Mirounga leonina",
+"common": "Southern Elephant Seal",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 41755,
+"name": "Eumetopias jubatus",
+"common": "Steller Sea Lion",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 41813,
+"name": "Mustela sibirica",
+"common": "Siberian Weasel",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 41852,
+"name": "Gulo gulo",
+"common": "Wolverine",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 41921,
+"name": "Mungos mungo",
+"common": "Banded Mongoose",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 42076,
+"name": "Urocyon cinereoargenteus",
+"common": "Gray Fox",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 42166,
+"name": "Axis axis",
+"common": "Chital",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 42210,
+"name": "Cervus nippon",
+"common": "Sika Deer",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 42278,
+"name": "Aepyceros melampus",
+"common": "Impala",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 42305,
+"name": "Redunca arundinum",
+"common": "Southern Reedbuck",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 42330,
+"name": "Kobus kob",
+"common": "Kob",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 42375,
+"name": "Raphicerus campestris",
+"common": "Steenbok",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 42543,
+"name": "Caluromys lanatus",
+"common": "Brown-eared Woolly Opossum",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 43009,
+"name": "Vombatus ursinus",
+"common": "Bare-nosed Wombat",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 43335,
+"name": "Equus quagga",
+"common": "Plains Zebra",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 43617,
+"name": "Lemur catta",
+"common": "Ring-tailed Lemur",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 43685,
+"name": "Tarsius",
+"common": "Eastern Tarsiers",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 43813,
+"name": "Cavia aperea",
+"common": "Brazilian Guinea Pig",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 44066,
+"name": "Thomomys talpoides",
+"common": "Northern Pocket Gopher",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 44311,
+"name": "Microtus pennsylvanicus",
+"common": "Eastern Meadow Vole",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 44349,
+"name": "Peromyscus",
+"common": "North American Deer Mice",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 45936,
+"name": "Funambulus pennantii",
+"common": "Five-striped Palm Squirrel",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 45952,
+"name": "Callosciurus erythraeus",
+"common": "Pallas' Squirrel",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 46256,
+"name": "Ammospermophilus harrisii",
+"common": "Harris' Antelope Squirrel",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 46414,
+"name": "Sorex araneus",
+"common": "Common Shrew",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 46531,
+"name": "Suncus murinus",
+"common": "Asian House Shrew",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 46994,
+"name": "Scapanus latimanus",
+"common": "Northern Broad-footed Mole",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 47522,
+"name": "Oncorhynchus",
+"common": "Pacific Salmons and Trouts",
+"iconic": "Actinopterygii",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 47826,
+"name": "Cancer productus",
+"common": "Red Rock Crab",
+"iconic": "Animalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 48401,
+"name": "Platyrhinoidis triseriata",
+"common": "Thornback Guitarfish",
+"iconic": "Animalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 48662,
+"name": "Danaus plexippus",
+"common": "Monarch",
+"iconic": "Insecta",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 49051,
+"name": "Anthopleura sola",
+"common": "Sunburst Anemone",
+"iconic": "Animalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 49303,
+"name": "Dascyllus trimaculatus",
+"common": "Three-spot Dascyllus",
+"iconic": "Actinopterygii",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 49591,
+"name": "Lepomis macrochirus",
+"common": "Bluegill",
+"iconic": "Actinopterygii",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 49964,
+"name": "Ginglymostoma cirratum",
+"common": "Nurse Shark",
+"iconic": "Animalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 51221,
+"name": "Procambarus clarkii",
+"common": "Red Swamp Crayfish",
+"iconic": "Animalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 51724,
+"name": "Mopalia lignosa",
+"common": "Woody Chiton",
+"iconic": "Mollusca",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 52757,
+"name": "Polistes fuscatus",
+"common": "Northern Paper Wasp",
+"iconic": "Insecta",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 53491,
+"name": "Crotalus adamanteus",
+"common": "Eastern Diamondback Rattlesnake",
+"iconic": "Reptilia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 54468,
+"name": "Aglais urticae",
+"common": "Small Tortoiseshell",
+"iconic": "Insecta",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 55556,
+"name": "Oncopeltus fasciatus",
+"common": "Large Milkweed Bug",
+"iconic": "Insecta",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 58539,
+"name": "Satyrium calanus",
+"common": "Banded Hairstreak",
+"iconic": "Insecta",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 58561,
+"name": "Libytheana carinenta",
+"common": "American Snout",
+"iconic": "Insecta",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 58609,
+"name": "Lepisosteus osseus",
+"common": "Longnose Gar",
+"iconic": "Actinopterygii",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 62439,
+"name": "Cyaniris semiargus",
+"common": "Mazarine Blue",
+"iconic": "Insecta",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 63382,
+"name": "Dermasterias imbricata",
+"common": "Leather Star",
+"iconic": "Animalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 64523,
+"name": "Mico argentatus",
+"common": "Silvery Marmoset",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 66003,
+"name": "Lithobates pipiens",
+"common": "Northern Leopard Frog",
+"iconic": "Amphibia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 72472,
+"name": "Agelasticus thilius",
+"common": "Yellow-winged Blackbird",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 72661,
+"name": "Chlorestes notata",
+"common": "Blue-chinned Sapphire",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 72676,
+"name": "Cinclodes albiventris",
+"common": "Cream-winged Cinclodes",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 74104,
+"name": "Balaenoptera omurai",
+"common": "Omura's Whale",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 74210,
+"name": "Cratogeomys goldmani",
+"common": "Goldman's Pocket Gopher",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 82781,
+"name": "Clarias",
+"common": null,
+"iconic": "Actinopterygii",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 84038,
+"name": "Haploa lecontei",
+"common": "Leconte's Haploa Moth",
+"iconic": "Insecta",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 84640,
+"name": "Polistes dominula",
+"common": "European Paper Wasp",
+"iconic": "Insecta",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 99477,
+"name": "Distocambarus crockeri",
+"common": "Piedmont Prairie Burrowing Crayfish",
+"iconic": "Animalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 100696,
+"name": "Eudyptes moseleyi",
+"common": "Northern Rockhopper Penguin",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 102710,
+"name": "Heterodontus francisci",
+"common": "Horn Shark",
+"iconic": "Animalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 109536,
+"name": "Pimephales promelas",
+"common": "Fathead Minnow",
+"iconic": "Actinopterygii",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 113735,
+"name": "Taeniura lymma",
+"common": "Bluespotted Fantail Ray",
+"iconic": "Animalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 114177,
+"name": "Tinca tinca",
+"common": "Tench",
+"iconic": "Actinopterygii",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 114626,
+"name": "Trygonoptera testacea",
+"common": "Common Stingaree",
+"iconic": "Animalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 116950,
+"name": "Lybius torquatus",
+"common": "Black-collared Barbet",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 117695,
+"name": "Cucumaria miniata",
+"common": "Orange Sea Cucumber",
+"iconic": "Animalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 118970,
+"name": "Bombus impatiens",
+"common": "Common Eastern Bumble Bee",
+"iconic": "Insecta",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 121766,
+"name": "Micrommata virescens",
+"common": "Green Huntsman Spider",
+"iconic": "Arachnida",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 123392,
+"name": "Balistoides viridescens",
+"common": "Titan Triggerfish",
+"iconic": "Actinopterygii",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 125920,
+"name": "Anguilla australis",
+"common": "Short-finned Eel",
+"iconic": "Actinopterygii",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 126600,
+"name": "Chortophaga viridifasciata",
+"common": "Green-striped Grasshopper",
+"iconic": "Insecta",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 129094,
+"name": "Melanoplus femurrubrum",
+"common": "Red-legged Grasshopper",
+"iconic": "Insecta",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 130169,
+"name": "Porcellio spinicornis",
+"common": "Brickwork Woodlouse",
+"iconic": "Animalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 130398,
+"name": "Melanargia galathea",
+"common": "Marbled White",
+"iconic": "Insecta",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 130414,
+"name": "Adalia decempunctata",
+"common": "10-spot Ladybird",
+"iconic": "Insecta",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 144243,
+"name": "Picus viridis",
+"common": "Eurasian Green Woodpecker",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 144491,
+"name": "Tringa semipalmata",
+"common": "Willet",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 144508,
+"name": "Chroicocephalus cirrocephalus",
+"common": "Gray-hooded Gull",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 144515,
+"name": "Leucophaeus pipixcan",
+"common": "Franklin's Gull",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 144539,
+"name": "Thalasseus maximus",
+"common": "Royal Tern",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 145095,
+"name": "Acridotheres javanicus",
+"common": "Javan Myna",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 145229,
+"name": "Setophaga citrina",
+"common": "Hooded Warbler",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 145239,
+"name": "Setophaga pensylvanica",
+"common": "Chestnut-sided Warbler",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 145240,
+"name": "Setophaga striata",
+"common": "Blackpoll Warbler",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 145255,
+"name": "Setophaga townsendi",
+"common": "Townsend's Warbler",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 146199,
+"name": "Lampropeltis californiae",
+"common": "California King Snake",
+"iconic": "Reptilia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 153314,
+"name": "Oedaleonotus enigma",
+"common": "Valley Grasshopper",
+"iconic": "Insecta",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 171834,
+"name": "Prophysaon",
+"common": "Taildropper Slugs",
+"iconic": "Mollusca",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 179988,
+"name": "Ictidomys tridecemlineatus",
+"common": "Thirteen-lined Ground Squirrel",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 180008,
+"name": "Otospermophilus variegatus",
+"common": "Rock Squirrel",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 180010,
+"name": "Callospermophilus lateralis",
+"common": "Common Golden-mantled Ground Squirrel",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 197791,
+"name": "Coendou mexicanus",
+"common": "Mexican Hairy Dwarf Porcupine",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 199914,
+"name": "Selasphorus calliope",
+"common": "Calliope Hummingbird",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 201178,
+"name": "Iduna caligata",
+"common": "Booted Warbler",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 201233,
+"name": "Passer italiae",
+"common": "Italian Sparrow",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 201279,
+"name": "Utetheisa pulchella",
+"common": "Crimson-speckled Flunkey",
+"iconic": "Insecta",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 202263,
+"name": "Nyctemera baulus",
+"common": "Asian Magpie Moth",
+"iconic": "Insecta",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 203225,
+"name": "Ribautiana",
+"common": null,
+"iconic": "Insecta",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 204465,
+"name": "Apteryx australis",
+"common": "Southern Brown Kiwi",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 204490,
+"name": "Copsychus malabaricus",
+"common": "White-rumped Shama",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 204520,
+"name": "Hemiphaga novaeseelandiae",
+"common": "New Zealand Pigeon",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 204524,
+"name": "Hypsipetes leucocephalus",
+"common": "Black Bulbul",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 204533,
+"name": "Larus argentatus",
+"common": "European Herring Gull",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 204545,
+"name": "Motacilla flava",
+"common": "Western Yellow Wagtail",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 219195,
+"name": "Enoplognatha ovata",
+"common": "Common candy-striped spider",
+"iconic": "Arachnida",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 221102,
+"name": "Helminthoglypta tudiculata",
+"common": "Southern California Shoulderband",
+"iconic": "Mollusca",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 225743,
+"name": "Neotamias minimus",
+"common": "Least Chipmunk",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 243968,
+"name": "Exochomus quadripustulatus",
+"common": "Pine Ladybird",
+"iconic": "Insecta",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 244276,
+"name": "Rhipidura fuliginosa",
+"common": "New Zealand Fantail",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 318836,
+"name": "Gallinago gallinago",
+"common": "Common Snipe",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 336841,
+"name": "Helix lucorum",
+"common": "Turkish Snail",
+"iconic": "Mollusca",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 339101,
+"name": "Porcellio dilatatus",
+"common": "Giant Canyon Woodlouse",
+"iconic": "Animalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 339907,
+"name": "Ramphastos ambiguus",
+"common": "Yellow-throated Toucan",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 355860,
+"name": "Centrostephanus rodgersii",
+"common": "Long-spined Sea Urchin",
+"iconic": "Animalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 363690,
+"name": "Turbo castanea",
+"common": "Chestnut Turban",
+"iconic": "Mollusca",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 366322,
+"name": "Cinctura hunteria",
+"common": "Eastern Banded Tulip",
+"iconic": "Mollusca",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 367475,
+"name": "Rallus obsoletus",
+"common": "Ridgway's Rail",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 370351,
+"name": "Microcarbo melanoleucos",
+"common": "Little Pied Cormorant",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 386880,
+"name": "Bruchidius villosus",
+"common": "Broom Seed Beetle",
+"iconic": "Insecta",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 387812,
+"name": "Cominella maculosa",
+"common": "Spotted Whelk",
+"iconic": "Mollusca",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 392122,
+"name": "Maoricolpus roseus",
+"common": "Turret Shell",
+"iconic": "Mollusca",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 392190,
+"name": "Marinula filholi",
+"common": null,
+"iconic": "Mollusca",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 416608,
+"name": "Chiton glaucus",
+"common": "Blue Green Chiton",
+"iconic": "Mollusca",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 465058,
+"name": "Cybosia mesomella",
+"common": "Four-dotted Footman",
+"iconic": "Insecta",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 465461,
+"name": "Chrysochraon dispar",
+"common": "Gold Grasshopper",
+"iconic": "Insecta",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 469279,
+"name": "Neotibicen winnemanna",
+"common": "Eastern Scissors Grinder Cicada",
+"iconic": "Insecta",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 472766,
+"name": "Falco tinnunculus",
+"common": "Eurasian Kestrel",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 485176,
+"name": "Mareca americana",
+"common": "American Wigeon",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 496774,
+"name": "Pseudochorthippus montanus",
+"common": "Water-meadow Grasshopper",
+"iconic": "Insecta",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 504466,
+"name": "Eurygaster testudinaria",
+"common": "Tortoise Bug",
+"iconic": "Insecta",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 538199,
+"name": "Corvus cornix \u00d7 corone",
+"common": "Hooded \u00d7 Carrion Crow",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 539037,
+"name": "Bothrops alternatus",
+"common": "Urutu Lancehead",
+"iconic": "Reptilia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 539530,
+"name": "Cyclodomorphus gerrardii",
+"common": "Pink-tongued Skink",
+"iconic": "Reptilia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 539844,
+"name": "Indotyphlops braminus",
+"common": "Brahminy Blindsnake",
+"iconic": "Reptilia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 552456,
+"name": "Coendou spinosus",
+"common": "Orange-spined Hairy Dwarf Porcupine",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 552459,
+"name": "Coendou insidiosus",
+"common": "Bahia Hairy Dwarf Porcupine",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 554357,
+"name": "Hypanus",
+"common": null,
+"iconic": "Animalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 558426,
+"name": "Anser caerulescens",
+"common": "Snow Goose",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 558429,
+"name": "Spatula querquedula",
+"common": "Garganey",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 607212,
+"name": "Dasyprocta variegata",
+"common": "Brown Agouti",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 607477,
+"name": "Beringraja binoculata",
+"common": "Big Skate",
+"iconic": "Animalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 624970,
+"name": "Egretta caerulea \u00d7 thula",
+"common": "Little Blue Heron \u00d7 Snowy Egret",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 735563,
+"name": "Euperipatoides rowelli",
+"common": null,
+"iconic": "Animalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 827374,
+"name": "Oxyura ferruginea",
+"common": "Andean Duck",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 1247282,
+"name": "Ruhbergia",
+"common": null,
+"iconic": "Animalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 1289400,
+"name": "Pterorhinus perspicillatus",
+"common": "Masked Laughingthrush",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 1289423,
+"name": "Argya striata",
+"common": "Jungle Babbler",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 1289470,
+"name": "Curruca communis",
+"common": "Greater Whitethroat",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 1289591,
+"name": "Leucocarbo atriceps",
+"common": "Imperial Shag",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 1407675,
+"name": "Isoodon fusciventer",
+"common": "Quenda",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 1432694,
+"name": "Zanda latirostris",
+"common": "Carnaby's Black Cockatoo",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 1453432,
+"name": "Notamacropus agilis",
+"common": "Agile Wallaby",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 1453438,
+"name": "Osphranter robustus",
+"common": "Common Wallaroo",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 1454382,
+"name": "Nannopterum auritum",
+"common": "Double-crested Cormorant",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 1470429,
+"name": "Forficula dentata",
+"common": "Western Earwig",
+"iconic": "Insecta",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 1505776,
+"name": "Anarhynchus marginatus",
+"common": "White-fronted Plover",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 1508477,
+"name": "Feron kingi",
+"common": "Red Cone Gall Wasp",
+"iconic": "Insecta",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 1578489,
+"name": "Larus smithsonianus",
+"common": "American Herring Gull",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 1578578,
+"name": "Hirundo javanica",
+"common": "Pacific Swallow",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 1579017,
+"name": "Astur cooperii",
+"common": "Cooper's Hawk",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 1624759,
+"name": "Megascapheus fulvus",
+"common": "Fulvous Pocket Gopher",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 1650089,
+"name": "Turdus ardosiaceus",
+"common": "Eastern Red-legged Thrush",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 1668858,
+"name": "Dryophytes cinereus",
+"common": "American Green Tree Frog",
+"iconic": "Amphibia",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 1720562,
+"name": "Schoeniclus schoeniclus",
+"common": "Reed Bunting",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 1,
+"minor leucistic": 0,
+"albinistic": 0
+},
+{
+"taxon_id": 1353,
+"name": "Odontophorus hyperythrus",
+"common": "Chestnut Wood-Quail",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 1907,
+"name": "Cuculus canorus",
+"common": "Common Cuckoo",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 3817,
+"name": "Eudyptula minor",
+"common": "Little Penguin",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 4334,
+"name": "Pelecanus erythrorhynchos",
+"common": "American White Pelican",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 4353,
+"name": "Larus heermanni",
+"common": "Heermann's Gull",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 4999,
+"name": "Nyctanassa violacea",
+"common": "Yellow-crowned Night Heron",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 5106,
+"name": "Accipiter nisus",
+"common": "Eurasian Sparrowhawk",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 5200,
+"name": "Buteo lagopus",
+"common": "Rough-legged Hawk",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 5382,
+"name": "Aegypius monachus",
+"common": "Cinereous Vulture",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 6446,
+"name": "Boissonneaua jardini",
+"common": "Velvet-purple Coronet",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 6990,
+"name": "Bucephala clangula",
+"common": "Common Goldeneye",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 7359,
+"name": "Galerida theklae",
+"common": "Thekla's Lark",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 9193,
+"name": "Emberiza cia",
+"common": "Rock Bunting",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 10243,
+"name": "Icteria virens",
+"common": "Yellow-breasted Chat",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 12231,
+"name": "Manorina melanocephala",
+"common": "Noisy Miner",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 12822,
+"name": "Oenanthe oenanthe",
+"common": "Northern Wheatear",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 13596,
+"name": "Parus monticolus",
+"common": "Green-backed Tit",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 13959,
+"name": "Amandava amandava",
+"common": "Red Avadavat",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 14076,
+"name": "Petronia petronia",
+"common": "Rock Sparrow",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 14870,
+"name": "Acridotheres grandis",
+"common": "Great Myna",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 17365,
+"name": "Vireo flavifrons",
+"common": "Yellow-throated Vireo",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 17835,
+"name": "Dryocopus martius",
+"common": "Black Woodpecker",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 39566,
+"name": "Apalone ferox",
+"common": "Florida Softshell Turtle",
+"iconic": "Reptilia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 40350,
+"name": "Myotis sodalis",
+"common": "Indiana Bat",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 41967,
+"name": "Panthera tigris",
+"common": "Tiger",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 43102,
+"name": "Sylvilagus palustris",
+"common": "Marsh Rabbit",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 44396,
+"name": "Peromyscus maniculatus",
+"common": "Eastern Deer Mouse",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 46503,
+"name": "Sorex trowbridgii",
+"common": "Trowbridge's Shrew",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 46839,
+"name": "Cryptotis mayensis",
+"common": "Yucat\u00e1n Small-eared Shrew",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 46886,
+"name": "Blarina carolinensis",
+"common": "Southern Short-tailed Shrew",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 56557,
+"name": "Notonecta",
+"common": "Milky Backswimmers",
+"iconic": "Insecta",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 58550,
+"name": "Callophrys niphon",
+"common": "Eastern Pine Elfin",
+"iconic": "Insecta",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 58586,
+"name": "Limenitis archippus",
+"common": "Viceroy",
+"iconic": "Insecta",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 116804,
+"name": "Acrocephalus schoenobaenus",
+"common": "Sedge Warbler",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 133825,
+"name": "Pollenia",
+"common": "Cluster Flies",
+"iconic": "Insecta",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 144222,
+"name": "Melanitta deglandi",
+"common": "White-winged Scoter",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 144433,
+"name": "Thalassarche melanophris",
+"common": "Black-browed Albatross",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 145088,
+"name": "Ixoreus naevius",
+"common": "Varied Thrush",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 145142,
+"name": "Chalcomitra amethystina",
+"common": "Amethyst Sunbird",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 145235,
+"name": "Setophaga magnolia",
+"common": "Magnolia Warbler",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 201041,
+"name": "Rupornis magnirostris",
+"common": "Roadside Hawk",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 209720,
+"name": "Pierinae",
+"common": "Whites",
+"iconic": "Insecta",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 320318,
+"name": "Periparus elegans",
+"common": "Elegant Tit",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 360858,
+"name": "Mopalia kennerleyi",
+"common": "Northern Hairy Chiton",
+"iconic": "Mollusca",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 418530,
+"name": "Porphyrio melanotus",
+"common": "Australasian Swamphen",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 979813,
+"name": "Microcarbo pygmaeus",
+"common": "Pygmy Cormorant",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 1289600,
+"name": "Leucocarbo magellanicus",
+"common": "Magellanic Cormorant",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 1667135,
+"name": "Anser cygnoides \u00d7 Branta canadensis",
+"common": "Swan Goose \u00d7 Canada Goose",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 1720021,
+"name": "Nannus pacificus",
+"common": "Pacific Wren",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 1720028,
+"name": "Nannus troglodytes",
+"common": "Eurasian Wren",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 1,
+"albinistic": 0
+},
+{
+"taxon_id": 2413,
+"name": "Dacelo novaeguineae",
+"common": "Laughing Kookaburra",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 4627,
+"name": "Gavia stellata",
+"common": "Red-throated Loon",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 4631,
+"name": "Fregata magnificens",
+"common": "Magnificent Frigatebird",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 4937,
+"name": "Egretta caerulea",
+"common": "Little Blue Heron",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 5206,
+"name": "Buteo lineatus",
+"common": "Red-shouldered Hawk",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 8088,
+"name": "Garrulus glandarius",
+"common": "Eurasian Jay",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 15964,
+"name": "Troglodytidae",
+"common": "Wrens",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 20044,
+"name": "Bubo virginianus",
+"common": "Great Horned Owl",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 24233,
+"name": "Acris gryllus",
+"common": "Southern Cricket Frog",
+"iconic": "Amphibia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 26822,
+"name": "Dicamptodon tenebrosus",
+"common": "Pacific Giant Salamander",
+"iconic": "Amphibia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 27388,
+"name": "Carphophis amoenus",
+"common": "Common Wormsnake",
+"iconic": "Reptilia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 27405,
+"name": "Desmognathus orestes",
+"common": "Blue Ridge Dusky Salamander",
+"iconic": "Amphibia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 28423,
+"name": "Thamnophis butleri",
+"common": "Butler's Garter Snake",
+"iconic": "Reptilia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 29290,
+"name": "Ninia hudsoni",
+"common": "Hudson's Coffee Snake",
+"iconic": "Reptilia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 29328,
+"name": "Nerodia erythrogaster",
+"common": "Plain-bellied Watersnake",
+"iconic": "Reptilia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 29574,
+"name": "Lycodon aulicus",
+"common": "Indian Wolf Snake",
+"iconic": "Reptilia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 30264,
+"name": "Coelognathus helena",
+"common": "Trinket Snake",
+"iconic": "Reptilia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 32213,
+"name": "Eunectes murinus",
+"common": "Green Anaconda",
+"iconic": "Reptilia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 32721,
+"name": "Grypotyphlops acutus",
+"common": "Beaked Blind Snake",
+"iconic": "Reptilia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 35912,
+"name": "Lacerta agilis",
+"common": "Sand Lizard",
+"iconic": "Reptilia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 36514,
+"name": "Anolis carolinensis",
+"common": "Green Anole",
+"iconic": "Reptilia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 36748,
+"name": "Polychrus",
+"common": "Monkey Lizards",
+"iconic": "Reptilia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 37301,
+"name": "Acontias meleagris",
+"common": "Cape Legless Skink",
+"iconic": "Reptilia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 38293,
+"name": "Lampropholis delicata",
+"common": "Dark-flecked Garden Sunskink",
+"iconic": "Reptilia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 39556,
+"name": "Apalone spinifera",
+"common": "Spiny Softshell",
+"iconic": "Reptilia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 39713,
+"name": "Kinosternon subrubrum",
+"common": "Eastern Mud Turtle",
+"iconic": "Reptilia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 39771,
+"name": "Chrysemys picta",
+"common": "Painted Turtle",
+"iconic": "Reptilia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 41254,
+"name": "Molossus molossus",
+"common": "Velvety Free-tailed Bat",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 41349,
+"name": "Peropteryx kappleri",
+"common": "Greater Dog-like Bat",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 41879,
+"name": "Mephitis macroura",
+"common": "Hooded Skunk",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 42134,
+"name": "Sus scrofa",
+"common": "Wild Boar",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 42405,
+"name": "Syncerus caffer",
+"common": "African Buffalo",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 42649,
+"name": "Didelphis marsupialis",
+"common": "Southern Opossum",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 42658,
+"name": "Didelphis albiventris",
+"common": "White-eared Opossum",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 42983,
+"name": "Phascolarctos cinereus",
+"common": "Koala",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 43048,
+"name": "Erinaceus roumanicus",
+"common": "Northern White-breasted Hedgehog",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 43369,
+"name": "Callithrix",
+"common": "Atlantic Marmosets",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 43794,
+"name": "Castor canadensis",
+"common": "American Beaver",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 45938,
+"name": "Funambulus palmarum",
+"common": "Three-striped Palm Squirrel",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 46030,
+"name": "Ratufa indica",
+"common": "Indian Giant Squirrel",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 46180,
+"name": "Cynomys gunnisoni",
+"common": "Gunnison's Prairie Dog",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 46348,
+"name": "Sorex vagrans",
+"common": "Vagrant Shrew",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 46969,
+"name": "Talpa occidentalis",
+"common": "Iberian mole",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 47516,
+"name": "Oncorhynchus mykiss",
+"common": "Rainbow Trout",
+"iconic": "Actinopterygii",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 51372,
+"name": "Opsanus tau",
+"common": "Oyster Toadfish",
+"iconic": "Actinopterygii",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 51491,
+"name": "Myliobatis californica",
+"common": "Bat Ray",
+"iconic": "Animalia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 51494,
+"name": "Trimerotropis",
+"common": null,
+"iconic": "Insecta",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 52301,
+"name": "Carcharhinidae",
+"common": "Requiem Sharks",
+"iconic": "Animalia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 53492,
+"name": "Naja naja",
+"common": "Indian Cobra",
+"iconic": "Reptilia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 53511,
+"name": "Monopterus albus",
+"common": "Asian Swamp Eel",
+"iconic": "Actinopterygii",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 53692,
+"name": "Oncorhynchus kisutch",
+"common": "Coho Salmon",
+"iconic": "Actinopterygii",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 58532,
+"name": "Colias eurytheme",
+"common": "Orange Sulphur",
+"iconic": "Insecta",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 65849,
+"name": "Incilius nebulifer",
+"common": "Gulf Coast Toad",
+"iconic": "Amphibia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 67016,
+"name": "Rana draytonii",
+"common": "California Red-legged Frog",
+"iconic": "Amphibia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 74009,
+"name": "Zamenis longissimus",
+"common": "Aesculapian Snake",
+"iconic": "Reptilia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 75044,
+"name": "Rousettus leschenaultii",
+"common": "Leschenault's Rousette",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 87902,
+"name": "Deroceras",
+"common": "Smooth Land Slugs",
+"iconic": "Mollusca",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 97926,
+"name": "Clarias batrachus",
+"common": "Walking Catfish",
+"iconic": "Actinopterygii",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 107572,
+"name": "Oncorhynchus keta",
+"common": "Chum Salmon",
+"iconic": "Actinopterygii",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 119165,
+"name": "Hadrurus arizonensis",
+"common": "Desert Hairy Scorpion",
+"iconic": "Arachnida",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 132471,
+"name": "Opsanus beta",
+"common": "Gulf Toadfish",
+"iconic": "Actinopterygii",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 134308,
+"name": "Aneides flavipunctatus",
+"common": "Speckled Black Salamander",
+"iconic": "Amphibia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 180002,
+"name": "Urocitellus richardsonii",
+"common": "Richardson's Ground Squirrel",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 180009,
+"name": "Callospermophilus saturatus",
+"common": "Cascade Golden-mantled Ground Squirrel",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 200000,
+"name": "Certhidea olivacea",
+"common": "Green Warbler-Finch",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 200017,
+"name": "Graphopsocus cruciatus",
+"common": "F-winged Barklouse",
+"iconic": "Insecta",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 203761,
+"name": "Nucella lapillus",
+"common": "Atlantic Dogwhelk",
+"iconic": "Mollusca",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 225756,
+"name": "Neotamias townsendii",
+"common": "Townsend's Chipmunk",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 264277,
+"name": "Pardosa vadosa",
+"common": null,
+"iconic": "Arachnida",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 472078,
+"name": "Todiramphus chloris",
+"common": "Collared Kingfisher",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 486394,
+"name": "Dallocardia muricata",
+"common": "Yellow Prickly Cockle",
+"iconic": "Mollusca",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 515419,
+"name": "Lampropeltis triangulum",
+"common": "Eastern Milksnake",
+"iconic": "Reptilia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 540328,
+"name": "Zamenis scalaris",
+"common": "Ladder Snake",
+"iconic": "Reptilia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 776142,
+"name": "Orconectes inermis",
+"common": "Northern Cave Crayfish",
+"iconic": "Animalia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 846214,
+"name": "Caviinae",
+"common": "Typical Cavies",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 1210966,
+"name": "Lupulella mesomelas",
+"common": "Black-backed Jackal",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 1289417,
+"name": "Argya caudata",
+"common": "Common Babbler",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 1289604,
+"name": "Gulosus aristotelis",
+"common": "European Shag",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 1289607,
+"name": "Urile penicillatus",
+"common": "Brandt's Cormorant",
+"iconic": "Aves",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 1431002,
+"name": "Cephalophorus natalensis",
+"common": "Red Forest Duiker",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 1453013,
+"name": "Bufotes viridis",
+"common": "Green Toad",
+"iconic": "Amphibia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 1473952,
+"name": "Periplaneta lateralis",
+"common": "Turkestan Cockroach",
+"iconic": "Insecta",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 1546001,
+"name": "Sciurus brasiliensis",
+"common": "Brazilian Squirrel",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 1638842,
+"name": "Lutra perspicillata",
+"common": "Smooth-coated Otter",
+"iconic": "Mammalia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 1668922,
+"name": "Dryophytes chrysoscelis",
+"common": "Cope's Gray Tree Frog",
+"iconic": "Amphibia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+},
+{
+"taxon_id": 1725771,
+"name": "Mesotriton alpestris",
+"common": "Alpine newt",
+"iconic": "Amphibia",
+"n_white": 1,
+"leucistic": 0,
+"minor leucistic": 0,
+"albinistic": 1
+}
+]

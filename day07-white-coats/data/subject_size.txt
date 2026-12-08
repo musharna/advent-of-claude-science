@@ -1,0 +1,9 @@
+Sciurus carolinensis     AUC(-area) 0.435  median area white 0.048 normal 0.032  rho(w,area|normal) -0.35
+Odocoileus virginianus   AUC(-area) 0.484  median area white 0.031 normal 0.033  rho(w,area|normal) -0.29
+Procyon lotor            AUC(-area) 0.520  median area white 0.059 normal 0.064  rho(w,area|normal) +0.06
+Tamias striatus          AUC(-area) 0.346  median area white 0.073 normal 0.035  rho(w,area|normal) -0.16
+Turdus migratorius       AUC(-area) 0.379  median area white 0.039 normal 0.024  rho(w,area|normal) -0.08
+Buteo jamaicensis        AUC(-area) 0.454  median area white 0.028 normal 0.024  rho(w,area|normal) -0.19
+Passer domesticus        AUC(-area) 0.435  median area white 0.023 normal 0.018  rho(w,area|normal) -0.35
+Corvus brachyrhynchos    AUC(-area) 0.325  median area white 0.075 normal 0.024  rho(w,area|normal) +0.07
+LOSO pooled AUC: [mw] 0.730  [mw, log-area] 0.739  [mw, log-area, w] 0.872

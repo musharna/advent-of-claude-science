@@ -1,0 +1,1712 @@
+[
+{
+"obs_id": 92723417,
+"photo_id": 153577781,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 4817207,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/153577781/medium.jpg"
+},
+{
+"obs_id": 344045336,
+"photo_id": 626818312,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 3326177,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/626818312/medium.jpg"
+},
+{
+"obs_id": 241379820,
+"photo_id": 430185063,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 8561656,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/430185063/medium.jpeg"
+},
+{
+"obs_id": 18303709,
+"photo_id": 27966390,
+"license": "cc-by",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 14339,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27966390/medium.jpg"
+},
+{
+"obs_id": 106444792,
+"photo_id": 178812293,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 5341019,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/178812293/medium.jpeg"
+},
+{
+"obs_id": 248806714,
+"photo_id": 444644471,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 7641462,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444644471/medium.jpeg"
+},
+{
+"obs_id": 326277561,
+"photo_id": 590899623,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 6127319,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/590899623/medium.jpg"
+},
+{
+"obs_id": 208139775,
+"photo_id": 368231175,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "erythristic",
+"user_id": 8005524,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/368231175/medium.jpeg"
+},
+{
+"obs_id": 375351296,
+"photo_id": 686172524,
+"license": "cc0",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 712654,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/686172524/medium.jpg"
+},
+{
+"obs_id": 330051642,
+"photo_id": 598405451,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 7853341,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598405451/medium.jpg"
+},
+{
+"obs_id": 275270957,
+"photo_id": 494659607,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 585513,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/494659607/medium.jpeg"
+},
+{
+"obs_id": 293201199,
+"photo_id": 527704839,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 9476098,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/527704839/medium.jpg"
+},
+{
+"obs_id": 382791983,
+"photo_id": 700524860,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 8736245,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/700524860/medium.jpg"
+},
+{
+"obs_id": 296136666,
+"photo_id": 533195624,
+"license": "cc-by",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 7345561,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/533195624/medium.jpg"
+},
+{
+"obs_id": 306640046,
+"photo_id": 553007637,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 8371436,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/553007637/medium.jpg"
+},
+{
+"obs_id": 260441482,
+"photo_id": 467708661,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 8245085,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/467708661/medium.jpg"
+},
+{
+"obs_id": 239892921,
+"photo_id": 427318363,
+"license": "cc0",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 5792850,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/427318363/medium.jpeg"
+},
+{
+"obs_id": 323079476,
+"photo_id": 584558817,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 2502362,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/584558817/medium.jpg"
+},
+{
+"obs_id": 113141856,
+"photo_id": 191163534,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "erythristic",
+"user_id": 5484029,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/191163534/medium.jpg"
+},
+{
+"obs_id": 273413689,
+"photo_id": 491751291,
+"license": "cc-by-nc",
+"species": "Procyon lotor",
+"aberrant": "erythristic",
+"user_id": 2893393,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/491751291/medium.jpg"
+},
+{
+"obs_id": 192684271,
+"photo_id": 338312023,
+"license": "cc-by",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 277496,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/338312023/medium.jpg"
+},
+{
+"obs_id": 251818329,
+"photo_id": 450653130,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 4205486,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/450653130/medium.jpeg"
+},
+{
+"obs_id": 348627704,
+"photo_id": 635848742,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 6244820,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/635848742/medium.jpg"
+},
+{
+"obs_id": 339452205,
+"photo_id": 617515063,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 3130050,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617515063/medium.jpg"
+},
+{
+"obs_id": 3494743,
+"photo_id": 4064638,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 22312,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4064638/medium.jpg"
+},
+{
+"obs_id": 255643331,
+"photo_id": 458175775,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 8327067,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458175775/medium.jpg"
+},
+{
+"obs_id": 337026386,
+"photo_id": 612575389,
+"license": "cc-by-nc",
+"species": "Passer domesticus",
+"aberrant": "melanistic",
+"user_id": 10103273,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612575389/medium.jpg"
+},
+{
+"obs_id": 192606460,
+"photo_id": 338156448,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 7644042,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/338156448/medium.jpg"
+},
+{
+"obs_id": 241665975,
+"photo_id": 430733680,
+"license": "cc-by",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 435637,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/430733680/medium.jpeg"
+},
+{
+"obs_id": 332251866,
+"photo_id": 602931252,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 9618341,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/602931252/medium.jpg"
+},
+{
+"obs_id": 366468736,
+"photo_id": 669216233,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 3533092,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/669216233/medium.jpg"
+},
+{
+"obs_id": 261353854,
+"photo_id": 469518962,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 7191453,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469518962/medium.jpeg"
+},
+{
+"obs_id": 239315340,
+"photo_id": 426201387,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 508803,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/426201387/medium.jpg"
+},
+{
+"obs_id": 352455774,
+"photo_id": 643297843,
+"license": "cc-by",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 2068493,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/643297843/medium.jpg"
+},
+{
+"obs_id": 285807590,
+"photo_id": 513741703,
+"license": "cc0",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 209572,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/513741703/medium.jpg"
+},
+{
+"obs_id": 240421951,
+"photo_id": 428333512,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 7220373,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/428333512/medium.jpeg"
+},
+{
+"obs_id": 306724404,
+"photo_id": 553164631,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 7725147,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/553164631/medium.jpg"
+},
+{
+"obs_id": 236605197,
+"photo_id": 420953038,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 5074906,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/420953038/medium.jpeg"
+},
+{
+"obs_id": 339208786,
+"photo_id": 617014100,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 585513,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617014100/medium.jpg"
+},
+{
+"obs_id": 90833258,
+"photo_id": 150159457,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 4853910,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/150159457/medium.jpeg"
+},
+{
+"obs_id": 281753104,
+"photo_id": 506160416,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 329772,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/506160416/medium.jpg"
+},
+{
+"obs_id": 242152162,
+"photo_id": 431664840,
+"license": "cc-by",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 435637,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/431664840/medium.jpeg"
+},
+{
+"obs_id": 339495454,
+"photo_id": 617602658,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 9351340,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617602658/medium.jpg"
+},
+{
+"obs_id": 391270413,
+"photo_id": 716924372,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 495447,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/716924372/medium.jpg"
+},
+{
+"obs_id": 260997062,
+"photo_id": 468811157,
+"license": "cc0",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 209572,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/468811157/medium.jpeg"
+},
+{
+"obs_id": 293596373,
+"photo_id": 528413780,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 3010751,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/528413780/medium.jpg"
+},
+{
+"obs_id": 49269771,
+"photo_id": 78209747,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 22312,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/78209747/medium.jpg"
+},
+{
+"obs_id": 241993848,
+"photo_id": 431365550,
+"license": "cc-by",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 1425953,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/431365550/medium.jpeg"
+},
+{
+"obs_id": 396171047,
+"photo_id": 726506058,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 10588286,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/726506058/medium.jpg"
+},
+{
+"obs_id": 259294698,
+"photo_id": 465425955,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 1056080,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465425955/medium.jpeg"
+},
+{
+"obs_id": 1648629,
+"photo_id": 2022524,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 9706,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2022524/medium.jpg"
+},
+{
+"obs_id": 1612771,
+"photo_id": 1982017,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 9706,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1982017/medium.jpg"
+},
+{
+"obs_id": 365842502,
+"photo_id": 667969288,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 2370039,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/667969288/medium.jpg"
+},
+{
+"obs_id": 291528736,
+"photo_id": 524528887,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 9418983,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/524528887/medium.jpg"
+},
+{
+"obs_id": 269580539,
+"photo_id": 484725743,
+"license": "cc-by",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 2401694,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484725743/medium.jpg"
+},
+{
+"obs_id": 16602832,
+"photo_id": 25015038,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 1188899,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/25015038/medium.jpg"
+},
+{
+"obs_id": 301752218,
+"photo_id": 543776400,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 1865425,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/543776400/medium.jpg"
+},
+{
+"obs_id": 264742216,
+"photo_id": 475418113,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 8465162,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/475418113/medium.jpeg"
+},
+{
+"obs_id": 306641514,
+"photo_id": 553010021,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 8371436,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/553010021/medium.jpg"
+},
+{
+"obs_id": 341788902,
+"photo_id": 622284132,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "erythristic",
+"user_id": 7231720,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/622284132/medium.jpg"
+},
+{
+"obs_id": 365861791,
+"photo_id": 668006496,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 5363348,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/668006496/medium.jpg"
+},
+{
+"obs_id": 278008095,
+"photo_id": 499183647,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 6052599,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/499183647/medium.jpg"
+},
+{
+"obs_id": 35616128,
+"photo_id": 56177918,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 316076,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/56177918/medium.jpg"
+},
+{
+"obs_id": 312682011,
+"photo_id": 564579127,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 4385901,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/564579127/medium.jpg"
+},
+{
+"obs_id": 319648425,
+"photo_id": 577822014,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 1644409,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/577822014/medium.jpg"
+},
+{
+"obs_id": 306644365,
+"photo_id": 553015992,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 8371436,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/553015992/medium.jpg"
+},
+{
+"obs_id": 365474126,
+"photo_id": 667270701,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 10594578,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/667270701/medium.jpg"
+},
+{
+"obs_id": 362380167,
+"photo_id": 661402620,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 9274750,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/661402620/medium.jpg"
+},
+{
+"obs_id": 280311698,
+"photo_id": 503430493,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 5312666,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/503430493/medium.jpeg"
+},
+{
+"obs_id": 343908956,
+"photo_id": 626551467,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 10209445,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/626551467/medium.jpg"
+},
+{
+"obs_id": 106808256,
+"photo_id": 179508973,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 342997,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179508973/medium.jpg"
+},
+{
+"obs_id": 413819659,
+"photo_id": 761690677,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 10474012,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/761690677/medium.jpg"
+},
+{
+"obs_id": 376327010,
+"photo_id": 688055595,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 329772,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/688055595/medium.jpg"
+},
+{
+"obs_id": 184787490,
+"photo_id": 322610713,
+"license": "cc-by-nc",
+"species": "Corvus brachyrhynchos",
+"aberrant": "erythristic",
+"user_id": 6688661,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/322610713/medium.jpeg"
+},
+{
+"obs_id": 349030001,
+"photo_id": 636639729,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 2214760,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/636639729/medium.jpg"
+},
+{
+"obs_id": 344530785,
+"photo_id": 627765121,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 5984508,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/627765121/medium.jpg"
+},
+{
+"obs_id": 251108838,
+"photo_id": 449241011,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 1644409,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/449241011/medium.jpeg"
+},
+{
+"obs_id": 327301241,
+"photo_id": 592935337,
+"license": "cc0",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 209572,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/592935337/medium.jpg"
+},
+{
+"obs_id": 68186745,
+"photo_id": 110345890,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 1932157,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110345890/medium.jpg"
+},
+{
+"obs_id": 404267049,
+"photo_id": 742379411,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 9649080,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/742379411/medium.jpg"
+},
+{
+"obs_id": 404740564,
+"photo_id": 743317428,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 10832020,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/743317428/medium.jpg"
+},
+{
+"obs_id": 411481460,
+"photo_id": 756978064,
+"license": "cc-by",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 1036257,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/756978064/medium.jpg"
+},
+{
+"obs_id": 348936538,
+"photo_id": 636463048,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 9260339,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/636463048/medium.jpg"
+},
+{
+"obs_id": 298811105,
+"photo_id": 538275987,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 1644409,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/538275987/medium.jpg"
+},
+{
+"obs_id": 250051890,
+"photo_id": 447115563,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 7154089,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/447115563/medium.jpeg"
+},
+{
+"obs_id": 360305731,
+"photo_id": 657447387,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 1385830,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/657447387/medium.jpg"
+},
+{
+"obs_id": 201485534,
+"photo_id": 355678090,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 4693551,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/355678090/medium.jpeg"
+},
+{
+"obs_id": 272354231,
+"photo_id": 489984068,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 585513,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/489984068/medium.jpeg"
+},
+{
+"obs_id": 3632606,
+"photo_id": 4198157,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 22312,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4198157/medium.jpg"
+},
+{
+"obs_id": 37525957,
+"photo_id": 59505335,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 1161817,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59505335/medium.jpeg"
+},
+{
+"obs_id": 349640978,
+"photo_id": 637843755,
+"license": "cc-by",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 9568955,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/637843755/medium.jpg"
+},
+{
+"obs_id": 251805809,
+"photo_id": 450628343,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 5267512,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/450628343/medium.jpeg"
+},
+{
+"obs_id": 309265010,
+"photo_id": 558053473,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 9077268,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/558053473/medium.jpg"
+},
+{
+"obs_id": 55650259,
+"photo_id": 88628591,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 2480646,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/88628591/medium.jpeg"
+},
+{
+"obs_id": 337347852,
+"photo_id": 613232226,
+"license": "cc-by-nc-nd",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 6644586,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613232226/medium.jpg"
+},
+{
+"obs_id": 250525021,
+"photo_id": 448074041,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 329772,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/448074041/medium.jpeg"
+},
+{
+"obs_id": 308428722,
+"photo_id": 556446350,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 5034091,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/556446350/medium.jpg"
+},
+{
+"obs_id": 317581029,
+"photo_id": 573877994,
+"license": "cc-by-nc-nd",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 6644586,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/573877994/medium.jpg"
+},
+{
+"obs_id": 326796407,
+"photo_id": 591933659,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "erythristic",
+"user_id": 9960786,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/591933659/medium.jpg"
+},
+{
+"obs_id": 13914091,
+"photo_id": 20554984,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 22312,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20554984/medium.jpg"
+},
+{
+"obs_id": 236743161,
+"photo_id": 421221756,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 329772,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/421221756/medium.jpeg"
+},
+{
+"obs_id": 1575337,
+"photo_id": 1947732,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 9706,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1947732/medium.jpg"
+},
+{
+"obs_id": 334478061,
+"photo_id": 607421568,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 9410813,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/607421568/medium.jpg"
+},
+{
+"obs_id": 235816959,
+"photo_id": 419438486,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 8448534,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/419438486/medium.jpeg"
+},
+{
+"obs_id": 328155148,
+"photo_id": 594584870,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 7887988,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/594584870/medium.jpg"
+},
+{
+"obs_id": 322437664,
+"photo_id": 583299955,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 6926306,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/583299955/medium.jpg"
+},
+{
+"obs_id": 291456742,
+"photo_id": 524398778,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 22312,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/524398778/medium.jpg"
+},
+{
+"obs_id": 316405608,
+"photo_id": 571658556,
+"license": "cc-by",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 3395472,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/571658556/medium.jpg"
+},
+{
+"obs_id": 187501261,
+"photo_id": 327915852,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "erythristic",
+"user_id": 2035791,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/327915852/medium.jpg"
+},
+{
+"obs_id": 333895085,
+"photo_id": 606233926,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 9926210,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/606233926/medium.jpg"
+},
+{
+"obs_id": 324604177,
+"photo_id": 587553940,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 8811930,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/587553940/medium.jpg"
+},
+{
+"obs_id": 249022783,
+"photo_id": 445070377,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 2035791,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/445070377/medium.jpeg"
+},
+{
+"obs_id": 328104167,
+"photo_id": 594480603,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 4543408,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/594480603/medium.jpg"
+},
+{
+"obs_id": 2640349,
+"photo_id": 2961902,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 22312,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2961902/medium.jpg"
+},
+{
+"obs_id": 314909256,
+"photo_id": 568822029,
+"license": "cc0",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 209572,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568822029/medium.jpg"
+},
+{
+"obs_id": 2640350,
+"photo_id": 2961903,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 22312,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2961903/medium.jpg"
+},
+{
+"obs_id": 321294301,
+"photo_id": 581375981,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 8270979,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/581375981/medium.jpg"
+},
+{
+"obs_id": 56090634,
+"photo_id": 89357682,
+"license": "cc-by-nc",
+"species": "Tamias striatus",
+"aberrant": "melanistic",
+"user_id": 3082651,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/89357682/medium.jpg"
+},
+{
+"obs_id": 253176095,
+"photo_id": 453274091,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 5583936,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/453274091/medium.jpeg"
+},
+{
+"obs_id": 109338634,
+"photo_id": 184262885,
+"license": "cc-by-nc",
+"species": "Tamias striatus",
+"aberrant": "melanistic",
+"user_id": 2076689,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/184262885/medium.jpg"
+},
+{
+"obs_id": 248764300,
+"photo_id": 444561795,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 5074906,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444561795/medium.jpeg"
+},
+{
+"obs_id": 9921800,
+"photo_id": 13611755,
+"license": "cc-by-nc",
+"species": "Passer domesticus",
+"aberrant": "melanistic",
+"user_id": 757386,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13611755/medium.jpeg"
+},
+{
+"obs_id": 268477288,
+"photo_id": 482594388,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 8875298,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/482594388/medium.jpeg"
+},
+{
+"obs_id": 235434364,
+"photo_id": 418700591,
+"license": "cc-by",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 435637,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/418700591/medium.jpeg"
+},
+{
+"obs_id": 275157051,
+"photo_id": 494497377,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 9144321,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/494497377/medium.jpg"
+},
+{
+"obs_id": 272178723,
+"photo_id": 489661910,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 8171630,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/489661910/medium.jpg"
+},
+{
+"obs_id": 30568822,
+"photo_id": 47763444,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 114140,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/47763444/medium.jpg"
+},
+{
+"obs_id": 285175603,
+"photo_id": 512571119,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 9298708,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/512571119/medium.jpg"
+},
+{
+"obs_id": 416945915,
+"photo_id": 767955504,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 10965726,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767955504/medium.jpg"
+},
+{
+"obs_id": 26950156,
+"photo_id": 41881778,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 305008,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/41881778/medium.jpg"
+},
+{
+"obs_id": 193140516,
+"photo_id": 339233835,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 7307188,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/339233835/medium.jpg"
+},
+{
+"obs_id": 293946154,
+"photo_id": 529045343,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 329772,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/529045343/medium.jpg"
+},
+{
+"obs_id": 172307683,
+"photo_id": 299108583,
+"license": "cc-by-nc-nd",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 939972,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/299108583/medium.jpg"
+},
+{
+"obs_id": 255827660,
+"photo_id": 458549399,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 2680813,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458549399/medium.jpg"
+},
+{
+"obs_id": 365226191,
+"photo_id": 666792560,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 10042252,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/666792560/medium.jpg"
+},
+{
+"obs_id": 192552783,
+"photo_id": 338048894,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 7643545,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/338048894/medium.jpg"
+},
+{
+"obs_id": 329606231,
+"photo_id": 597507652,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 9748021,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/597507652/medium.jpg"
+},
+{
+"obs_id": 412496416,
+"photo_id": 759027732,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 6873608,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/759027732/medium.jpg"
+},
+{
+"obs_id": 34340764,
+"photo_id": 54032775,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 9706,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54032775/medium.jpeg"
+},
+{
+"obs_id": 8488859,
+"photo_id": 11321491,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "erythristic",
+"user_id": 113793,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11321491/medium.jpeg"
+},
+{
+"obs_id": 15083977,
+"photo_id": 22526259,
+"license": "cc-by-nc",
+"species": "Procyon lotor",
+"aberrant": "erythristic",
+"user_id": 787214,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/22526259/medium.jpeg"
+},
+{
+"obs_id": 335437881,
+"photo_id": 609370291,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 329772,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/609370291/medium.jpg"
+},
+{
+"obs_id": 246986979,
+"photo_id": 441029278,
+"license": "cc-by",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 245338,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/441029278/medium.jpeg"
+},
+{
+"obs_id": 308597126,
+"photo_id": 556764630,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 7160462,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/556764630/medium.jpg"
+},
+{
+"obs_id": 401681175,
+"photo_id": 737279907,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 11037238,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/737279907/medium.jpg"
+},
+{
+"obs_id": 36206943,
+"photo_id": 57205695,
+"license": "cc-by-sa",
+"species": "Procyon lotor",
+"aberrant": "melanistic",
+"user_id": 791925,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/57205695/medium.jpeg"
+},
+{
+"obs_id": 106400933,
+"photo_id": 178731206,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 5341019,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/178731206/medium.jpeg"
+},
+{
+"obs_id": 258892458,
+"photo_id": 464606240,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 585513,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/464606240/medium.jpeg"
+},
+{
+"obs_id": 288470760,
+"photo_id": 518778680,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 9415842,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/518778680/medium.jpg"
+},
+{
+"obs_id": 52752989,
+"photo_id": 83878565,
+"license": "cc-by-nc-sa",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 794746,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/83878565/medium.jpeg"
+},
+{
+"obs_id": 253582644,
+"photo_id": 454078523,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 329772,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/454078523/medium.jpeg"
+},
+{
+"obs_id": 338043553,
+"photo_id": 614663147,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 2036416,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/614663147/medium.jpg"
+},
+{
+"obs_id": 353290143,
+"photo_id": 644657249,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 10116918,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/644657249/medium.jpg"
+},
+{
+"obs_id": 256093971,
+"photo_id": 459078615,
+"license": "cc-by",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 435637,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/459078615/medium.jpg"
+},
+{
+"obs_id": 7696326,
+"photo_id": 10087871,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 316076,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/10087871/medium.jpg"
+},
+{
+"obs_id": 361822275,
+"photo_id": 660351102,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 9144321,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/660351102/medium.jpg"
+},
+{
+"obs_id": 287691426,
+"photo_id": 517297050,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 9335,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/517297050/medium.jpg"
+},
+{
+"obs_id": 250789775,
+"photo_id": 448609459,
+"license": "cc-by",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 435637,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/448609459/medium.jpeg"
+},
+{
+"obs_id": 288636207,
+"photo_id": 519086498,
+"license": "cc0",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 209572,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/519086498/medium.jpg"
+},
+{
+"obs_id": 335385021,
+"photo_id": 609264804,
+"license": "cc-by",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 9568955,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/609264804/medium.jpg"
+},
+{
+"obs_id": 816864,
+"photo_id": 1030288,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 9706,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1030288/medium.jpg"
+},
+{
+"obs_id": 276275614,
+"photo_id": 496168749,
+"license": "cc0",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 209572,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/496168749/medium.jpeg"
+},
+{
+"obs_id": 323102646,
+"photo_id": 584602495,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 329772,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/584602495/medium.jpg"
+},
+{
+"obs_id": 260190965,
+"photo_id": 467212968,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 4707971,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/467212968/medium.jpg"
+},
+{
+"obs_id": 406364791,
+"photo_id": 746580231,
+"license": "cc-by",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 3395472,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/746580231/medium.jpg"
+},
+{
+"obs_id": 190497340,
+"photo_id": 333963302,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "erythristic",
+"user_id": 5448145,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/333963302/medium.jpg"
+},
+{
+"obs_id": 282482919,
+"photo_id": 507514608,
+"license": "cc-by-nc",
+"species": "Sciurus carolinensis",
+"aberrant": "melanistic",
+"user_id": 9317609,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/507514608/medium.jpg"
+},
+{
+"obs_id": 96910258,
+"photo_id": 161064956,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 4853910,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/161064956/medium.jpeg"
+},
+{
+"obs_id": 260559074,
+"photo_id": 467947032,
+"license": "cc-by-nc",
+"species": "Tamias striatus",
+"aberrant": "melanistic",
+"user_id": 22321,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/467947032/medium.jpg"
+},
+{
+"obs_id": 48742941,
+"photo_id": 77920157,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 3136180,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/77920157/medium.jpg"
+},
+{
+"obs_id": 106807418,
+"photo_id": 179507224,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 342997,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179507224/medium.jpg"
+},
+{
+"obs_id": 157184902,
+"photo_id": 271809644,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 6785136,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/271809644/medium.jpg"
+},
+{
+"obs_id": 289585388,
+"photo_id": 520862501,
+"license": "cc-by-nc",
+"species": "Tamias striatus",
+"aberrant": "melanistic",
+"user_id": 3436306,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/520862501/medium.jpg"
+},
+{
+"obs_id": 6192673,
+"photo_id": 7772714,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 439033,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/7772714/medium.jpeg"
+},
+{
+"obs_id": 39861613,
+"photo_id": 63284621,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 2590530,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/63284621/medium.jpg"
+},
+{
+"obs_id": 245445523,
+"photo_id": 437985315,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 5699228,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/437985315/medium.jpeg"
+},
+{
+"obs_id": 224020660,
+"photo_id": 396990310,
+"license": "cc-by-sa",
+"species": "Procyon lotor",
+"aberrant": "melanistic",
+"user_id": 791925,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/396990310/medium.jpeg"
+},
+{
+"obs_id": 61059134,
+"photo_id": 97671010,
+"license": "cc-by-sa",
+"species": "Procyon lotor",
+"aberrant": "melanistic",
+"user_id": 3326085,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/97671010/medium.jpg"
+},
+{
+"obs_id": 1845472,
+"photo_id": 2242665,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 9706,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2242665/medium.jpg"
+},
+{
+"obs_id": 391090907,
+"photo_id": 716575888,
+"license": "cc-by-nc",
+"species": "Passer domesticus",
+"aberrant": "melanistic",
+"user_id": 5716227,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/716575888/medium.jpg"
+},
+{
+"obs_id": 253726270,
+"photo_id": 454365034,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 8667057,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/454365034/medium.jpg"
+},
+{
+"obs_id": 385475147,
+"photo_id": 705700378,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 356050,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/705700378/medium.jpg"
+},
+{
+"obs_id": 118641559,
+"photo_id": 200477594,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 5725992,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/200477594/medium.jpg"
+},
+{
+"obs_id": 103023769,
+"photo_id": 172337642,
+"license": "cc-by-nc",
+"species": "Buteo jamaicensis",
+"aberrant": "melanistic",
+"user_id": 1680357,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/172337642/medium.jpg"
+},
+{
+"obs_id": 37522963,
+"photo_id": 59499905,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 22312,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59499905/medium.jpg"
+},
+{
+"obs_id": 98697610,
+"photo_id": 164383801,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 15215,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/164383801/medium.jpeg"
+},
+{
+"obs_id": 144326041,
+"photo_id": 247685663,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 1479752,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247685663/medium.jpg"
+},
+{
+"obs_id": 136149890,
+"photo_id": 232323910,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 429744,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/232323910/medium.jpeg"
+},
+{
+"obs_id": 90431612,
+"photo_id": 149458865,
+"license": "cc-by-nc-sa",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 794746,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/149458865/medium.jpg"
+},
+{
+"obs_id": 30634769,
+"photo_id": 47870477,
+"license": "cc-by-nc",
+"species": "Odocoileus virginianus",
+"aberrant": "melanistic",
+"user_id": 827099,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/47870477/medium.jpg"
+}
+]

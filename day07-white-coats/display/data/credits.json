@@ -1,0 +1,202 @@
+{
+ "Sciurus/normal@0.15": {
+  "obs_id": 73452285,
+  "photo_id": 119918666,
+  "license": "cc-by",
+  "attribution": "(c) Katja Schulz, some rights reserved (CC BY)",
+  "name": "Katja Schulz",
+  "login": "treegrow"
+ },
+ "Sciurus/normal@0.5": {
+  "obs_id": 73452281,
+  "photo_id": 119918598,
+  "license": "cc-by",
+  "attribution": "(c) Katja Schulz, some rights reserved (CC BY)",
+  "name": "Katja Schulz",
+  "login": "treegrow"
+ },
+ "Sciurus/white@0.2": {
+  "obs_id": 18681493,
+  "photo_id": 28599647,
+  "license": "cc0",
+  "attribution": "no rights reserved",
+  "name": "Kell Drinkwater",
+  "login": "kellcompostwitch"
+ },
+ "Sciurus/white@0.5": {
+  "obs_id": 278537889,
+  "photo_id": 500136645,
+  "license": "cc-by",
+  "attribution": "(c) Mark, some rights reserved (CC BY)",
+  "name": "Mark",
+  "login": "markchandler"
+ },
+ "Sciurus/white@0.8": {
+  "obs_id": 119354339,
+  "photo_id": 201749923,
+  "license": "cc-by",
+  "attribution": "(c) Marilynn Miller, some rights reserved (CC BY)",
+  "name": "Marilynn Miller",
+  "login": "mmmiller"
+ },
+ "Turdus/normal@0.15": {
+  "obs_id": 336321137,
+  "photo_id": 611143008,
+  "license": "cc-by",
+  "attribution": "(c) Ken Clark, some rights reserved (CC BY)",
+  "name": "Ken Clark",
+  "login": "peliken"
+ },
+ "Turdus/normal@0.5": {
+  "obs_id": 157875329,
+  "photo_id": 272911188,
+  "license": "cc-by",
+  "attribution": "(c) Stan Rullman, some rights reserved (CC BY)",
+  "name": "Stan Rullman",
+  "login": "srullman"
+ },
+ "Turdus/white@0.5": {
+  "obs_id": 259340397,
+  "photo_id": 465521426,
+  "license": "cc-by",
+  "attribution": "(c) Kevin Anderson, some rights reserved (CC BY)",
+  "name": "Kevin Anderson",
+  "login": "kevin-anderson"
+ },
+ "Turdus/white@0.8": {
+  "obs_id": 267978705,
+  "photo_id": 481640016,
+  "license": "cc0",
+  "attribution": "no rights reserved",
+  "name": "borrower5109",
+  "login": "borrower5109"
+ },
+ "Buteo/normal@0.15": {
+  "obs_id": 302131554,
+  "photo_id": 544484314,
+  "license": "cc-by",
+  "attribution": "(c) Annette Herz, some rights reserved (CC BY)",
+  "name": "Annette Herz",
+  "login": "nettiecat"
+ },
+ "Buteo/normal@0.5": {
+  "obs_id": 237140223,
+  "photo_id": 422027995,
+  "license": "cc0",
+  "attribution": "no rights reserved",
+  "name": "mai",
+  "login": "maiyah-"
+ },
+ "Buteo/normal@0.85": {
+  "obs_id": 264370467,
+  "photo_id": 474807902,
+  "license": "cc0",
+  "attribution": "no rights reserved",
+  "name": "joy4birds",
+  "login": "joy4birds"
+ },
+ "Buteo/white@0.2": {
+  "obs_id": 20069622,
+  "photo_id": 30989563,
+  "license": "cc-by",
+  "attribution": "(c) Lauren McLaurin, some rights reserved (CC BY)",
+  "name": "Lauren McLaurin",
+  "login": "mcferny"
+ },
+ "Buteo/white@0.8": {
+  "obs_id": 69294631,
+  "photo_id": 112417889,
+  "license": "cc-by",
+  "attribution": "(c) Wendy McCrady, some rights reserved (CC BY)",
+  "name": "Wendy McCrady",
+  "login": "wendybirds"
+ },
+ "Passer/normal@0.15": {
+  "obs_id": 195323263,
+  "photo_id": 343585274,
+  "license": "cc-by",
+  "attribution": "(c) Stephanie Tran, some rights reserved (CC BY)",
+  "name": "Stephanie Tran",
+  "login": "stephtran"
+ },
+ "Passer/white@0.5": {
+  "obs_id": 102508714,
+  "photo_id": 171373967,
+  "license": "cc-by",
+  "attribution": "(c) gpete, some rights reserved (CC BY)",
+  "name": "gpete",
+  "login": "gpete"
+ },
+ "Passer/white@0.8": {
+  "obs_id": 198949995,
+  "photo_id": 350754595,
+  "license": "cc-by",
+  "attribution": "(c) Lauren McLaurin, some rights reserved (CC BY)",
+  "name": "Lauren McLaurin",
+  "login": "mcferny"
+ },
+ "Corvus/normal@0.15": {
+  "obs_id": 355610500,
+  "photo_id": 648512501,
+  "license": "cc0",
+  "attribution": "no rights reserved",
+  "name": "Ben",
+  "login": "ben142"
+ },
+ "Corvus/normal@0.5": {
+  "obs_id": 357738579,
+  "photo_id": 652517276,
+  "license": "cc-by",
+  "attribution": "(c) Irina Mitine, some rights reserved (CC BY)",
+  "name": "Irina Mitine",
+  "login": "irinamitine"
+ },
+ "Corvus/normal@0.85": {
+  "obs_id": 154206570,
+  "photo_id": 266422111,
+  "license": "cc-by",
+  "attribution": "(c) P Holroyd, some rights reserved (CC BY)",
+  "name": "P Holroyd",
+  "login": "pholroyd"
+ },
+ "Corvus/white@0.2": {
+  "obs_id": 142258728,
+  "photo_id": 243862059,
+  "license": "cc-by",
+  "attribution": "(c) Justin Flint, some rights reserved (CC BY)",
+  "name": "Justin Flint",
+  "login": "bluejaybluejay"
+ },
+ "Corvus/white@0.5": {
+  "obs_id": 149953690,
+  "photo_id": 258479220,
+  "license": "cc-by",
+  "attribution": "(c) Justin Flint, some rights reserved (CC BY)",
+  "name": "Justin Flint",
+  "login": "bluejaybluejay"
+ },
+ "Corvus/white@0.8": {
+  "obs_id": 268784930,
+  "photo_id": 483180028,
+  "license": "cc-by",
+  "attribution": "(c) Justin Flint, some rights reserved (CC BY)",
+  "name": "Justin Flint",
+  "login": "bluejaybluejay"
+ },
+ "Sciurus/black@0.2": {
+  "obs_id": 104136938,
+  "photo_id": 174458230,
+  "license": "cc-by",
+  "attribution": "(c) Andrew Durso, some rights reserved (CC BY)",
+  "name": "Andrew Durso",
+  "login": "amdurso"
+ },
+ "Sciurus/black@0.8": {
+  "obs_id": 339793432,
+  "photo_id": 618205394,
+  "license": "cc-by",
+  "attribution": "(c) Joseph Rojas, some rights reserved (CC BY)",
+  "name": "Joseph Rojas",
+  "login": "rojasburke"
+ }
+}

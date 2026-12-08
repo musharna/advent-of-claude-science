@@ -1,0 +1,70 @@
+{
+ "n_label": {
+  "Y": 306,
+  "N": 99,
+  "U": 255
+ },
+ "per_species": [
+  {
+   "species": "Sciurus carolinensis",
+   "n_white": 63,
+   "n_norm": 198,
+   "powered": true,
+   "auc_w": 0.9810806477473144,
+   "pilot_project_auc_w": 0.9619258487453329
+  },
+  {
+   "species": "Turdus migratorius",
+   "n_white": 47,
+   "n_norm": 150,
+   "powered": true,
+   "auc_w": 0.8483687943262411,
+   "pilot_project_auc_w": 0.8151111111111111
+  },
+  {
+   "species": "Buteo jamaicensis",
+   "n_white": 46,
+   "n_norm": 150,
+   "powered": true,
+   "auc_w": 0.9815942028985507,
+   "pilot_project_auc_w": 0.962089552238806
+  },
+  {
+   "species": "Passer domesticus",
+   "n_white": 45,
+   "n_norm": 150,
+   "powered": true,
+   "auc_w": 0.9251851851851852,
+   "pilot_project_auc_w": 0.8513725490196078
+  },
+  {
+   "species": "Corvus brachyrhynchos",
+   "n_white": 30,
+   "n_norm": 150,
+   "powered": true,
+   "auc_w": 0.8531111111111112,
+   "pilot_project_auc_w": 0.7282621082621082
+  }
+ ],
+ "primary": {
+  "pooled_centered_auc_w": 0.9049354989204613,
+  "ci": [
+   0.8856113498030791,
+   0.9231957057145027
+  ],
+  "verdict": "COAT"
+ },
+ "secondary": {
+  "n": 838,
+  "centered_auc_w": 0.9029663881037238,
+  "centered_auc_maskwhite": 0.8829613186678137,
+  "diff_ci": [
+   -0.011305610175740399,
+   0.050398161945434464
+  ]
+ },
+ "melanistic": {
+  "n": 75,
+  "auc_w": 0.8400673400673401
+ }
+}
