@@ -35,6 +35,7 @@ mimics, and on hoverflies, where people have rated how wasp-like each species lo
 | `panel/results/calls.csv` | Per photo, each model's call |
 | `hoverflies/results/species_rates.csv` | Per taxon, each model's "wasp" rate, `fidelity_px`, `n` |
 | `fig_panel.py`, `fig_hoverflies.py` | Figures (photos needed) |
+| `panel/anim_masks.py`, `anim_mimics.py` | SAM 3 masks for the clip (GPU), then `video/mimics.mp4` |
 
 ## Methods
 
@@ -94,6 +95,6 @@ no real wasp in 78; 4 too small to be sure.
 
 Per folder: `fetch_inat.py`; with a CUDA GPU and the gated `facebook/sam3` weights:
 `sam_rate.py photos.csv sam.csv`, `other_models.py`, `embed.py`; then `test.py`, `blindcheck.py`.
-Figures: `fig_panel.py`, `fig_hoverflies.py` from this folder.
+Figures: `fig_panel.py`, `fig_hoverflies.py` from this folder. Clip: `panel/anim_masks.py` (GPU), then `anim_mimics.py`.
 
 Code and analysis written by Claude (Anthropic) in Claude Code, directed and checked by Jaret Arnold.
