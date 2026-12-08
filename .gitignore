@@ -15,3 +15,5 @@ day03-bee-uv/pairs/
 day05-uv-spectra/raw/fred/csv/
 day05-uv-spectra/raw/extra/
 day05-uv-spectra/raw/dryad/
+# photos downloaded by day08-mimics/*/fetch_inat.py
+day08-mimics/*/photos

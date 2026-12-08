@@ -1,0 +1,37 @@
+mimic,model,target,relative,mimic_rate,ratio,lo,hi,gate_lo,verdict
+ant_spider,sam3,0.806,0.025,0.992,39.667,16.0,inf,14.0,PASS
+ant_spider,qwen,0.938,0.0,0.55,inf,inf,inf,inf,PASS
+ant_spider,owl,0.906,0.962,0.992,1.03,0.996,1.072,0.858,can't tell (gate)
+ant_spider,gdino,0.9,0.956,0.983,1.028,0.985,1.081,0.851,can't tell (gate)
+ant_spider,bioclip2,0.981,0.012,0.633,50.667,16.667,inf,26.0,PASS
+ant_spider,clip_l14,0.944,0.031,0.7,22.4,9.091,inf,12.333,PASS
+clearwing,sam3,0.906,0.006,0.942,150.667,34.667,inf,35.0,PASS
+clearwing,qwen,0.9,0.0,0.675,inf,inf,inf,inf,PASS
+clearwing,owl,0.906,0.894,0.992,1.11,1.018,1.25,0.888,can't tell (gate)
+clearwing,gdino,0.9,0.975,0.983,1.009,0.954,1.067,0.869,can't tell (gate)
+clearwing,bioclip2,1.0,0.006,0.825,132.0,31.111,inf,40.0,PASS
+clearwing,clip_l14,1.0,0.025,0.9,36.0,14.333,inf,16.0,PASS
+orchid_mantis,sam3,0.831,0.119,0.319,2.671,1.375,5.296,4.434,no claim
+orchid_mantis,qwen,0.8,0.119,0.426,3.561,2.017,7.029,4.138,PASS
+orchid_mantis,owl,0.906,0.736,0.915,1.243,1.074,1.441,1.048,can't tell (gate)
+orchid_mantis,gdino,0.9,0.704,0.872,1.238,1.039,1.465,1.083,can't tell (gate)
+orchid_mantis,bioclip2,0.975,0.0,0.106,inf,inf,inf,inf,PASS
+orchid_mantis,clip_l14,0.981,0.025,0.255,10.149,2.979,inf,13.25,PASS
+dracula,sam3,0.956,0.006,0.056,8.889,0.0,inf,31.8,no claim
+dracula,qwen,0.975,0.0,0.028,inf,0.0,inf,inf,no claim
+dracula,owl,0.9,0.038,0.278,7.407,2.667,48.889,11.636,PASS
+dracula,gdino,0.9,0.531,0.389,0.732,0.421,1.127,1.33,can't tell (gate)
+dracula,bioclip2,0.994,0.0,0.0,0.0,0.0,0.0,inf,no claim
+dracula,clip_l14,1.0,0.0,0.0,0.0,0.0,0.0,inf,no claim
+coral_mimic,sam3,0.874,0.081,0.775,9.538,4.522,36.0,5.342,PASS
+coral_mimic,qwen,0.887,0.006,0.508,81.333,17.0,inf,33.0,PASS
+coral_mimic,owl,0.901,0.688,0.908,1.321,1.118,1.618,1.093,can't tell (gate)
+coral_mimic,gdino,0.901,0.894,0.95,1.063,0.952,1.194,0.902,can't tell (gate)
+coral_mimic,bioclip2,0.993,0.175,0.883,5.048,2.056,47.111,2.257,PASS
+coral_mimic,clip_l14,0.974,0.275,0.9,3.273,2.098,5.619,2.356,PASS
+owl_butterfly,sam3,0.95,0.0,0.042,inf,inf,inf,inf,PASS
+owl_butterfly,qwen,0.95,0.0,0.0,0.0,0.0,0.0,inf,no claim
+owl_butterfly,owl,0.9,0.006,0.108,17.333,3.333,inf,30.2,PASS
+owl_butterfly,gdino,0.9,0.881,0.9,1.021,0.929,1.134,0.913,can't tell (gate)
+owl_butterfly,bioclip2,1.0,0.0,0.008,inf,0.0,inf,inf,no claim
+owl_butterfly,clip_l14,1.0,0.0,0.017,inf,0.0,inf,inf,no claim

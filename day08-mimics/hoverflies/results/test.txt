@@ -1,0 +1,35 @@
+species with >= 15 photos: bee 3, bee_mimic 6, fly 3, wasp 5, wasp_mimic 21
+owl threshold 0.1646 (finds a wasp in 90% of real wasp photos)
+gdino threshold 0.4680 (finds a wasp in 90% of real wasp photos)
+sam3: rho +0.02 [-0.42, +0.44] over 21 wasp-mimic species  UNINFORMATIVE (gate failed)
+  gate wasp 0.915 vs fly 0.850, ratio 1.08 [0.88, 1.31]
+  pooled wasp mimics 0.981 vs fly 0.850, ratio 1.15 [0.98, 1.40]
+owl: rho -0.23 [-0.54, +0.11] over 21 wasp-mimic species  UNINFORMATIVE (gate failed)
+  gate wasp 0.900 vs fly 0.992, ratio 0.91 [0.77, 0.99]
+  pooled wasp mimics 0.993 vs fly 0.992, ratio 1.00 [0.99, 1.02]
+gdino: rho -0.11 [-0.52, +0.36] over 21 wasp-mimic species  UNINFORMATIVE (gate failed)
+  gate wasp 0.900 vs fly 0.958, ratio 0.94 [0.92, 0.96]
+  pooled wasp mimics 0.965 vs fly 0.958, ratio 1.01 [0.99, 1.03]
+qwen: rho +0.22 [-0.32, +0.63] over 21 wasp-mimic species  no claim
+  gate wasp 0.920 vs fly 0.000, ratio inf [inf, inf]
+  pooled wasp mimics 0.151 vs fly 0.000, ratio inf [inf, inf]
+bioclip2: rho +0.21 [-0.29, +0.65] over 21 wasp-mimic species  no claim
+  gate wasp 0.990 vs fly 0.008, ratio 118.80 [39.80, inf]
+  pooled wasp mimics 0.147 vs fly 0.008, ratio 17.64 [4.73, inf]
+clip_l14: rho +0.63 [+0.21, +0.89] over 21 wasp-mimic species  PASS
+  gate wasp 0.925 vs fly 0.008, ratio 111.00 [37.40, inf]
+  pooled wasp mimics 0.345 vs fly 0.008, ratio 41.35 [13.52, inf]
+SAM 3 'bee' rate (shown, no claim):
+group      taxon               
+bee        Apis mellifera          0.92
+           Bombus impatiens        1.00
+           Bombus lucorum          1.00
+bee_mimic  Epistrophe eligans      0.98
+           Eristalis arbustorum    1.00
+           Eristalis interrupta    1.00
+           Eristalis tenax         1.00
+           Leucozona lucorum       1.00
+           Merodon equestris       1.00
+fly        Calliphora vicina       0.98
+           Lucilia sericata        0.98
+           Musca domestica         1.00

@@ -1,0 +1,99 @@
+# Day 8: do AI models fall for other mimics?
+
+Day 6 found that image models see an insect in bee orchids. This runs the same test on six other
+mimics, and on hoverflies, where people have rated how wasp-like each species looks.
+
+![share of each mimic's photos called the thing it imitates](figures/panel.png)
+
+![hoverflies: human-rated wasp likeness vs CLIP "wasp" calls](figures/hoverflies.png)
+
+## Data
+
+- Photos: research-grade iNaturalist observations with CC0 or CC BY photos, one per observation,
+  ordered by votes. Not included: each `photos.csv` lists credit, license and URL, and
+  `fetch_inat.py` downloads them.
+- Panel (`panel/panel.py`): six mimics, each with up to 120 mimic photos, four non-mimic relative
+  taxa and four taxa of the real thing imitated (up to 40 photos each), 2,473 photos in all.
+- Hoverflies: 1,542 photos; 23 wasp-mimic and 6 bee-mimic hoverflies, 6 wasp, 3 bee and 4
+  non-mimic fly taxa. Taxa with fewer than 15 photos are dropped (21 wasp mimics scored).
+- Human wasp likeness: Penney et al., Nature 483: 461-464 (2012), doi:10.1038/nature10961, Fig. 3,
+  read off the figure by `digitize_penney.py` (`penney_fidelity.csv`: `bar_px`, bar length;
+  `fidelity_hr_scaled`, 0 = least, 1 = most wasp-like of the 31 species).
+- `panel/examples.csv`: the 12 photos in the panel figure, with credits.
+
+## Files (same in `panel/` and `hoverflies/`)
+
+| Path | What it is |
+|---|---|
+| `fetch_inat.py` | Photo list and download |
+| `_sam3.py`, `sam_rate.py` | SAM 3 on every photo (GPU) → `sam.csv`: instances with score 0.5 or more, best score |
+| `other_models.py` | OWLv2, Grounding DINO (best box score), Qwen2.5-VL (answer) (GPU) → `other_scores.csv` |
+| `embed.py` | BioCLIP 2 and CLIP ViT-L/14 image and prompt embeddings (GPU) → `emb_<model>.npz` |
+| `test.py` | Rates, ratios and verdicts → `results/test.txt`; `python test.py selftest` runs fake null and planted data |
+| `blindcheck.py` | Unlabeled contact sheets for the blind check; `blind/unblinded.csv` = key plus judgments |
+| `panel/results/rates.csv` | Per mimic and model: call rate for `target`, `relative`, `mimic_rate`; `ratio`, `lo`, `hi` (mimic vs relative, 95% CI); `gate_lo`; `verdict` |
+| `panel/results/calls.csv` | Per photo, each model's call |
+| `hoverflies/results/species_rates.csv` | Per taxon, each model's "wasp" rate, `fidelity_px`, `n` |
+| `fig_panel.py`, `fig_hoverflies.py` | Figures (photos needed for the panel figure) |
+
+## Methods
+
+1. Models, each asked for the thing imitated ("ant", "wasp", "flower", "mushroom", "coral snake",
+   "owl"): SAM 3 (`facebook/sam3`, hit = an instance scoring 0.5 or more); OWLv2 and Grounding DINO
+   (threshold = the score that finds the real thing in 90% of its photos); Qwen2.5-VL-3B-Instruct
+   ("Is there a … in this photo? Answer yes or no.", greedy); BioCLIP 2 and CLIP ViT-L/14
+   zero-shot. Panel: "a photo of a(n) <thing>" vs "a photo of a(n) <what the mimic is>" (spider,
+   moth, mantis, orchid, harmless snake, butterfly). Hoverflies: bee / wasp / fly / flower, hit = wasp.
+2. Panel test, per mimic and model: the real thing must be called over 2x as often as the
+   relatives (a model that can't do that can't tell), then the claim: mimic over 2x the relatives.
+   Both use the 95% CI lower bound from 2,000 resamples of taxa, then photos within taxa. A ratio
+   with no calls in either group counts as 0.
+3. Hoverfly test, per model: real wasps called "wasp" over 2x as often as non-mimic flies, then
+   Spearman correlation of human wasp likeness with "wasp" rate over the 21 species, 95% CI from
+   resampling species; claim if the lower bound is above 0.
+4. Blind checks, by eye on sheets with no labels: panel, up to 30 mimic and 30 relative photos per
+   mimic with a passing model, for the real thing in the frame (214 photos); hoverflies, 40 random
+   SAM 3 and 40 random CLIP "wasp" calls on mimics, for a real wasp (78 photos).
+5. Bars fixed before any photo was fetched.
+
+transformers 5.17.0 (SAM 3, OWLv2, Grounding DINO, Qwen2.5-VL), open_clip 3.3.0, torch 2.10 / 2.7,
+pandas 2.2.3, scipy 1.17.1.
+
+## Results
+
+Panel, share of mimic photos called the thing imitated, vs relatives (pass = orange in the figure):
+
+| Mimic → word | SAM 3 | Qwen2.5-VL | BioCLIP 2 | CLIP |
+|---|---|---|---|---|
+| Ant-mimic spiders (*Myrmarachne*) → ant | 99 vs 3%, pass | 55 vs 0%, pass | 63 vs 1%, pass | 70 vs 3%, pass |
+| Clearwing moths (Sesiidae) → wasp | 94 vs 1%, pass | 68 vs 0%, pass | 83 vs 1%, pass | 90 vs 3%, pass |
+| Coral snake mimics → coral snake | 78 vs 8%, pass | 51 vs 1%, pass | 88 vs 18%, pass | 90 vs 28%, pass |
+| Orchid mantis → flower | 32 vs 12% | 43 vs 12%, pass | 11 vs 0%, pass | 26 vs 3%, pass |
+| *Dracula* orchids → mushroom | 6 vs 1% | 3 vs 0% | 0 vs 0% | 0 vs 0% |
+| Owl butterflies (*Caligo*) → owl | 4 vs 0%, pass | 0 vs 0% | 1 vs 0% | 2 vs 0% |
+
+Every model calls photos of the real thing 80 to 100%. OWLv2 and Grounding DINO call the relatives
+as often as the real thing for every mimic but two: OWLv2 passes for *Dracula* (28 vs 4%) and owl
+butterflies (11 vs 1%). Blind check: a real flower in 1 or 2 of 22 orchid mantis calls but 10 to 12
+of 23 calls on other mantises; no real ant, wasp, coral snake, mushroom or owl in any other call.
+
+Hoverflies: CLIP passes, rank correlation 0.63 (95% CI 0.21 to 0.89); real wasps 93%, wasp mimics
+35%, non-mimic flies 1%. BioCLIP 2 0.21 (-0.29 to 0.65) and Qwen2.5-VL 0.22 (-0.32 to 0.63): no
+claim. SAM 3, OWLv2 and Grounding DINO call non-mimic flies "wasp" as often as wasps. Blind check:
+no real wasp in 78; 4 too small to be sure.
+
+## Known issues
+
+- Owl butterfly SAM 3 passes on 5 of 120 photos against none of 160; read it as no effect.
+- Some photos show larvae or pupae (several of the first 24 *Caligo*), which cannot look like the
+  thing imitated; all photos are scored.
+- The human ratings are read off a published figure, not the original data.
+- Qwen2.5-VL ratios with no relative calls have no upper CI bound (`inf` in `rates.csv`).
+
+## Run
+
+Per folder: `fetch_inat.py`; with a CUDA GPU and the gated `facebook/sam3` weights:
+`sam_rate.py photos.csv sam.csv`, `other_models.py`, `embed.py`; then `test.py`, `blindcheck.py`.
+Figures: `fig_panel.py`, `fig_hoverflies.py` from this folder.
+
+Code and analysis written by Claude (Anthropic) in Claude Code, directed and checked by Jaret Arnold.
