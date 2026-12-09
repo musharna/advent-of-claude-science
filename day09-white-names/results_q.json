@@ -1,0 +1,1056 @@
+{
+ "controls": {
+  "self_ref": 0.9956709956709957,
+  "rotated": [
+   -0.5365857598050013,
+   [
+    -0.5972065621191431,
+    -0.47250114532399456
+   ]
+  ],
+  "normal_base": 0.8087957124842371,
+  "pass_": true
+ },
+ "n": {
+  "white": 231,
+  "normal": 6344
+ },
+ "main": {
+  "gain": 0.08462387853692202,
+  "ci": [
+   0.05052898550724637,
+   0.12326052449965491
+  ],
+  "verdict": "UNCLEAR"
+ },
+ "cost": {
+  "before": 0.8087957124842371,
+  "after": 0.8113177805800756,
+  "drop": -0.0025220680958385876,
+  "ci": [
+   -0.003940731399747793,
+   -0.0012610340479192938
+  ],
+  "lost": 2,
+  "gained": 18,
+  "verdict": "NO COST",
+  "broke_to": [
+   [
+    "American Crow",
+    1
+   ],
+   [
+    "Red-tailed Hawk",
+    1
+   ]
+  ]
+ },
+ "by_species": {
+  "Sciurus carolinensis": {
+   "n": 63,
+   "before": 0.9206349206349206,
+   "after": 0.9365079365079365,
+   "normal_ref": 0.9206349206349206
+  },
+  "Turdus migratorius": {
+   "n": 47,
+   "before": 0.9148936170212766,
+   "after": 0.9148936170212766,
+   "normal_ref": 0.9148936170212766
+  },
+  "Buteo jamaicensis": {
+   "n": 46,
+   "before": 0.43478260869565216,
+   "after": 0.6086956521739131,
+   "normal_ref": 0.43478260869565216
+  },
+  "Passer domesticus": {
+   "n": 45,
+   "before": 0.5333333333333333,
+   "after": 0.6666666666666666,
+   "normal_ref": 0.5333333333333333
+  },
+  "Corvus brachyrhynchos": {
+   "n": 30,
+   "before": 0.6333333333333333,
+   "after": 0.7333333333333333,
+   "normal_ref": 0.6333333333333333
+  }
+ },
+ "normal_photo_ref_gain": [
+  0.0,
+  [
+   0.0,
+   0.0
+  ]
+ ],
+ "fixed_from": [
+  [
+   "Hawaiian Hawk",
+   5
+  ],
+  [
+   "Snowy Owl",
+   2
+  ],
+  [
+   "Island Canary",
+   2
+  ],
+  [
+   "House Crow",
+   2
+  ],
+  [
+   "Abert's Squirrel",
+   1
+  ],
+  [
+   "Salmon-crested Cockatoo",
+   1
+  ],
+  [
+   "Eurasian Tree Sparrow",
+   1
+  ],
+  [
+   "Laysan Finch",
+   1
+  ],
+  [
+   "Brown-headed Cowbird",
+   1
+  ],
+  [
+   "McKay's Bunting",
+   1
+  ]
+ ],
+ "photos": {
+  "513057140": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "84802860": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "648289105": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "410414436": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "458783837": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "431609622": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "87020376": [
+   "Mustela richardsonii",
+   "Mustela richardsonii"
+  ],
+  "115718033": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "411999263": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "355880188": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "366831120": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "411051272": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "735638601": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "757630102": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "743984870": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "157661023": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "603441823": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "433202734": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "420401459": [
+   "Sciurus aberti",
+   "Sciurus aberti"
+  ],
+  "665211001": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "152622852": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "608142570": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "450460522": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "286617400": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "750902917": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "366401760": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "158297400": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "69470093": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "559876471": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "53524066": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "579792536": [
+   "Sciurus aberti",
+   "Sciurus carolinensis"
+  ],
+  "573933257": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "114283493": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "382626455": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "740632815": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "644295143": [
+   "Gallus gallus",
+   "Gallus gallus"
+  ],
+  "367287924": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "257195965": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "74120239": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "746611513": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "709177674": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "296173640": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "550136600": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "666395547": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "394825759": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "201248664": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "760030283": [
+   "Mustela erminea",
+   "Mustela erminea"
+  ],
+  "469595402": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "760183853": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "107910691": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "407188983": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "460174998": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "159993671": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "665327183": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "751434091": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "266983441": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "68573079": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "746809580": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "366972156": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "751482208": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "499958657": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "754065544": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "180087333": [
+   "Sciurus carolinensis",
+   "Sciurus carolinensis"
+  ],
+  "182915295": [
+   "Turdus migratorius",
+   "Turdus migratorius"
+  ],
+  "363313780": [
+   "Turdus migratorius",
+   "Turdus migratorius"
+  ],
+  "335417332": [
+   "Turdus migratorius",
+   "Turdus migratorius"
+  ],
+  "742969463": [
+   "Turdus migratorius",
+   "Turdus migratorius"
+  ],
+  "54019088": [
+   "Turdus migratorius",
+   "Turdus migratorius"
+  ],
+  "710284905": [
+   "Turdus migratorius",
+   "Turdus migratorius"
+  ],
+  "496795195": [
+   "Turdus migratorius",
+   "Turdus migratorius"
+  ],
+  "271373900": [
+   "Turdus migratorius",
+   "Turdus migratorius"
+  ],
+  "580541586": [
+   "Turdus migratorius",
+   "Turdus migratorius"
+  ],
+  "538610921": [
+   "Turdus rufopalliatus",
+   "Turdus rufopalliatus"
+  ],
+  "34371995": [
+   "Turdus migratorius",
+   "Turdus migratorius"
+  ],
+  "173210386": [
+   "Turdus migratorius",
+   "Turdus migratorius"
+  ],
+  "518826140": [
+   "Turdus migratorius",
+   "Turdus migratorius"
+  ],
+  "492067172": [
+   "Turdus migratorius",
+   "Turdus migratorius"
+  ],
+  "131683974": [
+   "Turdus migratorius",
+   "Turdus migratorius"
+  ],
+  "551541931": [
+   "Turdus migratorius",
+   "Turdus migratorius"
+  ],
+  "486363059": [
+   "Turdus migratorius",
+   "Turdus migratorius"
+  ],
+  "64538509": [
+   "Turdus migratorius",
+   "Turdus migratorius"
+  ],
+  "169366802": [
+   "Turdus migratorius",
+   "Turdus migratorius"
+  ],
+  "499495175": [
+   "Cuculus canorus",
+   "Cuculus canorus"
+  ],
+  "359526099": [
+   "Turdus migratorius",
+   "Turdus migratorius"
+  ],
+  "484586747": [
+   "Turdus migratorius",
+   "Turdus migratorius"
+  ],
+  "373150702": [
+   "Turdus migratorius",
+   "Turdus migratorius"
+  ],
+  "49965127": [
+   "Turdus rufopalliatus",
+   "Turdus rufopalliatus"
+  ],
+  "771004676": [
+   "Turdus migratorius",
+   "Turdus migratorius"
+  ],
+  "512718969": [
+   "Turdus migratorius",
+   "Turdus migratorius"
+  ],
+  "59618794": [
+   "Turdus migratorius",
+   "Turdus migratorius"
+  ],
+  "264957409": [
+   "Turdus migratorius",
+   "Turdus migratorius"
+  ],
+  "378452431": [
+   "Turdus migratorius",
+   "Turdus migratorius"
+  ],
+  "661711432": [
+   "Leucosticte tephrocotis",
+   "Leucosticte tephrocotis"
+  ],
+  "480462742": [
+   "Turdus migratorius",
+   "Turdus migratorius"
+  ],
+  "256671295": [
+   "Turdus migratorius",
+   "Turdus migratorius"
+  ],
+  "111870940": [
+   "Turdus migratorius",
+   "Turdus migratorius"
+  ],
+  "542224300": [
+   "Turdus migratorius",
+   "Turdus migratorius"
+  ],
+  "590185541": [
+   "Turdus migratorius",
+   "Turdus migratorius"
+  ],
+  "60762150": [
+   "Turdus migratorius",
+   "Turdus migratorius"
+  ],
+  "499534214": [
+   "Turdus migratorius",
+   "Turdus migratorius"
+  ],
+  "317678370": [
+   "Turdus migratorius",
+   "Turdus migratorius"
+  ],
+  "481640016": [
+   "Turdus migratorius",
+   "Turdus migratorius"
+  ],
+  "253607939": [
+   "Turdus migratorius",
+   "Turdus migratorius"
+  ],
+  "346421578": [
+   "Turdus migratorius",
+   "Turdus migratorius"
+  ],
+  "392597198": [
+   "Turdus migratorius",
+   "Turdus migratorius"
+  ],
+  "252949017": [
+   "Turdus migratorius",
+   "Turdus migratorius"
+  ],
+  "669350962": [
+   "Turdus migratorius",
+   "Turdus migratorius"
+  ],
+  "196655455": [
+   "Turdus migratorius",
+   "Turdus migratorius"
+  ],
+  "611923398": [
+   "Turdus migratorius",
+   "Turdus migratorius"
+  ],
+  "266911756": [
+   "Turdus migratorius",
+   "Turdus migratorius"
+  ],
+  "576463816": [
+   "Bubo scandiacus",
+   "Buteo jamaicensis"
+  ],
+  "44119354": [
+   "Buteo solitarius",
+   "Buteo jamaicensis"
+  ],
+  "419013951": [
+   "Buteo solitarius",
+   "Buteo solitarius"
+  ],
+  "647859761": [
+   "Buteo jamaicensis",
+   "Buteo jamaicensis"
+  ],
+  "735149570": [
+   "Cacatua moluccensis",
+   "Cacatua moluccensis"
+  ],
+  "161160723": [
+   "Buteo jamaicensis",
+   "Buteo jamaicensis"
+  ],
+  "575971355": [
+   "Cacatua moluccensis",
+   "Buteo jamaicensis"
+  ],
+  "228958224": [
+   "Cacatua goffiniana",
+   "Cacatua goffiniana"
+  ],
+  "14444960": [
+   "Buteo solitarius",
+   "Buteo jamaicensis"
+  ],
+  "385637417": [
+   "Buteo plagiatus",
+   "Buteo plagiatus"
+  ],
+  "105297556": [
+   "Buteo jamaicensis",
+   "Buteo jamaicensis"
+  ],
+  "347196516": [
+   "Buteo solitarius",
+   "Buteo solitarius"
+  ],
+  "168708093": [
+   "Astur cooperii",
+   "Astur cooperii"
+  ],
+  "183304543": [
+   "Buteo jamaicensis",
+   "Buteo jamaicensis"
+  ],
+  "25832561": [
+   "Phaethon rubricauda",
+   "Phaethon rubricauda"
+  ],
+  "635292426": [
+   "Cacatua moluccensis",
+   "Cacatua moluccensis"
+  ],
+  "249747571": [
+   "Buteo jamaicensis",
+   "Buteo jamaicensis"
+  ],
+  "477620323": [
+   "Buteo jamaicensis",
+   "Buteo jamaicensis"
+  ],
+  "338131030": [
+   "Buteo solitarius",
+   "Buteo solitarius"
+  ],
+  "251077511": [
+   "Buteo jamaicensis",
+   "Buteo jamaicensis"
+  ],
+  "245682092": [
+   "Falco rusticolus",
+   "Falco rusticolus"
+  ],
+  "162914523": [
+   "Buteo jamaicensis",
+   "Buteo jamaicensis"
+  ],
+  "183164949": [
+   "Buteo solitarius",
+   "Buteo solitarius"
+  ],
+  "104952252": [
+   "Buteo jamaicensis",
+   "Buteo jamaicensis"
+  ],
+  "238571429": [
+   "Elanus leucurus",
+   "Elanus leucurus"
+  ],
+  "112671130": [
+   "Buteo jamaicensis",
+   "Buteo jamaicensis"
+  ],
+  "762585906": [
+   "Buteo jamaicensis",
+   "Buteo jamaicensis"
+  ],
+  "420203466": [
+   "Geranoaetus albicaudatus",
+   "Geranoaetus albicaudatus"
+  ],
+  "183064664": [
+   "Buteo solitarius",
+   "Buteo jamaicensis"
+  ],
+  "199064044": [
+   "Cacatua moluccensis",
+   "Cacatua moluccensis"
+  ],
+  "109925241": [
+   "Buteo jamaicensis",
+   "Buteo jamaicensis"
+  ],
+  "637106588": [
+   "Cacatua moluccensis",
+   "Cacatua moluccensis"
+  ],
+  "658569169": [
+   "Bubo scandiacus",
+   "Bubo scandiacus"
+  ],
+  "317492217": [
+   "Buteo jamaicensis",
+   "Buteo jamaicensis"
+  ],
+  "173774341": [
+   "Buteo jamaicensis",
+   "Buteo jamaicensis"
+  ],
+  "621864203": [
+   "Buteo jamaicensis",
+   "Buteo jamaicensis"
+  ],
+  "761033471": [
+   "Buteo jamaicensis",
+   "Buteo jamaicensis"
+  ],
+  "630548909": [
+   "Buteo jamaicensis",
+   "Buteo jamaicensis"
+  ],
+  "344225263": [
+   "Buteo solitarius",
+   "Buteo solitarius"
+  ],
+  "594477901": [
+   "Buteo jamaicensis",
+   "Buteo jamaicensis"
+  ],
+  "591080541": [
+   "Buteo lagopus",
+   "Buteo lagopus"
+  ],
+  "148725512": [
+   "Buteo solitarius",
+   "Buteo jamaicensis"
+  ],
+  "172497113": [
+   "Buteo jamaicensis",
+   "Buteo jamaicensis"
+  ],
+  "153036022": [
+   "Buteo jamaicensis",
+   "Buteo jamaicensis"
+  ],
+  "362779863": [
+   "Buteo solitarius",
+   "Buteo jamaicensis"
+  ],
+  "616231057": [
+   "Bubo scandiacus",
+   "Buteo jamaicensis"
+  ],
+  "180909380": [
+   "Taeniopygia guttata",
+   "Taeniopygia guttata"
+  ],
+  "386199624": [
+   "Passer domesticus",
+   "Passer domesticus"
+  ],
+  "647794141": [
+   "Serinus canaria",
+   "Serinus canaria"
+  ],
+  "368998224": [
+   "Plectrophenax hyperboreus",
+   "Plectrophenax hyperboreus"
+  ],
+  "608985034": [
+   "Passer domesticus",
+   "Passer domesticus"
+  ],
+  "675560812": [
+   "Passer domesticus",
+   "Passer domesticus"
+  ],
+  "610789167": [
+   "Passer domesticus",
+   "Passer domesticus"
+  ],
+  "322399902": [
+   "Passer domesticus",
+   "Passer domesticus"
+  ],
+  "66971329": [
+   "Schoeniclus pusillus",
+   "Schoeniclus pusillus"
+  ],
+  "81756121": [
+   "Passer domesticus",
+   "Passer domesticus"
+  ],
+  "763236528": [
+   "Passer domesticus",
+   "Passer domesticus"
+  ],
+  "464916450": [
+   "Ortygornis pondicerianus",
+   "Ortygornis pondicerianus"
+  ],
+  "486839941": [
+   "Motacilla alba",
+   "Motacilla alba"
+  ],
+  "368859600": [
+   "Passer domesticus",
+   "Passer domesticus"
+  ],
+  "700971293": [
+   "Serinus canaria",
+   "Serinus canaria"
+  ],
+  "431902839": [
+   "Passer domesticus",
+   "Passer domesticus"
+  ],
+  "171373967": [
+   "Passer domesticus",
+   "Passer domesticus"
+  ],
+  "482209269": [
+   "Passer domesticus",
+   "Passer domesticus"
+  ],
+  "436075649": [
+   "Passer domesticus",
+   "Passer domesticus"
+  ],
+  "302910940": [
+   "Passer domesticus",
+   "Passer domesticus"
+  ],
+  "407763867": [
+   "Passer domesticus",
+   "Passer domesticus"
+  ],
+  "300386460": [
+   "Passer domesticus",
+   "Passer domesticus"
+  ],
+  "770563241": [
+   "Passer domesticus",
+   "Passer domesticus"
+  ],
+  "142778363": [
+   "Passer domesticus",
+   "Passer domesticus"
+  ],
+  "760178807": [
+   "Serinus canaria",
+   "Serinus canaria"
+  ],
+  "541552158": [
+   "Serinus canaria",
+   "Passer domesticus"
+  ],
+  "631792401": [
+   "Schoeniclus rusticus",
+   "Schoeniclus rusticus"
+  ],
+  "480118628": [
+   "Taeniopygia guttata",
+   "Taeniopygia guttata"
+  ],
+  "687951824": [
+   "Passer montanus",
+   "Passer domesticus"
+  ],
+  "627627498": [
+   "Passer domesticus",
+   "Passer domesticus"
+  ],
+  "320022099": [
+   "Passer domesticus",
+   "Passer domesticus"
+  ],
+  "126122444": [
+   "Passer domesticus",
+   "Passer domesticus"
+  ],
+  "754575114": [
+   "Passer domesticus",
+   "Passer domesticus"
+  ],
+  "459747129": [
+   "Serinus canaria",
+   "Passer domesticus"
+  ],
+  "297677529": [
+   "Telespiza cantans",
+   "Passer domesticus"
+  ],
+  "303646210": [
+   "Spizella passerina",
+   "Spizella passerina"
+  ],
+  "361702387": [
+   "Passer domesticus",
+   "Passer domesticus"
+  ],
+  "308747272": [
+   "Molothrus ater",
+   "Passer domesticus"
+  ],
+  "276521912": [
+   "Plectrophenax hyperboreus",
+   "Passer domesticus"
+  ],
+  "303512771": [
+   "Serinus canaria",
+   "Serinus canaria"
+  ],
+  "148279885": [
+   "Telespiza cantans",
+   "Telespiza cantans"
+  ],
+  "564635991": [
+   "Melozone aberti",
+   "Melozone aberti"
+  ],
+  "632739789": [
+   "Passer domesticus",
+   "Passer domesticus"
+  ],
+  "604118908": [
+   "Serinus canaria",
+   "Serinus canaria"
+  ],
+  "509655570": [
+   "Passer domesticus",
+   "Passer domesticus"
+  ],
+  "238740773": [
+   "Corvus cryptoleucus",
+   "Corvus cryptoleucus"
+  ],
+  "690054435": [
+   "Corvus brachyrhynchos",
+   "Corvus brachyrhynchos"
+  ],
+  "668405367": [
+   "Corvus splendens",
+   "Corvus brachyrhynchos"
+  ],
+  "572442909": [
+   "Corvus brachyrhynchos",
+   "Corvus brachyrhynchos"
+  ],
+  "425988666": [
+   "Corvus brachyrhynchos",
+   "Corvus brachyrhynchos"
+  ],
+  "662808806": [
+   "Corvus brachyrhynchos",
+   "Corvus brachyrhynchos"
+  ],
+  "614784078": [
+   "Pica hudsonia",
+   "Pica hudsonia"
+  ],
+  "59580408": [
+   "Corvus ossifragus",
+   "Corvus ossifragus"
+  ],
+  "59738203": [
+   "Corvus brachyrhynchos",
+   "Corvus brachyrhynchos"
+  ],
+  "597331485": [
+   "Corvus cryptoleucus",
+   "Corvus cryptoleucus"
+  ],
+  "209077836": [
+   "Corvus brachyrhynchos",
+   "Corvus brachyrhynchos"
+  ],
+  "740818636": [
+   "Corvus brachyrhynchos",
+   "Corvus brachyrhynchos"
+  ],
+  "534812521": [
+   "Pagophila eburnea",
+   "Pagophila eburnea"
+  ],
+  "114024984": [
+   "Corvus brachyrhynchos",
+   "Corvus brachyrhynchos"
+  ],
+  "196020521": [
+   "Corvus brachyrhynchos",
+   "Corvus brachyrhynchos"
+  ],
+  "533458967": [
+   "Corvus brachyrhynchos",
+   "Corvus brachyrhynchos"
+  ],
+  "144711138": [
+   "Corvus brachyrhynchos",
+   "Corvus brachyrhynchos"
+  ],
+  "129460788": [
+   "Corvus imparatus",
+   "Corvus imparatus"
+  ],
+  "768534807": [
+   "Corvus splendens",
+   "Corvus brachyrhynchos"
+  ],
+  "248922936": [
+   "Corvus brachyrhynchos",
+   "Corvus brachyrhynchos"
+  ],
+  "634530509": [
+   "Corvus brachyrhynchos",
+   "Corvus brachyrhynchos"
+  ],
+  "260985378": [
+   "Corvus brachyrhynchos",
+   "Corvus brachyrhynchos"
+  ],
+  "345150657": [
+   "Corvus brachyrhynchos",
+   "Corvus brachyrhynchos"
+  ],
+  "483698708": [
+   "Myadestes obscurus",
+   "Myadestes obscurus"
+  ],
+  "326124698": [
+   "Buteo plagiatus",
+   "Buteo plagiatus"
+  ],
+  "752046009": [
+   "Corvus brachyrhynchos",
+   "Corvus brachyrhynchos"
+  ],
+  "242282651": [
+   "Corvus brachyrhynchos",
+   "Corvus brachyrhynchos"
+  ],
+  "530119369": [
+   "Nucifraga columbiana",
+   "Corvus brachyrhynchos"
+  ],
+  "504924885": [
+   "Corvus brachyrhynchos",
+   "Corvus brachyrhynchos"
+  ],
+  "300125866": [
+   "Corvus brachyrhynchos",
+   "Corvus brachyrhynchos"
+  ]
+ },
+ "day7_hawk": "Hawaiian Hawk"
+}
