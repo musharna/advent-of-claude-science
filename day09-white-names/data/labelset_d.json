@@ -1,0 +1,7157 @@
+{
+"Anas platyrhynchos": {
+"common": "Mallard",
+"taxa": "Aves",
+"n": 424467
+},
+"Ardea herodias": {
+"common": "Great Blue Heron",
+"taxa": "Aves",
+"n": 373765
+},
+"Turdus migratorius": {
+"common": "American Robin",
+"taxa": "Aves",
+"n": 344739
+},
+"Cardinalis cardinalis": {
+"common": "Northern Cardinal",
+"taxa": "Aves",
+"n": 323149
+},
+"Branta canadensis": {
+"common": "Canada Goose",
+"taxa": "Aves",
+"n": 319429
+},
+"Buteo jamaicensis": {
+"common": "Red-tailed Hawk",
+"taxa": "Aves",
+"n": 299586
+},
+"Haemorhous mexicanus": {
+"common": "House Finch",
+"taxa": "Aves",
+"n": 253898
+},
+"Zenaida macroura": {
+"common": "Mourning Dove",
+"taxa": "Aves",
+"n": 251720
+},
+"Ardea alba": {
+"common": "Great Egret",
+"taxa": "Aves",
+"n": 229475
+},
+"Passer domesticus": {
+"common": "House Sparrow",
+"taxa": "Aves",
+"n": 227768
+},
+"Mimus polyglottos": {
+"common": "Northern Mockingbird",
+"taxa": "Aves",
+"n": 218855
+},
+"Agelaius phoeniceus": {
+"common": "Red-winged Blackbird",
+"taxa": "Aves",
+"n": 216163
+},
+"Junco hyemalis": {
+"common": "Dark-eyed Junco",
+"taxa": "Aves",
+"n": 195407
+},
+"Melospiza melodia": {
+"common": "Song Sparrow",
+"taxa": "Aves",
+"n": 187758
+},
+"Cathartes aura": {
+"common": "Turkey Vulture",
+"taxa": "Aves",
+"n": 185292
+},
+"Setophaga coronata": {
+"common": "Yellow-rumped Warbler",
+"taxa": "Aves",
+"n": 179205
+},
+"Buteo lineatus": {
+"common": "Red-shouldered Hawk",
+"taxa": "Aves",
+"n": 171702
+},
+"Haliaeetus leucocephalus": {
+"common": "Bald Eagle",
+"taxa": "Aves",
+"n": 171239
+},
+"Meleagris gallopavo": {
+"common": "Wild Turkey",
+"taxa": "Aves",
+"n": 167582
+},
+"Nannopterum auritum": {
+"common": "Double-crested Cormorant",
+"taxa": "Aves",
+"n": 165069
+},
+"Dryobates pubescens": {
+"common": "Downy Woodpecker",
+"taxa": "Aves",
+"n": 152922
+},
+"Cyanocitta cristata": {
+"common": "Blue Jay",
+"taxa": "Aves",
+"n": 147354
+},
+"Pandion haliaetus": {
+"common": "Osprey",
+"taxa": "Aves",
+"n": 145113
+},
+"Sialia sialis": {
+"common": "Eastern Bluebird",
+"taxa": "Aves",
+"n": 142481
+},
+"Spinus tristis": {
+"common": "American Goldfinch",
+"taxa": "Aves",
+"n": 138270
+},
+"Sturnus vulgaris": {
+"common": "European Starling",
+"taxa": "Aves",
+"n": 133513
+},
+"Egretta thula": {
+"common": "Snowy Egret",
+"taxa": "Aves",
+"n": 131120
+},
+"Astur cooperii": {
+"common": "Cooper's Hawk",
+"taxa": "Aves",
+"n": 131093
+},
+"Columba livia": {
+"common": "Rock Pigeon",
+"taxa": "Aves",
+"n": 129777
+},
+"Melanerpes carolinus": {
+"common": "Red-bellied Woodpecker",
+"taxa": "Aves",
+"n": 129247
+},
+"Zonotrichia leucophrys": {
+"common": "White-crowned Sparrow",
+"taxa": "Aves",
+"n": 128841
+},
+"Corvus brachyrhynchos": {
+"common": "American Crow",
+"taxa": "Aves",
+"n": 125843
+},
+"Fulica americana": {
+"common": "American Coot",
+"taxa": "Aves",
+"n": 121694
+},
+"Colaptes auratus": {
+"common": "Northern Flicker",
+"taxa": "Aves",
+"n": 117965
+},
+"Larus delawarensis": {
+"common": "Ring-billed Gull",
+"taxa": "Aves",
+"n": 115230
+},
+"Charadrius vociferus": {
+"common": "Killdeer",
+"taxa": "Aves",
+"n": 114347
+},
+"Pelecanus occidentalis": {
+"common": "Brown Pelican",
+"taxa": "Aves",
+"n": 103392
+},
+"Calypte anna": {
+"common": "Anna's Hummingbird",
+"taxa": "Aves",
+"n": 102867
+},
+"Butorides virescens": {
+"common": "Green Heron",
+"taxa": "Aves",
+"n": 101054
+},
+"Sayornis phoebe": {
+"common": "Eastern Phoebe",
+"taxa": "Aves",
+"n": 100957
+},
+"Nycticorax nycticorax": {
+"common": "Black-crowned Night Heron",
+"taxa": "Aves",
+"n": 97114
+},
+"Thryothorus ludovicianus": {
+"common": "Carolina Wren",
+"taxa": "Aves",
+"n": 97068
+},
+"Zonotrichia albicollis": {
+"common": "White-throated Sparrow",
+"taxa": "Aves",
+"n": 95444
+},
+"Quiscalus mexicanus": {
+"common": "Great-tailed Grackle",
+"taxa": "Aves",
+"n": 88772
+},
+"Spizella passerina": {
+"common": "Chipping Sparrow",
+"taxa": "Aves",
+"n": 87487
+},
+"Aix sponsa": {
+"common": "Wood Duck",
+"taxa": "Aves",
+"n": 87214
+},
+"Baeolophus bicolor": {
+"common": "Tufted Titmouse",
+"taxa": "Aves",
+"n": 87184
+},
+"Spinus psaltria": {
+"common": "Lesser Goldfinch",
+"taxa": "Aves",
+"n": 86959
+},
+"Sitta carolinensis": {
+"common": "White-breasted Nuthatch",
+"taxa": "Aves",
+"n": 86560
+},
+"Falco sparverius": {
+"common": "American Kestrel",
+"taxa": "Aves",
+"n": 86239
+},
+"Eudocimus albus": {
+"common": "White Ibis",
+"taxa": "Aves",
+"n": 85531
+},
+"Dumetella carolinensis": {
+"common": "Gray Catbird",
+"taxa": "Aves",
+"n": 84165
+},
+"Sayornis nigricans": {
+"common": "Black Phoebe",
+"taxa": "Aves",
+"n": 83937
+},
+"Bombycilla cedrorum": {
+"common": "Cedar Waxwing",
+"taxa": "Aves",
+"n": 83275
+},
+"Poecile atricapillus": {
+"common": "Black-capped Chickadee",
+"taxa": "Aves",
+"n": 82912
+},
+"Molothrus ater": {
+"common": "Brown-headed Cowbird",
+"taxa": "Aves",
+"n": 80246
+},
+"Corvus corax": {
+"common": "Common Raven",
+"taxa": "Aves",
+"n": 79554
+},
+"Leucophaeus atricilla": {
+"common": "Laughing Gull",
+"taxa": "Aves",
+"n": 79235
+},
+"Aphelocoma californica": {
+"common": "California Scrub-Jay",
+"taxa": "Aves",
+"n": 77291
+},
+"Podilymbus podiceps": {
+"common": "Pied-billed Grebe",
+"taxa": "Aves",
+"n": 76751
+},
+"Bubo virginianus": {
+"common": "Great Horned Owl",
+"taxa": "Aves",
+"n": 73902
+},
+"Quiscalus quiscula": {
+"common": "Common Grackle",
+"taxa": "Aves",
+"n": 73870
+},
+"Hirundo rustica": {
+"common": "Barn Swallow",
+"taxa": "Aves",
+"n": 73830
+},
+"Corthylio calendula": {
+"common": "Ruby-crowned Kinglet",
+"taxa": "Aves",
+"n": 73519
+},
+"Larus occidentalis": {
+"common": "Western Gull",
+"taxa": "Aves",
+"n": 72521
+},
+"Archilochus colubris": {
+"common": "Ruby-throated Hummingbird",
+"taxa": "Aves",
+"n": 71377
+},
+"Coragyps atratus": {
+"common": "Black Vulture",
+"taxa": "Aves",
+"n": 70410
+},
+"Antigone canadensis": {
+"common": "Sandhill Crane",
+"taxa": "Aves",
+"n": 70041
+},
+"Spatula clypeata": {
+"common": "Northern Shoveler",
+"taxa": "Aves",
+"n": 68548
+},
+"Bucephala albeola": {
+"common": "Bufflehead",
+"taxa": "Aves",
+"n": 68257
+},
+"Sialia mexicana": {
+"common": "Western Bluebird",
+"taxa": "Aves",
+"n": 67847
+},
+"Pelecanus erythrorhynchos": {
+"common": "American White Pelican",
+"taxa": "Aves",
+"n": 67746
+},
+"Tringa semipalmata": {
+"common": "Willet",
+"taxa": "Aves",
+"n": 67732
+},
+"Poecile carolinensis": {
+"common": "Carolina Chickadee",
+"taxa": "Aves",
+"n": 66387
+},
+"Megaceryle alcyon": {
+"common": "Belted Kingfisher",
+"taxa": "Aves",
+"n": 66126
+},
+"Strix varia": {
+"common": "Barred Owl",
+"taxa": "Aves",
+"n": 64246
+},
+"Dryocopus pileatus": {
+"common": "Pileated Woodpecker",
+"taxa": "Aves",
+"n": 64038
+},
+"Nyctanassa violacea": {
+"common": "Yellow-crowned Night Heron",
+"taxa": "Aves",
+"n": 63169
+},
+"Passerculus sandwichensis": {
+"common": "Savannah Sparrow",
+"taxa": "Aves",
+"n": 62402
+},
+"Egretta caerulea": {
+"common": "Little Blue Heron",
+"taxa": "Aves",
+"n": 60733
+},
+"Geothlypis trichas": {
+"common": "Common Yellowthroat",
+"taxa": "Aves",
+"n": 60432
+},
+"Tachycineta bicolor": {
+"common": "Tree Swallow",
+"taxa": "Aves",
+"n": 60050
+},
+"Pipilo maculatus": {
+"common": "Spotted Towhee",
+"taxa": "Aves",
+"n": 59268
+},
+"Melozone crissalis": {
+"common": "California Towhee",
+"taxa": "Aves",
+"n": 58761
+},
+"Mareca americana": {
+"common": "American Wigeon",
+"taxa": "Aves",
+"n": 58672
+},
+"Larus smithsonianus": {
+"common": "American Herring Gull",
+"taxa": "Aves",
+"n": 58519
+},
+"Lophodytes cucullatus": {
+"common": "Hooded Merganser",
+"taxa": "Aves",
+"n": 57339
+},
+"Melanerpes formicivorus": {
+"common": "Acorn Woodpecker",
+"taxa": "Aves",
+"n": 57253
+},
+"Anhinga anhinga": {
+"common": "Anhinga",
+"taxa": "Aves",
+"n": 55989
+},
+"Aythya collaris": {
+"common": "Ring-necked Duck",
+"taxa": "Aves",
+"n": 54935
+},
+"Mareca strepera": {
+"common": "Gadwall",
+"taxa": "Aves",
+"n": 54496
+},
+"Cairina moschata": {
+"common": "Muscovy Duck",
+"taxa": "Aves",
+"n": 54159
+},
+"Calidris alba": {
+"common": "Sanderling",
+"taxa": "Aves",
+"n": 53570
+},
+"Cyanocitta stelleri": {
+"common": "Steller's Jay",
+"taxa": "Aves",
+"n": 51657
+},
+"Himantopus mexicanus": {
+"common": "Black-necked Stilt",
+"taxa": "Aves",
+"n": 51538
+},
+"Catharus guttatus": {
+"common": "Hermit Thrush",
+"taxa": "Aves",
+"n": 50630
+},
+"Mergus merganser": {
+"common": "Common Merganser",
+"taxa": "Aves",
+"n": 50492
+},
+"Gallinula galeata": {
+"common": "Common Gallinule",
+"taxa": "Aves",
+"n": 50339
+},
+"Zenaida asiatica": {
+"common": "White-winged Dove",
+"taxa": "Aves",
+"n": 49609
+},
+"Tyrannus tyrannus": {
+"common": "Eastern Kingbird",
+"taxa": "Aves",
+"n": 49442
+},
+"Circus hudsonius": {
+"common": "Northern Harrier",
+"taxa": "Aves",
+"n": 48863
+},
+"Calidris minutilla": {
+"common": "Least Sandpiper",
+"taxa": "Aves",
+"n": 48438
+},
+"Tringa melanoleuca": {
+"common": "Greater Yellowlegs",
+"taxa": "Aves",
+"n": 48172
+},
+"Setophaga aestiva": {
+"common": "Northern Yellow Warbler",
+"taxa": "Aves",
+"n": 48139
+},
+"Actitis macularius": {
+"common": "Spotted Sandpiper",
+"taxa": "Aves",
+"n": 47555
+},
+"Streptopelia decaocto": {
+"common": "Eurasian Collared-Dove",
+"taxa": "Aves",
+"n": 47326
+},
+"Oxyura jamaicensis": {
+"common": "Ruddy Duck",
+"taxa": "Aves",
+"n": 46908
+},
+"Setophaga palmarum": {
+"common": "Palm Warbler",
+"taxa": "Aves",
+"n": 46649
+},
+"Egretta tricolor": {
+"common": "Tricolored Heron",
+"taxa": "Aves",
+"n": 46512
+},
+"Icterus galbula": {
+"common": "Baltimore Oriole",
+"taxa": "Aves",
+"n": 45307
+},
+"Anas crecca": {
+"common": "Green-winged Teal",
+"taxa": "Aves",
+"n": 44788
+},
+"Passerina cyanea": {
+"common": "Indigo Bunting",
+"taxa": "Aves",
+"n": 44753
+},
+"Spatula discors": {
+"common": "Blue-winged Teal",
+"taxa": "Aves",
+"n": 44448
+},
+"Toxostoma rufum": {
+"common": "Brown Thrasher",
+"taxa": "Aves",
+"n": 43806
+},
+"Polioptila caerulea": {
+"common": "Blue-gray Gnatcatcher",
+"taxa": "Aves",
+"n": 43607
+},
+"Sphyrapicus varius": {
+"common": "Yellow-bellied Sapsucker",
+"taxa": "Aves",
+"n": 43407
+},
+"Leuconotopicus villosus": {
+"common": "Hairy Woodpecker",
+"taxa": "Aves",
+"n": 43385
+},
+"Sayornis saya": {
+"common": "Say's Phoebe",
+"taxa": "Aves",
+"n": 42364
+},
+"Leiothlypis celata": {
+"common": "Orange-crowned Warbler",
+"taxa": "Aves",
+"n": 41521
+},
+"Euphagus cyanocephalus": {
+"common": "Brewer's Blackbird",
+"taxa": "Aves",
+"n": 41207
+},
+"Gavia immer": {
+"common": "Common Loon",
+"taxa": "Aves",
+"n": 40874
+},
+"Callipepla californica": {
+"common": "California Quail",
+"taxa": "Aves",
+"n": 39298
+},
+"Quiscalus major": {
+"common": "Boat-tailed Grackle",
+"taxa": "Aves",
+"n": 39275
+},
+"Pipilo erythrophthalmus": {
+"common": "Eastern Towhee",
+"taxa": "Aves",
+"n": 39197
+},
+"Psaltriparus minimus": {
+"common": "Bushtit",
+"taxa": "Aves",
+"n": 38928
+},
+"Troglodytes aedon": {
+"common": "Northern House Wren",
+"taxa": "Aves",
+"n": 38873
+},
+"Geococcyx californianus": {
+"common": "Greater Roadrunner",
+"taxa": "Aves",
+"n": 38817
+},
+"Dendrocygna autumnalis": {
+"common": "Black-bellied Whistling-Duck",
+"taxa": "Aves",
+"n": 38236
+},
+"Lanius ludovicianus": {
+"common": "Loggerhead Shrike",
+"taxa": "Aves",
+"n": 36604
+},
+"Thryomanes bewickii": {
+"common": "Bewick's Wren",
+"taxa": "Aves",
+"n": 36588
+},
+"Pheucticus ludovicianus": {
+"common": "Rose-breasted Grosbeak",
+"taxa": "Aves",
+"n": 35244
+},
+"Recurvirostra americana": {
+"common": "American Avocet",
+"taxa": "Aves",
+"n": 34790
+},
+"Anas acuta": {
+"common": "Northern Pintail",
+"taxa": "Aves",
+"n": 34592
+},
+"Zonotrichia atricapilla": {
+"common": "Golden-crowned Sparrow",
+"taxa": "Aves",
+"n": 34497
+},
+"Aythya affinis": {
+"common": "Lesser Scaup",
+"taxa": "Aves",
+"n": 34140
+},
+"Bucephala clangula": {
+"common": "Common Goldeneye",
+"taxa": "Aves",
+"n": 34061
+},
+"Ardea ibis": {
+"common": "Western Cattle-Egret",
+"taxa": "Aves",
+"n": 33678
+},
+"Mniotilta varia": {
+"common": "Black-and-white Warbler",
+"taxa": "Aves",
+"n": 33038
+},
+"Cygnus olor": {
+"common": "Mute Swan",
+"taxa": "Aves",
+"n": 32981
+},
+"Setophaga ruticilla": {
+"common": "American Redstart",
+"taxa": "Aves",
+"n": 32794
+},
+"Sitta canadensis": {
+"common": "Red-breasted Nuthatch",
+"taxa": "Aves",
+"n": 32703
+},
+"Tyrannus verticalis": {
+"common": "Western Kingbird",
+"taxa": "Aves",
+"n": 32493
+},
+"Melanerpes erythrocephalus": {
+"common": "Red-headed Woodpecker",
+"taxa": "Aves",
+"n": 32288
+},
+"Thalasseus maximus": {
+"common": "Royal Tern",
+"taxa": "Aves",
+"n": 31958
+},
+"Mergus serrator": {
+"common": "Red-breasted Merganser",
+"taxa": "Aves",
+"n": 31450
+},
+"Pluvialis squatarola": {
+"common": "Black-bellied Plover",
+"taxa": "Aves",
+"n": 31181
+},
+"Setophaga pinus": {
+"common": "Pine Warbler",
+"taxa": "Aves",
+"n": 31173
+},
+"Piranga rubra": {
+"common": "Summer Tanager",
+"taxa": "Aves",
+"n": 31068
+},
+"Passerina ciris": {
+"common": "Painted Bunting",
+"taxa": "Aves",
+"n": 30395
+},
+"Sterna forsteri": {
+"common": "Forster's Tern",
+"taxa": "Aves",
+"n": 30154
+},
+"Arenaria interpres": {
+"common": "Ruddy Turnstone",
+"taxa": "Aves",
+"n": 29242
+},
+"Melospiza lincolnii": {
+"common": "Lincoln's Sparrow",
+"taxa": "Aves",
+"n": 29182
+},
+"Spinus pinus": {
+"common": "Pine Siskin",
+"taxa": "Aves",
+"n": 28710
+},
+"Certhia americana": {
+"common": "Brown Creeper",
+"taxa": "Aves",
+"n": 28366
+},
+"Petrochelidon pyrrhonota": {
+"common": "Cliff Swallow",
+"taxa": "Aves",
+"n": 27978
+},
+"Platalea ajaja": {
+"common": "Roseate Spoonbill",
+"taxa": "Aves",
+"n": 27586
+},
+"Larus californicus": {
+"common": "California Gull",
+"taxa": "Aves",
+"n": 27474
+},
+"Anser caerulescens": {
+"common": "Snow Goose",
+"taxa": "Aves",
+"n": 27402
+},
+"Pyrocephalus rubinus": {
+"common": "Vermilion Flycatcher",
+"taxa": "Aves",
+"n": 27320
+},
+"Tyrannus forficatus": {
+"common": "Scissor-tailed Flycatcher",
+"taxa": "Aves",
+"n": 27223
+},
+"Sturnella neglecta": {
+"common": "Western Meadowlark",
+"taxa": "Aves",
+"n": 27086
+},
+"Charadrius semipalmatus": {
+"common": "Semipalmated Plover",
+"taxa": "Aves",
+"n": 26896
+},
+"Pica hudsonia": {
+"common": "Black-billed Magpie",
+"taxa": "Aves",
+"n": 26178
+},
+"Pheucticus melanocephalus": {
+"common": "Black-headed Grosbeak",
+"taxa": "Aves",
+"n": 25951
+},
+"Chondestes grammacus": {
+"common": "Lark Sparrow",
+"taxa": "Aves",
+"n": 25691
+},
+"Progne subis": {
+"common": "Purple Martin",
+"taxa": "Aves",
+"n": 25627
+},
+"Piranga ludoviciana": {
+"common": "Western Tanager",
+"taxa": "Aves",
+"n": 25451
+},
+"Setophaga americana": {
+"common": "Northern Parula",
+"taxa": "Aves",
+"n": 25423
+},
+"Limosa fedoa": {
+"common": "Marbled Godwit",
+"taxa": "Aves",
+"n": 25192
+},
+"Mycteria americana": {
+"common": "Wood Stork",
+"taxa": "Aves",
+"n": 25177
+},
+"Melanitta perspicillata": {
+"common": "Surf Scoter",
+"taxa": "Aves",
+"n": 24770
+},
+"Falco peregrinus": {
+"common": "Peregrine Falcon",
+"taxa": "Aves",
+"n": 24501
+},
+"Myiarchus crinitus": {
+"common": "Great Crested Flycatcher",
+"taxa": "Aves",
+"n": 24478
+},
+"Hydroprogne caspia": {
+"common": "Caspian Tern",
+"taxa": "Aves",
+"n": 24297
+},
+"Haemorhous purpureus": {
+"common": "Purple Finch",
+"taxa": "Aves",
+"n": 24163
+},
+"Melospiza georgiana": {
+"common": "Swamp Sparrow",
+"taxa": "Aves",
+"n": 23996
+},
+"Spatula cyanoptera": {
+"common": "Cinnamon Teal",
+"taxa": "Aves",
+"n": 23980
+},
+"Numenius americanus": {
+"common": "Long-billed Curlew",
+"taxa": "Aves",
+"n": 23795
+},
+"Regulus satrapa": {
+"common": "Golden-crowned Kinglet",
+"taxa": "Aves",
+"n": 23645
+},
+"Cygnus buccinator": {
+"common": "Trumpeter Swan",
+"taxa": "Aves",
+"n": 23573
+},
+"Contopus virens": {
+"common": "Eastern Wood-Pewee",
+"taxa": "Aves",
+"n": 23523
+},
+"Vireo olivaceus": {
+"common": "Red-eyed Vireo",
+"taxa": "Aves",
+"n": 23183
+},
+"Ictinia mississippiensis": {
+"common": "Mississippi Kite",
+"taxa": "Aves",
+"n": 22920
+},
+"Archilochus alexandri": {
+"common": "Black-chinned Hummingbird",
+"taxa": "Aves",
+"n": 22856
+},
+"Icterus cucullatus": {
+"common": "Hooded Oriole",
+"taxa": "Aves",
+"n": 22837
+},
+"Alopochen aegyptiaca": {
+"common": "Egyptian Goose",
+"taxa": "Aves",
+"n": 22768
+},
+"Spizella pusilla": {
+"common": "Field Sparrow",
+"taxa": "Aves",
+"n": 22701
+},
+"Plegadis chihi": {
+"common": "White-faced Ibis",
+"taxa": "Aves",
+"n": 22672
+},
+"Cardellina pusilla": {
+"common": "Wilson's Warbler",
+"taxa": "Aves",
+"n": 22652
+},
+"Stelgidopteryx serripennis": {
+"common": "Northern Rough-winged Swallow",
+"taxa": "Aves",
+"n": 22636
+},
+"Buteo swainsoni": {
+"common": "Swainson's Hawk",
+"taxa": "Aves",
+"n": 22374
+},
+"Seiurus aurocapilla": {
+"common": "Ovenbird",
+"taxa": "Aves",
+"n": 22240
+},
+"Passerella iliaca": {
+"common": "Fox Sparrow",
+"taxa": "Aves",
+"n": 22041
+},
+"Selasphorus sasin": {
+"common": "Allen's Hummingbird",
+"taxa": "Aves",
+"n": 21965
+},
+"Larus heermanni": {
+"common": "Heermann's Gull",
+"taxa": "Aves",
+"n": 21878
+},
+"Numenius hudsonicus": {
+"common": "Hudsonian Whimbrel",
+"taxa": "Aves",
+"n": 21640
+},
+"Catharus ustulatus": {
+"common": "Swainson's Thrush",
+"taxa": "Aves",
+"n": 21415
+},
+"Aechmophorus occidentalis": {
+"common": "Western Grebe",
+"taxa": "Aves",
+"n": 21319
+},
+"Dryobates nuttallii": {
+"common": "Nuttall's Woodpecker",
+"taxa": "Aves",
+"n": 21114
+},
+"Falco columbarius": {
+"common": "Merlin",
+"taxa": "Aves",
+"n": 21106
+},
+"Vireo griseus": {
+"common": "White-eyed Vireo",
+"taxa": "Aves",
+"n": 20977
+},
+"Piranga olivacea": {
+"common": "Scarlet Tanager",
+"taxa": "Aves",
+"n": 20957
+},
+"Calidris alpina": {
+"common": "Dunlin",
+"taxa": "Aves",
+"n": 20931
+},
+"Aythya americana": {
+"common": "Redhead",
+"taxa": "Aves",
+"n": 20678
+},
+"Tringa solitaria": {
+"common": "Solitary Sandpiper",
+"taxa": "Aves",
+"n": 20551
+},
+"Nannopterum brasilianum": {
+"common": "Neotropic Cormorant",
+"taxa": "Aves",
+"n": 20434
+},
+"Urile penicillatus": {
+"common": "Brandt's Cormorant",
+"taxa": "Aves",
+"n": 20286
+},
+"Megascops asio": {
+"common": "Eastern Screech-Owl",
+"taxa": "Aves",
+"n": 20071
+},
+"Passerina caerulea": {
+"common": "Blue Grosbeak",
+"taxa": "Aves",
+"n": 20069
+},
+"Setophaga townsendi": {
+"common": "Townsend's Warbler",
+"taxa": "Aves",
+"n": 19854
+},
+"Poecile rufescens": {
+"common": "Chestnut-backed Chickadee",
+"taxa": "Aves",
+"n": 19309
+},
+"Rynchops niger": {
+"common": "Black Skimmer",
+"taxa": "Aves",
+"n": 19293
+},
+"Podiceps nigricollis": {
+"common": "Eared Grebe",
+"taxa": "Aves",
+"n": 19215
+},
+"Gallinago delicata": {
+"common": "Wilson's Snipe",
+"taxa": "Aves",
+"n": 19178
+},
+"Tyrannus vociferans": {
+"common": "Cassin's Kingbird",
+"taxa": "Aves",
+"n": 19074
+},
+"Aramus guarauna": {
+"common": "Limpkin",
+"taxa": "Aves",
+"n": 18957
+},
+"Eremophila alpestris": {
+"common": "Horned Lark",
+"taxa": "Aves",
+"n": 18930
+},
+"Athene cunicularia": {
+"common": "Burrowing Owl",
+"taxa": "Aves",
+"n": 18721
+},
+"Callipepla gambelii": {
+"common": "Gambel's Quail",
+"taxa": "Aves",
+"n": 18525
+},
+"Dryobates scalaris": {
+"common": "Ladder-backed Woodpecker",
+"taxa": "Aves",
+"n": 18389
+},
+"Setophaga magnolia": {
+"common": "Magnolia Warbler",
+"taxa": "Aves",
+"n": 18092
+},
+"Anthus rubescens": {
+"common": "American Pipit",
+"taxa": "Aves",
+"n": 17925
+},
+"Accipiter striatus": {
+"common": "Sharp-shinned Hawk",
+"taxa": "Aves",
+"n": 17857
+},
+"Icterus spurius": {
+"common": "Orchard Oriole",
+"taxa": "Aves",
+"n": 17851
+},
+"Podiceps auritus": {
+"common": "Horned Grebe",
+"taxa": "Aves",
+"n": 17840
+},
+"Buteo platypterus": {
+"common": "Broad-winged Hawk",
+"taxa": "Aves",
+"n": 17840
+},
+"Baeolophus inornatus": {
+"common": "Oak Titmouse",
+"taxa": "Aves",
+"n": 17737
+},
+"Tringa flavipes": {
+"common": "Lesser Yellowlegs",
+"taxa": "Aves",
+"n": 17715
+},
+"Larus marinus": {
+"common": "Great Black-backed Gull",
+"taxa": "Aves",
+"n": 17661
+},
+"Phainopepla nitens": {
+"common": "Phainopepla",
+"taxa": "Aves",
+"n": 17645
+},
+"Myiarchus cinerascens": {
+"common": "Ash-throated Flycatcher",
+"taxa": "Aves",
+"n": 17544
+},
+"Anser albifrons": {
+"common": "Greater White-fronted Goose",
+"taxa": "Aves",
+"n": 17361
+},
+"Xanthocephalus xanthocephalus": {
+"common": "Yellow-headed Blackbird",
+"taxa": "Aves",
+"n": 17340
+},
+"Caracara plancus": {
+"common": "Crested Caracara",
+"taxa": "Aves",
+"n": 17275
+},
+"Sialia currucoides": {
+"common": "Mountain Bluebird",
+"taxa": "Aves",
+"n": 17187
+},
+"Elanus leucurus": {
+"common": "White-tailed Kite",
+"taxa": "Aves",
+"n": 17084
+},
+"Poecile gambeli": {
+"common": "Mountain Chickadee",
+"taxa": "Aves",
+"n": 17031
+},
+"Salpinctes obsoletus": {
+"common": "Rock Wren",
+"taxa": "Aves",
+"n": 16973
+},
+"Setophaga virens": {
+"common": "Black-throated Green Warbler",
+"taxa": "Aves",
+"n": 16870
+},
+"Icterus bullockii": {
+"common": "Bullock's Oriole",
+"taxa": "Aves",
+"n": 16830
+},
+"Toxostoma curvirostre": {
+"common": "Curve-billed Thrasher",
+"taxa": "Aves",
+"n": 16818
+},
+"Chroicocephalus philadelphia": {
+"common": "Bonaparte's Gull",
+"taxa": "Aves",
+"n": 16699
+},
+"Haematopus bachmani": {
+"common": "Black Oystercatcher",
+"taxa": "Aves",
+"n": 16610
+},
+"Amphispiza bilineata": {
+"common": "Black-throated Sparrow",
+"taxa": "Aves",
+"n": 16609
+},
+"Leiothlypis ruficapilla": {
+"common": "Nashville Warbler",
+"taxa": "Aves",
+"n": 16396
+},
+"Calidris mauri": {
+"common": "Western Sandpiper",
+"taxa": "Aves",
+"n": 16230
+},
+"Branta bernicla": {
+"common": "Brant",
+"taxa": "Aves",
+"n": 16061
+},
+"Aythya valisineria": {
+"common": "Canvasback",
+"taxa": "Aves",
+"n": 16024
+},
+"Calypte costae": {
+"common": "Costa's Hummingbird",
+"taxa": "Aves",
+"n": 15637
+},
+"Spizelloides arborea": {
+"common": "American Tree Sparrow",
+"taxa": "Aves",
+"n": 15513
+},
+"Leiothlypis peregrina": {
+"common": "Tennessee Warbler",
+"taxa": "Aves",
+"n": 15479
+},
+"Anarhynchus nivosus": {
+"common": "Snowy Plover",
+"taxa": "Aves",
+"n": 14932
+},
+"Hylocichla mustelina": {
+"common": "Wood Thrush",
+"taxa": "Aves",
+"n": 14825
+},
+"Haematopus palliatus": {
+"common": "American Oystercatcher",
+"taxa": "Aves",
+"n": 14809
+},
+"Tachycineta thalassina": {
+"common": "Violet-green Swallow",
+"taxa": "Aves",
+"n": 14762
+},
+"Aythya marila": {
+"common": "Greater Scaup",
+"taxa": "Aves",
+"n": 14753
+},
+"Egretta rufescens": {
+"common": "Reddish Egret",
+"taxa": "Aves",
+"n": 14631
+},
+"Patagioenas fasciata": {
+"common": "Band-tailed Pigeon",
+"taxa": "Aves",
+"n": 14608
+},
+"Aphelocoma woodhouseii": {
+"common": "Woodhouse's Scrub-Jay",
+"taxa": "Aves",
+"n": 14531
+},
+"Coccyzus americanus": {
+"common": "Yellow-billed Cuckoo",
+"taxa": "Aves",
+"n": 14503
+},
+"Toxostoma redivivum": {
+"common": "California Thrasher",
+"taxa": "Aves",
+"n": 14501
+},
+"Spiza americana": {
+"common": "Dickcissel",
+"taxa": "Aves",
+"n": 14493
+},
+"Sturnella magna": {
+"common": "Eastern Meadowlark",
+"taxa": "Aves",
+"n": 14446
+},
+"Uria aalge": {
+"common": "Common Murre",
+"taxa": "Aves",
+"n": 14351
+},
+"Setophaga pensylvanica": {
+"common": "Chestnut-sided Warbler",
+"taxa": "Aves",
+"n": 14296
+},
+"Contopus sordidulus": {
+"common": "Western Wood-Pewee",
+"taxa": "Aves",
+"n": 14073
+},
+"Campylorhynchus brunneicapillus": {
+"common": "Cactus Wren",
+"taxa": "Aves",
+"n": 14068
+},
+"Pooecetes gramineus": {
+"common": "Vesper Sparrow",
+"taxa": "Aves",
+"n": 14031
+},
+"Protonotaria citrea": {
+"common": "Prothonotary Warbler",
+"taxa": "Aves",
+"n": 13946
+},
+"Passerina amoena": {
+"common": "Lazuli Bunting",
+"taxa": "Aves",
+"n": 13877
+},
+"Selasphorus rufus": {
+"common": "Rufous Hummingbird",
+"taxa": "Aves",
+"n": 13756
+},
+"Sternula antillarum": {
+"common": "Least Tern",
+"taxa": "Aves",
+"n": 13703
+},
+"Chordeiles minor": {
+"common": "Common Nighthawk",
+"taxa": "Aves",
+"n": 13595
+},
+"Gallus gallus": {
+"common": "Red Junglefowl",
+"taxa": "Aves",
+"n": 13546
+},
+"Auriparus flaviceps": {
+"common": "Verdin",
+"taxa": "Aves",
+"n": 13503
+},
+"Anas rubripes": {
+"common": "American Black Duck",
+"taxa": "Aves",
+"n": 13450
+},
+"Pavo cristatus": {
+"common": "Indian Peafowl",
+"taxa": "Aves",
+"n": 13264
+},
+"Perisoreus canadensis": {
+"common": "Canada Jay",
+"taxa": "Aves",
+"n": 13020
+},
+"Somateria mollissima": {
+"common": "Common Eider",
+"taxa": "Aves",
+"n": 12877
+},
+"Branta hutchinsii": {
+"common": "Cackling Goose",
+"taxa": "Aves",
+"n": 12825
+},
+"Phasianus colchicus": {
+"common": "Ring-necked Pheasant",
+"taxa": "Aves",
+"n": 12777
+},
+"Charadrius melodus": {
+"common": "Piping Plover",
+"taxa": "Aves",
+"n": 12664
+},
+"Limnodromus scolopaceus": {
+"common": "Long-billed Dowitcher",
+"taxa": "Aves",
+"n": 12590
+},
+"Baeolophus atricristatus": {
+"common": "Black-crested Titmouse",
+"taxa": "Aves",
+"n": 12564
+},
+"Setophaga caerulescens": {
+"common": "Black-throated Blue Warbler",
+"taxa": "Aves",
+"n": 12429
+},
+"Plegadis falcinellus": {
+"common": "Glossy Ibis",
+"taxa": "Aves",
+"n": 12333
+},
+"Vireo solitarius": {
+"common": "Blue-headed Vireo",
+"taxa": "Aves",
+"n": 12190
+},
+"Porphyrio martinica": {
+"common": "Purple Gallinule",
+"taxa": "Aves",
+"n": 12080
+},
+"Calidris pusilla": {
+"common": "Semipalmated Sandpiper",
+"taxa": "Aves",
+"n": 12019
+},
+"Corvus ossifragus": {
+"common": "Fish Crow",
+"taxa": "Aves",
+"n": 12007
+},
+"Setophaga tigrina": {
+"common": "Cape May Warbler",
+"taxa": "Aves",
+"n": 11968
+},
+"Tyto furcata": {
+"common": "American Barn Owl",
+"taxa": "Aves",
+"n": 11938
+},
+"Aquila chrysaetos": {
+"common": "Golden Eagle",
+"taxa": "Aves",
+"n": 11791
+},
+"Cepphus columba": {
+"common": "Pigeon Guillemot",
+"taxa": "Aves",
+"n": 11606
+},
+"Sphyrapicus ruber": {
+"common": "Red-breasted Sapsucker",
+"taxa": "Aves",
+"n": 11584
+},
+"Cygnus columbianus": {
+"common": "Tundra Swan",
+"taxa": "Aves",
+"n": 11523
+},
+"Icteria virens": {
+"common": "Yellow-breasted Chat",
+"taxa": "Aves",
+"n": 11452
+},
+"Clangula hyemalis": {
+"common": "Long-tailed Duck",
+"taxa": "Aves",
+"n": 11332
+},
+"Setophaga discolor": {
+"common": "Prairie Warbler",
+"taxa": "Aves",
+"n": 11124
+},
+"Lonchura punctulata": {
+"common": "Scaly-breasted Munia",
+"taxa": "Aves",
+"n": 11026
+},
+"Sitta pygmaea": {
+"common": "Pygmy Nuthatch",
+"taxa": "Aves",
+"n": 11013
+},
+"Porzana carolina": {
+"common": "Sora",
+"taxa": "Aves",
+"n": 11003
+},
+"Sterna hirundo": {
+"common": "Common Tern",
+"taxa": "Aves",
+"n": 10974
+},
+"Empidonax difficilis": {
+"common": "Western Flycatcher",
+"taxa": "Aves",
+"n": 10933
+},
+"Larus fuscus": {
+"common": "Lesser Black-backed Gull",
+"taxa": "Aves",
+"n": 10910
+},
+"Setophaga castanea": {
+"common": "Bay-breasted Warbler",
+"taxa": "Aves",
+"n": 10884
+},
+"Urile pelagicus": {
+"common": "Pelagic Cormorant",
+"taxa": "Aves",
+"n": 10832
+},
+"Columbina inca": {
+"common": "Inca Dove",
+"taxa": "Aves",
+"n": 10697
+},
+"Sitta pusilla": {
+"common": "Brown-headed Nuthatch",
+"taxa": "Aves",
+"n": 10651
+},
+"Setophaga dominica": {
+"common": "Yellow-throated Warbler",
+"taxa": "Aves",
+"n": 10506
+},
+"Setophaga striata": {
+"common": "Blackpoll Warbler",
+"taxa": "Aves",
+"n": 10498
+},
+"Calidris melanotos": {
+"common": "Pectoral Sandpiper",
+"taxa": "Aves",
+"n": 10458
+},
+"Chaetura pelagica": {
+"common": "Chimney Swift",
+"taxa": "Aves",
+"n": 10410
+},
+"Melanerpes aurifrons": {
+"common": "Golden-fronted Woodpecker",
+"taxa": "Aves",
+"n": 10366
+},
+"Larus brachyrhynchus": {
+"common": "Short-billed Gull",
+"taxa": "Aves",
+"n": 10311
+},
+"Parkesia noveboracensis": {
+"common": "Northern Waterthrush",
+"taxa": "Aves",
+"n": 10260
+},
+"Acridotheres tristis": {
+"common": "Common Myna",
+"taxa": "Aves",
+"n": 10249
+},
+"Arenaria melanocephala": {
+"common": "Black Turnstone",
+"taxa": "Aves",
+"n": 10245
+},
+"Paroaria coronata": {
+"common": "Red-crested Cardinal",
+"taxa": "Aves",
+"n": 10195
+},
+"Setophaga citrina": {
+"common": "Hooded Warbler",
+"taxa": "Aves",
+"n": 10067
+},
+"Melanerpes uropygialis": {
+"common": "Gila Woodpecker",
+"taxa": "Aves",
+"n": 10040
+},
+"Scolopax minor": {
+"common": "American Woodcock",
+"taxa": "Aves",
+"n": 9874
+},
+"Phalaropus tricolor": {
+"common": "Wilson's Phalarope",
+"taxa": "Aves",
+"n": 9847
+},
+"Cinclus mexicanus": {
+"common": "American Dipper",
+"taxa": "Aves",
+"n": 9784
+},
+"Geopelia striata": {
+"common": "Zebra Dove",
+"taxa": "Aves",
+"n": 9727
+},
+"Ixoreus naevius": {
+"common": "Varied Thrush",
+"taxa": "Aves",
+"n": 9695
+},
+"Setophaga fusca": {
+"common": "Blackburnian Warbler",
+"taxa": "Aves",
+"n": 9593
+},
+"Elanoides forficatus": {
+"common": "Swallow-tailed Kite",
+"taxa": "Aves",
+"n": 9589
+},
+"Dolichonyx oryzivorus": {
+"common": "Bobolink",
+"taxa": "Aves",
+"n": 9572
+},
+"Nucifraga columbiana": {
+"common": "Clark's Nutcracker",
+"taxa": "Aves",
+"n": 9500
+},
+"Larus glaucescens": {
+"common": "Glaucous-winged Gull",
+"taxa": "Aves",
+"n": 9457
+},
+"Selasphorus platycercus": {
+"common": "Broad-tailed Hummingbird",
+"taxa": "Aves",
+"n": 9449
+},
+"Colinus virginianus": {
+"common": "Northern Bobwhite",
+"taxa": "Aves",
+"n": 9365
+},
+"Bonasa umbellus": {
+"common": "Ruffed Grouse",
+"taxa": "Aves",
+"n": 9352
+},
+"Euphagus carolinus": {
+"common": "Rusty Blackbird",
+"taxa": "Aves",
+"n": 9311
+},
+"Anas fulvigula": {
+"common": "Mottled Duck",
+"taxa": "Aves",
+"n": 9295
+},
+"Botaurus lentiginosus": {
+"common": "American Bittern",
+"taxa": "Aves",
+"n": 9283
+},
+"Myadestes townsendi": {
+"common": "Townsend's Solitaire",
+"taxa": "Aves",
+"n": 9276
+},
+"Anser cygnoides": {
+"common": "Swan Goose",
+"taxa": "Aves",
+"n": 9269
+},
+"Loxia curvirostra": {
+"common": "Red Crossbill",
+"taxa": "Aves",
+"n": 9192
+},
+"Hesperiphona vespertina": {
+"common": "Evening Grosbeak",
+"taxa": "Aves",
+"n": 9166
+},
+"Pluvialis fulva": {
+"common": "Pacific Golden-Plover",
+"taxa": "Aves",
+"n": 9023
+},
+"Histrionicus histrionicus": {
+"common": "Harlequin Duck",
+"taxa": "Aves",
+"n": 8955
+},
+"Gavia stellata": {
+"common": "Red-throated Loon",
+"taxa": "Aves",
+"n": 8910
+},
+"Catharus fuscescens": {
+"common": "Veery",
+"taxa": "Aves",
+"n": 8853
+},
+"Ammodramus savannarum": {
+"common": "Grasshopper Sparrow",
+"taxa": "Aves",
+"n": 8754
+},
+"Melozone fusca": {
+"common": "Canyon Towhee",
+"taxa": "Aves",
+"n": 8677
+},
+"Nannus hiemalis": {
+"common": "Winter Wren",
+"taxa": "Aves",
+"n": 8303
+},
+"Aechmophorus clarkii": {
+"common": "Clark's Grebe",
+"taxa": "Aves",
+"n": 8292
+},
+"Vireo gilvus": {
+"common": "Eastern Warbling Vireo",
+"taxa": "Aves",
+"n": 8092
+},
+"Phalaropus lobatus": {
+"common": "Red-necked Phalarope",
+"taxa": "Aves",
+"n": 8074
+},
+"Thalasseus sandvicensis": {
+"common": "Sandwich Tern",
+"taxa": "Aves",
+"n": 8066
+},
+"Cynanthus latirostris": {
+"common": "Broad-billed Hummingbird",
+"taxa": "Aves",
+"n": 8047
+},
+"Cistothorus paludicola": {
+"common": "Western Marsh Wren",
+"taxa": "Aves",
+"n": 7901
+},
+"Limnodromus griseus": {
+"common": "Short-billed Dowitcher",
+"taxa": "Aves",
+"n": 7883
+},
+"Zonotrichia querula": {
+"common": "Harris's Sparrow",
+"taxa": "Aves",
+"n": 7875
+},
+"Setophaga nigrescens": {
+"common": "Black-throated Gray Warbler",
+"taxa": "Aves",
+"n": 7831
+},
+"Parkesia motacilla": {
+"common": "Louisiana Waterthrush",
+"taxa": "Aves",
+"n": 7765
+},
+"Columbina passerina": {
+"common": "Common Ground Dove",
+"taxa": "Aves",
+"n": 7740
+},
+"Bucephala islandica": {
+"common": "Barrow's Goldeneye",
+"taxa": "Aves",
+"n": 7642
+},
+"Spizella pallida": {
+"common": "Clay-colored Sparrow",
+"taxa": "Aves",
+"n": 7564
+},
+"Amazona viridigenalis": {
+"common": "Red-crowned Amazon",
+"taxa": "Aves",
+"n": 7544
+},
+"Leucophaeus pipixcan": {
+"common": "Franklin's Gull",
+"taxa": "Aves",
+"n": 7523
+},
+"Haemorhous cassinii": {
+"common": "Cassin's Finch",
+"taxa": "Aves",
+"n": 7506
+},
+"Contopus cooperi": {
+"common": "Olive-sided Flycatcher",
+"taxa": "Aves",
+"n": 7489
+},
+"Aimophila ruficeps": {
+"common": "Rufous-crowned Sparrow",
+"taxa": "Aves",
+"n": 7459
+},
+"Melanitta americana": {
+"common": "Black Scoter",
+"taxa": "Aves",
+"n": 7368
+},
+"Buteo lagopus": {
+"common": "Rough-legged Hawk",
+"taxa": "Aves",
+"n": 7345
+},
+"Chamaea fasciata": {
+"common": "Wrentit",
+"taxa": "Aves",
+"n": 7293
+},
+"Buteo regalis": {
+"common": "Ferruginous Hawk",
+"taxa": "Aves",
+"n": 7269
+},
+"Vireo swainsoni": {
+"common": "Western Warbling Vireo",
+"taxa": "Aves",
+"n": 7267
+},
+"Pipilo chlorurus": {
+"common": "Green-tailed Towhee",
+"taxa": "Aves",
+"n": 7265
+},
+"Parabuteo unicinctus": {
+"common": "Harris's Hawk",
+"taxa": "Aves",
+"n": 7199
+},
+"Cardinalis sinuatus": {
+"common": "Pyrrhuloxia",
+"taxa": "Aves",
+"n": 7159
+},
+"Thalasseus elegans": {
+"common": "Elegant Tern",
+"taxa": "Aves",
+"n": 7146
+},
+"Pitangus sulphuratus": {
+"common": "Great Kiskadee",
+"taxa": "Aves",
+"n": 7115
+},
+"Spizella breweri": {
+"common": "Brewer's Sparrow",
+"taxa": "Aves",
+"n": 7060
+},
+"Chlidonias niger": {
+"common": "Black Tern",
+"taxa": "Aves",
+"n": 6927
+},
+"Myiopsitta monachus": {
+"common": "Monk Parakeet",
+"taxa": "Aves",
+"n": 6905
+},
+"Cyanocorax yncas": {
+"common": "Green Jay",
+"taxa": "Aves",
+"n": 6748
+},
+"Gymnogyps californianus": {
+"common": "California Condor",
+"taxa": "Aves",
+"n": 6700
+},
+"Anser anser": {
+"common": "Greylag Goose",
+"taxa": "Aves",
+"n": 6678
+},
+"Melanitta deglandi": {
+"common": "White-winged Scoter",
+"taxa": "Aves",
+"n": 6638
+},
+"Vireo huttoni": {
+"common": "Hutton's Vireo",
+"taxa": "Aves",
+"n": 6562
+},
+"Asio flammeus": {
+"common": "Short-eared Owl",
+"taxa": "Aves",
+"n": 6377
+},
+"Megascops kennicottii": {
+"common": "Western Screech-Owl",
+"taxa": "Aves",
+"n": 6309
+},
+"Aphelocoma wollweberi": {
+"common": "Mexican Jay",
+"taxa": "Aves",
+"n": 6251
+},
+"Nannus pacificus": {
+"common": "Pacific Wren",
+"taxa": "Aves",
+"n": 6221
+},
+"Anser rossii": {
+"common": "Ross's Goose",
+"taxa": "Aves",
+"n": 6211
+},
+"Melozone aberti": {
+"common": "Abert's Towhee",
+"taxa": "Aves",
+"n": 6148
+},
+"Vireo flavifrons": {
+"common": "Yellow-throated Vireo",
+"taxa": "Aves",
+"n": 6012
+},
+"Calidris himantopus": {
+"common": "Stilt Sandpiper",
+"taxa": "Aves",
+"n": 5978
+},
+"Fregata magnificens": {
+"common": "Magnificent Frigatebird",
+"taxa": "Aves",
+"n": 5927
+},
+"Dendragapus obscurus": {
+"common": "Dusky Grouse",
+"taxa": "Aves",
+"n": 5880
+},
+"Acanthis flammea": {
+"common": "Redpoll",
+"taxa": "Aves",
+"n": 5805
+},
+"Branta sandvicensis": {
+"common": "Hawaiian Goose",
+"taxa": "Aves",
+"n": 5796
+},
+"Rallus limicola": {
+"common": "Virginia Rail",
+"taxa": "Aves",
+"n": 5734
+},
+"Dendragapus fuliginosus": {
+"common": "Sooty Grouse",
+"taxa": "Aves",
+"n": 5708
+},
+"Podiceps grisegena": {
+"common": "Red-necked Grebe",
+"taxa": "Aves",
+"n": 5676
+},
+"Pica nuttalli": {
+"common": "Yellow-billed Magpie",
+"taxa": "Aves",
+"n": 5483
+},
+"Melanerpes lewis": {
+"common": "Lewis's Woodpecker",
+"taxa": "Aves",
+"n": 5384
+},
+"Plectrophenax nivalis": {
+"common": "Snow Bunting",
+"taxa": "Aves",
+"n": 5363
+},
+"Sphyrapicus nuchalis": {
+"common": "Red-naped Sapsucker",
+"taxa": "Aves",
+"n": 5323
+},
+"Empidonax minimus": {
+"common": "Least Flycatcher",
+"taxa": "Aves",
+"n": 5306
+},
+"Empidonax traillii": {
+"common": "Willow Flycatcher",
+"taxa": "Aves",
+"n": 5233
+},
+"Ortalis vetula": {
+"common": "Plain Chachalaca",
+"taxa": "Aves",
+"n": 5213
+},
+"Aphelocoma coerulescens": {
+"common": "Florida Scrub-Jay",
+"taxa": "Aves",
+"n": 5210
+},
+"Calidris canutus": {
+"common": "Red Knot",
+"taxa": "Aves",
+"n": 5194
+},
+"Cardellina canadensis": {
+"common": "Canada Warbler",
+"taxa": "Aves",
+"n": 5191
+},
+"Bubo scandiacus": {
+"common": "Snowy Owl",
+"taxa": "Aves",
+"n": 5160
+},
+"Rallus crepitans": {
+"common": "Clapper Rail",
+"taxa": "Aves",
+"n": 5058
+},
+"Larus glaucoides": {
+"common": "Iceland Gull",
+"taxa": "Aves",
+"n": 4999
+},
+"Morus bassanus": {
+"common": "Northern Gannet",
+"taxa": "Aves",
+"n": 4993
+},
+"Sicalis flaveola": {
+"common": "Saffron Finch",
+"taxa": "Aves",
+"n": 4958
+},
+"Antrostomus carolinensis": {
+"common": "Chuck-will's-widow",
+"taxa": "Aves",
+"n": 4953
+},
+"Catherpes mexicanus": {
+"common": "Canyon Wren",
+"taxa": "Aves",
+"n": 4952
+},
+"Oreoscoptes montanus": {
+"common": "Sage Thrasher",
+"taxa": "Aves",
+"n": 4910
+},
+"Calidris bairdii": {
+"common": "Baird's Sandpiper",
+"taxa": "Aves",
+"n": 4909
+},
+"Leuconotopicus albolarvatus": {
+"common": "White-headed Woodpecker",
+"taxa": "Aves",
+"n": 4839
+},
+"Botaurus exilis": {
+"common": "Least Bittern",
+"taxa": "Aves",
+"n": 4790
+},
+"Pinicola enucleator": {
+"common": "Pine Grosbeak",
+"taxa": "Aves",
+"n": 4719
+},
+"Calamospiza melanocorys": {
+"common": "Lark Bunting",
+"taxa": "Aves",
+"n": 4688
+},
+"Cistothorus palustris": {
+"common": "Eastern Marsh Wren",
+"taxa": "Aves",
+"n": 4644
+},
+"Alectoris chukar": {
+"common": "Chukar",
+"taxa": "Aves",
+"n": 4634
+},
+"Vermivora cyanoptera": {
+"common": "Blue-winged Warbler",
+"taxa": "Aves",
+"n": 4631
+},
+"Aeronautes saxatalis": {
+"common": "White-throated Swift",
+"taxa": "Aves",
+"n": 4617
+},
+"Vireo bellii": {
+"common": "Bell's Vireo",
+"taxa": "Aves",
+"n": 4602
+},
+"Spinus lawrencei": {
+"common": "Lawrence's Goldfinch",
+"taxa": "Aves",
+"n": 4571
+},
+"Riparia riparia": {
+"common": "Bank Swallow",
+"taxa": "Aves",
+"n": 4520
+},
+"Lanius borealis": {
+"common": "Northern Shrike",
+"taxa": "Aves",
+"n": 4515
+},
+"Grus americana": {
+"common": "Whooping Crane",
+"taxa": "Aves",
+"n": 4427
+},
+"Molothrus aeneus": {
+"common": "Bronzed Cowbird",
+"taxa": "Aves",
+"n": 4381
+},
+"Falco mexicanus": {
+"common": "Prairie Falcon",
+"taxa": "Aves",
+"n": 4189
+},
+"Toxostoma longirostre": {
+"common": "Long-billed Thrasher",
+"taxa": "Aves",
+"n": 4188
+},
+"Tringa incana": {
+"common": "Wandering Tattler",
+"taxa": "Aves",
+"n": 4164
+},
+"Pluvialis dominica": {
+"common": "American Golden-Plover",
+"taxa": "Aves",
+"n": 4137
+},
+"Callipepla squamata": {
+"common": "Scaled Quail",
+"taxa": "Aves",
+"n": 4132
+},
+"Geothlypis tolmiei": {
+"common": "MacGillivray's Warbler",
+"taxa": "Aves",
+"n": 4076
+},
+"Anarhynchus wilsonia": {
+"common": "Wilson's Plover",
+"taxa": "Aves",
+"n": 4072
+},
+"Spilopelia chinensis": {
+"common": "Spotted Dove",
+"taxa": "Aves",
+"n": 3925
+},
+"Empidonax virescens": {
+"common": "Acadian Flycatcher",
+"taxa": "Aves",
+"n": 3899
+},
+"Aegolius acadicus": {
+"common": "Northern Saw-whet Owl",
+"taxa": "Aves",
+"n": 3854
+},
+"Aratinga nenday": {
+"common": "Nanday Parakeet",
+"taxa": "Aves",
+"n": 3815
+},
+"Mareca penelope": {
+"common": "Eurasian Wigeon",
+"taxa": "Aves",
+"n": 3810
+},
+"Icterus parisorum": {
+"common": "Scott's Oriole",
+"taxa": "Aves",
+"n": 3801
+},
+"Selasphorus calliope": {
+"common": "Calliope Hummingbird",
+"taxa": "Aves",
+"n": 3771
+},
+"Gavia pacifica": {
+"common": "Pacific Loon",
+"taxa": "Aves",
+"n": 3743
+},
+"Helmitheros vermivorum": {
+"common": "Worm-eating Warbler",
+"taxa": "Aves",
+"n": 3722
+},
+"Pycnonotus jocosus": {
+"common": "Red-whiskered Bulbul",
+"taxa": "Aves",
+"n": 3677
+},
+"Bartramia longicauda": {
+"common": "Upland Sandpiper",
+"taxa": "Aves",
+"n": 3652
+},
+"Eugenes fulgens": {
+"common": "Rivoli's Hummingbird",
+"taxa": "Aves",
+"n": 3603
+},
+"Calcarius lapponicus": {
+"common": "Lapland Longspur",
+"taxa": "Aves",
+"n": 3590
+},
+"Geothlypis formosa": {
+"common": "Kentucky Warbler",
+"taxa": "Aves",
+"n": 3582
+},
+"Calidris virgata": {
+"common": "Surfbird",
+"taxa": "Aves",
+"n": 3564
+},
+"Phalaenoptilus nuttallii": {
+"common": "Common Poorwill",
+"taxa": "Aves",
+"n": 3548
+},
+"Calidris fuscicollis": {
+"common": "White-rumped Sandpiper",
+"taxa": "Aves",
+"n": 3540
+},
+"Rissa tridactyla": {
+"common": "Black-legged Kittiwake",
+"taxa": "Aves",
+"n": 3538
+},
+"Tachybaptus dominicus": {
+"common": "Least Grebe",
+"taxa": "Aves",
+"n": 3536
+},
+"Polioptila melanura": {
+"common": "Black-tailed Gnatcatcher",
+"taxa": "Aves",
+"n": 3532
+},
+"Copsychus malabaricus": {
+"common": "White-rumped Shama",
+"taxa": "Aves",
+"n": 3471
+},
+"Catharus minimus": {
+"common": "Gray-cheeked Thrush",
+"taxa": "Aves",
+"n": 3465
+},
+"Cistothorus stellaris": {
+"common": "Sedge Wren",
+"taxa": "Aves",
+"n": 3457
+},
+"Asio otus": {
+"common": "Long-eared Owl",
+"taxa": "Aves",
+"n": 3391
+},
+"Zosterops japonicus": {
+"common": "Warbling White-eye",
+"taxa": "Aves",
+"n": 3348
+},
+"Antrostomus vociferus": {
+"common": "Eastern Whip-poor-will",
+"taxa": "Aves",
+"n": 3319
+},
+"Padda oryzivora": {
+"common": "Java Sparrow",
+"taxa": "Aves",
+"n": 3317
+},
+"Icterus gularis": {
+"common": "Altamira Oriole",
+"taxa": "Aves",
+"n": 3305
+},
+"Geothlypis philadelphia": {
+"common": "Mourning Warbler",
+"taxa": "Aves",
+"n": 3291
+},
+"Vidua macroura": {
+"common": "Pin-tailed Whydah",
+"taxa": "Aves",
+"n": 3286
+},
+"Porphyrio poliocephalus": {
+"common": "Gray-headed Swamphen",
+"taxa": "Aves",
+"n": 3249
+},
+"Myioborus pictus": {
+"common": "Painted Whitestart",
+"taxa": "Aves",
+"n": 3218
+},
+"Cerorhinca monocerata": {
+"common": "Rhinoceros Auklet",
+"taxa": "Aves",
+"n": 3202
+},
+"Pycnonotus cafer": {
+"common": "Red-vented Bulbul",
+"taxa": "Aves",
+"n": 3199
+},
+"Junco phaeonotus": {
+"common": "Yellow-eyed Junco",
+"taxa": "Aves",
+"n": 3151
+},
+"Setophaga occidentalis": {
+"common": "Hermit Warbler",
+"taxa": "Aves",
+"n": 3103
+},
+"Geranoaetus albicaudatus": {
+"common": "White-tailed Hawk",
+"taxa": "Aves",
+"n": 3070
+},
+"Sphyrapicus thyroideus": {
+"common": "Williamson's Sapsucker",
+"taxa": "Aves",
+"n": 3057
+},
+"Leiothlypis luciae": {
+"common": "Lucy's Warbler",
+"taxa": "Aves",
+"n": 3056
+},
+"Tyrannus melancholicus": {
+"common": "Tropical Kingbird",
+"taxa": "Aves",
+"n": 3035
+},
+"Rallus obsoletus": {
+"common": "Ridgway's Rail",
+"taxa": "Aves",
+"n": 2979
+},
+"Rostrhamus sociabilis": {
+"common": "Snail Kite",
+"taxa": "Aves",
+"n": 2976
+},
+"Fratercula cirrhata": {
+"common": "Tufted Puffin",
+"taxa": "Aves",
+"n": 2953
+},
+"Estrilda astrild": {
+"common": "Common Waxbill",
+"taxa": "Aves",
+"n": 2947
+},
+"Vireo philadelphicus": {
+"common": "Philadelphia Vireo",
+"taxa": "Aves",
+"n": 2918
+},
+"Vermivora chrysoptera": {
+"common": "Golden-winged Warbler",
+"taxa": "Aves",
+"n": 2917
+},
+"Canachites canadensis": {
+"common": "Spruce Grouse",
+"taxa": "Aves",
+"n": 2900
+},
+"Calidris maritima": {
+"common": "Purple Sandpiper",
+"taxa": "Aves",
+"n": 2878
+},
+"Numida meleagris": {
+"common": "Helmeted Guineafowl",
+"taxa": "Aves",
+"n": 2854
+},
+"Buteo albonotatus": {
+"common": "Zone-tailed Hawk",
+"taxa": "Aves",
+"n": 2837
+},
+"Larus hyperboreus": {
+"common": "Glaucous Gull",
+"taxa": "Aves",
+"n": 2827
+},
+"Paroaria capitata": {
+"common": "Yellow-billed Cardinal",
+"taxa": "Aves",
+"n": 2819
+},
+"Dendrocygna bicolor": {
+"common": "Fulvous Whistling-Duck",
+"taxa": "Aves",
+"n": 2817
+},
+"Gelochelidon nilotica": {
+"common": "Gull-billed Tern",
+"taxa": "Aves",
+"n": 2814
+},
+"Leuconotopicus borealis": {
+"common": "Red-cockaded Woodpecker",
+"taxa": "Aves",
+"n": 2781
+},
+"Baeolophus wollweberi": {
+"common": "Bridled Titmouse",
+"taxa": "Aves",
+"n": 2769
+},
+"Agelaius tricolor": {
+"common": "Tricolored Blackbird",
+"taxa": "Aves",
+"n": 2768
+},
+"Buteo plagiatus": {
+"common": "Gray Hawk",
+"taxa": "Aves",
+"n": 2748
+},
+"Agapornis roseicollis": {
+"common": "Rosy-faced Lovebird",
+"taxa": "Aves",
+"n": 2667
+},
+"Amazilia yucatanensis": {
+"common": "Buff-bellied Hummingbird",
+"taxa": "Aves",
+"n": 2666
+},
+"Centrocercus urophasianus": {
+"common": "Greater Sage-Grouse",
+"taxa": "Aves",
+"n": 2636
+},
+"Piranga flava": {
+"common": "Hepatic Tanager",
+"taxa": "Aves",
+"n": 2617
+},
+"Psittacara erythrogenys": {
+"common": "Red-masked Parakeet",
+"taxa": "Aves",
+"n": 2589
+},
+"Leucosticte tephrocotis": {
+"common": "Gray-crowned Rosy-Finch",
+"taxa": "Aves",
+"n": 2576
+},
+"Arremonops rufivirgatus": {
+"common": "Olive Sparrow",
+"taxa": "Aves",
+"n": 2544
+},
+"Empidonax hammondii": {
+"common": "Hammond's Flycatcher",
+"taxa": "Aves",
+"n": 2537
+},
+"Sula sula": {
+"common": "Red-footed Booby",
+"taxa": "Aves",
+"n": 2534
+},
+"Bombycilla garrulus": {
+"common": "Bohemian Waxwing",
+"taxa": "Aves",
+"n": 2522
+},
+"Himatione sanguinea": {
+"common": "\u02bbApapane",
+"taxa": "Aves",
+"n": 2511
+},
+"Zosterops simplex": {
+"common": "Swinhoe's White-eye",
+"taxa": "Aves",
+"n": 2501
+},
+"Glaucidium gnoma": {
+"common": "Northern Pygmy-Owl",
+"taxa": "Aves",
+"n": 2494
+},
+"Polioptila californica": {
+"common": "California Gnatcatcher",
+"taxa": "Aves",
+"n": 2488
+},
+"Cepphus grylle": {
+"common": "Black Guillemot",
+"taxa": "Aves",
+"n": 2463
+},
+"Vireo plumbeus": {
+"common": "Plumbeous Vireo",
+"taxa": "Aves",
+"n": 2455
+},
+"Setophaga cerulea": {
+"common": "Cerulean Warbler",
+"taxa": "Aves",
+"n": 2453
+},
+"Setophaga chrysoparia": {
+"common": "Golden-cheeked Warbler",
+"taxa": "Aves",
+"n": 2450
+},
+"Coccyzus erythropthalmus": {
+"common": "Black-billed Cuckoo",
+"taxa": "Aves",
+"n": 2430
+},
+"Leptotila verreauxi": {
+"common": "White-tipped Dove",
+"taxa": "Aves",
+"n": 2411
+},
+"Chordeiles acutipennis": {
+"common": "Lesser Nighthawk",
+"taxa": "Aves",
+"n": 2384
+},
+"Petrochelidon fulva": {
+"common": "Cave Swallow",
+"taxa": "Aves",
+"n": 2370
+},
+"Turdus grayi": {
+"common": "Clay-colored Thrush",
+"taxa": "Aves",
+"n": 2367
+},
+"Baeolophus ridgwayi": {
+"common": "Juniper Titmouse",
+"taxa": "Aves",
+"n": 2353
+},
+"Gymnorhinus cyanocephalus": {
+"common": "Pinyon Jay",
+"taxa": "Aves",
+"n": 2333
+},
+"Tyrannus dominicensis": {
+"common": "Gray Kingbird",
+"taxa": "Aves",
+"n": 2275
+},
+"Anas diazi": {
+"common": "Mexican Duck",
+"taxa": "Aves",
+"n": 2266
+},
+"Empidonax wrightii": {
+"common": "Gray Flycatcher",
+"taxa": "Aves",
+"n": 2239
+},
+"Vireo cassinii": {
+"common": "Cassin's Vireo",
+"taxa": "Aves",
+"n": 2207
+},
+"Sterna paradisaea": {
+"common": "Arctic Tern",
+"taxa": "Aves",
+"n": 2167
+},
+"Phoebastria immutabilis": {
+"common": "Laysan Albatross",
+"taxa": "Aves",
+"n": 2161
+},
+"Tyrannus couchii": {
+"common": "Couch's Kingbird",
+"taxa": "Aves",
+"n": 2129
+},
+"Limosa haemastica": {
+"common": "Hudsonian Godwit",
+"taxa": "Aves",
+"n": 2110
+},
+"Fulica alai": {
+"common": "Hawaiian Coot",
+"taxa": "Aves",
+"n": 2073
+},
+"Oreortyx pictus": {
+"common": "Mountain Quail",
+"taxa": "Aves",
+"n": 2063
+},
+"Ammospiza maritima": {
+"common": "Seaside Sparrow",
+"taxa": "Aves",
+"n": 2056
+},
+"Phoenicopterus ruber": {
+"common": "American Flamingo",
+"taxa": "Aves",
+"n": 2050
+},
+"Crotophaga sulcirostris": {
+"common": "Groove-billed Ani",
+"taxa": "Aves",
+"n": 2036
+},
+"Buteo brachyurus": {
+"common": "Short-tailed Hawk",
+"taxa": "Aves",
+"n": 2033
+},
+"Leuconotopicus arizonae": {
+"common": "Arizona Woodpecker",
+"taxa": "Aves",
+"n": 2006
+},
+"Strix nebulosa": {
+"common": "Great Gray Owl",
+"taxa": "Aves",
+"n": 1991
+},
+"Chloroceryle americana": {
+"common": "Green Kingfisher",
+"taxa": "Aves",
+"n": 1981
+},
+"Brachyramphus marmoratus": {
+"common": "Marbled Murrelet",
+"taxa": "Aves",
+"n": 1968
+},
+"Picoides dorsalis": {
+"common": "American Three-toed Woodpecker",
+"taxa": "Aves",
+"n": 1934
+},
+"Ardenna grisea": {
+"common": "Sooty Shearwater",
+"taxa": "Aves",
+"n": 1921
+},
+"Psittacara mitratus": {
+"common": "Mitred Parakeet",
+"taxa": "Aves",
+"n": 1920
+},
+"Ammospiza nelsoni": {
+"common": "Nelson's Sparrow",
+"taxa": "Aves",
+"n": 1919
+},
+"Sula leucogaster": {
+"common": "Brown Booby",
+"taxa": "Aves",
+"n": 1903
+},
+"Calidris subruficollis": {
+"common": "Buff-breasted Sandpiper",
+"taxa": "Aves",
+"n": 1901
+},
+"Ortygornis pondicerianus": {
+"common": "Grey Francolin",
+"taxa": "Aves",
+"n": 1891
+},
+"Colaptes chrysoides": {
+"common": "Gilded Flicker",
+"taxa": "Aves",
+"n": 1887
+},
+"Gygis candida": {
+"common": "Blue-billed White-Tern",
+"taxa": "Aves",
+"n": 1886
+},
+"Chaetura vauxi": {
+"common": "Vaux's Swift",
+"taxa": "Aves",
+"n": 1884
+},
+"Ardenna pacifica": {
+"common": "Wedge-tailed Shearwater",
+"taxa": "Aves",
+"n": 1870
+},
+"Myiarchus tyrannulus": {
+"common": "Brown-crested Flycatcher",
+"taxa": "Aves",
+"n": 1866
+},
+"Fratercula arctica": {
+"common": "Atlantic Puffin",
+"taxa": "Aves",
+"n": 1865
+},
+"Empidonax flaviventris": {
+"common": "Yellow-bellied Flycatcher",
+"taxa": "Aves",
+"n": 1831
+},
+"Picoides arcticus": {
+"common": "Black-backed Woodpecker",
+"taxa": "Aves",
+"n": 1823
+},
+"Centronyx henslowii": {
+"common": "Henslow's Sparrow",
+"taxa": "Aves",
+"n": 1821
+},
+"Fulmarus glacialis": {
+"common": "Northern Fulmar",
+"taxa": "Aves",
+"n": 1816
+},
+"Psittacula krameri": {
+"common": "Rose-ringed Parakeet",
+"taxa": "Aves",
+"n": 1816
+},
+"Artemisiospiza nevadensis": {
+"common": "Sagebrush Sparrow",
+"taxa": "Aves",
+"n": 1782
+},
+"Peucaea carpalis": {
+"common": "Rufous-winged Sparrow",
+"taxa": "Aves",
+"n": 1772
+},
+"Loxia leucoptera": {
+"common": "White-winged Crossbill",
+"taxa": "Aves",
+"n": 1760
+},
+"Lagopus leucura": {
+"common": "White-tailed Ptarmigan",
+"taxa": "Aves",
+"n": 1757
+},
+"Phalacrocorax carbo": {
+"common": "Great Cormorant",
+"taxa": "Aves",
+"n": 1735
+},
+"Lophura leucomelanos": {
+"common": "Kalij Pheasant",
+"taxa": "Aves",
+"n": 1733
+},
+"Alca torda": {
+"common": "Razorbill",
+"taxa": "Aves",
+"n": 1712
+},
+"Ramosomyia violiceps": {
+"common": "Violet-crowned Hummingbird",
+"taxa": "Aves",
+"n": 1679
+},
+"Nyctidromus albicollis": {
+"common": "Common Pauraque",
+"taxa": "Aves",
+"n": 1675
+},
+"Phalaropus fulicarius": {
+"common": "Red Phalarope",
+"taxa": "Aves",
+"n": 1658
+},
+"Limnothlypis swainsonii": {
+"common": "Swainson's Warbler",
+"taxa": "Aves",
+"n": 1651
+},
+"Aphelocoma insularis": {
+"common": "Island Scrub-Jay",
+"taxa": "Aves",
+"n": 1648
+},
+"Artemisiospiza belli": {
+"common": "Bell's Sparrow",
+"taxa": "Aves",
+"n": 1645
+},
+"Vireo atricapilla": {
+"common": "Black-capped Vireo",
+"taxa": "Aves",
+"n": 1638
+},
+"Astur atricapillus": {
+"common": "American Goshawk",
+"taxa": "Aves",
+"n": 1635
+},
+"Lagopus lagopus": {
+"common": "Willow Ptarmigan",
+"taxa": "Aves",
+"n": 1621
+},
+"Ammospiza leconteii": {
+"common": "LeConte's Sparrow",
+"taxa": "Aves",
+"n": 1621
+},
+"Peucaea cassinii": {
+"common": "Cassin's Sparrow",
+"taxa": "Aves",
+"n": 1610
+},
+"Drepanis coccinea": {
+"common": "\u02bbI\u02bbiwi",
+"taxa": "Aves",
+"n": 1601
+},
+"Fregata minor": {
+"common": "Great Frigatebird",
+"taxa": "Aves",
+"n": 1591
+},
+"Chlorodrepanis virens": {
+"common": "Hawai\u02bbi \u02bbAmakihi",
+"taxa": "Aves",
+"n": 1591
+},
+"Trogon ambiguus": {
+"common": "Coppery-tailed Trogon",
+"taxa": "Aves",
+"n": 1580
+},
+"Amazona oratrix": {
+"common": "Yellow-headed Amazon",
+"taxa": "Aves",
+"n": 1577
+},
+"Crithagra mozambica": {
+"common": "Yellow-fronted Canary",
+"taxa": "Aves",
+"n": 1562
+},
+"Icterus graduacauda": {
+"common": "Audubon's Oriole",
+"taxa": "Aves",
+"n": 1542
+},
+"Toxostoma crissale": {
+"common": "Crissal Thrasher",
+"taxa": "Aves",
+"n": 1539
+},
+"Peucaea aestivalis": {
+"common": "Bachman's Sparrow",
+"taxa": "Aves",
+"n": 1536
+},
+"Strix occidentalis": {
+"common": "Spotted Owl",
+"taxa": "Aves",
+"n": 1507
+},
+"Tympanuchus phasianellus": {
+"common": "Sharp-tailed Grouse",
+"taxa": "Aves",
+"n": 1497
+},
+"Xema sabini": {
+"common": "Sabine's Gull",
+"taxa": "Aves",
+"n": 1487
+},
+"Ammospiza caudacuta": {
+"common": "Saltmarsh Sparrow",
+"taxa": "Aves",
+"n": 1484
+},
+"Lampornis clemenciae": {
+"common": "Blue-throated Mountain-gem",
+"taxa": "Aves",
+"n": 1460
+},
+"Patagioenas leucocephala": {
+"common": "White-crowned Pigeon",
+"taxa": "Aves",
+"n": 1434
+},
+"Setophaga graciae": {
+"common": "Grace's Warbler",
+"taxa": "Aves",
+"n": 1417
+},
+"Leiothlypis virginiae": {
+"common": "Virginia's Warbler",
+"taxa": "Aves",
+"n": 1384
+},
+"Empidonax alnorum": {
+"common": "Alder Flycatcher",
+"taxa": "Aves",
+"n": 1353
+},
+"Empidonax oberholseri": {
+"common": "Dusky Flycatcher",
+"taxa": "Aves",
+"n": 1337
+},
+"Fratercula corniculata": {
+"common": "Horned Puffin",
+"taxa": "Aves",
+"n": 1319
+},
+"Buteogallus anthracinus": {
+"common": "Common Black Hawk",
+"taxa": "Aves",
+"n": 1312
+},
+"Rallus elegans": {
+"common": "King Rail",
+"taxa": "Aves",
+"n": 1300
+},
+"Stercorarius parasiticus": {
+"common": "Parasitic Jaeger",
+"taxa": "Aves",
+"n": 1285
+},
+"Spizella atrogularis": {
+"common": "Black-chinned Sparrow",
+"taxa": "Aves",
+"n": 1285
+},
+"Cardellina rubrifrons": {
+"common": "Red-faced Warbler",
+"taxa": "Aves",
+"n": 1190
+},
+"Aix galericulata": {
+"common": "Mandarin Duck",
+"taxa": "Aves",
+"n": 1182
+},
+"Calidris pugnax": {
+"common": "Ruff",
+"taxa": "Aves",
+"n": 1176
+},
+"Puffinus opisthomelas": {
+"common": "Black-vented Shearwater",
+"taxa": "Aves",
+"n": 1163
+},
+"Passer montanus": {
+"common": "Eurasian Tree Sparrow",
+"taxa": "Aves",
+"n": 1158
+},
+"Poecile hudsonicus": {
+"common": "Boreal Chickadee",
+"taxa": "Aves",
+"n": 1155
+},
+"Calothorax lucifer": {
+"common": "Lucifer Hummingbird",
+"taxa": "Aves",
+"n": 1149
+},
+"Somateria spectabilis": {
+"common": "King Eider",
+"taxa": "Aves",
+"n": 1149
+},
+"Leiothrix lutea": {
+"common": "Red-billed Leiothrix",
+"taxa": "Aves",
+"n": 1116
+},
+"Lonchura atricapilla": {
+"common": "Chestnut Munia",
+"taxa": "Aves",
+"n": 1115
+},
+"Passerina versicolor": {
+"common": "Varied Bunting",
+"taxa": "Aves",
+"n": 1112
+},
+"Megaceryle torquata": {
+"common": "Ringed Kingfisher",
+"taxa": "Aves",
+"n": 1096
+},
+"Calcarius ornatus": {
+"common": "Chestnut-collared Longspur",
+"taxa": "Aves",
+"n": 1094
+},
+"Melopsittacus undulatus": {
+"common": "Budgerigar",
+"taxa": "Aves",
+"n": 1055
+},
+"Brotogeris chiriri": {
+"common": "Yellow-chevroned Parakeet",
+"taxa": "Aves",
+"n": 1047
+},
+"Sterna dougallii": {
+"common": "Roseate Tern",
+"taxa": "Aves",
+"n": 1039
+},
+"Amazona finschi": {
+"common": "Lilac-crowned Amazon",
+"taxa": "Aves",
+"n": 1033
+},
+"Anarhynchus montanus": {
+"common": "Mountain Plover",
+"taxa": "Aves",
+"n": 1014
+},
+"Tympanuchus cupido": {
+"common": "Greater Prairie-Chicken",
+"taxa": "Aves",
+"n": 1011
+},
+"Oporornis agilis": {
+"common": "Connecticut Warbler",
+"taxa": "Aves",
+"n": 1001
+},
+"Onychoprion fuscatus": {
+"common": "Sooty Tern",
+"taxa": "Aves",
+"n": 994
+},
+"Phaethon lepturus": {
+"common": "White-tailed Tropicbird",
+"taxa": "Aves",
+"n": 986
+},
+"Tyrannus crassirostris": {
+"common": "Thick-billed Kingbird",
+"taxa": "Aves",
+"n": 976
+},
+"Phaethon rubricauda": {
+"common": "Red-tailed Tropicbird",
+"taxa": "Aves",
+"n": 971
+},
+"Myiarchus tuberculifer": {
+"common": "Dusky-capped Flycatcher",
+"taxa": "Aves",
+"n": 963
+},
+"Ardenna gravis": {
+"common": "Great Shearwater",
+"taxa": "Aves",
+"n": 958
+},
+"Perdix perdix": {
+"common": "Gray Partridge",
+"taxa": "Aves",
+"n": 955
+},
+"Setophaga kirtlandii": {
+"common": "Kirtland's Warbler",
+"taxa": "Aves",
+"n": 954
+},
+"Leucosticte australis": {
+"common": "Brown-capped Rosy-Finch",
+"taxa": "Aves",
+"n": 948
+},
+"Cyrtonyx montezumae": {
+"common": "Montezuma Quail",
+"taxa": "Aves",
+"n": 936
+},
+"Icterus pectoralis": {
+"common": "Spot-breasted Oriole",
+"taxa": "Aves",
+"n": 927
+},
+"Falco femoralis": {
+"common": "Aplomado Falcon",
+"taxa": "Aves",
+"n": 916
+},
+"Phoebastria nigripes": {
+"common": "Black-footed Albatross",
+"taxa": "Aves",
+"n": 895
+},
+"Leucosticte atrata": {
+"common": "Black Rosy-Finch",
+"taxa": "Aves",
+"n": 894
+},
+"Surnia ulula": {
+"common": "Northern Hawk Owl",
+"taxa": "Aves",
+"n": 858
+},
+"Calidris ptilocnemis": {
+"common": "Rock Sandpiper",
+"taxa": "Aves",
+"n": 840
+},
+"Psittacara holochlorus": {
+"common": "Green Parakeet",
+"taxa": "Aves",
+"n": 822
+},
+"Myiodynastes luteiventris": {
+"common": "Sulphur-bellied Flycatcher",
+"taxa": "Aves",
+"n": 821
+},
+"Sula brewsteri": {
+"common": "Cocos Booby",
+"taxa": "Aves",
+"n": 820
+},
+"Rhynchophanes mccownii": {
+"common": "Thick-billed Longspur",
+"taxa": "Aves",
+"n": 814
+},
+"Chroicocephalus ridibundus": {
+"common": "Black-headed Gull",
+"taxa": "Aves",
+"n": 808
+},
+"Micrathene whitneyi": {
+"common": "Elf Owl",
+"taxa": "Aves",
+"n": 805
+},
+"Stercorarius pomarinus": {
+"common": "Pomarine Jaeger",
+"taxa": "Aves",
+"n": 803
+},
+"Aythya fuligula": {
+"common": "Tufted Duck",
+"taxa": "Aves",
+"n": 782
+},
+"Ptychoramphus aleuticus": {
+"common": "Cassin's Auklet",
+"taxa": "Aves",
+"n": 778
+},
+"Toxostoma bendirei": {
+"common": "Bendire's Thrasher",
+"taxa": "Aves",
+"n": 766
+},
+"Uria lomvia": {
+"common": "Thick-billed Murre",
+"taxa": "Aves",
+"n": 760
+},
+"Contopus pertinax": {
+"common": "Greater Pewee",
+"taxa": "Aves",
+"n": 753
+},
+"Gavia adamsii": {
+"common": "Yellow-billed Loon",
+"taxa": "Aves",
+"n": 748
+},
+"Corvus cryptoleucus": {
+"common": "Chihuahuan Raven",
+"taxa": "Aves",
+"n": 748
+},
+"Thectocercus acuticaudatus": {
+"common": "Blue-crowned Parakeet",
+"taxa": "Aves",
+"n": 745
+},
+"Anous minutus": {
+"common": "Black Noddy",
+"taxa": "Aves",
+"n": 727
+},
+"Sturnella lilianae": {
+"common": "Chihuahuan Meadowlark",
+"taxa": "Aves",
+"n": 705
+},
+"Anous stolidus": {
+"common": "Brown Noddy",
+"taxa": "Aves",
+"n": 700
+},
+"Cygnus atratus": {
+"common": "Black Swan",
+"taxa": "Aves",
+"n": 693
+},
+"Amazona autumnalis": {
+"common": "Red-lored Amazon",
+"taxa": "Aves",
+"n": 690
+},
+"Synthliboramphus antiquus": {
+"common": "Ancient Murrelet",
+"taxa": "Aves",
+"n": 689
+},
+"Pternistis erckelii": {
+"common": "Erckel's Spurfowl",
+"taxa": "Aves",
+"n": 688
+},
+"Vireo vicinior": {
+"common": "Gray Vireo",
+"taxa": "Aves",
+"n": 656
+},
+"Hydrocoloeus minutus": {
+"common": "Little Gull",
+"taxa": "Aves",
+"n": 645
+},
+"Euodice cantans": {
+"common": "African Silverbill",
+"taxa": "Aves",
+"n": 642
+},
+"Buteo solitarius": {
+"common": "Hawaiian Hawk",
+"taxa": "Aves",
+"n": 640
+},
+"Motacilla alba": {
+"common": "White Wagtail",
+"taxa": "Aves",
+"n": 618
+},
+"Stercorarius longicaudus": {
+"common": "Long-tailed Jaeger",
+"taxa": "Aves",
+"n": 603
+},
+"Oceanites oceanicus": {
+"common": "Wilson's Storm-Petrel",
+"taxa": "Aves",
+"n": 587
+},
+"Pachyramphus aglaiae": {
+"common": "Rose-throated Becard",
+"taxa": "Aves",
+"n": 587
+},
+"Camptostoma imberbe": {
+"common": "Northern Beardless-Tyrannulet",
+"taxa": "Aves",
+"n": 579
+},
+"Ardenna creatopus": {
+"common": "Pink-footed Shearwater",
+"taxa": "Aves",
+"n": 572
+},
+"Sula dactylatra": {
+"common": "Masked Booby",
+"taxa": "Aves",
+"n": 560
+},
+"Euplectes franciscanus": {
+"common": "Northern Red Bishop",
+"taxa": "Aves",
+"n": 557
+},
+"Tyrannus savana": {
+"common": "Fork-tailed Flycatcher",
+"taxa": "Aves",
+"n": 557
+},
+"Toxostoma lecontei": {
+"common": "LeConte's Thrasher",
+"taxa": "Aves",
+"n": 553
+},
+"Setophaga pitiayumi": {
+"common": "Tropical Parula",
+"taxa": "Aves",
+"n": 546
+},
+"Limosa lapponica": {
+"common": "Bar-tailed Godwit",
+"taxa": "Aves",
+"n": 541
+},
+"Myadestes obscurus": {
+"common": "\u02bbOma\u02bbo",
+"taxa": "Aves",
+"n": 508
+},
+"Peucaea botterii": {
+"common": "Botteri's Sparrow",
+"taxa": "Aves",
+"n": 508
+},
+"Anas wyvilliana": {
+"common": "Hawaiian Duck",
+"taxa": "Aves",
+"n": 494
+},
+"Branta leucopsis": {
+"common": "Barnacle Goose",
+"taxa": "Aves",
+"n": 494
+},
+"Saucerottia beryllina": {
+"common": "Berylline Hummingbird",
+"taxa": "Aves",
+"n": 492
+},
+"Chasiempis sandwichensis": {
+"common": "Hawai'i 'Elepaio",
+"taxa": "Aves",
+"n": 488
+},
+"Anthus spragueii": {
+"common": "Sprague's Pipit",
+"taxa": "Aves",
+"n": 476
+},
+"Psittacara leucophthalmus": {
+"common": "White-eyed Parakeet",
+"taxa": "Aves",
+"n": 475
+},
+"Chlorodrepanis flava": {
+"common": "O\u02bbahu \u02bbAmakihi",
+"taxa": "Aves",
+"n": 461
+},
+"Peucedramus taeniatus": {
+"common": "Olive Warbler",
+"taxa": "Aves",
+"n": 444
+},
+"Psiloscops flammeolus": {
+"common": "Flammulated Owl",
+"taxa": "Aves",
+"n": 440
+},
+"Aethia psittacula": {
+"common": "Parakeet Auklet",
+"taxa": "Aves",
+"n": 434
+},
+"Turdus rufopalliatus": {
+"common": "Rufous-backed Robin",
+"taxa": "Aves",
+"n": 434
+},
+"Oenanthe oenanthe": {
+"common": "Northern Wheatear",
+"taxa": "Aves",
+"n": 420
+},
+"Anser brachyrhynchus": {
+"common": "Pink-footed Goose",
+"taxa": "Aves",
+"n": 416
+},
+"Ara ararauna": {
+"common": "Blue-and-yellow Macaw",
+"taxa": "Aves",
+"n": 413
+},
+"Lagopus muta": {
+"common": "Rock Ptarmigan",
+"taxa": "Aves",
+"n": 410
+},
+"Numenius tahitiensis": {
+"common": "Bristle-thighed Curlew",
+"taxa": "Aves",
+"n": 401
+},
+"Alle alle": {
+"common": "Dovekie",
+"taxa": "Aves",
+"n": 397
+},
+"Aegolius funereus": {
+"common": "Boreal Owl",
+"taxa": "Aves",
+"n": 395
+},
+"Cypseloides niger": {
+"common": "Black Swift",
+"taxa": "Aves",
+"n": 393
+},
+"Carduelis carduelis": {
+"common": "European Goldfinch",
+"taxa": "Aves",
+"n": 392
+},
+"Amphispizopsis quinquestriata": {
+"common": "Five-striped Sparrow",
+"taxa": "Aves",
+"n": 392
+},
+"Calcarius pictus": {
+"common": "Smith's Longspur",
+"taxa": "Aves",
+"n": 386
+},
+"Basilinna leucotis": {
+"common": "White-eared Hummingbird",
+"taxa": "Aves",
+"n": 379
+},
+"Larus schistisagus": {
+"common": "Slaty-backed Gull",
+"taxa": "Aves",
+"n": 373
+},
+"Falco rusticolus": {
+"common": "Gyrfalcon",
+"taxa": "Aves",
+"n": 362
+},
+"Cyanocorax colliei": {
+"common": "Black-throated Magpie-Jay",
+"taxa": "Aves",
+"n": 356
+},
+"Calidris acuminata": {
+"common": "Sharp-tailed Sandpiper",
+"taxa": "Aves",
+"n": 343
+},
+"Machetornis rixosa": {
+"common": "Cattle Tyrant",
+"taxa": "Aves",
+"n": 342
+},
+"Columbina talpacoti": {
+"common": "Ruddy Ground Dove",
+"taxa": "Aves",
+"n": 340
+},
+"Catharus bicknelli": {
+"common": "Bicknell's Thrush",
+"taxa": "Aves",
+"n": 337
+},
+"Anser serrirostris": {
+"common": "Tundra Bean Goose",
+"taxa": "Aves",
+"n": 327
+},
+"Larus livens": {
+"common": "Yellow-footed Gull",
+"taxa": "Aves",
+"n": 326
+},
+"Garrulax canorus": {
+"common": "Chinese Hwamei",
+"taxa": "Aves",
+"n": 325
+},
+"Vireo altiloquus": {
+"common": "Black-whiskered Vireo",
+"taxa": "Aves",
+"n": 325
+},
+"Empidonax fulvifrons": {
+"common": "Buff-breasted Flycatcher",
+"taxa": "Aves",
+"n": 322
+},
+"Vireo flavoviridis": {
+"common": "Yellow-green Vireo",
+"taxa": "Aves",
+"n": 321
+},
+"Poecile sclateri": {
+"common": "Mexican Chickadee",
+"taxa": "Aves",
+"n": 321
+},
+"Sporophila morelleti": {
+"common": "Morelet's Seedeater",
+"taxa": "Aves",
+"n": 320
+},
+"Calidris ferruginea": {
+"common": "Curlew Sandpiper",
+"taxa": "Aves",
+"n": 316
+},
+"Periporphyrus celaeno": {
+"common": "Crimson-collared Grosbeak",
+"taxa": "Aves",
+"n": 309
+},
+"Crotophaga ani": {
+"common": "Smooth-billed Ani",
+"taxa": "Aves",
+"n": 307
+},
+"Megascops trichopsis": {
+"common": "Whiskered Screech-Owl",
+"taxa": "Aves",
+"n": 305
+},
+"Puffinus puffinus": {
+"common": "Manx Shearwater",
+"taxa": "Aves",
+"n": 302
+},
+"Amazona albifrons": {
+"common": "White-fronted Amazon",
+"taxa": "Aves",
+"n": 294
+},
+"Glaucidium brasilianum": {
+"common": "Ferruginous Pygmy-Owl",
+"taxa": "Aves",
+"n": 290
+},
+"Coccyzus minor": {
+"common": "Mangrove Cuckoo",
+"taxa": "Aves",
+"n": 288
+},
+"Hemignathus wilsoni": {
+"common": "\u02bbAkiapola\u02bbau",
+"taxa": "Aves",
+"n": 286
+},
+"Chasiempis sclateri": {
+"common": "Kaua'i 'Elepaio",
+"taxa": "Aves",
+"n": 284
+},
+"Spatula querquedula": {
+"common": "Garganey",
+"taxa": "Aves",
+"n": 281
+},
+"Tarsiger cyanurus": {
+"common": "Red-flanked Bluetail",
+"taxa": "Aves",
+"n": 280
+},
+"Urile urile": {
+"common": "Red-faced Cormorant",
+"taxa": "Aves",
+"n": 280
+},
+"Centronyx bairdii": {
+"common": "Baird's Sparrow",
+"taxa": "Aves",
+"n": 275
+},
+"Tympanuchus pallidicinctus": {
+"common": "Lesser Prairie-Chicken",
+"taxa": "Aves",
+"n": 273
+},
+"Calonectris borealis": {
+"common": "Cory's Shearwater",
+"taxa": "Aves",
+"n": 272
+},
+"Cyanoliseus patagonus": {
+"common": "Burrowing Parakeet",
+"taxa": "Aves",
+"n": 268
+},
+"Ardenna tenuirostris": {
+"common": "Short-tailed Shearwater",
+"taxa": "Aves",
+"n": 266
+},
+"Loxops mana": {
+"common": "Hawaii Creeper",
+"taxa": "Aves",
+"n": 263
+},
+"Anser canagicus": {
+"common": "Emperor Goose",
+"taxa": "Aves",
+"n": 262
+},
+"Cyanocorax morio": {
+"common": "Brown Jay",
+"taxa": "Aves",
+"n": 251
+},
+"Molothrus bonariensis": {
+"common": "Shiny Cowbird",
+"taxa": "Aves",
+"n": 247
+},
+"Coturnicops noveboracensis": {
+"common": "Yellow Rail",
+"taxa": "Aves",
+"n": 246
+},
+"Piranga bidentata": {
+"common": "Flame-colored Tanager",
+"taxa": "Aves",
+"n": 244
+},
+"Hydrobates leucorhous": {
+"common": "Leach's Storm-Petrel",
+"taxa": "Aves",
+"n": 240
+},
+"Jacana spinosa": {
+"common": "Northern Jacana",
+"taxa": "Aves",
+"n": 236
+},
+"Amazona amazonica": {
+"common": "Orange-winged Amazon",
+"taxa": "Aves",
+"n": 236
+},
+"Vanellus vanellus": {
+"common": "Northern Lapwing",
+"taxa": "Aves",
+"n": 234
+},
+"Rupornis magnirostris": {
+"common": "Roadside Hawk",
+"taxa": "Aves",
+"n": 223
+},
+"Daptrius chimachima": {
+"common": "Yellow-headed Caracara",
+"taxa": "Aves",
+"n": 221
+},
+"Basileuterus rufifrons": {
+"common": "Rufous-capped Warbler",
+"taxa": "Aves",
+"n": 220
+},
+"Antrostomus arizonae": {
+"common": "Mexican Whip-poor-will",
+"taxa": "Aves",
+"n": 215
+},
+"Onychoprion anaethetus": {
+"common": "Bridled Tern",
+"taxa": "Aves",
+"n": 213
+},
+"Setophaga petechia": {
+"common": "Mangrove Yellow Warbler",
+"taxa": "Aves",
+"n": 209
+},
+"Aethia pusilla": {
+"common": "Least Auklet",
+"taxa": "Aves",
+"n": 208
+},
+"Hydrobates furcatus": {
+"common": "Fork-tailed Storm-Petrel",
+"taxa": "Aves",
+"n": 207
+},
+"Chondrohierax uncinatus": {
+"common": "Hook-billed Kite",
+"taxa": "Aves",
+"n": 206
+},
+"Fringilla montifringilla": {
+"common": "Brambling",
+"taxa": "Aves",
+"n": 204
+},
+"Laterallus jamaicensis": {
+"common": "Black Rail",
+"taxa": "Aves",
+"n": 202
+},
+"Coturnix japonica": {
+"common": "Japanese Quail",
+"taxa": "Aves",
+"n": 201
+},
+"Alauda arvensis": {
+"common": "Eurasian Skylark",
+"taxa": "Aves",
+"n": 199
+},
+"Patagioenas flavirostris": {
+"common": "Red-billed Pigeon",
+"taxa": "Aves",
+"n": 198
+},
+"Ara severus": {
+"common": "Chestnut-fronted Macaw",
+"taxa": "Aves",
+"n": 197
+},
+"Loxops coccineus": {
+"common": "Hawaii \u02bbAkepa",
+"taxa": "Aves",
+"n": 191
+},
+"Aethia cristatella": {
+"common": "Crested Auklet",
+"taxa": "Aves",
+"n": 189
+},
+"Brachyramphus brevirostris": {
+"common": "Kittlitz's Murrelet",
+"taxa": "Aves",
+"n": 188
+},
+"Basileuterus culicivorus": {
+"common": "Golden-crowned Warbler",
+"taxa": "Aves",
+"n": 184
+},
+"Larus dominicanus": {
+"common": "Kelp Gull",
+"taxa": "Aves",
+"n": 182
+},
+"Falco rufigularis": {
+"common": "Bat Falcon",
+"taxa": "Aves",
+"n": 181
+},
+"Rhodostethia rosea": {
+"common": "Ross's Gull",
+"taxa": "Aves",
+"n": 178
+},
+"Nymphicus hollandicus": {
+"common": "Cockatiel",
+"taxa": "Aves",
+"n": 175
+},
+"Sula granti": {
+"common": "Nazca Booby",
+"taxa": "Aves",
+"n": 173
+},
+"Polysticta stelleri": {
+"common": "Steller's Eider",
+"taxa": "Aves",
+"n": 171
+},
+"Horornis diphone": {
+"common": "Japanese Bush Warbler",
+"taxa": "Aves",
+"n": 171
+},
+"Charadrius hiaticula": {
+"common": "Common Ringed Plover",
+"taxa": "Aves",
+"n": 169
+},
+"Larus vegae": {
+"common": "Vega Gull",
+"taxa": "Aves",
+"n": 168
+},
+"Icterus pustulatus": {
+"common": "Streak-backed Oriole",
+"taxa": "Aves",
+"n": 167
+},
+"Phylloscopus borealis": {
+"common": "Arctic Warbler",
+"taxa": "Aves",
+"n": 167
+},
+"Chasiempis ibidis": {
+"common": "O'ahu 'Elepaio",
+"taxa": "Aves",
+"n": 166
+},
+"Calidris ruficollis": {
+"common": "Red-necked Stint",
+"taxa": "Aves",
+"n": 162
+},
+"Leiothlypis crissalis": {
+"common": "Colima Warbler",
+"taxa": "Aves",
+"n": 162
+},
+"Estrilda melpoda": {
+"common": "Orange-cheeked Waxbill",
+"taxa": "Aves",
+"n": 158
+},
+"Myioborus miniatus": {
+"common": "Slate-throated Whitestart",
+"taxa": "Aves",
+"n": 156
+},
+"Anthus cervinus": {
+"common": "Red-throated Pipit",
+"taxa": "Aves",
+"n": 153
+},
+"Calidris minuta": {
+"common": "Little Stint",
+"taxa": "Aves",
+"n": 150
+},
+"Loxia sinesciuris": {
+"common": "Cassia Crossbill",
+"taxa": "Aves",
+"n": 150
+},
+"Sula nebouxii": {
+"common": "Blue-footed Booby",
+"taxa": "Aves",
+"n": 148
+},
+"Taeniopygia guttata": {
+"common": "Zebra Finch",
+"taxa": "Aves",
+"n": 148
+},
+"Paroreomyza montana": {
+"common": "Maui \u02bbAlauahio",
+"taxa": "Aves",
+"n": 144
+},
+"Cygnus cygnus": {
+"common": "Whooper Swan",
+"taxa": "Aves",
+"n": 138
+},
+"Synthliboramphus scrippsi": {
+"common": "Scripps's Murrelet",
+"taxa": "Aves",
+"n": 138
+},
+"Larus canus": {
+"common": "Common Gull",
+"taxa": "Aves",
+"n": 137
+},
+"Polioptila nigriceps": {
+"common": "Black-capped Gnatcatcher",
+"taxa": "Aves",
+"n": 137
+},
+"Centrocercus minimus": {
+"common": "Gunnison Sage-Grouse",
+"taxa": "Aves",
+"n": 135
+},
+"Rissa brevirostris": {
+"common": "Red-legged Kittiwake",
+"taxa": "Aves",
+"n": 135
+},
+"Grus grus": {
+"common": "Common Crane",
+"taxa": "Aves",
+"n": 134
+},
+"Haliaeetus pelagicus": {
+"common": "Steller's Sea-Eagle",
+"taxa": "Aves",
+"n": 133
+},
+"Gavia arctica": {
+"common": "Arctic Loon",
+"taxa": "Aves",
+"n": 130
+},
+"Somateria fischeri": {
+"common": "Spectacled Eider",
+"taxa": "Aves",
+"n": 129
+},
+"Loxioides bailleui": {
+"common": "Palila",
+"taxa": "Aves",
+"n": 129
+},
+"Motacilla tschutschensis": {
+"common": "Eastern Yellow Wagtail",
+"taxa": "Aves",
+"n": 127
+},
+"Ardenna bulleri": {
+"common": "Buller's Shearwater",
+"taxa": "Aves",
+"n": 127
+},
+"Anarhynchus mongolus": {
+"common": "Siberian Sand-Plover",
+"taxa": "Aves",
+"n": 127
+},
+"Mitrephanes phaeocercus": {
+"common": "Tawny Tufted-Flycatcher",
+"taxa": "Aves",
+"n": 125
+},
+"Onychoprion aleuticus": {
+"common": "Aleutian Tern",
+"taxa": "Aves",
+"n": 124
+},
+"Myiozetetes similis": {
+"common": "Social Flycatcher",
+"taxa": "Aves",
+"n": 121
+},
+"Pagophila eburnea": {
+"common": "Ivory Gull",
+"taxa": "Aves",
+"n": 120
+},
+"Amandava amandava": {
+"common": "Red Avadavat",
+"taxa": "Aves",
+"n": 120
+},
+"Luscinia svecica": {
+"common": "Bluethroat",
+"taxa": "Aves",
+"n": 118
+},
+"Mimus gundlachii": {
+"common": "Bahama Mockingbird",
+"taxa": "Aves",
+"n": 118
+},
+"Strix virgata": {
+"common": "Mottled Owl",
+"taxa": "Aves",
+"n": 111
+},
+"Phaetusa simplex": {
+"common": "Large-billed Tern",
+"taxa": "Aves",
+"n": 109
+},
+"Pachyramphus major": {
+"common": "Gray-collared Becard",
+"taxa": "Aves",
+"n": 108
+},
+"Egretta garzetta": {
+"common": "Little Egret",
+"taxa": "Aves",
+"n": 107
+},
+"Tadorna ferruginea": {
+"common": "Ruddy Shelduck",
+"taxa": "Aves",
+"n": 107
+},
+"Pheucticus chrysopeplus": {
+"common": "Yellow Grosbeak",
+"taxa": "Aves",
+"n": 105
+},
+"Leucophaeus modestus": {
+"common": "Gray Gull",
+"taxa": "Aves",
+"n": 105
+},
+"Tringa glareola": {
+"common": "Wood Sandpiper",
+"taxa": "Aves",
+"n": 104
+},
+"Myiarchus sagrae": {
+"common": "La Sagra's Flycatcher",
+"taxa": "Aves",
+"n": 103
+},
+"Heliomaster constantii": {
+"common": "Plain-capped Starthroat",
+"taxa": "Aves",
+"n": 102
+},
+"Euthlypis lachrymosa": {
+"common": "Fan-tailed Warbler",
+"taxa": "Aves",
+"n": 101
+},
+"Cyanocompsa parellina": {
+"common": "Blue Bunting",
+"taxa": "Aves",
+"n": 100
+},
+"Stercorarius maccormicki": {
+"common": "South Polar Skua",
+"taxa": "Aves",
+"n": 100
+},
+"Cuculus canorus": {
+"common": "Common Cuckoo",
+"taxa": "Aves",
+"n": 98
+},
+"Melanospiza bicolor": {
+"common": "Black-faced Grassquit",
+"taxa": "Aves",
+"n": 97
+},
+"Brotogeris versicolurus": {
+"common": "White-winged Parakeet",
+"taxa": "Aves",
+"n": 96
+},
+"Francolinus francolinus": {
+"common": "Black Francolin",
+"taxa": "Aves",
+"n": 94
+},
+"Hydrobates homochroa": {
+"common": "Ashy Storm-Petrel",
+"taxa": "Aves",
+"n": 94
+},
+"Coereba flaveola": {
+"common": "Bananaquit",
+"taxa": "Aves",
+"n": 93
+},
+"Pardirallus maculatus": {
+"common": "Spotted Rail",
+"taxa": "Aves",
+"n": 90
+},
+"Pterodroma sandwichensis": {
+"common": "Hawaiian Petrel",
+"taxa": "Aves",
+"n": 88
+},
+"Tringa brevipes": {
+"common": "Grey-tailed Tattler",
+"taxa": "Aves",
+"n": 87
+},
+"Phaethon aethereus": {
+"common": "Red-billed Tropicbird",
+"taxa": "Aves",
+"n": 86
+},
+"Chordeiles gundlachii": {
+"common": "Antillean Nighthawk",
+"taxa": "Aves",
+"n": 86
+},
+"Euptilotis neoxenus": {
+"common": "Eared Quetzal",
+"taxa": "Aves",
+"n": 85
+},
+"Schoeniclus rusticus": {
+"common": "Rustic Bunting",
+"taxa": "Aves",
+"n": 84
+},
+"Chrysolophus pictus": {
+"common": "Golden Pheasant",
+"taxa": "Aves",
+"n": 83
+},
+"Chlidonias leucopterus": {
+"common": "White-winged Tern",
+"taxa": "Aves",
+"n": 83
+},
+"Legatus leucophaius": {
+"common": "Piratic Flycatcher",
+"taxa": "Aves",
+"n": 83
+},
+"Bubo bubo": {
+"common": "Eurasian Eagle-Owl",
+"taxa": "Aves",
+"n": 83
+},
+"Hydrobates melania": {
+"common": "Black Storm-Petrel",
+"taxa": "Aves",
+"n": 83
+},
+"Gracula religiosa": {
+"common": "Common Hill Myna",
+"taxa": "Aves",
+"n": 82
+},
+"Anthus hodgsoni": {
+"common": "Olive-backed Pipit",
+"taxa": "Aves",
+"n": 81
+},
+"Pterocles exustus": {
+"common": "Chestnut-bellied Sandgrouse",
+"taxa": "Aves",
+"n": 77
+},
+"Colibri thalassinus": {
+"common": "Mexican Violetear",
+"taxa": "Aves",
+"n": 77
+},
+"Tadorna tadorna": {
+"common": "Common Shelduck",
+"taxa": "Aves",
+"n": 76
+},
+"Spindalis zena": {
+"common": "Western Spindalis",
+"taxa": "Aves",
+"n": 76
+},
+"Phoenicopterus chilensis": {
+"common": "Chilean Flamingo",
+"taxa": "Aves",
+"n": 75
+},
+"Monticola solitarius": {
+"common": "Blue Rock-Thrush",
+"taxa": "Aves",
+"n": 75
+},
+"Magumma parva": {
+"common": "'Anianiau",
+"taxa": "Aves",
+"n": 75
+},
+"Mareca falcata": {
+"common": "Falcated Duck",
+"taxa": "Aves",
+"n": 75
+},
+"Corvus imparatus": {
+"common": "Tamaulipas Crow",
+"taxa": "Aves",
+"n": 74
+},
+"Myiarchus nuttingi": {
+"common": "Nutting's Flycatcher",
+"taxa": "Aves",
+"n": 74
+},
+"Glaucestrilda caerulescens": {
+"common": "Lavender Waxbill",
+"taxa": "Aves",
+"n": 74
+},
+"Vireo crassirostris": {
+"common": "Thick-billed Vireo",
+"taxa": "Aves",
+"n": 73
+},
+"Schoeniclus pusillus": {
+"common": "Little Bunting",
+"taxa": "Aves",
+"n": 73
+},
+"Cacatua moluccensis": {
+"common": "Salmon-crested Cockatoo",
+"taxa": "Aves",
+"n": 72
+},
+"Streptopelia roseogrisea": {
+"common": "African Collared-Dove",
+"taxa": "Aves",
+"n": 70
+},
+"Anser fabalis": {
+"common": "Taiga Bean Goose",
+"taxa": "Aves",
+"n": 70
+},
+"Empidonomus varius": {
+"common": "Variegated Flycatcher",
+"taxa": "Aves",
+"n": 70
+},
+"Chlorodrepanis stejnegeri": {
+"common": "Kaua\u02bbi \u02bbAmakihi",
+"taxa": "Aves",
+"n": 70
+},
+"Turdus assimilis": {
+"common": "White-throated Thrush",
+"taxa": "Aves",
+"n": 68
+},
+"Lonchura malacca": {
+"common": "Tricolored Munia",
+"taxa": "Aves",
+"n": 68
+},
+"Serinus canaria": {
+"common": "Island Canary",
+"taxa": "Aves",
+"n": 66
+},
+"Plectrophenax hyperboreus": {
+"common": "McKay's Bunting",
+"taxa": "Aves",
+"n": 66
+},
+"Buteogallus urubitinga": {
+"common": "Great Black Hawk",
+"taxa": "Aves",
+"n": 63
+},
+"Callonetta leucophrys": {
+"common": "Ringed Teal",
+"taxa": "Aves",
+"n": 63
+},
+"Anas bahamensis": {
+"common": "White-cheeked Pintail",
+"taxa": "Aves",
+"n": 62
+},
+"Cyanerpes cyaneus": {
+"common": "Red-legged Honeycreeper",
+"taxa": "Aves",
+"n": 62
+},
+"Bulweria bulwerii": {
+"common": "Bulwer's Petrel",
+"taxa": "Aves",
+"n": 61
+},
+"Larus crassirostris": {
+"common": "Black-tailed Gull",
+"taxa": "Aves",
+"n": 61
+},
+"Nomonyx dominicus": {
+"common": "Masked Duck",
+"taxa": "Aves",
+"n": 60
+},
+"Melanotis caerulescens": {
+"common": "Blue Mockingbird",
+"taxa": "Aves",
+"n": 60
+},
+"Hydrobates tethys": {
+"common": "Wedge-rumped Storm-Petrel",
+"taxa": "Aves",
+"n": 60
+},
+"Contopus caribaeus": {
+"common": "Cuban Pewee",
+"taxa": "Aves",
+"n": 57
+},
+"Vanellus chilensis": {
+"common": "Southern Lapwing",
+"taxa": "Aves",
+"n": 56
+},
+"Turdus plumbeus": {
+"common": "Western Red-legged Thrush",
+"taxa": "Aves",
+"n": 56
+},
+"Muscicapa sibirica": {
+"common": "Dark-sided Flycatcher",
+"taxa": "Aves",
+"n": 56
+},
+"Streptopelia orientalis": {
+"common": "Oriental Turtle-Dove",
+"taxa": "Aves",
+"n": 55
+},
+"Xenus cinereus": {
+"common": "Terek Sandpiper",
+"taxa": "Aves",
+"n": 53
+},
+"Tiaris olivaceus": {
+"common": "Yellow-faced Grassquit",
+"taxa": "Aves",
+"n": 53
+},
+"Antrostomus ridgwayi": {
+"common": "Buff-collared Nightjar",
+"taxa": "Aves",
+"n": 53
+},
+"Myadestes palmeri": {
+"common": "Puaiohi",
+"taxa": "Aves",
+"n": 51
+},
+"Puffinus lherminieri": {
+"common": "Sargasso Shearwater",
+"taxa": "Aves",
+"n": 51
+},
+"Aethia pygmaea": {
+"common": "Whiskered Auklet",
+"taxa": "Aves",
+"n": 50
+},
+"Netta rufina": {
+"common": "Red-crested Pochard",
+"taxa": "Aves",
+"n": 50
+},
+"Creagrus furcatus": {
+"common": "Swallow-tailed Gull",
+"taxa": "Aves",
+"n": 48
+},
+"Hydrobates microsoma": {
+"common": "Least Storm-Petrel",
+"taxa": "Aves",
+"n": 48
+},
+"Anser indicus": {
+"common": "Bar-headed Goose",
+"taxa": "Aves",
+"n": 47
+},
+"Agapornis personatus": {
+"common": "Yellow-collared Lovebird",
+"taxa": "Aves",
+"n": 45
+},
+"Mareca sibilatrix": {
+"common": "Chiloe Wigeon",
+"taxa": "Aves",
+"n": 45
+},
+"Telespiza cantans": {
+"common": "Laysan Finch",
+"taxa": "Aves",
+"n": 44
+},
+"Phylloscopus fuscatus": {
+"common": "Dusky Warbler",
+"taxa": "Aves",
+"n": 44
+},
+"Calonectris diomedea": {
+"common": "Scopoli's Shearwater",
+"taxa": "Aves",
+"n": 44
+},
+"Tigrisoma mexicanum": {
+"common": "Bare-throated Tiger-Heron",
+"taxa": "Aves",
+"n": 43
+},
+"Corvus splendens": {
+"common": "House Crow",
+"taxa": "Aves",
+"n": 43
+},
+"Turdus iliacus": {
+"common": "Redwing",
+"taxa": "Aves",
+"n": 43
+},
+"Saxicola stejnegeri": {
+"common": "Amur Stonechat",
+"taxa": "Aves",
+"n": 43
+},
+"Chloroceryle amazona": {
+"common": "Amazon Kingfisher",
+"taxa": "Aves",
+"n": 42
+},
+"Tringa nebularia": {
+"common": "Common Greenshank",
+"taxa": "Aves",
+"n": 42
+},
+"Anas laysanensis": {
+"common": "Laysan Duck",
+"taxa": "Aves",
+"n": 42
+},
+"Empidonax affinis": {
+"common": "Pine Flycatcher",
+"taxa": "Aves",
+"n": 42
+},
+"Anthracothorax prevostii": {
+"common": "Green-breasted Mango",
+"taxa": "Aves",
+"n": 41
+},
+"Phylloscopus sibilatrix": {
+"common": "Wood Warbler",
+"taxa": "Aves",
+"n": 41
+},
+"Agapornis fischeri": {
+"common": "Fischer's Lovebird",
+"taxa": "Aves",
+"n": 40
+},
+"Parus major": {
+"common": "Great Tit",
+"taxa": "Aves",
+"n": 37
+},
+"Fregata ariel": {
+"common": "Lesser Frigatebird",
+"taxa": "Aves",
+"n": 36
+},
+"Thryophilus sinaloa": {
+"common": "Sinaloa Wren",
+"taxa": "Aves",
+"n": 35
+},
+"Tetraogallus himalayensis": {
+"common": "Himalayan Snowcock",
+"taxa": "Aves",
+"n": 34
+},
+"Zenaida aurita": {
+"common": "Zenaida Dove",
+"taxa": "Aves",
+"n": 34
+},
+"Limosa limosa": {
+"common": "Black-tailed Godwit",
+"taxa": "Aves",
+"n": 34
+},
+"Phoebastria albatrus": {
+"common": "Short-tailed Albatross",
+"taxa": "Aves",
+"n": 34
+},
+"Geopelia cuneata": {
+"common": "Diamond Dove",
+"taxa": "Aves",
+"n": 32
+},
+"Pterorhinus pectoralis": {
+"common": "Greater Necklaced Laughingthrush",
+"taxa": "Aves",
+"n": 32
+},
+"Tringa stagnatilis": {
+"common": "Marsh Sandpiper",
+"taxa": "Aves",
+"n": 31
+},
+"Elaenia parvirostris": {
+"common": "Small-billed Elaenia",
+"taxa": "Aves",
+"n": 31
+},
+"Icterus wagleri": {
+"common": "Black-vented Oriole",
+"taxa": "Aves",
+"n": 30
+},
+"Oreothlypis superciliosa": {
+"common": "Crescent-chested Warbler",
+"taxa": "Aves",
+"n": 30
+},
+"Progne chalybea": {
+"common": "Gray-breasted Martin",
+"taxa": "Aves",
+"n": 29
+},
+"Puffinus newelli": {
+"common": "Newell's Shearwater",
+"taxa": "Aves",
+"n": 29
+},
+"Phylloscopus trochilus": {
+"common": "Willow Warbler",
+"taxa": "Aves",
+"n": 29
+},
+"Tringa erythropus": {
+"common": "Spotted Redshank",
+"taxa": "Aves",
+"n": 28
+},
+"Pluvialis apricaria": {
+"common": "European Golden-Plover",
+"taxa": "Aves",
+"n": 28
+},
+"Icterus abeillei": {
+"common": "Black-backed Oriole",
+"taxa": "Aves",
+"n": 28
+},
+"Onychoprion lunatus": {
+"common": "Gray-backed Tern",
+"taxa": "Aves",
+"n": 28
+},
+"Hydrobates castro": {
+"common": "Band-rumped Storm-Petrel",
+"taxa": "Aves",
+"n": 28
+},
+"Synthliboramphus craveri": {
+"common": "Craveri's Murrelet",
+"taxa": "Aves",
+"n": 27
+},
+"Prunella montanella": {
+"common": "Siberian Accentor",
+"taxa": "Aves",
+"n": 27
+},
+"Chlidonias hybrida": {
+"common": "Whiskered Tern",
+"taxa": "Aves",
+"n": 27
+},
+"Amazona ochrocephala": {
+"common": "Yellow-crowned Amazon",
+"taxa": "Aves",
+"n": 26
+},
+"Cacatua goffiniana": {
+"common": "Tanimbar Corella",
+"taxa": "Aves",
+"n": 26
+},
+"Sibirionetta formosa": {
+"common": "Baikal Teal",
+"taxa": "Aves",
+"n": 26
+},
+"Melanitta nigra": {
+"common": "Common Scoter",
+"taxa": "Aves",
+"n": 25
+},
+"Spermestes cucullata": {
+"common": "Bronze Mannikin",
+"taxa": "Aves",
+"n": 25
+},
+"Pterodroma hypoleuca": {
+"common": "Bonin Petrel",
+"taxa": "Aves",
+"n": 24
+},
+"Tachornis phoenicobia": {
+"common": "Antillean Palm Swift",
+"taxa": "Aves",
+"n": 23
+},
+"Dendrocygna viduata": {
+"common": "White-faced Whistling-Duck",
+"taxa": "Aves",
+"n": 23
+},
+"Coccothraustes coccothraustes": {
+"common": "Hawfinch",
+"taxa": "Aves",
+"n": 23
+},
+"Loxops caeruleirostris": {
+"common": "\u02bbAkeke\u02bbe",
+"taxa": "Aves",
+"n": 23
+},
+"Pyrrhura molinae": {
+"common": "Green-cheeked Parakeet",
+"taxa": "Aves",
+"n": 23
+},
+"Odocoileus virginianus": {
+"common": "White-tailed Deer",
+"taxa": "Mammalia",
+"n": 342220
+},
+"Sciurus carolinensis": {
+"common": "Eastern Gray Squirrel",
+"taxa": "Mammalia",
+"n": 307138
+},
+"Sciurus niger": {
+"common": "Eastern Fox Squirrel",
+"taxa": "Mammalia",
+"n": 169023
+},
+"Odocoileus hemionus": {
+"common": "Mule Deer",
+"taxa": "Mammalia",
+"n": 166465
+},
+"Sylvilagus floridanus": {
+"common": "Eastern Cottontail",
+"taxa": "Mammalia",
+"n": 151131
+},
+"Procyon lotor": {
+"common": "Common Raccoon",
+"taxa": "Mammalia",
+"n": 143619
+},
+"Canis latrans": {
+"common": "Coyote",
+"taxa": "Mammalia",
+"n": 109723
+},
+"Tamias striatus": {
+"common": "Eastern Chipmunk",
+"taxa": "Mammalia",
+"n": 78238
+},
+"Didelphis virginiana": {
+"common": "Virginia Opossum",
+"taxa": "Mammalia",
+"n": 64921
+},
+"Otospermophilus beecheyi": {
+"common": "California Ground Squirrel",
+"taxa": "Mammalia",
+"n": 61809
+},
+"Castor canadensis": {
+"common": "American Beaver",
+"taxa": "Mammalia",
+"n": 54389
+},
+"Ursus americanus": {
+"common": "American Black Bear",
+"taxa": "Mammalia",
+"n": 52933
+},
+"Vulpes vulpes": {
+"common": "Red Fox",
+"taxa": "Mammalia",
+"n": 51054
+},
+"Cervus canadensis": {
+"common": "Wapiti",
+"taxa": "Mammalia",
+"n": 50145
+},
+"Marmota monax": {
+"common": "Groundhog",
+"taxa": "Mammalia",
+"n": 47600
+},
+"Sylvilagus audubonii": {
+"common": "Desert Cottontail",
+"taxa": "Mammalia",
+"n": 45872
+},
+"Tamiasciurus hudsonicus": {
+"common": "American Red Squirrel",
+"taxa": "Mammalia",
+"n": 42979
+},
+"Lynx rufus": {
+"common": "Bobcat",
+"taxa": "Mammalia",
+"n": 42544
+},
+"Phoca vitulina": {
+"common": "Harbor Seal",
+"taxa": "Mammalia",
+"n": 38952
+},
+"Mephitis mephitis": {
+"common": "Striped Skunk",
+"taxa": "Mammalia",
+"n": 37552
+},
+"Felis catus": {
+"common": "Domestic Cat",
+"taxa": "Mammalia",
+"n": 37282
+},
+"Zalophus californianus": {
+"common": "California Sea Lion",
+"taxa": "Mammalia",
+"n": 35663
+},
+"Dasypus mexicanus": {
+"common": "Mexican Long-nosed Armadillo",
+"taxa": "Mammalia",
+"n": 35087
+},
+"Urocyon cinereoargenteus": {
+"common": "Gray Fox",
+"taxa": "Mammalia",
+"n": 33093
+},
+"Alces alces": {
+"common": "Moose",
+"taxa": "Mammalia",
+"n": 30776
+},
+"Ondatra zibethicus": {
+"common": "Muskrat",
+"taxa": "Mammalia",
+"n": 30151
+},
+"Ovis canadensis": {
+"common": "Bighorn Sheep",
+"taxa": "Mammalia",
+"n": 24910
+},
+"Lontra canadensis": {
+"common": "North American River Otter",
+"taxa": "Mammalia",
+"n": 24817
+},
+"Bos bison": {
+"common": "American Bison",
+"taxa": "Mammalia",
+"n": 24661
+},
+"Antilocapra americana": {
+"common": "Pronghorn",
+"taxa": "Mammalia",
+"n": 23735
+},
+"Callospermophilus lateralis": {
+"common": "Common Golden-mantled Ground Squirrel",
+"taxa": "Mammalia",
+"n": 23313
+},
+"Lepus californicus": {
+"common": "Black-tailed Jackrabbit",
+"taxa": "Mammalia",
+"n": 20855
+},
+"Erethizon dorsatum": {
+"common": "North American Porcupine",
+"taxa": "Mammalia",
+"n": 20840
+},
+"Sciurus griseus": {
+"common": "Western Gray Squirrel",
+"taxa": "Mammalia",
+"n": 20583
+},
+"Marmota flaviventris": {
+"common": "Yellow-bellied Marmot",
+"taxa": "Mammalia",
+"n": 19612
+},
+"Otospermophilus variegatus": {
+"common": "Rock Squirrel",
+"taxa": "Mammalia",
+"n": 19587
+},
+"Cynomys ludovicianus": {
+"common": "Black-tailed Prairie Dog",
+"taxa": "Mammalia",
+"n": 16908
+},
+"Enhydra lutris": {
+"common": "Sea Otter",
+"taxa": "Mammalia",
+"n": 16616
+},
+"Sus scrofa": {
+"common": "Wild Boar",
+"taxa": "Mammalia",
+"n": 15071
+},
+"Tamiasciurus douglasii": {
+"common": "Douglas's Squirrel",
+"taxa": "Mammalia",
+"n": 15019
+},
+"Megaptera novaeangliae": {
+"common": "Humpback Whale",
+"taxa": "Mammalia",
+"n": 14017
+},
+"Neogale vison": {
+"common": "American Mink",
+"taxa": "Mammalia",
+"n": 12301
+},
+"Blarina brevicauda": {
+"common": "Northern Short-tailed Shrew",
+"taxa": "Mammalia",
+"n": 12290
+},
+"Mirounga angustirostris": {
+"common": "Northern Elephant Seal",
+"taxa": "Mammalia",
+"n": 12024
+},
+"Ochotona princeps": {
+"common": "American Pika",
+"taxa": "Mammalia",
+"n": 11609
+},
+"Sylvilagus palustris": {
+"common": "Marsh Rabbit",
+"taxa": "Mammalia",
+"n": 11484
+},
+"Pecari tajacu": {
+"common": "Collared Peccary",
+"taxa": "Mammalia",
+"n": 11252
+},
+"Sylvilagus bachmani": {
+"common": "Brush Rabbit",
+"taxa": "Mammalia",
+"n": 10641
+},
+"Myocastor coypus": {
+"common": "Coypu",
+"taxa": "Mammalia",
+"n": 10608
+},
+"Trichechus manatus": {
+"common": "West Indian Manatee",
+"taxa": "Mammalia",
+"n": 10423
+},
+"Puma concolor": {
+"common": "Mountain Lion",
+"taxa": "Mammalia",
+"n": 9514
+},
+"Tursiops truncatus": {
+"common": "Common Bottlenose Dolphin",
+"taxa": "Mammalia",
+"n": 9511
+},
+"Equus caballus": {
+"common": "Domestic Horse",
+"taxa": "Mammalia",
+"n": 8433
+},
+"Oreamnos americanus": {
+"common": "Mountain Goat",
+"taxa": "Mammalia",
+"n": 8095
+},
+"Ursus arctos": {
+"common": "Brown Bear",
+"taxa": "Mammalia",
+"n": 7974
+},
+"Rattus norvegicus": {
+"common": "Brown Rat",
+"taxa": "Mammalia",
+"n": 7585
+},
+"Lepus americanus": {
+"common": "Snowshoe Hare",
+"taxa": "Mammalia",
+"n": 7482
+},
+"Otospermophilus douglasii": {
+"common": "Douglas's Ground Squirrel",
+"taxa": "Mammalia",
+"n": 7365
+},
+"Ammospermophilus leucurus": {
+"common": "White-tailed Antelope Squirrel",
+"taxa": "Mammalia",
+"n": 6970
+},
+"Eptesicus fuscus": {
+"common": "Big Brown Bat",
+"taxa": "Mammalia",
+"n": 6585
+},
+"Sigmodon hispidus": {
+"common": "Hispid Cotton Rat",
+"taxa": "Mammalia",
+"n": 5808
+},
+"Eumetopias jubatus": {
+"common": "Steller Sea Lion",
+"taxa": "Mammalia",
+"n": 5602
+},
+"Ictidomys tridecemlineatus": {
+"common": "Thirteen-lined Ground Squirrel",
+"taxa": "Mammalia",
+"n": 5285
+},
+"Marmota caligata": {
+"common": "Hoary Marmot",
+"taxa": "Mammalia",
+"n": 5042
+},
+"Taxidea taxus": {
+"common": "American Badger",
+"taxa": "Mammalia",
+"n": 4907
+},
+"Neotamias townsendii": {
+"common": "Townsend's Chipmunk",
+"taxa": "Mammalia",
+"n": 4700
+},
+"Neogale frenata": {
+"common": "Long-tailed Weasel",
+"taxa": "Mammalia",
+"n": 4675
+},
+"Sylvilagus aquaticus": {
+"common": "Swamp Rabbit",
+"taxa": "Mammalia",
+"n": 4602
+},
+"Equus asinus": {
+"common": "Donkey",
+"taxa": "Mammalia",
+"n": 4563
+},
+"Scalopus aquaticus": {
+"common": "Eastern Mole",
+"taxa": "Mammalia",
+"n": 4557
+},
+"Urocitellus armatus": {
+"common": "Uinta Ground Squirrel",
+"taxa": "Mammalia",
+"n": 4522
+},
+"Neotamias minimus": {
+"common": "Least Chipmunk",
+"taxa": "Mammalia",
+"n": 4520
+},
+"Tadarida brasiliensis": {
+"common": "Mexican Free-tailed Bat",
+"taxa": "Mammalia",
+"n": 4481
+},
+"Glaucomys volans": {
+"common": "Southern Flying Squirrel",
+"taxa": "Mammalia",
+"n": 4456
+},
+"Tursiops erebennus": {
+"common": "Tamanend's Bottlenose Dolphin",
+"taxa": "Mammalia",
+"n": 4421
+},
+"Lasiurus borealis": {
+"common": "Eastern Red Bat",
+"taxa": "Mammalia",
+"n": 4342
+},
+"Sciurus aberti": {
+"common": "Abert's Squirrel",
+"taxa": "Mammalia",
+"n": 4238
+},
+"Sylvilagus nuttallii": {
+"common": "Mountain Cottontail",
+"taxa": "Mammalia",
+"n": 4190
+},
+"Orcinus orca": {
+"common": "Orca",
+"taxa": "Mammalia",
+"n": 4155
+},
+"Rattus rattus": {
+"common": "Black Rat",
+"taxa": "Mammalia",
+"n": 4024
+},
+"Urocyon littoralis": {
+"common": "Island Fox",
+"taxa": "Mammalia",
+"n": 4011
+},
+"Neotamias merriami": {
+"common": "Merriam's Chipmunk",
+"taxa": "Mammalia",
+"n": 3955
+},
+"Mus musculus": {
+"common": "House Mouse",
+"taxa": "Mammalia",
+"n": 3758
+},
+"Xerospermophilus tereticaudus": {
+"common": "Round-tailed Ground Squirrel",
+"taxa": "Mammalia",
+"n": 3634
+},
+"Halichoerus grypus": {
+"common": "Grey Seal",
+"taxa": "Mammalia",
+"n": 3629
+},
+"Neomonachus schauinslandi": {
+"common": "Hawaiian Monk Seal",
+"taxa": "Mammalia",
+"n": 3504
+},
+"Urocitellus columbianus": {
+"common": "Columbian Ground Squirrel",
+"taxa": "Mammalia",
+"n": 3424
+},
+"Peromyscus leucopus": {
+"common": "White-footed Mouse",
+"taxa": "Mammalia",
+"n": 3383
+},
+"Bassariscus astutus": {
+"common": "Ringtail",
+"taxa": "Mammalia",
+"n": 3278
+},
+"Canis lupus": {
+"common": "Gray Wolf",
+"taxa": "Mammalia",
+"n": 3267
+},
+"Megascapheus bottae": {
+"common": "Botta's Pocket Gopher",
+"taxa": "Mammalia",
+"n": 3187
+},
+"Pekania pennanti": {
+"common": "Fisher",
+"taxa": "Mammalia",
+"n": 3184
+},
+"Neotamias dorsalis": {
+"common": "Cliff Chipmunk",
+"taxa": "Mammalia",
+"n": 3154
+},
+"Urva auropunctata": {
+"common": "Small Indian Mongoose",
+"taxa": "Mammalia",
+"n": 3089
+},
+"Eschrichtius robustus": {
+"common": "Grey Whale",
+"taxa": "Mammalia",
+"n": 3041
+},
+"Ammospermophilus harrisii": {
+"common": "Harris' Antelope Squirrel",
+"taxa": "Mammalia",
+"n": 2960
+},
+"Callospermophilus saturatus": {
+"common": "Cascade Golden-mantled Ground Squirrel",
+"taxa": "Mammalia",
+"n": 2954
+},
+"Perimyotis subflavus": {
+"common": "Tri-coloured Bat",
+"taxa": "Mammalia",
+"n": 2909
+},
+"Cynomys gunnisoni": {
+"common": "Gunnison's Prairie Dog",
+"taxa": "Mammalia",
+"n": 2843
+},
+"Sciurus arizonensis": {
+"common": "Arizona Gray Squirrel",
+"taxa": "Mammalia",
+"n": 2704
+},
+"Urocitellus beldingi": {
+"common": "Belding's Ground Squirrel",
+"taxa": "Mammalia",
+"n": 2663
+},
+"Neotamias umbrinus": {
+"common": "Uinta Chipmunk",
+"taxa": "Mammalia",
+"n": 2616
+},
+"Microtus pennsylvanicus": {
+"common": "Eastern Meadow Vole",
+"taxa": "Mammalia",
+"n": 2496
+},
+"Neotamias amoenus": {
+"common": "Yellow-pine Chipmunk",
+"taxa": "Mammalia",
+"n": 2481
+},
+"Oryctolagus cuniculus": {
+"common": "European Rabbit",
+"taxa": "Mammalia",
+"n": 2479
+},
+"Tamiasciurus fremonti": {
+"common": "Fremont's Squirrel",
+"taxa": "Mammalia",
+"n": 2466
+},
+"Nasua narica": {
+"common": "White-nosed Coati",
+"taxa": "Mammalia",
+"n": 2360
+},
+"Delphinus delphis": {
+"common": "Common Dolphin",
+"taxa": "Mammalia",
+"n": 2285
+},
+"Peromyscus sonoriensis": {
+"common": "Western Deer Mouse",
+"taxa": "Mammalia",
+"n": 2251
+},
+"Rangifer tarandus": {
+"common": "Caribou",
+"taxa": "Mammalia",
+"n": 2081
+},
+"Neotoma fuscipes": {
+"common": "Dusky-footed Woodrat",
+"taxa": "Mammalia",
+"n": 2076
+},
+"Microtus californicus": {
+"common": "California Vole",
+"taxa": "Mammalia",
+"n": 2043
+},
+"Lasionycteris noctivagans": {
+"common": "Silver-haired Bat",
+"taxa": "Mammalia",
+"n": 1972
+},
+"Urocitellus parryii": {
+"common": "Arctic Ground Squirrel",
+"taxa": "Mammalia",
+"n": 1840
+},
+"Canis familiaris": {
+"common": "Domestic Dog",
+"taxa": "Mammalia",
+"n": 1830
+},
+"Neurotrichus gibbsii": {
+"common": "American Shrewmole",
+"taxa": "Mammalia",
+"n": 1818
+},
+"Phocoena phocoena": {
+"common": "Harbour Porpoise",
+"taxa": "Mammalia",
+"n": 1783
+},
+"Scapanus latimanus": {
+"common": "Northern Broad-footed Mole",
+"taxa": "Mammalia",
+"n": 1682
+},
+"Urocitellus elegans": {
+"common": "Wyoming Ground Squirrel",
+"taxa": "Mammalia",
+"n": 1589
+},
+"Neotoma cinerea": {
+"common": "Bushy-tailed Woodrat",
+"taxa": "Mammalia",
+"n": 1539
+},
+"Ammotragus lervia": {
+"common": "Aoudad",
+"taxa": "Mammalia",
+"n": 1486
+},
+"Mustela richardsonii": {
+"common": "American Ermine",
+"taxa": "Mammalia",
+"n": 1459
+},
+"Ovis dalli": {
+"common": "Thinhorn Sheep",
+"taxa": "Mammalia",
+"n": 1443
+},
+"Grampus griseus": {
+"common": "Risso's Dolphin",
+"taxa": "Mammalia",
+"n": 1386
+},
+"Axis axis": {
+"common": "Chital",
+"taxa": "Mammalia",
+"n": 1331
+},
+"Ictidomys parvidens": {
+"common": "Rio Grande Ground Squirrel",
+"taxa": "Mammalia",
+"n": 1306
+},
+"Antrozous pallidus": {
+"common": "Pallid Bat",
+"taxa": "Mammalia",
+"n": 1279
+},
+"Neotamias speciosus": {
+"common": "Lodgepole Chipmunk",
+"taxa": "Mammalia",
+"n": 1225
+},
+"Vulpes macrotis": {
+"common": "Kit Fox",
+"taxa": "Mammalia",
+"n": 1213
+},
+"Cynomys leucurus": {
+"common": "White-tailed Prairie Dog",
+"taxa": "Mammalia",
+"n": 1199
+},
+"Martes caurina": {
+"common": "Pacific Marten",
+"taxa": "Mammalia",
+"n": 1151
+},
+"Neotamias sonomae": {
+"common": "Sonoma Chipmunk",
+"taxa": "Mammalia",
+"n": 1148
+},
+"Bos taurus": {
+"common": "Domestic Cattle",
+"taxa": "Mammalia",
+"n": 1144
+},
+"Lasiurus cinereus": {
+"common": "Northern Hoary Bat",
+"taxa": "Mammalia",
+"n": 1115
+},
+"Condylura cristata": {
+"common": "Star-nosed Mole",
+"taxa": "Mammalia",
+"n": 1060
+},
+"Poliocitellus franklinii": {
+"common": "Franklin's Ground Squirrel",
+"taxa": "Mammalia",
+"n": 1059
+},
+"Stenella longirostris": {
+"common": "Spinner Dolphin",
+"taxa": "Mammalia",
+"n": 1057
+},
+"Parascalops breweri": {
+"common": "Hairy-tailed Mole",
+"taxa": "Mammalia",
+"n": 1054
+},
+"Sorex cinereus": {
+"common": "Masked Shrew",
+"taxa": "Mammalia",
+"n": 1052
+},
+"Capra hircus": {
+"common": "Domestic Goat",
+"taxa": "Mammalia",
+"n": 1043
+},
+"Lepus townsendii": {
+"common": "White-tailed Jackrabbit",
+"taxa": "Mammalia",
+"n": 985
+},
+"Marmota olympus": {
+"common": "Olympic Marmot",
+"taxa": "Mammalia",
+"n": 978
+},
+"Blarina carolinensis": {
+"common": "Southern Short-tailed Shrew",
+"taxa": "Mammalia",
+"n": 975
+},
+"Cervus nippon": {
+"common": "Sika Deer",
+"taxa": "Mammalia",
+"n": 952
+},
+"Microtus drummondii": {
+"common": "Western Meadow Vole",
+"taxa": "Mammalia",
+"n": 934
+},
+"Neotamias rufus": {
+"common": "Hopi Chipmunk",
+"taxa": "Mammalia",
+"n": 896
+},
+"Corynorhinus townsendii": {
+"common": "Townsend's Big-eared Bat",
+"taxa": "Mammalia",
+"n": 891
+},
+"Geomys bursarius": {
+"common": "Plains Pocket Gopher",
+"taxa": "Mammalia",
+"n": 882
+},
+"Megascapheus fulvus": {
+"common": "Fulvous Pocket Gopher",
+"taxa": "Mammalia",
+"n": 857
+},
+"Nycticeius humeralis": {
+"common": "Evening Bat",
+"taxa": "Mammalia",
+"n": 852
+},
+"Martes americana": {
+"common": "American Marten",
+"taxa": "Mammalia",
+"n": 827
+},
+"Glaucomys oregonensis": {
+"common": "Humboldt's Flying Squirrel",
+"taxa": "Mammalia",
+"n": 796
+},
+"Neotamias quadrivittatus": {
+"common": "Colorado Chipmunk",
+"taxa": "Mammalia",
+"n": 773
+},
+"Boselaphus tragocamelus": {
+"common": "Nilgai",
+"taxa": "Mammalia",
+"n": 752
+},
+"Callorhinus ursinus": {
+"common": "Northern Fur Seal",
+"taxa": "Mammalia",
+"n": 743
+},
+"Cryptotis parvus": {
+"common": "North American Least Shrew",
+"taxa": "Mammalia",
+"n": 739
+},
+"Zapus hudsonius": {
+"common": "Northern Meadow Jumping Mouse",
+"taxa": "Mammalia",
+"n": 734
+},
+"Conepatus leuconotus": {
+"common": "American Hog-nosed Skunk",
+"taxa": "Mammalia",
+"n": 726
+},
+"Parastrellus hesperus": {
+"common": "Canyon Bat",
+"taxa": "Mammalia",
+"n": 724
+},
+"Dipodomys merriami": {
+"common": "Merriam's Kangaroo Rat",
+"taxa": "Mammalia",
+"n": 703
+},
+"Sciurus nayaritensis": {
+"common": "Mexican Fox Squirrel",
+"taxa": "Mammalia",
+"n": 696
+},
+"Ovibos moschatus": {
+"common": "Muskox",
+"taxa": "Mammalia",
+"n": 688
+},
+"Microtus pinetorum": {
+"common": "Woodland Vole",
+"taxa": "Mammalia",
+"n": 688
+},
+"Ammospermophilus nelsoni": {
+"common": "Nelson's Antelope Squirrel",
+"taxa": "Mammalia",
+"n": 680
+},
+"Balaenoptera physalus": {
+"common": "Fin Whale",
+"taxa": "Mammalia",
+"n": 676
+},
+"Spilogale gracilis": {
+"common": "Western Spotted Skunk",
+"taxa": "Mammalia",
+"n": 662
+},
+"Urocitellus richardsonii": {
+"common": "Richardson's Ground Squirrel",
+"taxa": "Mammalia",
+"n": 632
+},
+"Myotis austroriparius": {
+"common": "Southeastern Myotis",
+"taxa": "Mammalia",
+"n": 596
+},
+"Xerospermophilus spilosoma": {
+"common": "Spotted Ground Squirrel",
+"taxa": "Mammalia",
+"n": 578
+},
+"Myotis lucifugus": {
+"common": "Little Brown Bat",
+"taxa": "Mammalia",
+"n": 575
+},
+"Clethrionomys gapperi": {
+"common": "Southern Red-backed Vole",
+"taxa": "Mammalia",
+"n": 574
+},
+"Geomys attwateri": {
+"common": "Attwater's Pocket Gopher",
+"taxa": "Mammalia",
+"n": 569
+},
+"Neotoma floridana": {
+"common": "Eastern Woodrat",
+"taxa": "Mammalia",
+"n": 554
+},
+"Lynx canadensis": {
+"common": "Canada Lynx",
+"taxa": "Mammalia",
+"n": 527
+},
+"Aethalodelphis obliquidens": {
+"common": "Pacific White-sided Dolphin",
+"taxa": "Mammalia",
+"n": 521
+},
+"Phocoenoides dalli": {
+"common": "Dall's Porpoise",
+"taxa": "Mammalia",
+"n": 495
+},
+"Geomys pinetis": {
+"common": "Southeastern Pocket Gopher",
+"taxa": "Mammalia",
+"n": 484
+},
+"Ovis aries": {
+"common": "Domestic Sheep",
+"taxa": "Mammalia",
+"n": 478
+},
+"Dipodomys ordii": {
+"common": "Ord's Kangaroo Rat",
+"taxa": "Mammalia",
+"n": 473
+},
+"Geomys breviceps": {
+"common": "Baird's Pocket Gopher",
+"taxa": "Mammalia",
+"n": 468
+},
+"Glaucomys sabrinus": {
+"common": "Northern Flying Squirrel",
+"taxa": "Mammalia",
+"n": 467
+},
+"Vulpes lagopus": {
+"common": "Arctic Fox",
+"taxa": "Mammalia",
+"n": 448
+},
+"Peromyscus gambelii": {
+"common": "Gambel's Deer Mouse",
+"taxa": "Mammalia",
+"n": 438
+},
+"Balaenoptera musculus": {
+"common": "Blue Whale",
+"taxa": "Mammalia",
+"n": 432
+},
+"Megascapheus laticeps": {
+"common": "Northern California pocket gopher",
+"taxa": "Mammalia",
+"n": 430
+},
+"Reithrodontomys megalotis": {
+"common": "Western Harvest Mouse",
+"taxa": "Mammalia",
+"n": 428
+},
+"Cynomys parvidens": {
+"common": "Utah Prairie Dog",
+"taxa": "Mammalia",
+"n": 427
+},
+"Macaca mulatta": {
+"common": "Rhesus Macaque",
+"taxa": "Mammalia",
+"n": 424
+},
+"Aplodontia rufa": {
+"common": "Mountain Beaver",
+"taxa": "Mammalia",
+"n": 415
+},
+"Neotoma albigula": {
+"common": "White-throated Woodrat",
+"taxa": "Mammalia",
+"n": 411
+},
+"Antilope cervicapra": {
+"common": "Blackbuck",
+"taxa": "Mammalia",
+"n": 407
+},
+"Sigmodon arizonae": {
+"common": "Arizona Cotton Rat",
+"taxa": "Mammalia",
+"n": 394
+},
+"Dipodomys deserti": {
+"common": "Desert Kangaroo Rat",
+"taxa": "Mammalia",
+"n": 388
+},
+"Thomomys talpoides": {
+"common": "Northern Pocket Gopher",
+"taxa": "Mammalia",
+"n": 386
+},
+"Neotamias quadrimaculatus": {
+"common": "Long-eared Chipmunk",
+"taxa": "Mammalia",
+"n": 384
+},
+"Ammospermophilus interpres": {
+"common": "Texas Antelope Squirrel",
+"taxa": "Mammalia",
+"n": 377
+},
+"Vulpes velox": {
+"common": "Swift Fox",
+"taxa": "Mammalia",
+"n": 376
+},
+"Dama dama": {
+"common": "European Fallow Deer",
+"taxa": "Mammalia",
+"n": 372
+},
+"Scapanus occultus": {
+"common": "Southern Broad-footed Mole",
+"taxa": "Mammalia",
+"n": 357
+},
+"Balaenoptera acutorostrata": {
+"common": "Common Minke Whale",
+"taxa": "Mammalia",
+"n": 355
+},
+"Neotoma macrotis": {
+"common": "Big-eared Woodrat",
+"taxa": "Mammalia",
+"n": 353
+},
+"Peromyscus maniculatus": {
+"common": "Eastern Deer Mouse",
+"taxa": "Mammalia",
+"n": 351
+},
+"Neotoma lepida": {
+"common": "Desert Woodrat",
+"taxa": "Mammalia",
+"n": 345
+},
+"Mephitis macroura": {
+"common": "Hooded Skunk",
+"taxa": "Mammalia",
+"n": 327
+},
+"Lepus alleni": {
+"common": "Antelope Jackrabbit",
+"taxa": "Mammalia",
+"n": 327
+},
+"Gulo gulo": {
+"common": "Wolverine",
+"taxa": "Mammalia",
+"n": 318
+},
+"Oryx gazella": {
+"common": "Gemsbok",
+"taxa": "Mammalia",
+"n": 315
+},
+"Neotamias senex": {
+"common": "Shadow Chipmunk",
+"taxa": "Mammalia",
+"n": 309
+},
+"Neotamias cinereicollis": {
+"common": "Gray-collared Chipmunk",
+"taxa": "Mammalia",
+"n": 304
+},
+"Neotamias palmeri": {
+"common": "Palmer's Chipmunk",
+"taxa": "Mammalia",
+"n": 300
+},
+"Delphinapterus leucas": {
+"common": "Beluga",
+"taxa": "Mammalia",
+"n": 299
+},
+"Neotamias canipes": {
+"common": "Gray-footed Chipmunk",
+"taxa": "Mammalia",
+"n": 297
+},
+"Spilogale putorius": {
+"common": "Alleghanian Spotted Skunk",
+"taxa": "Mammalia",
+"n": 288
+},
+"Corynorhinus rafinesquii": {
+"common": "Rafinesque's Big-eared Bat",
+"taxa": "Mammalia",
+"n": 283
+},
+"Spilogale leucoparia": {
+"common": "Desert Spotted Skunk",
+"taxa": "Mammalia",
+"n": 279
+},
+"Napaeozapus insignis": {
+"common": "Eastern Woodland Jumping Mouse",
+"taxa": "Mammalia",
+"n": 268
+},
+"Ochotona collaris": {
+"common": "Collared Pika",
+"taxa": "Mammalia",
+"n": 254
+},
+"Clethrionomys rutilus": {
+"common": "Northern Red-backed Vole",
+"taxa": "Mammalia",
+"n": 243
+},
+"Lasiurus seminolus": {
+"common": "Seminole Bat",
+"taxa": "Mammalia",
+"n": 242
+},
+"Eubalaena glacialis": {
+"common": "North Atlantic Right Whale",
+"taxa": "Mammalia",
+"n": 240
+},
+"Scapanus orarius": {
+"common": "Coast Mole",
+"taxa": "Mammalia",
+"n": 233
+},
+"Myotis evotis": {
+"common": "Long-eared Myotis",
+"taxa": "Mammalia",
+"n": 224
+},
+"Microtus townsendii": {
+"common": "Townsend's Vole",
+"taxa": "Mammalia",
+"n": 213
+},
+"Sorex vagrans": {
+"common": "Vagrant Shrew",
+"taxa": "Mammalia",
+"n": 211
+},
+"Leptonycteris yerbabuenae": {
+"common": "Lesser Long-nosed Bat",
+"taxa": "Mammalia",
+"n": 205
+},
+"Equus quagga": {
+"common": "Plains Zebra",
+"taxa": "Mammalia",
+"n": 205
+},
+"Geomys personatus": {
+"common": "Texas Pocket Gopher",
+"taxa": "Mammalia",
+"n": 205
+},
+"Myotis leibii": {
+"common": "Eastern Small-footed Myotis",
+"taxa": "Mammalia",
+"n": 203
+},
+"Peromyscus gossypinus": {
+"common": "Cotton Mouse",
+"taxa": "Mammalia",
+"n": 203
+},
+"Sorex trowbridgii": {
+"common": "Trowbridge's Shrew",
+"taxa": "Mammalia",
+"n": 200
+},
+"Mustela erminea": {
+"common": "Eurasian Stoat",
+"taxa": "Mammalia",
+"n": 198
+},
+"Chaetodipus penicillatus": {
+"common": "Desert Pocket Mouse",
+"taxa": "Mammalia",
+"n": 177
+},
+"Neotamias ochrogenys": {
+"common": "Yellow-cheeked Chipmunk",
+"taxa": "Mammalia",
+"n": 176
+},
+"Sylvilagus obscurus": {
+"common": "Appalachian Cottontail",
+"taxa": "Mammalia",
+"n": 173
+},
+"Lasiurus frantzii": {
+"common": "Western red bat",
+"taxa": "Mammalia",
+"n": 173
+},
+"Choeronycteris mexicana": {
+"common": "Long-tongued Bat",
+"taxa": "Mammalia",
+"n": 171
+},
+"Ursus maritimus": {
+"common": "Polar Bear",
+"taxa": "Mammalia",
+"n": 170
+},
+"Myotis velifer": {
+"common": "Cave Myotis",
+"taxa": "Mammalia",
+"n": 167
+},
+"Mustela nivalis": {
+"common": "Least Weasel",
+"taxa": "Mammalia",
+"n": 164
+},
+"Chaetodipus californicus": {
+"common": "California Pocket Mouse",
+"taxa": "Mammalia",
+"n": 159
+},
+"Neotamias siskiyou": {
+"common": "Siskiyou Chipmunk",
+"taxa": "Mammalia",
+"n": 158
+},
+"Myotis yumanensis": {
+"common": "Yuma Myotis",
+"taxa": "Mammalia",
+"n": 157
+},
+"Arctocephalus townsendi": {
+"common": "Guadalupe Fur Seal",
+"taxa": "Mammalia",
+"n": 153
+},
+"Neotoma bryanti": {
+"common": "Bryant's Woodrat",
+"taxa": "Mammalia",
+"n": 151
+},
+"Canis rufus": {
+"common": "Red Wolf",
+"taxa": "Mammalia",
+"n": 145
+},
+"Dipodomys heermanni": {
+"common": "Heermann's Kangaroo Rat",
+"taxa": "Mammalia",
+"n": 141
+},
+"Pagophilus groenlandicus": {
+"common": "Harp Seal",
+"taxa": "Mammalia",
+"n": 140
+},
+"Megascapheus bulbivorus": {
+"common": "Camas Pocket Gopher",
+"taxa": "Mammalia",
+"n": 140
+},
+"Lasiurus intermedius": {
+"common": "Northern Yellow Bat",
+"taxa": "Mammalia",
+"n": 139
+},
+"Neotamias obscurus": {
+"common": "California Chipmunk",
+"taxa": "Mammalia",
+"n": 134
+},
+"Leucopleurus acutus": {
+"common": "Atlantic White-sided Dolphin",
+"taxa": "Mammalia",
+"n": 132
+},
+"Zapus montanus": {
+"common": "Central Pacific Jumping Mouse",
+"taxa": "Mammalia",
+"n": 130
+},
+"Dipodomys simulans": {
+"common": "Dulzura Kangaroo Rat",
+"taxa": "Mammalia",
+"n": 129
+},
+"Sylvilagus holzneri": {
+"common": "Holzner Cottontail",
+"taxa": "Mammalia",
+"n": 129
+},
+"Neotamias cratericus": {
+"common": "Crater Chipmunk",
+"taxa": "Mammalia",
+"n": 129
+},
+"Lissodelphis borealis": {
+"common": "Northern Right Whale Dolphin",
+"taxa": "Mammalia",
+"n": 124
+},
+"Zapus trinotatus": {
+"common": "Northern Pacific Jumping Mouse",
+"taxa": "Mammalia",
+"n": 124
+},
+"Dipodomys californicus": {
+"common": "California Kangaroo Rat",
+"taxa": "Mammalia",
+"n": 123
+},
+"Myotis ciliolabrum": {
+"common": "Western Small-footed Myotis",
+"taxa": "Mammalia",
+"n": 122
+},
+"Physeter macrocephalus": {
+"common": "Sperm Whale",
+"taxa": "Mammalia",
+"n": 122
+},
+"Neotamias alpinus": {
+"common": "Alpine Chipmunk",
+"taxa": "Mammalia",
+"n": 122
+},
+"Peromyscus eremicus": {
+"common": "Cactus Deermouse",
+"taxa": "Mammalia",
+"n": 120
+},
+"Ochrotomys nuttalli": {
+"common": "Golden Mouse",
+"taxa": "Mammalia",
+"n": 120
+},
+"Myotis californicus": {
+"common": "California Myotis",
+"taxa": "Mammalia",
+"n": 117
+},
+"Oryx dammah": {
+"common": "Scimitar-horned Oryx",
+"taxa": "Mammalia",
+"n": 116
+},
+"Urocitellus idahoensis": {
+"common": "Snake River Plains Ground Squirrel",
+"taxa": "Mammalia",
+"n": 114
+},
+"Scapanus townsendii": {
+"common": "Townsend's Mole",
+"taxa": "Mammalia",
+"n": 112
+},
+"Chlorocebus sabaeus": {
+"common": "Green Monkey",
+"taxa": "Mammalia",
+"n": 111
+},
+"Rusa unicolor": {
+"common": "Sambar",
+"taxa": "Mammalia",
+"n": 108
+},
+"Geomys texensis": {
+"common": "Llano Pocket Gopher",
+"taxa": "Mammalia",
+"n": 105
+},
+"Myotis septentrionalis": {
+"common": "Northern Myotis",
+"taxa": "Mammalia",
+"n": 105
+},
+"Chaetodipus hispidus": {
+"common": "Hispid Pocket Mouse",
+"taxa": "Mammalia",
+"n": 102
+},
+"Neotoma micropus": {
+"common": "Southern Plains Woodrat",
+"taxa": "Mammalia",
+"n": 102
+},
+"Chaetodipus fallax": {
+"common": "San Diego Pocket Mouse",
+"taxa": "Mammalia",
+"n": 101
+},
+"Microtus ochrogaster": {
+"common": "Prairie Vole",
+"taxa": "Mammalia",
+"n": 101
+},
+"Peromyscus truei": {
+"common": "Pinyon Deermouse",
+"taxa": "Mammalia",
+"n": 101
+},
+"Peromyscus californicus": {
+"common": "California Mouse",
+"taxa": "Mammalia",
+"n": 99
+},
+"Dipodomys ingens": {
+"common": "Giant Kangaroo Rat",
+"taxa": "Mammalia",
+"n": 96
+},
+"Sorex ornatus": {
+"common": "Ornate Shrew",
+"taxa": "Mammalia",
+"n": 94
+},
+"Sorex fumeus": {
+"common": "Smoky Shrew",
+"taxa": "Mammalia",
+"n": 93
+},
+"Myotis grisescens": {
+"common": "Gray Bat",
+"taxa": "Mammalia",
+"n": 92
+},
+"Perognathus merriami": {
+"common": "Merriam's Pocket Mouse",
+"taxa": "Mammalia",
+"n": 87
+},
+"Macrotus californicus": {
+"common": "California Leaf-nosed Bat",
+"taxa": "Mammalia",
+"n": 86
+},
+"Neotoma magister": {
+"common": "Allegheny Woodrat",
+"taxa": "Mammalia",
+"n": 86
+},
+"Neotamias ruficaudus": {
+"common": "Red-tailed Chipmunk",
+"taxa": "Mammalia",
+"n": 85
+},
+"Dipodomys spectabilis": {
+"common": "Banner-tailed Kangaroo Rat",
+"taxa": "Mammalia",
+"n": 82
+},
+"Neotamias panamintinus": {
+"common": "Panamint Chipmunk",
+"taxa": "Mammalia",
+"n": 80
+},
+"Mustela nigripes": {
+"common": "Black-footed Ferret",
+"taxa": "Mammalia",
+"n": 78
+},
+"Sigmodon ochrognathus": {
+"common": "Yellow-nosed Cotton Rat",
+"taxa": "Mammalia",
+"n": 78
+},
+"Perognathus flavus": {
+"common": "Silky Pocket Mouse",
+"taxa": "Mammalia",
+"n": 76
+},
+"Globicephala macrorhynchus": {
+"common": "Short-finned Pilot Whale",
+"taxa": "Mammalia",
+"n": 75
+},
+"Urocitellus brunneus": {
+"common": "Idaho Ground Squirrel",
+"taxa": "Mammalia",
+"n": 74
+},
+"Dipodomys agilis": {
+"common": "Agile Kangaroo Rat",
+"taxa": "Mammalia",
+"n": 73
+},
+"Lasiurus semotus": {
+"common": "Hawaiian Hoary Bat",
+"taxa": "Mammalia",
+"n": 73
+},
+"Myotis thysanodes": {
+"common": "Fringed Myotis",
+"taxa": "Mammalia",
+"n": 71
+},
+"Microtus montanus": {
+"common": "Montane Vole",
+"taxa": "Mammalia",
+"n": 71
+},
+"Urocitellus canus": {
+"common": "Merriam's Ground Squirrel",
+"taxa": "Mammalia",
+"n": 71
+},
+"Sylvilagus idahoensis": {
+"common": "Pygmy Rabbit",
+"taxa": "Mammalia",
+"n": 70
+},
+"Spilogale interrupta": {
+"common": "Plains Spotted Skunk",
+"taxa": "Mammalia",
+"n": 70
+},
+"Arborimus pomo": {
+"common": "Sonoma Tree Vole",
+"taxa": "Mammalia",
+"n": 68
+},
+"Alexandromys oeconomus": {
+"common": "Tundra Vole",
+"taxa": "Mammalia",
+"n": 68
+},
+"Odobenus rosmarus": {
+"common": "Walrus",
+"taxa": "Mammalia",
+"n": 67
+},
+"Baiomys taylori": {
+"common": "Northern Pygmy Mouse",
+"taxa": "Mammalia",
+"n": 65
+},
+"Podomys floridanus": {
+"common": "Florida Mouse",
+"taxa": "Mammalia",
+"n": 65
+},
+"Eumops floridanus": {
+"common": "Florida Bonneted Bat",
+"taxa": "Mammalia",
+"n": 65
+},
+"Oryzomys palustris": {
+"common": "Northeastern Marsh Rice Rat",
+"taxa": "Mammalia",
+"n": 64
+},
+"Cervus elaphus": {
+"common": "Red Deer",
+"taxa": "Mammalia",
+"n": 64
+},
+"Sylvilagus transitionalis": {
+"common": "New England Cottontail",
+"taxa": "Mammalia",
+"n": 63
+},
+"Lasiurus xanthinus": {
+"common": "Western Yellow Bat",
+"taxa": "Mammalia",
+"n": 63
+},
+"Lemmus trimucronatus": {
+"common": "Nearctic Brown Lemming",
+"taxa": "Mammalia",
+"n": 63
+},
+"Pusa hispida": {
+"common": "Ringed Seal",
+"taxa": "Mammalia",
+"n": 59
+},
+"Perognathus parvus": {
+"common": "Columbia Plateau Pocket Mouse",
+"taxa": "Mammalia",
+"n": 59
+},
+"Peromyscus boylii": {
+"common": "Brush Deermouse",
+"taxa": "Mammalia",
+"n": 59
+},
+"Onychomys leucogaster": {
+"common": "Northern Grasshopper Mouse",
+"taxa": "Mammalia",
+"n": 59
+},
+"Perognathus longimembris": {
+"common": "Little Pocket Mouse",
+"taxa": "Mammalia",
+"n": 58
+},
+"Urocitellus mollis": {
+"common": "Piute Ground Squirrel",
+"taxa": "Mammalia",
+"n": 55
+},
+"Cratogeomys castanops": {
+"common": "Yellow-faced Pocket Gopher",
+"taxa": "Mammalia",
+"n": 54
+},
+"Chaetodipus formosus": {
+"common": "Long-tailed Pocket Mouse",
+"taxa": "Mammalia",
+"n": 52
+},
+"Peromyscus fraterculus": {
+"common": "Northern Baja Deer Mouse",
+"taxa": "Mammalia",
+"n": 51
+},
+"Urocitellus townsendii": {
+"common": "Townsend's Ground Squirrel",
+"taxa": "Mammalia",
+"n": 51
+},
+"Myotis volans": {
+"common": "Long-legged Myotis",
+"taxa": "Mammalia",
+"n": 48
+},
+"Xerospermophilus mohavensis": {
+"common": "Mohave Ground Squirrel",
+"taxa": "Mammalia",
+"n": 48
+},
+"Euderma maculatum": {
+"common": "Spotted Bat",
+"taxa": "Mammalia",
+"n": 47
+},
+"Notiosorex crawfordi": {
+"common": "Crawford's Gray Shrew",
+"taxa": "Mammalia",
+"n": 47
+},
+"Microtus oregoni": {
+"common": "Creeping Vole",
+"taxa": "Mammalia",
+"n": 45
+},
+"Megascapheus baileyi": {
+"common": "Southwestern Texas pocket gopher",
+"taxa": "Mammalia",
+"n": 45
+},
+"Neofiber alleni": {
+"common": "Round-tailed Muskrat",
+"taxa": "Mammalia",
+"n": 43
+},
+"Onychomys torridus": {
+"common": "Southern Grasshopper Mouse",
+"taxa": "Mammalia",
+"n": 42
+},
+"Dipodomys venustus": {
+"common": "Narrow-faced Kangaroo Rat",
+"taxa": "Mammalia",
+"n": 41
+},
+"Peromyscus polionotus": {
+"common": "Oldfield Mouse",
+"taxa": "Mammalia",
+"n": 40
+},
+"Reithrodontomys fulvescens": {
+"common": "Fulvous Harvest Mouse",
+"taxa": "Mammalia",
+"n": 40
+},
+"Reithrodontomys raviventris": {
+"common": "Salt Marsh Harvest Mouse",
+"taxa": "Mammalia",
+"n": 40
+},
+"Lemmiscus curtatus": {
+"common": "Sagebrush Vole",
+"taxa": "Mammalia",
+"n": 39
+},
+"Zapus saltator": {
+"common": "Northwestern Jumping Mouse",
+"taxa": "Mammalia",
+"n": 39
+},
+"Stenella attenuata": {
+"common": "Pantropical Spotted Dolphin",
+"taxa": "Mammalia",
+"n": 38
+},
+"Phoca largha": {
+"common": "Spotted Seal",
+"taxa": "Mammalia",
+"n": 37
+},
+"Chaetodipus spinatus": {
+"common": "Spiny Pocket Mouse",
+"taxa": "Mammalia",
+"n": 36
+},
+"Dipodomys compactus": {
+"common": "Gulf Coast Kangaroo Rat",
+"taxa": "Mammalia",
+"n": 36
+},
+"Perognathus inornatus": {
+"common": "San Joaquin Pocket Mouse",
+"taxa": "Mammalia",
+"n": 36
+},
+"Microtus longicaudus": {
+"common": "Long-tailed Vole",
+"taxa": "Mammalia",
+"n": 36
+},
+"Balaena mysticetus": {
+"common": "Bowhead Whale",
+"taxa": "Mammalia",
+"n": 36
+},
+"Myotis sodalis": {
+"common": "Indiana Bat",
+"taxa": "Mammalia",
+"n": 35
+},
+"Reithrodontomys humulis": {
+"common": "Eastern Harvest Mouse",
+"taxa": "Mammalia",
+"n": 35
+},
+"Perognathus mollipilosus": {
+"common": "Great Basin Pocket Mouse",
+"taxa": "Mammalia",
+"n": 35
+},
+"Kogia breviceps": {
+"common": "Pygmy Sperm Whale",
+"taxa": "Mammalia",
+"n": 33
+},
+"Thomomys monticolus": {
+"common": "Mountain Pocket Gopher",
+"taxa": "Mammalia",
+"n": 32
+},
+"Oryzomys texensis": {
+"common": "Northwestern Marsh Rice Rat",
+"taxa": "Mammalia",
+"n": 31
+},
+"Eumops perotis": {
+"common": "Western Bonneted Bat",
+"taxa": "Mammalia",
+"n": 30
+},
+"Chaetodipus intermedius": {
+"common": "Rock Pocket Mouse",
+"taxa": "Mammalia",
+"n": 30
+},
+"Synaptomys cooperi": {
+"common": "Southern Bog Lemming",
+"taxa": "Mammalia",
+"n": 30
+},
+"Sorex sonomae": {
+"common": "Fog Shrew",
+"taxa": "Mammalia",
+"n": 30
+},
+"Notiosorex tataticuli": {
+"common": "Ticul\u2019s desert shrew",
+"taxa": "Mammalia",
+"n": 30
+},
+"Megascapheus nigricans": {
+"common": "Southern California Pocket Gopher",
+"taxa": "Mammalia",
+"n": 30
+},
+"Balaenoptera borealis": {
+"common": "Sei Whale",
+"taxa": "Mammalia",
+"n": 29
+},
+"Geomys knoxjonesi": {
+"common": "Jones' Pocket Gopher",
+"taxa": "Mammalia",
+"n": 29
+},
+"Urocitellus washingtoni": {
+"common": "Washington Ground Squirrel",
+"taxa": "Mammalia",
+"n": 29
+},
+"Dipodomys panamintinus": {
+"common": "Panamint Kangaroo Rat",
+"taxa": "Mammalia",
+"n": 28
+},
+"Thomomys mazama": {
+"common": "Western Pocket Gopher",
+"taxa": "Mammalia",
+"n": 26
+},
+"Reithrodontomys montanus": {
+"common": "Plains Harvest Mouse",
+"taxa": "Mammalia",
+"n": 26
+},
+"Neotoma mexicana": {
+"common": "Mexican Woodrat",
+"taxa": "Mammalia",
+"n": 26
+},
+"Sorex navigator": {
+"common": "Western Water Shrew",
+"taxa": "Mammalia",
+"n": 26
+},
+"Stenella coeruleoalba": {
+"common": "Striped Dolphin",
+"taxa": "Mammalia",
+"n": 25
+},
+"Lepus othus": {
+"common": "Alaskan Hare",
+"taxa": "Mammalia",
+"n": 25
+},
+"Marmota broweri": {
+"common": "Alaska Marmot",
+"taxa": "Mammalia",
+"n": 25
+},
+"Sorex longirostris": {
+"common": "Southeastern Shrew",
+"taxa": "Mammalia",
+"n": 25
+},
+"Blarina hylophaga": {
+"common": "Elliot's Short-tailed Shrew",
+"taxa": "Mammalia",
+"n": 25
+},
+"Stenella frontalis": {
+"common": "Atlantic Spotted Dolphin",
+"taxa": "Mammalia",
+"n": 24
+},
+"Dipodomys nitratoides": {
+"common": "Fresno Kangaroo Rat",
+"taxa": "Mammalia",
+"n": 22
+},
+"Sorex hoyi": {
+"common": "American Pygmy Shrew",
+"taxa": "Mammalia",
+"n": 22
+},
+"Idionycteris phyllotis": {
+"common": "Allen's Big-eared Bat",
+"taxa": "Mammalia",
+"n": 21
+},
+"Mesoplodon densirostris": {
+"common": "Dense-beaked Whale",
+"taxa": "Mammalia",
+"n": 21
+},
+"Lepus callotis": {
+"common": "White-sided Jackrabbit",
+"taxa": "Mammalia",
+"n": 21
+},
+"Zapus pacificus": {
+"common": "Southern Pacific Jumping Mouse",
+"taxa": "Mammalia",
+"n": 21
+},
+"Nyctinomops macrotis": {
+"common": "Big Free-tailed Bat",
+"taxa": "Mammalia",
+"n": 20
+},
+"Microtus canicaudus": {
+"common": "Gray-tailed Vole",
+"taxa": "Mammalia",
+"n": 20
+},
+"Dicrostonyx groenlandicus": {
+"common": "Northern Collared Lemming",
+"taxa": "Mammalia",
+"n": 20
+},
+"Peromyscus keeni": {
+"common": "Northwestern Deer Mouse",
+"taxa": "Mammalia",
+"n": 19
+},
+"Nyctinomops femorosaccus": {
+"common": "Pocketed Free-tailed Bat",
+"taxa": "Mammalia",
+"n": 18
+},
+"Peromyscus attwateri": {
+"common": "Texas Deermouse",
+"taxa": "Mammalia",
+"n": 18
+},
+"Ziphius cavirostris": {
+"common": "Cuvier's Beaked Whale",
+"taxa": "Mammalia",
+"n": 17
+},
+"Dipodomys microps": {
+"common": "Chisel-toothed Kangaroo Rat",
+"taxa": "Mammalia",
+"n": 17
+},
+"Sorex obscurus": {
+"common": "Northern Montane Shrew",
+"taxa": "Mammalia",
+"n": 17
+},
+"Mormoops megalophylla": {
+"common": "Ghost-faced Bat",
+"taxa": "Mammalia",
+"n": 16
+},
+"Chaetodipus baileyi": {
+"common": "Bailey's Pocket Mouse",
+"taxa": "Mammalia",
+"n": 16
+},
+"Cavia porcellus": {
+"common": "Domestic Guinea Pig",
+"taxa": "Mammalia",
+"n": 16
+},
+"Perognathus flavescens": {
+"common": "Plains Pocket Mouse",
+"taxa": "Mammalia",
+"n": 15
+},
+"Arborimus longicaudus": {
+"common": "Red Tree Vole",
+"taxa": "Mammalia",
+"n": 15
+},
+"Zapus luteus": {
+"common": "Southern Meadow Jumping Mouse",
+"taxa": "Mammalia",
+"n": 15
+},
+"Microdipodops albiventer": {
+"common": "Bonneville Kangaroo Mouse",
+"taxa": "Mammalia",
+"n": 15
+},
+"Globicephala melas": {
+"common": "Long-finned Pilot Whale",
+"taxa": "Mammalia",
+"n": 14
+},
+"Saimiri sciureus": {
+"common": "Common Squirrel Monkey",
+"taxa": "Mammalia",
+"n": 14
+},
+"Peromyscus laceianus": {
+"common": "Northern White-ankled Deermouse",
+"taxa": "Mammalia",
+"n": 14
+},
+"Berardius bairdii": {
+"common": "Baird's Beaked Whale",
+"taxa": "Mammalia",
+"n": 13
+},
+"Dipodomys stephensi": {
+"common": "Stephens's Kangaroo Rat",
+"taxa": "Mammalia",
+"n": 13
+},
+"Sorex pribilofensis": {
+"common": "Pribilof Island Shrew",
+"taxa": "Mammalia",
+"n": 13
+},
+"Microtus mogollonensis": {
+"common": "Mogollon Vole",
+"taxa": "Mammalia",
+"n": 13
+},
+"Clethrionomys californicus": {
+"common": "Western Red-backed Vole",
+"taxa": "Mammalia",
+"n": 13
+},
+"Zapus oregonus": {
+"common": "Oregon Jumping Mouse",
+"taxa": "Mammalia",
+"n": 12
+},
+"Myotis auriculus": {
+"common": "Southwestern Myotis",
+"taxa": "Mammalia",
+"n": 11
+},
+"Pseudorca crassidens": {
+"common": "False Killer Whale",
+"taxa": "Mammalia",
+"n": 11
+},
+"Steno bredanensis": {
+"common": "Rough-toothed Dolphin",
+"taxa": "Mammalia",
+"n": 11
+},
+"Chaetodipus eremicus": {
+"common": "Eastern Desert Pocket Mouse",
+"taxa": "Mammalia",
+"n": 11
+},
+"Perognathus amplus": {
+"common": "Arizona Pocket Mouse",
+"taxa": "Mammalia",
+"n": 11
+},
+"Rattus exulans": {
+"common": "Polynesian Rat",
+"taxa": "Mammalia",
+"n": 11
+},
+"Blarina peninsulae": {
+"common": "Everglades Short-tailed Shrew",
+"taxa": "Mammalia",
+"n": 11
+},
+"Feresa attenuata": {
+"common": "Pygmy Killer Whale",
+"taxa": "Mammalia",
+"n": 10
+},
+"Leopardus pardalis": {
+"common": "Ocelot",
+"taxa": "Mammalia",
+"n": 10
+},
+"Myotis occultus": {
+"common": "Arizona Myotis",
+"taxa": "Mammalia",
+"n": 10
+},
+"Megascapheus ruidosae": {
+"common": "Ruidoso pocket gopher",
+"taxa": "Mammalia",
+"n": 10
+},
+"Erignathus barbatus": {
+"common": "Bearded Seal",
+"taxa": "Mammalia",
+"n": 9
+},
+"Microtus abbreviatus": {
+"common": "Insular Vole",
+"taxa": "Mammalia",
+"n": 9
+},
+"Sorex palustris": {
+"common": "Northern Water Shrew",
+"taxa": "Mammalia",
+"n": 9
+},
+"Sorex arcticus": {
+"common": "Arctic Shrew",
+"taxa": "Mammalia",
+"n": 9
+},
+"Capra aegagrus": {
+"common": "Wild Goat",
+"taxa": "Mammalia",
+"n": 9
+},
+"Neotoma leucodon": {
+"common": "White-toothed Woodrat",
+"taxa": "Mammalia",
+"n": 9
+},
+"Heteromys irroratus": {
+"common": "Mexican Spiny Pocket Mouse",
+"taxa": "Mammalia",
+"n": 9
+},
+"Megascapheus umbrinus": {
+"common": "Southern Pocket Gopher",
+"taxa": "Mammalia",
+"n": 9
+},
+"Aepyceros melampus": {
+"common": "Impala",
+"taxa": "Mammalia",
+"n": 8
+},
+"Geomys arenarius": {
+"common": "Desert Pocket Gopher",
+"taxa": "Mammalia",
+"n": 8
+},
+"Neotoma devia": {
+"common": "Arizona Woodrat",
+"taxa": "Mammalia",
+"n": 8
+},
+"Hydrochoerus hydrochaeris": {
+"common": "Capybara",
+"taxa": "Mammalia",
+"n": 8
+},
+"Neotamias grisescens": {
+"common": "Coulee Chipmunk",
+"taxa": "Mammalia",
+"n": 8
+},
+"Peponocephala electra": {
+"common": "Melon-headed Whale",
+"taxa": "Mammalia",
+"n": 7
+},
+"Atelerix albiventris": {
+"common": "Four-toed Hedgehog",
+"taxa": "Mammalia",
+"n": 7
+},
+"Zapus princeps": {
+"common": "Southwestern Jumping Mouse",
+"taxa": "Mammalia",
+"n": 7
+},
+"Microdipodops polionotus": {
+"common": "Nevada Kangaroo Mouse",
+"taxa": "Mammalia",
+"n": 7
+},
+"Elaphurus davidianus": {
+"common": "P\u00e8re David's Deer",
+"taxa": "Mammalia",
+"n": 6
+},
+"Phenacomys intermedius": {
+"common": "Western Heather Vole",
+"taxa": "Mammalia",
+"n": 6
+},
+"Sorex bendirii": {
+"common": "Bendire's Shrew",
+"taxa": "Mammalia",
+"n": 6
+},
+"Sorex tundrensis": {
+"common": "Tundra Shrew",
+"taxa": "Mammalia",
+"n": 6
+},
+"Rucervus duvaucelii": {
+"common": "Barasingha",
+"taxa": "Mammalia",
+"n": 6
+},
+"Dasyprocta leporina": {
+"common": "Red-rumped Agouti",
+"taxa": "Mammalia",
+"n": 6
+},
+"Geomys lutescens": {
+"common": "Sand Hills Pocket Gopher",
+"taxa": "Mammalia",
+"n": 6
+},
+"Molossus molossus": {
+"common": "Velvety Free-tailed Bat",
+"taxa": "Mammalia",
+"n": 5
+},
+"Mesoplodon europaeus": {
+"common": "Gulf Stream Beaked Whale",
+"taxa": "Mammalia",
+"n": 5
+},
+"Eubalaena japonica": {
+"common": "North Pacific Right Whale",
+"taxa": "Mammalia",
+"n": 5
+},
+"Dolichotis patagonum": {
+"common": "Patagonian Mara",
+"taxa": "Mammalia",
+"n": 5
+},
+"Meriones unguiculatus": {
+"common": "Mongolian Gerbil",
+"taxa": "Mammalia",
+"n": 5
+},
+"Neotoma stephensi": {
+"common": "Stephens's Woodrat",
+"taxa": "Mammalia",
+"n": 5
+},
+"Sorex lyelli": {
+"common": "Mount Lyell Shrew",
+"taxa": "Mammalia",
+"n": 5
+},
+"Microdipodops oregonus": {
+"common": "Oregon Kangaroo Mouse",
+"taxa": "Mammalia",
+"n": 5
+},
+"Kogia sima": {
+"common": "Dwarf Sperm Whale",
+"taxa": "Mammalia",
+"n": 4
+},
+"Microtus miurus": {
+"common": "Singing Vole",
+"taxa": "Mammalia",
+"n": 4
+},
+"Ovis gmelinii": {
+"common": "Asian Mouflon",
+"taxa": "Mammalia",
+"n": 4
+},
+"Sorex albibarbis": {
+"common": "Eastern Water Shrew",
+"taxa": "Mammalia",
+"n": 4
+},
+"Megascapheus townsendii": {
+"common": "Townsend's Pocket Gopher",
+"taxa": "Mammalia",
+"n": 4
+},
+"Megascapheus connectens": {
+"common": "New Mexico pocket gopher",
+"taxa": "Mammalia",
+"n": 4
+},
+"Lasiurus ega": {
+"common": "Southern Yellow Bat",
+"taxa": "Mammalia",
+"n": 3
+},
+"Mesoplodon stejnegeri": {
+"common": "Bering Sea Beaked Whale",
+"taxa": "Mammalia",
+"n": 3
+},
+"Histriophoca fasciata": {
+"common": "Ribbon Seal",
+"taxa": "Mammalia",
+"n": 3
+},
+"Cystophora cristata": {
+"common": "Hooded Seal",
+"taxa": "Mammalia",
+"n": 3
+},
+"Addax nasomaculatus": {
+"common": "Addax",
+"taxa": "Mammalia",
+"n": 3
+},
+"Lemur catta": {
+"common": "Ring-tailed Lemur",
+"taxa": "Mammalia",
+"n": 3
+},
+"Chaetodipus nelsoni": {
+"common": "Nelson's Pocket Mouse",
+"taxa": "Mammalia",
+"n": 3
+},
+"Microdipodops pallidus": {
+"common": "Lahontan Kangaroo Mouse",
+"taxa": "Mammalia",
+"n": 3
+},
+"Microtus xanthognathus": {
+"common": "Taiga Vole",
+"taxa": "Mammalia",
+"n": 3
+},
+"Microtus chrotorrhinus": {
+"common": "Rock Vole",
+"taxa": "Mammalia",
+"n": 3
+},
+"Peromyscus crinitus": {
+"common": "Canyon Mouse",
+"taxa": "Mammalia",
+"n": 3
+},
+"Sigmodon fulviventer": {
+"common": "Tawny-bellied Cotton Rat",
+"taxa": "Mammalia",
+"n": 3
+},
+"Onychomys arenicola": {
+"common": "Chihuahuan Grasshopper Mouse",
+"taxa": "Mammalia",
+"n": 3
+},
+"Arborimus albipes": {
+"common": "White-footed Vole",
+"taxa": "Mammalia",
+"n": 3
+},
+"Camelus dromedarius": {
+"common": "Dromedary Camel",
+"taxa": "Mammalia",
+"n": 3
+},
+"Chaetodipus collis": {
+"common": "Highland Coarse-haired Pocket Mouse",
+"taxa": "Mammalia",
+"n": 3
+},
+"Balaenoptera brydei": {
+"common": "Bryde's Whale",
+"taxa": "Mammalia",
+"n": 3
+},
+"Myotis keenii": {
+"common": "Keen's Myotis",
+"taxa": "Mammalia",
+"n": 2
+},
+"Eumops underwoodi": {
+"common": "Underwood's Bonneted Bat",
+"taxa": "Mammalia",
+"n": 2
+},
+"Mesoplodon mirus": {
+"common": "True's Beaked Whale",
+"taxa": "Mammalia",
+"n": 2
+},
+"Panthera onca": {
+"common": "Jaguar",
+"taxa": "Mammalia",
+"n": 2
+},
+"Leptailurus serval": {
+"common": "Serval",
+"taxa": "Mammalia",
+"n": 2
+},
+"Phacochoerus africanus": {
+"common": "Common Warthog",
+"taxa": "Mammalia",
+"n": 2
+},
+"Capra nubiana": {
+"common": "Nubian Ibex",
+"taxa": "Mammalia",
+"n": 2
+},
+"Thomomys clusius": {
+"common": "Wyoming Pocket Gopher",
+"taxa": "Mammalia",
+"n": 2
+},
+"Perognathus fasciatus": {
+"common": "Olive-backed Pocket Mouse",
+"taxa": "Mammalia",
+"n": 2
+},
+"Hystrix africaeaustralis": {
+"common": "Cape Porcupine",
+"taxa": "Mammalia",
+"n": 2
+},
+"Microtus richardsoni": {
+"common": "North American Water Vole",
+"taxa": "Mammalia",
+"n": 2
+},
+"Mesocricetus auratus": {
+"common": "Golden Hamster",
+"taxa": "Mammalia",
+"n": 2
+},
+"Sorex merriami": {
+"common": "Merriam's Shrew",
+"taxa": "Mammalia",
+"n": 2
+},
+"Chaetodipus rudinoris": {
+"common": "Baja Pocket Mouse",
+"taxa": "Mammalia",
+"n": 2
+},
+"Eudorcas thomsonii": {
+"common": "Thomson's Gazelle",
+"taxa": "Mammalia",
+"n": 2
+},
+"Peromyscus labecula": {
+"common": "Southern Deer Mouse",
+"taxa": "Mammalia",
+"n": 2
+},
+"Balaenoptera ricei": {
+"common": "Rice's Whale",
+"taxa": "Mammalia",
+"n": 2
+},
+"Geomys jugossicularis": {
+"common": "Hall's Pocket Gopher",
+"taxa": "Mammalia",
+"n": 2
+},
+"Geomys streckeri": {
+"common": "Strecker's Pocket Gopher",
+"taxa": "Mammalia",
+"n": 2
+},
+"Microdipodops ruficollaris": {
+"common": "Kawich Kangaroo Mouse",
+"taxa": "Mammalia",
+"n": 2
+},
+"Erophylla sezekorni": {
+"common": "Buffy Flower Bat",
+"taxa": "Mammalia",
+"n": 1
+},
+"Mesoplodon carlhubbsi": {
+"common": "Hubbs' Beaked Whale",
+"taxa": "Mammalia",
+"n": 1
+},
+"Mesoplodon ginkgodens": {
+"common": "Ginkgo-toothed Beaked Whale",
+"taxa": "Mammalia",
+"n": 1
+},
+"Lagenorhynchus albirostris": {
+"common": "White-beaked Dolphin",
+"taxa": "Mammalia",
+"n": 1
+},
+"Lagenodelphis hosei": {
+"common": "Fraser's Dolphin",
+"taxa": "Mammalia",
+"n": 1
+},
+"Connochaetes taurinus": {
+"common": "Common Wildebeest",
+"taxa": "Mammalia",
+"n": 1
+},
+"Hemitragus jemlahicus": {
+"common": "Himalayan Tahr",
+"taxa": "Mammalia",
+"n": 1
+},
+"Kobus ellipsiprymnus": {
+"common": "Waterbuck",
+"taxa": "Mammalia",
+"n": 1
+},
+"Kobus leche": {
+"common": "Lechwe",
+"taxa": "Mammalia",
+"n": 1
+},
+"Tragelaphus strepsiceros": {
+"common": "Greater Kudu",
+"taxa": "Mammalia",
+"n": 1
+},
+"Tragelaphus angasii": {
+"common": "Nyala",
+"taxa": "Mammalia",
+"n": 1
+},
+"Ateles geoffroyi": {
+"common": "Central American Spider Monkey",
+"taxa": "Mammalia",
+"n": 1
+},
+"Dipodomys elator": {
+"common": "Texas Kangaroo Rat",
+"taxa": "Mammalia",
+"n": 1
+}
+}

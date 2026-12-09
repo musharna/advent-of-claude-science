@@ -1,0 +1,364 @@
+{
+ "acc": {
+  "normal|Sciurus carolinensis": 0.895,
+  "white|Sciurus carolinensis": 0.9206349206349206,
+  "normal|Turdus migratorius": 0.8666666666666667,
+  "white|Turdus migratorius": 0.9148936170212766,
+  "normal|Buteo jamaicensis": 0.78,
+  "white|Buteo jamaicensis": 0.43478260869565216,
+  "normal|Passer domesticus": 0.88,
+  "white|Passer domesticus": 0.5333333333333333,
+  "normal|Corvus brachyrhynchos": 0.6333333333333333,
+  "white|Corvus brachyrhynchos": 0.6333333333333333
+ },
+ "n_wrong": {
+  "normal|Sciurus carolinensis": 42,
+  "white|Sciurus carolinensis": 5,
+  "normal|Turdus migratorius": 20,
+  "white|Turdus migratorius": 4,
+  "normal|Buteo jamaicensis": 33,
+  "white|Buteo jamaicensis": 26,
+  "normal|Passer domesticus": 18,
+  "white|Passer domesticus": 21,
+  "normal|Corvus brachyrhynchos": 55,
+  "white|Corvus brachyrhynchos": 11
+ },
+ "c1_auc": 0.9573706591070164,
+ "c2": [
+  17.06058034674387,
+  [
+   12.634614904662074,
+   21.742308908189393
+  ]
+ ],
+ "c3": [
+  3.022750763814919,
+  [
+   -2.6875817488724056,
+   8.604631375421537
+  ]
+ ],
+ "controls_pass": true,
+ "main": {
+  "diff": 3.682942977038536,
+  "ci": [
+   -2.5244113924239215,
+   10.04155063258133
+  ],
+  "verdict": "UNCLEAR"
+ },
+ "share_top10": {
+  "white": 0.26865671641791045,
+  "normal": 0.10119047619047619
+ },
+ "mean_pct": {
+  "white": 63.779112821636055,
+  "normal": 60.09616984459752
+ },
+ "lists": {
+  "white|Sciurus carolinensis": [
+   [
+    "Abert's Squirrel",
+    2,
+    96
+   ],
+   [
+    "American Ermine",
+    1,
+    97
+   ],
+   [
+    "Red Junglefowl",
+    1,
+    79
+   ],
+   [
+    "Eurasian Stoat",
+    1,
+    98
+   ]
+  ],
+  "normal|Sciurus carolinensis": [
+   [
+    "Arizona Gray Squirrel",
+    5,
+    59
+   ],
+   [
+    "Eastern Fox Squirrel",
+    4,
+    95
+   ],
+   [
+    "Franklin's Ground Squirrel",
+    4,
+    56
+   ],
+   [
+    "Fremont's Squirrel",
+    3,
+    65
+   ],
+   [
+    "Abert's Squirrel",
+    3,
+    96
+   ],
+   [
+    "Southern Flying Squirrel",
+    3,
+    84
+   ]
+  ],
+  "white|Turdus migratorius": [
+   [
+    "Rufous-backed Robin",
+    2,
+    34
+   ],
+   [
+    "Common Cuckoo",
+    1,
+    50
+   ],
+   [
+    "Gray-crowned Rosy-Finch",
+    1,
+    40
+   ]
+  ],
+  "normal|Turdus migratorius": [
+   [
+    "Rufous-backed Robin",
+    4,
+    34
+   ],
+   [
+    "Harris's Hawk",
+    1,
+    26
+   ],
+   [
+    "Bushtit",
+    1,
+    7
+   ],
+   [
+    "Golden Pheasant",
+    1,
+    94
+   ],
+   [
+    "Redwing",
+    1,
+    11
+   ],
+   [
+    "Sprague's Pipit",
+    1,
+    86
+   ]
+  ],
+  "white|Buteo jamaicensis": [
+   [
+    "Hawaiian Hawk",
+    10,
+    52
+   ],
+   [
+    "Salmon-crested Cockatoo",
+    5,
+    100
+   ],
+   [
+    "Snowy Owl",
+    3,
+    99
+   ],
+   [
+    "Tanimbar Corella",
+    1,
+    99
+   ],
+   [
+    "Gray Hawk",
+    1,
+    15
+   ],
+   [
+    "Cooper's Hawk",
+    1,
+    49
+   ]
+  ],
+  "normal|Buteo jamaicensis": [
+   [
+    "Hawaiian Hawk",
+    12,
+    52
+   ],
+   [
+    "White-tailed Hawk",
+    7,
+    42
+   ],
+   [
+    "Cooper's Hawk",
+    2,
+    49
+   ],
+   [
+    "Rough-legged Hawk",
+    2,
+    88
+   ],
+   [
+    "Osprey",
+    1,
+    45
+   ],
+   [
+    "Long-eared Owl",
+    1,
+    61
+   ]
+  ],
+  "white|Passer domesticus": [
+   [
+    "Island Canary",
+    7,
+    53
+   ],
+   [
+    "Zebra Finch",
+    2,
+    24
+   ],
+   [
+    "McKay's Bunting",
+    2,
+    96
+   ],
+   [
+    "Laysan Finch",
+    2,
+    23
+   ],
+   [
+    "Little Bunting",
+    1,
+    65
+   ],
+   [
+    "Grey Francolin",
+    1,
+    55
+   ]
+  ],
+  "normal|Passer domesticus": [
+   [
+    "Ferruginous Pygmy-Owl",
+    1,
+    22
+   ],
+   [
+    "White-throated Sparrow",
+    1,
+    14
+   ],
+   [
+    "Yellow-nosed Cotton Rat",
+    1,
+    8
+   ],
+   [
+    "Hawfinch",
+    1,
+    17
+   ],
+   [
+    "Red-vented Bulbul",
+    1,
+    53
+   ],
+   [
+    "Chestnut Munia",
+    1,
+    57
+   ]
+  ],
+  "white|Corvus brachyrhynchos": [
+   [
+    "Chihuahuan Raven",
+    2,
+    86
+   ],
+   [
+    "House Crow",
+    2,
+    71
+   ],
+   [
+    "Black-billed Magpie",
+    1,
+    97
+   ],
+   [
+    "Fish Crow",
+    1,
+    65
+   ],
+   [
+    "Ivory Gull",
+    1,
+    100
+   ],
+   [
+    "Tamaulipas Crow",
+    1,
+    82
+   ]
+  ],
+  "normal|Corvus brachyrhynchos": [
+   [
+    "Fish Crow",
+    23,
+    65
+   ],
+   [
+    "Tamaulipas Crow",
+    16,
+    82
+   ],
+   [
+    "Common Raven",
+    4,
+    85
+   ],
+   [
+    "House Crow",
+    2,
+    71
+   ],
+   [
+    "Chihuahuan Raven",
+    2,
+    86
+   ],
+   [
+    "Fisher",
+    1,
+    92
+   ]
+  ]
+ },
+ "exploratory_top10_diff": {
+  "diff": 0.16746624022743425,
+  "ci": [
+   0.06600923951670219,
+   0.2718572316986496
+  ],
+  "n_wrong_white": 67,
+  "n_wrong_normal": 168
+ }
+}

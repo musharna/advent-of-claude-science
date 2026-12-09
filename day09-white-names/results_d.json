@@ -1,0 +1,268 @@
+{
+ "n_labels": 1431,
+ "controls": {
+  "normal_top1": 0.8109999999999999,
+  "planted_gap": [
+   0.8109999999999999,
+   [
+    0.7823333333333333,
+    0.8382541666666666
+   ]
+  ],
+  "shuffled_top1": 0.12698412698412698,
+  "pass_": true
+ },
+ "pooled_gap": 0.12360443739629683,
+ "ci": [
+  0.05994216444209509,
+  0.18665272454957926
+ ],
+ "verdict": "WHITE HURTS",
+ "by_species": {
+  "normal|Sciurus carolinensis": {
+   "n": 400,
+   "top1": 0.895,
+   "top5": 0.9575
+  },
+  "white_project|Sciurus carolinensis": {
+   "n": 695,
+   "top1": 0.818705035971223,
+   "top5": 0.9496402877697842
+  },
+  "normal|Turdus migratorius": {
+   "n": 150,
+   "top1": 0.8666666666666667,
+   "top5": 0.9266666666666666
+  },
+  "white_project|Turdus migratorius": {
+   "n": 150,
+   "top1": 0.86,
+   "top5": 0.92
+  },
+  "normal|Buteo jamaicensis": {
+   "n": 150,
+   "top1": 0.78,
+   "top5": 0.92
+  },
+  "white_project|Buteo jamaicensis": {
+   "n": 67,
+   "top1": 0.417910447761194,
+   "top5": 0.746268656716418
+  },
+  "normal|Passer domesticus": {
+   "n": 150,
+   "top1": 0.88,
+   "top5": 0.92
+  },
+  "white_project|Passer domesticus": {
+   "n": 119,
+   "top1": 0.5966386554621849,
+   "top5": 0.8235294117647058
+  },
+  "normal|Corvus brachyrhynchos": {
+   "n": 150,
+   "top1": 0.6333333333333333,
+   "top5": 0.9666666666666667
+  },
+  "white_project|Corvus brachyrhynchos": {
+   "n": 117,
+   "top1": 0.7521367521367521,
+   "top5": 0.8803418803418803
+  },
+  "normal|Odocoileus virginianus": {
+   "n": 150,
+   "top1": 0.7866666666666666,
+   "top5": 0.9533333333333334
+  },
+  "white_project|Odocoileus virginianus": {
+   "n": 150,
+   "top1": 0.76,
+   "top5": 0.9133333333333333
+  },
+  "normal|Procyon lotor": {
+   "n": 149,
+   "top1": 0.8322147651006712,
+   "top5": 0.9328859060402684
+  },
+  "white_project|Procyon lotor": {
+   "n": 150,
+   "top1": 0.6,
+   "top5": 0.74
+  },
+  "normal|Tamias striatus": {
+   "n": 150,
+   "top1": 0.8933333333333333,
+   "top5": 0.96
+  },
+  "white_project|Tamias striatus": {
+   "n": 20,
+   "top1": 0.5,
+   "top5": 0.9
+  },
+  "white|Sciurus carolinensis": {
+   "n": 63,
+   "top1": 0.9206349206349206,
+   "top5": 0.9682539682539683
+  },
+  "lookalike_normal|Sciurus carolinensis": {
+   "n": 7,
+   "top1": 0.7142857142857143,
+   "top5": 1.0
+  },
+  "white|Turdus migratorius": {
+   "n": 47,
+   "top1": 0.9148936170212766,
+   "top5": 0.9787234042553191
+  },
+  "lookalike_normal|Turdus migratorius": {
+   "n": 25,
+   "top1": 1.0,
+   "top5": 1.0
+  },
+  "white|Buteo jamaicensis": {
+   "n": 46,
+   "top1": 0.43478260869565216,
+   "top5": 0.8043478260869565
+  },
+  "lookalike_normal|Buteo jamaicensis": {
+   "n": 28,
+   "top1": 0.8571428571428571,
+   "top5": 0.9285714285714286
+  },
+  "white|Passer domesticus": {
+   "n": 45,
+   "top1": 0.5333333333333333,
+   "top5": 0.7555555555555555
+  },
+  "lookalike_normal|Passer domesticus": {
+   "n": 25,
+   "top1": 0.96,
+   "top5": 1.0
+  },
+  "white|Corvus brachyrhynchos": {
+   "n": 30,
+   "top1": 0.6333333333333333,
+   "top5": 0.9333333333333333
+  },
+  "lookalike_normal|Corvus brachyrhynchos": {
+   "n": 11,
+   "top1": 0.5454545454545454,
+   "top5": 0.8181818181818182
+  },
+  "melanistic|Sciurus carolinensis": {
+   "n": 75,
+   "top1": 0.9466666666666667,
+   "top5": 0.9866666666666667
+  }
+ },
+ "white_called": {
+  "Sciurus carolinensis": [
+   [
+    "Abert's Squirrel",
+    2
+   ],
+   [
+    "American Ermine",
+    1
+   ],
+   [
+    "Red Junglefowl",
+    1
+   ],
+   [
+    "Eurasian Stoat",
+    1
+   ]
+  ],
+  "Turdus migratorius": [
+   [
+    "Rufous-backed Robin",
+    2
+   ],
+   [
+    "Common Cuckoo",
+    1
+   ],
+   [
+    "Gray-crowned Rosy-Finch",
+    1
+   ]
+  ],
+  "Buteo jamaicensis": [
+   [
+    "Hawaiian Hawk",
+    10
+   ],
+   [
+    "Salmon-crested Cockatoo",
+    5
+   ],
+   [
+    "Snowy Owl",
+    3
+   ],
+   [
+    "Tanimbar Corella",
+    1
+   ],
+   [
+    "Gray Hawk",
+    1
+   ]
+  ],
+  "Passer domesticus": [
+   [
+    "Island Canary",
+    7
+   ],
+   [
+    "Zebra Finch",
+    2
+   ],
+   [
+    "McKay's Bunting",
+    2
+   ],
+   [
+    "Laysan Finch",
+    2
+   ],
+   [
+    "Little Bunting",
+    1
+   ]
+  ],
+  "Corvus brachyrhynchos": [
+   [
+    "Chihuahuan Raven",
+    2
+   ],
+   [
+    "House Crow",
+    2
+   ],
+   [
+    "Black-billed Magpie",
+    1
+   ],
+   [
+    "Fish Crow",
+    1
+   ],
+   [
+    "Ivory Gull",
+    1
+   ]
+  ],
+  "melanistic squirrel": [
+   [
+    "Fremont's Squirrel",
+    3
+   ],
+   [
+    "Fisher",
+    1
+   ]
+  ]
+ }
+}

@@ -1,0 +1,603 @@
+{
+ "controls": {
+  "capacity": {
+   "white": [
+    0.31260443739629684,
+    [
+     0.25519257595113287,
+     0.3680357546657269
+    ]
+   ],
+   "dead": [
+    0.303125,
+    [
+     0.25937499999999997,
+     0.34375
+    ]
+   ],
+   "female": [
+    0.1701923076923077,
+    [
+     0.13397836538461538,
+     0.20965344551282045
+    ]
+   ],
+   "tracks": [
+    0.671875,
+    [
+     0.6375,
+     0.709375
+    ]
+   ],
+   "eggs": [
+    0.4,
+    [
+     0.353125,
+     0.453125
+    ]
+   ],
+   "bones": [
+    0.5375,
+    [
+     0.49374999999999997,
+     0.5828906249999999
+    ]
+   ]
+  },
+  "capacity_after": {
+   "white": 1.0,
+   "dead": 1.0,
+   "female": 1.0,
+   "tracks": 1.0,
+   "eggs": 1.0,
+   "bones": 1.0
+  },
+  "shuffled": [
+   -0.18470234502766114,
+   [
+    -0.20417543454164638,
+    -0.1629683081220238
+   ]
+  ],
+  "normal_top1": 0.8087957124842371,
+  "pass_": true
+ },
+ "n": {
+  "species": 66,
+  "atypical": 1830,
+  "normal": 6344
+ },
+ "axes": {
+  "white": {
+   "verdict": "FIXES",
+   "gain": 0.10103372832327503,
+   "ci": [
+    0.04606015153517466,
+    0.15742609723507037
+   ],
+   "gap": 0.13684795449432535,
+   "recovered": 0.7382918414572618,
+   "gain_heldout_observers": 0.34263623485591455,
+   "by_species": {
+    "Buteo jamaicensis": {
+     "n": 46,
+     "normal": 0.819672131147541,
+     "before": 0.43478260869565216,
+     "after": 0.717391304347826
+    },
+    "Corvus brachyrhynchos": {
+     "n": 30,
+     "normal": 0.631578947368421,
+     "before": 0.6333333333333333,
+     "after": 0.8333333333333334
+    },
+    "Passer domesticus": {
+     "n": 45,
+     "normal": 0.9,
+     "before": 0.5333333333333333,
+     "after": 0.5555555555555556
+    },
+    "Sciurus carolinensis": {
+     "n": 63,
+     "normal": 0.9009708737864077,
+     "before": 0.9206349206349206,
+     "after": 0.8571428571428571
+    },
+    "Turdus migratorius": {
+     "n": 47,
+     "normal": 0.868995633187773,
+     "before": 0.9148936170212766,
+     "after": 0.9787234042553191
+    }
+   },
+   "fixed_were_called": [
+    [
+     "Hawaiian Hawk",
+     8
+    ],
+    [
+     "Snowy Owl",
+     2
+    ],
+    [
+     "House Crow",
+     2
+    ],
+    [
+     "Laysan Finch",
+     2
+    ],
+    [
+     "Abert's Squirrel",
+     2
+    ],
+    [
+     "Rufous-backed Robin",
+     2
+    ]
+   ]
+  },
+  "dead": {
+   "verdict": "NO HELP",
+   "gain": -0.028124999999999997,
+   "ci": [
+    -0.06875,
+    0.01257812499999958
+   ],
+   "gap": 0.09573986956916022,
+   "recovered": -0.2937647620219825,
+   "gain_heldout_observers": 0.2049948240165631,
+   "by_species": {
+    "Blarina brevicauda": {
+     "n": 40,
+     "normal": 0.175,
+     "before": 0.15,
+     "after": 0.85
+    },
+    "Didelphis virginiana": {
+     "n": 40,
+     "normal": 0.9557522123893806,
+     "before": 0.8,
+     "after": 0.4
+    },
+    "Geothlypis trichas": {
+     "n": 40,
+     "normal": 0.825,
+     "before": 0.9,
+     "after": 0.9
+    },
+    "Odocoileus virginianus": {
+     "n": 40,
+     "normal": 0.8292079207920792,
+     "before": 0.45,
+     "after": 0.075
+    },
+    "Procyon lotor": {
+     "n": 40,
+     "normal": 0.8619631901840491,
+     "before": 0.7,
+     "after": 0.55
+    },
+    "Seiurus aurocapilla": {
+     "n": 40,
+     "normal": 0.9,
+     "before": 0.9,
+     "after": 0.925
+    },
+    "Turdus migratorius": {
+     "n": 40,
+     "normal": 0.868995633187773,
+     "before": 0.7,
+     "after": 0.7
+    },
+    "Zonotrichia albicollis": {
+     "n": 40,
+     "normal": 0.925,
+     "before": 0.975,
+     "after": 0.95
+    }
+   },
+   "fixed_were_called": [
+    [
+     "Elliot's Short-tailed Shrew",
+     23
+    ],
+    [
+     "Crawford's Gray Shrew",
+     2
+    ],
+    [
+     "White-footed Vole",
+     2
+    ],
+    [
+     "Hairy-tailed Mole",
+     1
+    ],
+    [
+     "Nashville Warbler",
+     1
+    ],
+    [
+     "Fan-tailed Warbler",
+     1
+    ]
+   ]
+  },
+  "female": {
+   "verdict": "UNCLEAR",
+   "gain": 0.04198717948717949,
+   "ci": [
+    0.007051282051282048,
+    0.0766826923076923
+   ],
+   "gap": 0.08486750775763516,
+   "recovered": 0.4947379815498599,
+   "gain_heldout_observers": 0.10608506560518943,
+   "by_species": {
+    "Agelaius phoeniceus": {
+     "n": 40,
+     "normal": 0.925,
+     "before": 0.9,
+     "after": 0.875
+    },
+    "Anas platyrhynchos": {
+     "n": 39,
+     "normal": 0.8853503184713376,
+     "before": 0.5384615384615384,
+     "after": 0.9743589743589743
+    },
+    "Cardinalis cardinalis": {
+     "n": 40,
+     "normal": 0.9583333333333334,
+     "before": 0.85,
+     "after": 0.825
+    },
+    "Dryobates pubescens": {
+     "n": 40,
+     "normal": 0.825,
+     "before": 0.85,
+     "after": 0.975
+    },
+    "Falco sparverius": {
+     "n": 40,
+     "normal": 0.95,
+     "before": 0.95,
+     "after": 0.9
+    },
+    "Haemorhous mexicanus": {
+     "n": 40,
+     "normal": 0.9487179487179487,
+     "before": 0.8,
+     "after": 0.675
+    },
+    "Melanerpes carolinus": {
+     "n": 40,
+     "normal": 0.925,
+     "before": 0.95,
+     "after": 0.975
+    },
+    "Passer domesticus": {
+     "n": 40,
+     "normal": 0.9,
+     "before": 0.8,
+     "after": 0.775
+    }
+   },
+   "fixed_were_called": [
+    [
+     "Hawaiian Duck",
+     10
+    ],
+    [
+     "Mexican Duck",
+     4
+    ],
+    [
+     "Hairy Woodpecker",
+     3
+    ],
+    [
+     "Cassin's Finch",
+     2
+    ],
+    [
+     "Tricolored Blackbird",
+     1
+    ],
+    [
+     "Laysan Duck",
+     1
+    ]
+   ]
+  },
+  "tracks": {
+   "verdict": "NO HELP",
+   "gain": -0.14375,
+   "ci": [
+    -0.184453125,
+    -0.103125
+   ],
+   "gap": 0.44668060360128004,
+   "recovered": -0.32181831680409245,
+   "gain_heldout_observers": 0.36659304511278196,
+   "by_species": {
+    "Canis latrans": {
+     "n": 40,
+     "normal": 0.4673913043478261,
+     "before": 0.0,
+     "after": 0.075
+    },
+    "Castor canadensis": {
+     "n": 40,
+     "normal": 0.75,
+     "before": 0.7,
+     "after": 0.55
+    },
+    "Lynx rufus": {
+     "n": 40,
+     "normal": 0.8108108108108109,
+     "before": 0.025,
+     "after": 0.0
+    },
+    "Odocoileus hemionus": {
+     "n": 40,
+     "normal": 0.8104575163398693,
+     "before": 0.025,
+     "after": 0.0
+    },
+    "Odocoileus virginianus": {
+     "n": 40,
+     "normal": 0.8292079207920792,
+     "before": 0.225,
+     "after": 0.05
+    },
+    "Procyon lotor": {
+     "n": 40,
+     "normal": 0.8619631901840491,
+     "before": 0.775,
+     "after": 0.425
+    },
+    "Puma concolor": {
+     "n": 40,
+     "normal": 0.8205128205128205,
+     "before": 0.7,
+     "after": 0.025
+    },
+    "Ursus americanus": {
+     "n": 40,
+     "normal": 0.8481012658227848,
+     "before": 0.175,
+     "after": 0.35
+    }
+   },
+   "fixed_were_called": [
+    [
+     "Brown Bear",
+     7
+    ],
+    [
+     "Polar Bear",
+     4
+    ],
+    [
+     "Red Wolf",
+     3
+    ]
+   ]
+  },
+  "eggs": {
+   "verdict": "NO HELP",
+   "gain": -0.440625,
+   "ci": [
+    -0.49062500000000003,
+    -0.390625
+   ],
+   "gap": 0.3344533433964785,
+   "recovered": -1.3174483338253256,
+   "gain_heldout_observers": 0.3069821110262287,
+   "by_species": {
+    "Cardinalis cardinalis": {
+     "n": 40,
+     "normal": 0.9583333333333334,
+     "before": 0.6,
+     "after": 0.0
+    },
+    "Charadrius vociferus": {
+     "n": 40,
+     "normal": 0.875,
+     "before": 0.65,
+     "after": 0.725
+    },
+    "Haemorhous mexicanus": {
+     "n": 40,
+     "normal": 0.9487179487179487,
+     "before": 0.575,
+     "after": 0.0
+    },
+    "Meleagris gallopavo": {
+     "n": 40,
+     "normal": 0.9495798319327731,
+     "before": 0.4,
+     "after": 0.35
+    },
+    "Molothrus ater": {
+     "n": 40,
+     "normal": 0.95,
+     "before": 0.125,
+     "after": 0.025
+    },
+    "Sialia sialis": {
+     "n": 40,
+     "normal": 0.975,
+     "before": 0.825,
+     "after": 0.1
+    },
+    "Thryothorus ludovicianus": {
+     "n": 40,
+     "normal": 0.95,
+     "before": 0.825,
+     "after": 0.025
+    },
+    "Turdus migratorius": {
+     "n": 40,
+     "normal": 0.868995633187773,
+     "before": 0.8,
+     "after": 0.05
+    }
+   },
+   "fixed_were_called": [
+    [
+     "Wilson's Plover",
+     6
+    ],
+    [
+     "Muscovy Duck",
+     2
+    ],
+    [
+     "Common Poorwill",
+     1
+    ],
+    [
+     "Botta's Pocket Gopher",
+     1
+    ],
+    [
+     "Greater Prairie-Chicken",
+     1
+    ]
+   ]
+  },
+  "bones": {
+   "verdict": "NO HELP",
+   "gain": -0.359375,
+   "ci": [
+    -0.40937499999999993,
+    -0.3125
+   ],
+   "gap": 0.33747151800665054,
+   "recovered": -1.0649046832832803,
+   "gain_heldout_observers": 0.28988296973494343,
+   "by_species": {
+    "Canis latrans": {
+     "n": 40,
+     "normal": 0.4673913043478261,
+     "before": 0.025,
+     "after": 0.05
+    },
+    "Dasypus mexicanus": {
+     "n": 40,
+     "normal": 0.975,
+     "before": 0.675,
+     "after": 0.35
+    },
+    "Didelphis virginiana": {
+     "n": 40,
+     "normal": 0.9557522123893806,
+     "before": 0.75,
+     "after": 0.15
+    },
+    "Felis catus": {
+     "n": 40,
+     "normal": 0.875,
+     "before": 0.4,
+     "after": 0.0
+    },
+    "Odocoileus hemionus": {
+     "n": 40,
+     "normal": 0.8104575163398693,
+     "before": 0.15,
+     "after": 0.025
+    },
+    "Odocoileus virginianus": {
+     "n": 40,
+     "normal": 0.8292079207920792,
+     "before": 0.425,
+     "after": 0.0
+    },
+    "Procyon lotor": {
+     "n": 40,
+     "normal": 0.8619631901840491,
+     "before": 0.575,
+     "after": 0.225
+    },
+    "Sus scrofa": {
+     "n": 40,
+     "normal": 0.625,
+     "before": 0.7,
+     "after": 0.025
+    }
+   },
+   "fixed_were_called": [
+    [
+     "Red Wolf",
+     1
+    ],
+    [
+     "Wapiti",
+     1
+    ],
+    [
+     "Island Fox",
+     1
+    ]
+   ]
+  }
+ },
+ "harm": {
+  "verdict": "HARMS",
+  "drop": 0.06478562421185372,
+  "ci": [
+   0.054693411097099624,
+   0.07440100882723834
+  ],
+  "before": 0.8087957124842371,
+  "after": 0.7440100882723834,
+  "gained": 299,
+  "lost": 710,
+  "lost_species": [
+   [
+    "Odocoileus virginianus",
+    176
+   ],
+   [
+    "Odocoileus hemionus",
+    121
+   ],
+   [
+    "Ardea herodias",
+    39
+   ],
+   [
+    "Procyon lotor",
+    38
+   ],
+   [
+    "Cervus canadensis",
+    29
+   ],
+   [
+    "Puma concolor",
+    25
+   ],
+   [
+    "Urocyon cinereoargenteus",
+    23
+   ],
+   [
+    "Sciurus carolinensis",
+    20
+   ],
+   [
+    "Corvus brachyrhynchos",
+    19
+   ],
+   [
+    "Dasypus mexicanus",
+    18
+   ]
+  ],
+  "heldout_observers_drop": -0.12622549019607843
+ }
+}
