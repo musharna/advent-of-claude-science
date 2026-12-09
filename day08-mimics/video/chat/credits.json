@@ -1,0 +1,50 @@
+{
+ "photos/ant_spider/target/Formica/164495603_284616165.jpg": {
+  "credit": null,
+  "license": "CC0",
+  "url": "https://www.inaturalist.org/observations/164495603",
+  "attribution": "no rights reserved"
+ },
+ "photos/ant_spider/relative/Evarcha/81058805_132908939.jpg": {
+  "credit": "Emanuel Kern",
+  "license": "CC BY",
+  "url": "https://www.inaturalist.org/observations/81058805",
+  "attribution": "(c) Emanuel Kern, some rights reserved (CC BY)"
+ },
+ "photos/ant_spider/mimic/Myrmarachne/1998010_2430799.jpg": {
+  "credit": "Lek Khauv",
+  "license": "CC BY",
+  "url": "https://www.inaturalist.org/observations/1998010",
+  "attribution": "(c) Lek Khauv, some rights reserved (CC BY)"
+ },
+ "photos/clearwing/mimic/Pennisetia/186550905_326032346.jpg": {
+  "credit": "Linda Watson",
+  "license": "CC BY",
+  "url": "https://www.inaturalist.org/observations/186550905",
+  "attribution": "(c) Linda Watson, some rights reserved (CC BY)"
+ },
+ "photos/coral_mimic/mimic/Lampropeltis_pyromelana/80171314_131373806.jpg": {
+  "credit": "technoendo",
+  "license": "CC BY",
+  "url": "https://www.inaturalist.org/observations/80171314",
+  "attribution": "(c) technoendo, some rights reserved (CC BY)"
+ },
+ "photos/owl_butterfly/mimic/Caligo/59124333_94448631.jpg": {
+  "credit": "Helio Lourencini",
+  "license": "CC BY",
+  "url": "https://www.inaturalist.org/observations/59124333",
+  "attribution": "(c) Helio Lourencini, some rights reserved (CC BY)"
+ },
+ "photos/orchid_mantis/mimic/Hymenopus_coronatus/200389511_353541305.jpg": {
+  "credit": null,
+  "license": "CC0",
+  "url": "https://www.inaturalist.org/observations/200389511",
+  "attribution": "no rights reserved"
+ },
+ "photos/dracula/mimic/Dracula/161912707_279896968.jpg": {
+  "credit": "Nolan Exe",
+  "license": "CC BY",
+  "url": "https://www.inaturalist.org/observations/161912707",
+  "attribution": "(c) Nolan Exe, some rights reserved (CC BY)"
+ }
+}

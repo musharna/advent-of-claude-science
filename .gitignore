@@ -19,3 +19,5 @@ day05-uv-spectra/raw/dryad/
 day08-mimics/*/photos
 # photo crops with masks made by day08-mimics/panel/anim_masks.py
 day08-mimics/panel/anim/
+# model logos for day08-mimics/video/chat (trademarks of their owners)
+day08-mimics/video/chat/logos/
