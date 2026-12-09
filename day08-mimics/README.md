@@ -7,6 +7,8 @@ mimics, and on hoverflies, where people have rated how wasp-like each species lo
 
 ![hoverflies: human-rated wasp likeness vs CLIP "wasp" calls](figures/hoverflies.png)
 
+Video, as a group chat with the four models: [`video/day08_chat.mp4`](video/day08_chat.mp4).
+
 ## Data
 
 - Photos: research-grade iNaturalist observations with CC0 or CC BY photos, one per observation,
@@ -36,6 +38,9 @@ mimics, and on hoverflies, where people have rated how wasp-like each species lo
 | `hoverflies/results/species_rates.csv` | Per taxon, each model's "wasp" rate, `fidelity_px`, `n` |
 | `fig_panel.py`, `fig_hoverflies.py` | Figures (photos needed) |
 | `panel/anim_masks.py`, `anim_mimics.py` | SAM 3 masks for the clip (GPU), then `video/mimics.mp4` |
+| `video/chat/rise.py` | RISE maps for the video (GPU): 2 x 3,000 random masks, gray fill; CLIP "wasp" vs "moth" on the clearwing photo, BioCLIP 2 "coral snake" vs "harmless snake" on the coral snake mimic → `rise.npz` |
+| `video/chat/qwen_prob.py`, `pair_odds.py` | Qwen2.5-VL first-word odds of "yes" vs "no" → `qwen_prob.csv`; CLIP and BioCLIP 2 pair odds → `under.npz` |
+| `video/chat/credits.py`, `chat.py` | Live photo license check → `credits.json`; the video (`logos/` not included: LobeHub icons for Meta, Qwen and OpenAI, the Imageomics Hugging Face avatar) |
 
 ## Methods
 
@@ -90,6 +95,9 @@ no real wasp in 78; 4 too small to be sure.
   thing imitated; all photos are scored.
 - The human ratings are read off a published figure, not the original data.
 - Qwen2.5-VL ratios with no relative calls have no upper CI bound (`inf` in `rates.csv`).
+- Video heat maps: occlusion maps change with the fill (a blurred patch over the clearwing raises
+  CLIP's "wasp"); the RISE maps shown agree between two independent mask sets (r 0.97, 0.98), but
+  only 42% of CLIP's hottest tenth lies on the moth.
 
 ## Run
 
