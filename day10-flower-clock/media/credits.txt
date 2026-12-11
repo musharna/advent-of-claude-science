@@ -1,0 +1,7 @@
+Photos (iNaturalist, licenses checked via the iNaturalist API):
+goat's-beard: (c) ahabo, some rights reserved (CC BY) (iNaturalist obs 285738391)
+chicory: (c) Karim Haddad, some rights reserved (CC BY) (iNaturalist obs 123952397)
+dandelion: (c) alicia penney, some rights reserved (CC BY) (iNaturalist obs 51539412)
+white water lily: (c) Yaroslav Andrianov, some rights reserved (CC BY) (iNaturalist obs 103109323)
+scarlet pimpernel: (c) Linda Jo Conn, some rights reserved (CC BY) (iNaturalist obs 282471079)
+red sand-spurry: (c) Patrick Hacker, some rights reserved (CC BY) (iNaturalist obs 95789066)

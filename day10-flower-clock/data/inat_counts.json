@@ -1,0 +1,217 @@
+{
+ "Tragopogon pratensis": {
+  "row": 1,
+  "all": 56143,
+  "flowering": 4738
+ },
+ "Leontodon hispidus": {
+  "row": 2,
+  "all": 4350,
+  "flowering": 348
+ },
+ "Picris echioides": {
+  "row": 3,
+  "all": 34624,
+  "flowering": 2382
+ },
+ "Cichorium intybus": {
+  "row": 4,
+  "all": 179615,
+  "flowering": 19449
+ },
+ "Crepis tectorum": {
+  "row": 5,
+  "all": 6018,
+  "flowering": 391
+ },
+ "Reichardia tingitana": {
+  "row": 6,
+  "all": 2716,
+  "flowering": 487
+ },
+ "Sonchus oleraceus": {
+  "row": 7,
+  "all": 108410,
+  "flowering": 7636
+ },
+ "Taraxacum": {
+  "row": 8,
+  "all": 216050,
+  "flowering": 17856
+ },
+ "Crepis alpina": {
+  "row": 9,
+  "all": 75,
+  "flowering": 1
+ },
+ "Tragopogon hybridus": {
+  "row": 10,
+  "all": 848,
+  "flowering": 102
+ },
+ "Rhagadiolus stellatus": {
+  "row": 11,
+  "all": 319,
+  "flowering": 36
+ },
+ "Phaecasium lampsanoides": {
+  "row": 12,
+  "all": 0,
+  "flowering": 0
+ },
+ "Convolvulus tricolor": {
+  "row": 13,
+  "all": 1697,
+  "flowering": 464
+ },
+ "Hypochoeris maculata": {
+  "row": 14,
+  "all": 4242,
+  "flowering": 108
+ },
+ "Hieracium umbellatum": {
+  "row": 15,
+  "all": 18708,
+  "flowering": 900
+ },
+ "Hieracium": {
+  "row": 16,
+  "all": 159294,
+  "flowering": 15062
+ },
+ "Crepis rubra": {
+  "row": 17,
+  "all": 735,
+  "flowering": 76
+ },
+ "Sonchus arvensis": {
+  "row": 18,
+  "all": 29855,
+  "flowering": 2114
+ },
+ "Sonchus palustris": {
+  "row": 19,
+  "all": 2568,
+  "flowering": 72
+ },
+ "Scorzoneroides autumnalis": {
+  "row": 20,
+  "all": 15493,
+  "flowering": 1293
+ },
+ "Hieracium sabaudum": {
+  "row": 21,
+  "all": 944,
+  "flowering": 102
+ },
+ "Cicerbita alpina": {
+  "row": 22,
+  "all": 3995,
+  "flowering": 381
+ },
+ "Lactuca sativa": {
+  "row": 23,
+  "all": 58453,
+  "flowering": 1539
+ },
+ "Dimorphotheca pluvialis": {
+  "row": 24,
+  "all": 1403,
+  "flowering": 114
+ },
+ "Nymphaea alba": {
+  "row": 25,
+  "all": 7327,
+  "flowering": 1138
+ },
+ "Anthericum ramosum": {
+  "row": 26,
+  "all": 5855,
+  "flowering": 540
+ },
+ "Hypochaeris achyrophorus": {
+  "row": 27,
+  "all": 337,
+  "flowering": 31
+ },
+ "Hedypnois rhagadioloides": {
+  "row": 28,
+  "all": 8228,
+  "flowering": 620
+ },
+ "Trichodiadema barbatum": {
+  "row": 29,
+  "all": 58,
+  "flowering": 8
+ },
+ "Pilosella officinarum": {
+  "row": 30,
+  "all": 25915,
+  "flowering": 1438
+ },
+ "Lysimachia arvensis": {
+  "row": 31,
+  "all": 99852,
+  "flowering": 15207
+ },
+ "Petrorhagia prolifera": {
+  "row": 32,
+  "all": 3514,
+  "flowering": 378
+ },
+ "Hypochaeris glabra": {
+  "row": 33,
+  "all": 5411,
+  "flowering": 483
+ },
+ "Modiola caroliniana": {
+  "row": 34,
+  "all": 15059,
+  "flowering": 2047
+ },
+ "Spergularia rubra": {
+  "row": 35,
+  "all": 11075,
+  "flowering": 2197
+ },
+ "Mesembryanthemum crystallinum": {
+  "row": 36,
+  "all": 11016,
+  "flowering": 454
+ },
+ "Mesembryanthemum nodiflorum": {
+  "row": 37,
+  "all": 6730,
+  "flowering": 398
+ },
+ "Calendula arvensis": {
+  "row": 38,
+  "all": 14895,
+  "flowering": 2153
+ },
+ "Glottiphyllum linguiforme": {
+  "row": 39,
+  "all": 16,
+  "flowering": 0
+ },
+ "Pilosella aurantiaca": {
+  "row": 40,
+  "all": 61072,
+  "flowering": 5737
+ },
+ "Alyssum alyssoides": {
+  "row": 41,
+  "all": 4072,
+  "flowering": 337
+ },
+ "Papaver nudicaule": {
+  "row": 42,
+  "all": 1921,
+  "flowering": 256
+ },
+ "Hemerocallis fulva": {
+  "row": 43,
+  "all": 19397,
+  "flowering": 1987
+ }
+}

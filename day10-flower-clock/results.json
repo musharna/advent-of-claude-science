@@ -1,0 +1,683 @@
+{
+ "n_photos": {
+  "Alyssum alyssoides": 147,
+  "Anthericum ramosum": 110,
+  "Calendula arvensis": 146,
+  "Cicerbita alpina": 75,
+  "Cichorium intybus": 142,
+  "Convolvulus tricolor": 127,
+  "Crepis rubra": 58,
+  "Crepis tectorum": 110,
+  "Dimorphotheca pluvialis": 113,
+  "Hedypnois rhagadioloides": 149,
+  "Hemerocallis fulva": 143,
+  "Hieracium sabaudum": 105,
+  "Hieracium umbellatum": 146,
+  "Hypochaeris achyrophorus": 60,
+  "Hypochaeris glabra": 150,
+  "Hypochoeris maculata": 114,
+  "Ipomoea purpurea": 141,
+  "Lactuca sativa": 145,
+  "Leontodon hispidus": 118,
+  "Lysimachia arvensis": 142,
+  "Mesembryanthemum crystallinum": 146,
+  "Mesembryanthemum nodiflorum": 146,
+  "Mirabilis jalapa": 142,
+  "Modiola caroliniana": 145,
+  "Nymphaea alba": 143,
+  "Oenothera biennis": 147,
+  "Papaver nudicaule": 82,
+  "Petrorhagia prolifera": 140,
+  "Picris echioides": 149,
+  "Pilosella aurantiaca": 146,
+  "Pilosella officinarum": 146,
+  "Reichardia tingitana": 146,
+  "Rhagadiolus stellatus": 64,
+  "Scorzoneroides autumnalis": 136,
+  "Sonchus arvensis": 148,
+  "Sonchus oleraceus": 147,
+  "Sonchus palustris": 147,
+  "Spergularia rubra": 145,
+  "Taraxacum": 140,
+  "Tragopogon hybridus": 69,
+  "Tragopogon pratensis": 148
+ },
+ "controls": {
+  "tragopogon": [
+   -1.2472222955310377,
+   [
+    -1.7448960481722424,
+    -0.7439554397882429
+   ]
+  ],
+  "mirabilis": [
+   1.0415551355090928,
+   [
+    0.31693663852789666,
+    1.7484048256462934
+   ]
+  ],
+  "null": [
+   0.03731397306087289,
+   [
+    -0.03471186574160336,
+    0.10642261644433937
+   ]
+  ],
+  "planted": [
+   -2.370814778105249,
+   [
+    -2.4631068444178497,
+    -2.2848635005781284
+   ]
+  ],
+  "n_null": 5311,
+  "n_planted": 1471,
+  "pass_": true
+ },
+ "main": {
+  "rho": 0.38932806324110675,
+  "ci": [
+   -0.10195158102766796,
+   0.7036314229249008
+  ],
+  "n": 23,
+  "verdict": "UNCLEAR"
+ },
+ "secondary_open": {
+  "rho": 0.4318181818181818,
+  "ci": [
+   0.05505514705882354,
+   0.6895137032085561
+  ],
+  "n": 33
+ },
+ "species": [
+  {
+   "name": "Tragopogon pratensis",
+   "row": 1,
+   "open": 3.0,
+   "close": null,
+   "mid": null,
+   "n": 148,
+   "shift": [
+    -1.2472222955310377,
+    [
+     -1.7686598441739578,
+     -0.7052058003632141
+    ]
+   ]
+  },
+  {
+   "name": "Leontodon hispidus",
+   "row": 2,
+   "open": 4.0,
+   "close": null,
+   "mid": null,
+   "n": 118,
+   "shift": [
+    0.19852712235764697,
+    [
+     -0.2740347613965775,
+     0.7480655924349123
+    ]
+   ]
+  },
+  {
+   "name": "Picris echioides",
+   "row": 3,
+   "open": 4.5,
+   "close": null,
+   "mid": null,
+   "n": 149,
+   "shift": [
+    -0.32095165511262463,
+    [
+     -0.8551281666956261,
+     0.2226591895970702
+    ]
+   ]
+  },
+  {
+   "name": "Cichorium intybus",
+   "row": 4,
+   "open": 4.5,
+   "close": null,
+   "mid": null,
+   "n": 142,
+   "shift": [
+    -0.9779294214167494,
+    [
+     -1.4178390783442474,
+     -0.527424609031466
+    ]
+   ]
+  },
+  {
+   "name": "Crepis tectorum",
+   "row": 5,
+   "open": 4.5,
+   "close": null,
+   "mid": null,
+   "n": 110,
+   "shift": [
+    -0.4508050013723141,
+    [
+     -0.8747042417176054,
+     -0.021737908188092157
+    ]
+   ]
+  },
+  {
+   "name": "Reichardia tingitana",
+   "row": 6,
+   "open": 6.0,
+   "close": 10.0,
+   "mid": 8.0,
+   "n": 146,
+   "shift": [
+    -1.0552819501017707,
+    [
+     -1.4409225981215157,
+     -0.6655369050014641
+    ]
+   ]
+  },
+  {
+   "name": "Sonchus oleraceus",
+   "row": 7,
+   "open": 5.0,
+   "close": 12.0,
+   "mid": 8.5,
+   "n": 147,
+   "shift": [
+    -0.5378037508840823,
+    [
+     -0.9727294097017837,
+     -0.1398692571900719
+    ]
+   ]
+  },
+  {
+   "name": "Taraxacum",
+   "row": 8,
+   "open": 5.0,
+   "close": 8.5,
+   "mid": 6.75,
+   "n": 140,
+   "shift": [
+    0.2560221380731484,
+    [
+     -0.283718679899814,
+     0.7782005898164711
+    ]
+   ]
+  },
+  {
+   "name": "Tragopogon hybridus",
+   "row": 10,
+   "open": 5.0,
+   "close": 11.0,
+   "mid": 8.0,
+   "n": 69,
+   "shift": [
+    -1.4093641370398953,
+    [
+     -2.088918667098657,
+     -0.6791177522678564
+    ]
+   ]
+  },
+  {
+   "name": "Rhagadiolus stellatus",
+   "row": 11,
+   "open": 5.0,
+   "close": 14.0,
+   "mid": 9.5,
+   "n": 64,
+   "shift": [
+    -0.5485619523401274,
+    [
+     -1.3000552582992784,
+     0.27013145526226207
+    ]
+   ]
+  },
+  {
+   "name": "Convolvulus tricolor",
+   "row": 13,
+   "open": 5.0,
+   "close": null,
+   "mid": null,
+   "n": 127,
+   "shift": [
+    -0.9985039018910818,
+    [
+     -1.4255433138739857,
+     -0.6027310558958927
+    ]
+   ]
+  },
+  {
+   "name": "Hypochoeris maculata",
+   "row": 14,
+   "open": 6.0,
+   "close": 17.0,
+   "mid": 11.5,
+   "n": 114,
+   "shift": [
+    -0.03468619853047874,
+    [
+     -0.5265877352383214,
+     0.4419879179205368
+    ]
+   ]
+  },
+  {
+   "name": "Hieracium umbellatum",
+   "row": 15,
+   "open": 6.0,
+   "close": 17.0,
+   "mid": 11.5,
+   "n": 146,
+   "shift": [
+    -0.44025255093392457,
+    [
+     -0.7629914452808927,
+     -0.12796059195009016
+    ]
+   ]
+  },
+  {
+   "name": "Crepis rubra",
+   "row": 17,
+   "open": 6.5,
+   "close": 14.0,
+   "mid": 10.25,
+   "n": 58,
+   "shift": [
+    -1.1241379413807444,
+    [
+     -1.8132760771476875,
+     -0.34654114172051675
+    ]
+   ]
+  },
+  {
+   "name": "Sonchus arvensis",
+   "row": 18,
+   "open": 6.5,
+   "close": null,
+   "mid": null,
+   "n": 148,
+   "shift": [
+    -0.10479947582968614,
+    [
+     -0.5653071072356646,
+     0.3395414927499668
+    ]
+   ]
+  },
+  {
+   "name": "Sonchus palustris",
+   "row": 19,
+   "open": 7.0,
+   "close": 14.0,
+   "mid": 10.5,
+   "n": 147,
+   "shift": [
+    -0.08420913483291721,
+    [
+     -0.4771167934591781,
+     0.3265189839367894
+    ]
+   ]
+  },
+  {
+   "name": "Scorzoneroides autumnalis",
+   "row": 20,
+   "open": 7.0,
+   "close": 15.0,
+   "mid": 11.0,
+   "n": 136,
+   "shift": [
+    -0.19830890595495193,
+    [
+     -0.6420671043563295,
+     0.2132083129158377
+    ]
+   ]
+  },
+  {
+   "name": "Hieracium sabaudum",
+   "row": 21,
+   "open": 7.0,
+   "close": 14.0,
+   "mid": 10.5,
+   "n": 105,
+   "shift": [
+    0.30184487266541804,
+    [
+     -0.26865363641427,
+     0.9216502750857276
+    ]
+   ]
+  },
+  {
+   "name": "Cicerbita alpina",
+   "row": 22,
+   "open": 7.0,
+   "close": 12.0,
+   "mid": 9.5,
+   "n": 75,
+   "shift": [
+    -0.051757827916023395,
+    [
+     -0.6432576983648844,
+     0.571062831077846
+    ]
+   ]
+  },
+  {
+   "name": "Lactuca sativa",
+   "row": 23,
+   "open": 7.0,
+   "close": 10.0,
+   "mid": 8.5,
+   "n": 145,
+   "shift": [
+    0.044548226923240765,
+    [
+     -0.48944508265850767,
+     0.5796686330563
+    ]
+   ]
+  },
+  {
+   "name": "Dimorphotheca pluvialis",
+   "row": 24,
+   "open": 7.0,
+   "close": 16.0,
+   "mid": 11.5,
+   "n": 113,
+   "shift": [
+    -0.626571465833366,
+    [
+     -1.1466063623089564,
+     -0.10215849333371214
+    ]
+   ]
+  },
+  {
+   "name": "Nymphaea alba",
+   "row": 25,
+   "open": 7.0,
+   "close": 17.0,
+   "mid": 12.0,
+   "n": 143,
+   "shift": [
+    -0.1265473593670337,
+    [
+     -0.5532863643970138,
+     0.30032460395337607
+    ]
+   ]
+  },
+  {
+   "name": "Anthericum ramosum",
+   "row": 26,
+   "open": 7.0,
+   "close": 16.0,
+   "mid": 11.5,
+   "n": 110,
+   "shift": [
+    -0.7085622725889128,
+    [
+     -1.1681736023000293,
+     -0.16363750867132615
+    ]
+   ]
+  },
+  {
+   "name": "Hypochaeris achyrophorus",
+   "row": 27,
+   "open": 8.0,
+   "close": 14.0,
+   "mid": 11.0,
+   "n": 60,
+   "shift": [
+    -0.2369027316725928,
+    [
+     -1.0467231549581808,
+     0.5881188105349537
+    ]
+   ]
+  },
+  {
+   "name": "Hedypnois rhagadioloides",
+   "row": 28,
+   "open": 8.0,
+   "close": null,
+   "mid": null,
+   "n": 149,
+   "shift": [
+    -0.8735952488793473,
+    [
+     -1.3102296739592159,
+     -0.39325020767866836
+    ]
+   ]
+  },
+  {
+   "name": "Pilosella officinarum",
+   "row": 30,
+   "open": 9.0,
+   "close": null,
+   "mid": null,
+   "n": 146,
+   "shift": [
+    -0.05826810327884389,
+    [
+     -0.4960664285779886,
+     0.42902007531005665
+    ]
+   ]
+  },
+  {
+   "name": "Lysimachia arvensis",
+   "row": 31,
+   "open": 9.0,
+   "close": null,
+   "mid": null,
+   "n": 142,
+   "shift": [
+    -0.4354145083838491,
+    [
+     -0.8061779325630354,
+     -0.04599351362020245
+    ]
+   ]
+  },
+  {
+   "name": "Petrorhagia prolifera",
+   "row": 32,
+   "open": 9.0,
+   "close": 13.0,
+   "mid": 11.0,
+   "n": 140,
+   "shift": [
+    -0.019560595419397028,
+    [
+     -0.45934660460952936,
+     0.4197853783823539
+    ]
+   ]
+  },
+  {
+   "name": "Hypochaeris glabra",
+   "row": 33,
+   "open": 9.0,
+   "close": 13.0,
+   "mid": 11.0,
+   "n": 150,
+   "shift": [
+    -0.7846154008273929,
+    [
+     -1.1861393460848595,
+     -0.34046436033527805
+    ]
+   ]
+  },
+  {
+   "name": "Modiola caroliniana",
+   "row": 34,
+   "open": 10.0,
+   "close": 13.0,
+   "mid": 11.5,
+   "n": 145,
+   "shift": [
+    0.8354112410292069,
+    [
+     0.36577253138603244,
+     1.3487299738842216
+    ]
+   ]
+  },
+  {
+   "name": "Spergularia rubra",
+   "row": 35,
+   "open": 10.0,
+   "close": 15.0,
+   "mid": 12.5,
+   "n": 145,
+   "shift": [
+    0.10987118367476928,
+    [
+     -0.25092052416085925,
+     0.46351060354835405
+    ]
+   ]
+  },
+  {
+   "name": "Mesembryanthemum crystallinum",
+   "row": 36,
+   "open": 10.0,
+   "close": 16.0,
+   "mid": 13.0,
+   "n": 146,
+   "shift": [
+    0.77861234583033,
+    [
+     0.23879171285683964,
+     1.3665183465998623
+    ]
+   ]
+  },
+  {
+   "name": "Mesembryanthemum nodiflorum",
+   "row": 37,
+   "open": 10.5,
+   "close": 15.0,
+   "mid": 12.75,
+   "n": 146,
+   "shift": [
+    0.35604084134090347,
+    [
+     -0.12537669484188546,
+     0.7786307635108339
+    ]
+   ]
+  },
+  {
+   "name": "Calendula arvensis",
+   "row": 38,
+   "open": null,
+   "close": 15.0,
+   "mid": null,
+   "n": 146,
+   "shift": [
+    -0.22510570686226222,
+    [
+     -0.6242425181168605,
+     0.18962884601545366
+    ]
+   ]
+  },
+  {
+   "name": "Pilosella aurantiaca",
+   "row": 40,
+   "open": null,
+   "close": null,
+   "mid": null,
+   "n": 146,
+   "shift": [
+    -0.031244383753407805,
+    [
+     -0.5269613151749246,
+     0.45638523384991975
+    ]
+   ]
+  },
+  {
+   "name": "Alyssum alyssoides",
+   "row": 41,
+   "open": null,
+   "close": null,
+   "mid": null,
+   "n": 147,
+   "shift": [
+    -0.187916692611024,
+    [
+     -0.6804987634407501,
+     0.32655941607280903
+    ]
+   ]
+  },
+  {
+   "name": "Papaver nudicaule",
+   "row": 42,
+   "open": null,
+   "close": null,
+   "mid": null,
+   "n": 82,
+   "shift": [
+    -0.2188642527834623,
+    [
+     -0.8077157187231858,
+     0.4007489480612885
+    ]
+   ]
+  },
+  {
+   "name": "Hemerocallis fulva",
+   "row": 43,
+   "open": null,
+   "close": null,
+   "mid": null,
+   "n": 143,
+   "shift": [
+    0.1880718004432273,
+    [
+     -0.2769553170443322,
+     0.6630393208474599
+    ]
+   ]
+  }
+ ],
+ "extra": {
+  "Oenothera biennis": [
+   -0.3188395409236623,
+   [
+    -0.9133992562832846,
+    0.2371772291742502
+   ]
+  ],
+  "Ipomoea purpurea": [
+   -1.232032507889029,
+   [
+    -1.7185335041584382,
+    -0.7369064933805276
+   ]
+  ]
+ }
+}
