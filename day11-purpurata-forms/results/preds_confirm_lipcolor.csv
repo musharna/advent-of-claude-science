@@ -1,0 +1,196 @@
+photo_id,source,plant_id,judged,pred_histogram,pred_orchidclip
+si_SG-2002-1094_A_JO4,smithsonian,si:2002-1094A,alba,russelliana,alba
+si_SG-2002-1094_A_JO5,smithsonian,si:2002-1094A,alba,russelliana,alba
+si_SG-2002-1094_A_JO6,smithsonian,si:2002-1094A,alba,alba,alba
+si_SG-2002-1094_A_JO7,smithsonian,si:2002-1094A,alba,alba,alba
+si_SG-2008-3286_A_JO,smithsonian,si:2008-3286A,roxo,russelliana,slate
+si_SG-2008-3286_A_JO2,smithsonian,si:2008-3286A,roxo,slate,slate
+si_SG-2008-3286_A_JO3,smithsonian,si:2008-3286A,roxo,slate,slate
+si_SG-2009-1651_A_JO,smithsonian,si:2009-1651A,carnea,carnea,carnea
+si_SG-2015-1230A-101,smithsonian,si:2015-1230A,semialba,slate,semialba
+si_SG-2015-1230A-102,smithsonian,si:2015-1230A,semialba,alba,slate
+aos_15562_1,aos,clone:purpurata:masquerade,carnea,carnea,carnea
+aos_15626_1,aos,clone:purpurata:marianne,carnea,roxobispo,carnea
+aos_16919_1,aos,clone:purpurata:carolann,carnea,alba,carnea
+aos_16857_1,aos,clone:purpurata:heavenscent,sanguinea,carnea,sanguinea
+aos_25210_1,aos,clone:purpurata:glorious,carnea,carnea,carnea
+aos_25296_1,aos,clone:purpurata:caerlaverock,slate,alba,slate
+aos_26377_1,aos,clone:purpurata:blueswan,slate,alba,slate
+aos_27977_1,aos,clone:purpurata:howe,carnea,carnea,carnea
+aos_30874_1,aos,clone:purpurata:julie,slate,alba,slate
+aos_30918_1,aos,clone:purpurata:craigreavis,slate,suave,slate
+aos_30984_1,aos,clone:purpurata:butterfly,carnea,alba,carnea
+aos_32483_1,aos,clone:purpurata:siegfried,slate,alba,slate
+aos_32552_1,aos,clone:purpurata:harfordstrumpet,carnea,tipo,carnea
+aos_34020_1,aos,clone:purpurata:drivensnow,alba,russelliana,alba
+aos_34223_1,aos,clone:purpurata:harfordsparade,carnea,semialba,carnea
+aos_37641_1,aos,clone:purpurata:junebride,alba,alba,alba
+aos_37642_1,aos,clone:purpurata:junebride,alba,carnea,alba
+aos_43469_1,aos,aos:43469,roxo,semialba,roxo
+aos_43529_1,aos,clone:purpurata:champagneblush,russelliana,alba,russelliana
+aos_45652_1,aos,clone:purpurata:soroaspassion,semialba,tipo,semialba
+aos_47752_1,aos,clone:purpurata:purplevelvet,roxo,carnea,roxo
+aos_47741_1,aos,clone:purpurata:mybaby,carnea,alba,carnea
+aos_47846_1,aos,clone:purpurata:moodyblues,slate,alba,slate
+aos_49582_1,aos,clone:purpurata:crownfox,carnea,carnea,carnea
+aos_52562_1,aos,clone:purpurata:challis,carnea,semialba,carnea
+aos_51707_1,aos,clone:purpurata:brewton,carnea,carnea,carnea
+aos_51929_1,aos,aos:51929,slate,slate,slate
+aos_51700_1,aos,clone:purpurata:palmettogem,carnea,tipo,carnea
+aos_51838_1,aos,clone:purpurata:spinnaker,carnea,carnea,carnea
+aos_53609_1,aos,clone:purpurata:dorispeltier,alba,alba,alba
+aos_54744_1,aos,clone:purpurata:suzzette,russelliana,carnea,carnea
+aos_55508_1,aos,clone:purpurata:kirstenscrystalvelvet,semialba,vinicolor,semialba
+aos_57913_1,aos,clone:purpurata:mothersday,alba,carnea,alba
+aos_57884_1,aos,clone:purpurata:linwood,roxo,slate,semialba
+aos_59442_1,aos,clone:purpurata:maj,russelliana,tipo,russelliana
+aos_70659_1,aos,clone:purpurata:chinghua10,carnea,carnea,carnea
+aos_61517_1,aos,clone:purpurata:sunsetvalleyorchids,russelliana,alba,russelliana
+aos_60675_1,aos,clone:purpurata:harfordstripleseven,sanguinea,rubra,sanguinea
+aos_63293_1,aos,clone:purpurata:nessler,semialba,tipo,semialba
+aos_63294_1,aos,clone:purpurata:joaovitor,semialba,tipo,tipo
+aos_63298_1,aos,clone:purpurata:delurdes,semialba,vinicolor,semialba
+caob_antiga7409_02,caob,exh:purpurata:donizete fernandes da silva:ardosia,slate,slate,slate
+caob_antiga7809_02,caob,exh:purpurata:ademar dantas teixeira:carnea,carnea,carnea,carnea
+caob_antiga7909_07,caob,exh:purpurata:jose alexandre maluf:rubra,rubra,sanguinea,rubra
+caob_antiga8109_12,caob,exh:purpurata:luciane dos santos:carnea,carnea,carnea,carnea
+aos_69382_1,aos,clone:purpurata:blueimpulse,slate,slate,slate
+aos_65585_1,aos,clone:purpurata:royalty,roxo,roxo,roxo
+aos_69389_1,aos,clone:purpurata:goldtry,carnea,alba,carnea
+aos_70505_1,aos,clone:purpurata:violetqueen,roxo,semialba,semialba
+aos_70506_1,aos,clone:purpurata:chinghua23,sanguinea,rubra,sanguinea
+aos_67352_1,aos,clone:purpurata:espiequinn,alba,alba,alba
+aos_75078_1,aos,clone:purpurata:witchsjewel,slate,slate,slate
+aos_75472_1,aos,clone:purpurata:auntiestacy,carnea,carnea,carnea
+aos_75473_1,aos,clone:purpurata:auntiestacy,carnea,carnea,carnea
+aos_75822_1,aos,clone:purpurata:drmark,rubra,sanguinea,sanguinea
+caob_antiga8998_07,caob,clone:purpurata:suzuki,sanguinea,sanguinea,rubra
+caob_antiga9002_07,caob,exh:purpurata:kiyoko iwamoto:alba,alba,semialba,tipo
+caob_antiga9005_08,caob,exh:purpurata:luciane dos santos:carnea,carnea,carnea,carnea
+aos_79434_1,aos,clone:purpurata:quelinda,carnea,carnea,carnea
+aos_79462_1,aos,clone:purpurata:harfordsgabriel,sanguinea,rubra,sanguinea
+caob_antiga9689_24,caob,exh:purpurata:orquidario colibri:semi-alba,semialba,alba,alba
+caob_antiga9689_25,caob,clone:purpurata:suzuki,sanguinea,sanguinea,sanguinea
+caob_antiga9689_26,caob,exh:purpurata:saide cochito:ardosia|striata,slate,slate,slate
+caob_antiga9692_25,caob,exh:purpurata:julia e tadau satou:carnea,carnea,carnea,carnea
+caob_antiga9692_26,caob,exh:purpurata:luiz carlos ferreira:rubra|striata,rubra,sanguinea,sanguinea
+caob_antiga9693_26,caob,exh:purpurata:mifue ori:semi-alba,semialba,semialba,semialba
+caob_antiga9694_24,caob,exh:purpurata:diva ribeiro souza:sanguinea,sanguinea,rubra,sanguinea
+caob_antiga9694_25,caob,exh:purpurata:vitor paulo da silva:carnea,carnea,carnea,carnea
+aos_80487_1,aos,clone:purpurata:abraham,slate,slate,slate
+caob_antiga9775_02,caob,exh:purpurata:aurion cardoso davila:roxo-violeta,roxo,russelliana,roxo
+caob_antiga9778_01,caob,exh:purpurata:fernanda alves de barros:carnea,carnea,carnea,carnea
+caob_antiga9780_28,caob,exh:purpurata:diomedes cozadi:carnea,carnea,carnea,carnea
+caob_antiga9784_28,caob,exh:purpurata:douglas andre curtec:sanguinea,sanguinea,rubra,sanguinea
+caob_antiga9784_29,caob,exh:purpurata:lani marta d de morais:carnea,carnea,carnea,carnea
+caob_antiga9786_29,caob,exh:purpurata:orquideas cia:carnea,carnea,carnea,carnea
+caob_antiga9788_28,caob,exh:purpurata:edson donizete minchio:carnea,carnea,carnea,carnea
+caob_antiga9789_27,caob,exh:purpurata:vitor paulo da silva:carnea,carnea,slate,carnea
+caob_antiga9789_29,caob,exh:purpurata:carlos r granado:alba,alba,alba,alba
+caob_antiga9864_01,caob,exh:purpurata:florivaldo lazarim:semi-alba,semialba,vinicolor,semialba
+caob_antiga9870_22,caob,exh:purpurata:douglas andre curtec:sanguinea,sanguinea,sanguinea,sanguinea
+caob_antiga9870_23,caob,exh:purpurata:cirineu alves de lima:roxo-violeta,roxo,semialba,semialba
+caob_antiga9871_23,caob,exh:purpurata:geraldo magela fonseca:carnea,carnea,roxobispo,carnea
+caob_antiga9872_23,caob,clone:purpurata:montagna,semialba,tipo,tipo
+caob_antiga9874_21,caob,exh:purpurata:orquidario progresso:sanguinea,sanguinea,roxobispo,rubra
+caob_antiga9943_21,caob,exh:purpurata:nivaldo jose cruz:rubra,rubra,rubra,rubra
+caob_antiga9943_23,caob,exh:purpurata:otavio t fukushima:ardosia,slate,slate,slate
+caob_antiga9945_01,caob,exh:purpurata:lani marta d de morais:carnea,carnea,carnea,carnea
+caob_antiga9947_22,caob,exh:purpurata:douglas andre curtec:sanguinea,sanguinea,sanguinea,rubra
+caob_antiga9949_22,caob,exh:purpurata:jose antonio razeira:russeliana,russelliana,russelliana,russelliana
+caob_antiga9949_23,caob,exh:purpurata:orquidario progresso:ardosia,slate,slate,slate
+aos_89201_1,aos,clone:purpurata:marinaandgiacomo,slate,rubra,slate
+aos_89224_1,aos,clone:purpurata:memoriaelainefrancessdurnherr,slate,roxobispo,slate
+aos_89224_2,aos,clone:purpurata:memoriaelainefrancessdurnherr,slate,slate,slate
+aos_89409_1,aos,clone:purpurata:beeutiful,carnea,carnea,carnea
+aos_89409_2,aos,clone:purpurata:beeutiful,carnea,carnea,carnea
+aos_89358_1,aos,clone:purpurata:jordonwinter,carnea,carnea,carnea
+aos_89489_1,aos,clone:purpurata:phyllis,sanguinea,sanguinea,sanguinea
+caob_antiga10011_00,caob,exh:purpurata:fernanda alves de barros:carnea,carnea,russelliana,alba
+caob_antiga10018_21,caob,exh:purpurata:marila martinez:semi-alba,semialba,slate,semialba
+caob_antiga10021_23,caob,exh:purpurata:orlando theiss junior:carnea,carnea,alba,carnea
+caob_antiga10022_22,caob,exh:purpurata:orquidario progresso:sanguinea,sanguinea,sanguinea,rubra
+caob_antiga10022_23,caob,exh:purpurata:irineu alves:semi-alba,semialba,semialba,semialba
+aos_96940_1,aos,clone:purpurata:mmorchids,sanguinea,sanguinea,sanguinea
+aos_97522_1,aos,clone:purpurata:sunsetvalleyorchids,roxo,roxobispo,roxo
+aos_97579_1,aos,clone:purpurata:ticotico,carnea,carnea,carnea
+caob_antiga10089_00,caob,exh:purpurata:katia fonseca silva:carnea,carnea,carnea,carnea
+caob_antiga10090_23,caob,exh:purpurata:alcides hiromi kaida:ardosia,slate,slate,slate
+caob_antiga10091_21,caob,exh:purpurata:jose antonio razeira:sanguinea,sanguinea,rubra,rubra
+caob_antiga10091_23,caob,exh:purpurata:carlos alberto floriano:sanguinea,sanguinea,sanguinea,rubra
+caob_antiga10093_21,caob,exh:purpurata:orquidario progresso:sanguinea,sanguinea,rubra,rubra
+caob_antiga10093_22,caob,exh:purpurata:carlos r granado:sanguinea,sanguinea,carnea,sanguinea
+caob_antiga10093_23,caob,exh:purpurata:vitor paulo da silva:carnea,carnea,carnea,carnea
+caob_antiga10094_01,caob,exh:purpurata:fatima vieira:sanguinea,sanguinea,sanguinea,rubra
+aos_99515_1,aos,clone:purpurata:wacousta,slate,slate,slate
+aos_99515_2,aos,clone:purpurata:wacousta,slate,alba,slate
+aos_99515_3,aos,clone:purpurata:wacousta,slate,slate,slate
+aos_99515_4,aos,clone:purpurata:wacousta,slate,alba,slate
+aos_102818_1,aos,clone:purpurata:krullsjulien,alba,russelliana,alba
+aos_102818_2,aos,clone:purpurata:krullsjulien,alba,vinicolor,alba
+aos_102818_3,aos,clone:purpurata:krullsjulien,alba,russelliana,alba
+aos_102874_1,aos,clone:purpurata:krullsevelyn,carnea,carnea,carnea
+aos_102874_2,aos,clone:purpurata:krullsevelyn,carnea,tipo,carnea
+aos_103190_1,aos,clone:purpurata:harfordsgabriel,sanguinea,sanguinea,sanguinea
+aos_103127_1,aos,clone:purpurata:gildasstripes,slate,slate,slate
+aos_103127_2,aos,clone:purpurata:gildasstripes,slate,slate,slate
+aos_104910_1,aos,clone:purpurata:purplevelvet,roxo,tipo,roxo
+aos_105277_1,aos,clone:purpurata:bonnybriar,roxo,carnea,vinicolor
+aos_105277_2,aos,clone:purpurata:bonnybriar,roxo,carnea,roxo
+aos_105097_1,aos,clone:purpurata:anyara,carnea,carnea,carnea
+aos_105245_1,aos,clone:purpurata:exoticorchids,sanguinea,roxobispo,sanguinea
+caob_nova172_20,caob,exh:purpurata:florivaldo lazarim:rubra,rubra,rubra,sanguinea
+aos_110700_1,aos,clone:purpurata:krullsmith,carnea,carnea,carnea
+aos_110700_2,aos,clone:purpurata:krullsmith,carnea,alba,carnea
+aos_110700_3,aos,clone:purpurata:krullsmith,carnea,carnea,carnea
+aos_110817_1,aos,clone:purpurata:windyhill,carnea,carnea,carnea
+aos_110817_2,aos,clone:purpurata:windyhill,carnea,carnea,carnea
+aos_110817_3,aos,clone:purpurata:windyhill,carnea,carnea,carnea
+aos_110818_2,aos,clone:purpurata:windyhill,carnea,carnea,carnea
+aos_110766_1,aos,clone:purpurata:benjaminferrell,rubra,rubra,rubra
+aos_110766_2,aos,clone:purpurata:benjaminferrell,rubra,rubra,sanguinea
+aos_112745_1,aos,clone:purpurata:williemadeline,russelliana,alba,russelliana
+aos_112745_2,aos,clone:purpurata:williemadeline,russelliana,alba,russelliana
+aos_112745_3,aos,clone:purpurata:williemadeline,russelliana,vinicolor,russelliana
+caob_nova254_19,caob,exh:purpurata:francisco iara garatini:carnea,carnea,carnea,carnea
+caob_nova225_20,caob,exh:purpurata:jose antonio razeira:carnea,carnea,vinicolor,carnea
+aos_114044_1,aos,clone:purpurata:chadwick,roxo,roxobispo,roxo
+aos_114254_2,aos,clone:purpurata:theorchidden,carnea,carnea,carnea
+aos_114254_3,aos,clone:purpurata:theorchidden,carnea,carnea,carnea
+aos_114255_2,aos,clone:purpurata:crystelle,carnea,carnea,carnea
+aos_114255_3,aos,clone:purpurata:crystelle,carnea,carnea,carnea
+aos_114255_4,aos,clone:purpurata:crystelle,carnea,carnea,carnea
+aos_114268_2,aos,clone:purpurata:maryaliceunderwood,carnea,carnea,semialba
+aos_114268_3,aos,clone:purpurata:maryaliceunderwood,carnea,carnea,carnea
+aos_114268_4,aos,clone:purpurata:maryaliceunderwood,carnea,carnea,carnea
+aos_114285_2,aos,clone:purpurata:krullsflame,sanguinea,rubra,sanguinea
+aos_114285_3,aos,clone:purpurata:krullsflame,sanguinea,sanguinea,rubra
+aos_114285_4,aos,clone:purpurata:krullsflame,sanguinea,semialba,rubra
+aos_114285_5,aos,clone:purpurata:krullsflame,sanguinea,sanguinea,rubra
+aos_114285_6,aos,clone:purpurata:krullsflame,sanguinea,sanguinea,rubra
+aos_114541_1,aos,clone:purpurata:darkestspring,rubra,sanguinea,rubra
+aos_114541_2,aos,clone:purpurata:darkestspring,rubra,sanguinea,rubra
+aos_114542_1,aos,clone:purpurata:hotsummernights,rubra,rubra,sanguinea
+aos_114542_2,aos,clone:purpurata:hotsummernights,rubra,sanguinea,rubra
+aos_114543_1,aos,clone:purpurata:starrynight,rubra,rubra,sanguinea
+aos_114543_2,aos,clone:purpurata:starrynight,rubra,roxobispo,sanguinea
+aos_114548_1,aos,clone:purpurata:starsandstripes,rubra,rubra,sanguinea
+aos_114548_2,aos,clone:purpurata:starsandstripes,rubra,sanguinea,sanguinea
+caob_nova287_00,caob,exh:purpurata:felipe c zerbinato:ardosia,slate,russelliana,slate
+caob_nova305_18,caob,exh:purpurata:sandro jose pereira:rubra,rubra,rubra,rubra
+aos_117468_1,aos,clone:purpurata:darkknight,sanguinea,sanguinea,sanguinea
+aos_117468_2,aos,clone:purpurata:darkknight,sanguinea,sanguinea,sanguinea
+aos_117468_3,aos,clone:purpurata:darkknight,sanguinea,rubra,sanguinea
+aos_117479_1,aos,clone:purpurata:exoticorchids,slate,slate,slate
+aos_117479_2,aos,clone:purpurata:exoticorchids,slate,slate,slate
+aos_117685_1,aos,clone:purpurata:universaldonor,sanguinea,roxobispo,sanguinea
+aos_117685_2,aos,clone:purpurata:universaldonor,sanguinea,roxobispo,rubra
+aos_117685_3,aos,clone:purpurata:universaldonor,sanguinea,rubra,rubra
+aos_117687_1,aos,clone:purpurata:transfusion,rubra,roxobispo,rubra
+aos_117687_2,aos,clone:purpurata:transfusion,rubra,sanguinea,rubra
+aos_117687_3,aos,clone:purpurata:transfusion,rubra,roxobispo,rubra
+aos_120432_1,aos,clone:purpurata:harolddoeshawaii,sanguinea,sanguinea,rubra
+aos_120432_2,aos,clone:purpurata:harolddoeshawaii,sanguinea,sanguinea,rubra
+aos_120433_1,aos,clone:purpurata:jurajcomestotown,sanguinea,sanguinea,sanguinea
+aos_120433_3,aos,clone:purpurata:jurajcomestotown,sanguinea,sanguinea,rubra
+caob_nova404_23,caob,exh:purpurata:antonio fernando guerra:carnea,carnea,carnea,carnea

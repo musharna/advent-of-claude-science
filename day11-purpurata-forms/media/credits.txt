@@ -1,0 +1,18 @@
+Photos, cropped (licenses checked on download):
+alba lip: Smithsonian Gardens (SG-2002-1094_A_JO4, photo James Osen), CC0
+semi-alba lip: sunoochi, CC BY 2.0, Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Cattleya_purpurata_fma._semi-alba_%E2%80%98Caixinha_do_Seara%E2%80%99_(Lindl._%26_Paxton)_Rollisson_ex_Lindl.,_Gard._Chron._1855_319_(1855)._(51230878654).jpg)
+carnea lip: Jay L09, CC BY-SA 3.0, Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Cattleya_purpurata_carnea.jpg)
+coerulea lip: sunoochi from Sapporo, Hokkaido, Japan, CC BY 2.0, Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Cattleya_purpurata_fma._werkhauserii_%E2%80%98Superior_Labio%E2%80%99_(Lindl._%26_Paxton)_Rollisson_ex_Lindl.,_Gard._Chron._1855_319_(1855)_(49997472787).jpg)
+schusteriana lip: Smithsonian Gardens (SG-2008-3286_A_JO, photo James Osen), CC0
+sanguinea lip: snotch from Sapporo, Hokkaido, Japan, CC BY 2.0, Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Cattleya_purpurata_fma._sanguinea_%E2%80%98Mentz%E2%80%99_(Lindl._%26_Paxton)_Rollisson_ex_Lindl.,_Gard._Chron._1855-_319_(1855)_(35625906172).jpg)
+test photo: Smithsonian Gardens (SG-2002-1094_A_JO4, photo James Osen), CC0
+test photo: Smithsonian Gardens (SG-2002-1094_A_JO5, photo James Osen), CC0
+test photo: Smithsonian Gardens (SG-2002-1094_A_JO6, photo James Osen), CC0
+test photo: Smithsonian Gardens (SG-2002-1094_A_JO7, photo James Osen), CC0
+test photo: Smithsonian Gardens (SG-2008-3286_A_JO, photo James Osen), CC0
+test photo: Smithsonian Gardens (SG-2008-3286_A_JO2, photo James Osen), CC0
+test photo: Smithsonian Gardens (SG-2008-3286_A_JO3, photo James Osen), CC0
+test photo: Smithsonian Gardens (SG-2009-1651_A_JO, photo James Osen), CC0
+test photo: Smithsonian Gardens (SG-2015-1230A-101, photo James Osen), CC0
+test photo: Smithsonian Gardens (SG-2015-1230A-102, photo James Osen), CC0
+Tag font: Kalam (Indian Type Foundry), SIL Open Font License (media/fonts/OFL.txt)

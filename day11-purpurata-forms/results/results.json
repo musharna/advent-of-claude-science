@@ -1,0 +1,1595 @@
+{
+ "groups_total": 435,
+ "near_dups": 71,
+ "cross_owner_dups": 32,
+ "axes": {
+  "lipcolor": {
+   "n": 1519,
+   "groups": 294,
+   "classes": [
+    "alba",
+    "carnea",
+    "roxo",
+    "roxobispo",
+    "rubra",
+    "russelliana",
+    "sanguinea",
+    "semialba",
+    "slate",
+    "tipo",
+    "vinicolor"
+   ],
+   "chance": 0.09090909090909091,
+   "orchidclip": {
+    "ba": 0.7431045782275602,
+    "per_class": {
+     "alba": 0.8629283489096574,
+     "carnea": 0.9511823035850495,
+     "roxo": 0.6994047619047619,
+     "roxobispo": 0.8076923076923077,
+     "rubra": 0.3034825870646767,
+     "russelliana": 0.84,
+     "sanguinea": 0.8397435897435898,
+     "semialba": 0.5772357723577236,
+     "slate": 0.86489898989899,
+     "tipo": 0.4733333333333333,
+     "vinicolor": 0.954248366013072
+    },
+    "confusion": {
+     "alba": {
+      "slate": 1,
+      "alba": 92,
+      "semialba": 1,
+      "carnea": 7,
+      "russelliana": 3,
+      "tipo": 3
+     },
+     "carnea": {
+      "carnea": 416,
+      "roxobispo": 1,
+      "semialba": 3,
+      "russelliana": 7,
+      "alba": 1,
+      "slate": 4,
+      "tipo": 4,
+      "sanguinea": 1
+     },
+     "roxo": {
+      "tipo": 8,
+      "slate": 8,
+      "roxo": 76,
+      "semialba": 13,
+      "carnea": 2,
+      "roxobispo": 2,
+      "vinicolor": 1,
+      "rubra": 2
+     },
+     "roxobispo": {
+      "roxobispo": 42,
+      "roxo": 1,
+      "semialba": 4,
+      "sanguinea": 2,
+      "tipo": 1,
+      "vinicolor": 1,
+      "slate": 1
+     },
+     "rubra": {
+      "sanguinea": 37,
+      "tipo": 4,
+      "rubra": 21,
+      "slate": 2,
+      "roxobispo": 1,
+      "vinicolor": 2
+     },
+     "russelliana": {
+      "russelliana": 42,
+      "slate": 1,
+      "semialba": 1,
+      "carnea": 2,
+      "roxobispo": 3,
+      "alba": 1
+     },
+     "sanguinea": {
+      "sanguinea": 130,
+      "rubra": 24,
+      "tipo": 1,
+      "carnea": 1
+     },
+     "semialba": {
+      "semialba": 69,
+      "rubra": 3,
+      "sanguinea": 2,
+      "slate": 2,
+      "vinicolor": 2,
+      "tipo": 18,
+      "roxo": 10,
+      "russelliana": 10,
+      "roxobispo": 6,
+      "carnea": 1
+     },
+     "slate": {
+      "slate": 230,
+      "roxo": 20,
+      "carnea": 3,
+      "tipo": 2,
+      "alba": 1,
+      "russelliana": 2,
+      "semialba": 2,
+      "sanguinea": 3,
+      "rubra": 1
+     },
+     "tipo": {
+      "tipo": 48,
+      "semialba": 24,
+      "roxo": 9,
+      "russelliana": 1,
+      "rubra": 6,
+      "sanguinea": 1,
+      "roxobispo": 5,
+      "slate": 1,
+      "carnea": 2,
+      "alba": 1,
+      "vinicolor": 2
+     },
+     "vinicolor": {
+      "vinicolor": 50,
+      "tipo": 1
+     }
+    },
+    "ci": [
+     0.6978718692879394,
+     0.774535603043732
+    ],
+    "delta_vs_hist": 0.33876378843539257,
+    "delta_ci": [
+     0.303826437994644,
+     0.37938765228658033
+    ],
+    "delta_vs_grid": 0.35703764575957214,
+    "delta_grid_ci": [
+     0.3160117819240671,
+     0.4067551336936948
+    ],
+    "photo_split_ba": 0.8098302320221692,
+    "shuffled_mean": 0.09303973545816396,
+    "shuffled_q95": 0.11401222439345104,
+    "pass": true,
+    "clean_fail": false
+   },
+   "bioclip2": {
+    "ba": 0.6379027017632549,
+    "per_class": {
+     "alba": 0.8753894080996886,
+     "carnea": 0.9267734553775744,
+     "roxo": 0.6339285714285714,
+     "roxobispo": 0.5,
+     "rubra": 0.19900497512437812,
+     "russelliana": 0.7266666666666666,
+     "sanguinea": 0.7628205128205128,
+     "semialba": 0.3848238482384824,
+     "slate": 0.8535353535353535,
+     "tipo": 0.52,
+     "vinicolor": 0.633986928104575
+    },
+    "confusion": {
+     "alba": {
+      "alba": 93,
+      "semialba": 2,
+      "carnea": 7,
+      "russelliana": 2,
+      "tipo": 2,
+      "slate": 1
+     },
+     "carnea": {
+      "carnea": 407,
+      "roxobispo": 5,
+      "semialba": 6,
+      "russelliana": 9,
+      "slate": 4,
+      "tipo": 4,
+      "vinicolor": 1,
+      "rubra": 1
+     },
+     "roxo": {
+      "roxobispo": 2,
+      "slate": 13,
+      "roxo": 70,
+      "tipo": 5,
+      "semialba": 18,
+      "carnea": 1,
+      "vinicolor": 1,
+      "sanguinea": 2
+     },
+     "roxobispo": {
+      "roxobispo": 26,
+      "tipo": 4,
+      "semialba": 14,
+      "rubra": 2,
+      "carnea": 2,
+      "roxo": 1,
+      "russelliana": 2,
+      "slate": 1
+     },
+     "rubra": {
+      "sanguinea": 47,
+      "tipo": 5,
+      "rubra": 14,
+      "vinicolor": 1
+     },
+     "russelliana": {
+      "russelliana": 37,
+      "slate": 4,
+      "carnea": 4,
+      "tipo": 2,
+      "roxobispo": 1,
+      "semialba": 1,
+      "alba": 1
+     },
+     "sanguinea": {
+      "sanguinea": 119,
+      "rubra": 32,
+      "tipo": 2,
+      "slate": 1,
+      "semialba": 2
+     },
+     "semialba": {
+      "semialba": 47,
+      "tipo": 26,
+      "sanguinea": 4,
+      "vinicolor": 7,
+      "rubra": 1,
+      "roxobispo": 5,
+      "roxo": 18,
+      "alba": 2,
+      "russelliana": 6,
+      "carnea": 5,
+      "slate": 2
+     },
+     "slate": {
+      "slate": 227,
+      "roxo": 19,
+      "carnea": 4,
+      "semialba": 5,
+      "tipo": 1,
+      "alba": 2,
+      "sanguinea": 3,
+      "vinicolor": 1,
+      "russelliana": 2
+     },
+     "tipo": {
+      "tipo": 53,
+      "roxo": 9,
+      "semialba": 21,
+      "rubra": 4,
+      "russelliana": 1,
+      "sanguinea": 1,
+      "vinicolor": 1,
+      "slate": 1,
+      "carnea": 2,
+      "roxobispo": 5,
+      "alba": 2
+     },
+     "vinicolor": {
+      "vinicolor": 29,
+      "semialba": 13,
+      "tipo": 5,
+      "carnea": 3,
+      "roxo": 1
+     }
+    },
+    "ci": [
+     0.5804775067615542,
+     0.6885288427202975
+    ],
+    "delta_vs_hist": 0.23356191197108733,
+    "delta_ci": [
+     0.18376894288807896,
+     0.2913731234707037
+    ],
+    "delta_vs_grid": 0.2518357692952669,
+    "delta_grid_ci": [
+     0.20154954291562951,
+     0.3126913855995769
+    ],
+    "photo_split_ba": 0.7700220710408542,
+    "shuffled_mean": 0.08988123945483492,
+    "shuffled_q95": 0.10907619807254242,
+    "pass": true,
+    "clean_fail": false
+   },
+   "hist_global": {
+    "ba": 0.4043407897921676,
+    "per_class": {
+     "alba": 0.6853582554517134,
+     "carnea": 0.729214340198322,
+     "roxo": 0.38988095238095244,
+     "roxobispo": 0.10256410256410256,
+     "rubra": 0.3233830845771144,
+     "russelliana": 0.23999999999999996,
+     "sanguinea": 0.46367521367521364,
+     "semialba": 0.1978319783197832,
+     "slate": 0.6363636363636364,
+     "tipo": 0.32,
+     "vinicolor": 0.35947712418300654
+    },
+    "confusion": {
+     "alba": {
+      "semialba": 8,
+      "alba": 71,
+      "tipo": 2,
+      "russelliana": 6,
+      "roxo": 4,
+      "vinicolor": 4,
+      "roxobispo": 3,
+      "carnea": 3,
+      "slate": 5,
+      "rubra": 1
+     },
+     "carnea": {
+      "carnea": 313,
+      "sanguinea": 2,
+      "roxobispo": 16,
+      "russelliana": 16,
+      "alba": 27,
+      "semialba": 15,
+      "roxo": 5,
+      "slate": 14,
+      "tipo": 14,
+      "vinicolor": 12,
+      "rubra": 3
+     },
+     "roxo": {
+      "semialba": 19,
+      "slate": 14,
+      "tipo": 14,
+      "carnea": 4,
+      "roxo": 45,
+      "roxobispo": 5,
+      "alba": 4,
+      "rubra": 2,
+      "sanguinea": 3,
+      "vinicolor": 1,
+      "russelliana": 1
+     },
+     "roxobispo": {
+      "alba": 10,
+      "sanguinea": 2,
+      "roxobispo": 6,
+      "roxo": 13,
+      "rubra": 2,
+      "semialba": 12,
+      "carnea": 3,
+      "tipo": 2,
+      "vinicolor": 2
+     },
+     "rubra": {
+      "sanguinea": 28,
+      "rubra": 22,
+      "tipo": 2,
+      "carnea": 2,
+      "alba": 1,
+      "russelliana": 2,
+      "roxobispo": 5,
+      "semialba": 1,
+      "roxo": 3,
+      "vinicolor": 1
+     },
+     "russelliana": {
+      "rubra": 6,
+      "alba": 7,
+      "tipo": 5,
+      "russelliana": 11,
+      "slate": 7,
+      "roxo": 2,
+      "carnea": 5,
+      "semialba": 6,
+      "vinicolor": 1
+     },
+     "sanguinea": {
+      "semialba": 5,
+      "carnea": 4,
+      "tipo": 14,
+      "rubra": 39,
+      "sanguinea": 71,
+      "roxo": 12,
+      "alba": 2,
+      "slate": 2,
+      "roxobispo": 4,
+      "vinicolor": 3
+     },
+     "semialba": {
+      "tipo": 13,
+      "semialba": 26,
+      "alba": 10,
+      "roxo": 28,
+      "vinicolor": 10,
+      "sanguinea": 6,
+      "rubra": 4,
+      "carnea": 6,
+      "slate": 9,
+      "russelliana": 4,
+      "roxobispo": 7
+     },
+     "slate": {
+      "slate": 174,
+      "roxo": 21,
+      "roxobispo": 6,
+      "alba": 14,
+      "semialba": 15,
+      "russelliana": 5,
+      "tipo": 11,
+      "rubra": 1,
+      "carnea": 7,
+      "vinicolor": 8,
+      "sanguinea": 2
+     },
+     "tipo": {
+      "roxobispo": 4,
+      "tipo": 29,
+      "semialba": 19,
+      "slate": 6,
+      "russelliana": 2,
+      "roxo": 8,
+      "rubra": 5,
+      "vinicolor": 12,
+      "alba": 8,
+      "sanguinea": 5,
+      "carnea": 2
+     },
+     "vinicolor": {
+      "vinicolor": 18,
+      "roxo": 2,
+      "sanguinea": 1,
+      "tipo": 12,
+      "semialba": 4,
+      "alba": 3,
+      "carnea": 5,
+      "roxobispo": 1,
+      "russelliana": 2,
+      "slate": 3
+     }
+    },
+    "ci": [
+     0.3634803341928474,
+     0.43066866117020486
+    ]
+   },
+   "hist_grid": {
+    "ba": 0.386066932467988,
+    "per_class": {
+     "alba": 0.5607476635514018,
+     "carnea": 0.6819221967963387,
+     "roxo": 0.3720238095238096,
+     "roxobispo": 0.10256410256410256,
+     "rubra": 0.2537313432835821,
+     "russelliana": 0.21333333333333332,
+     "sanguinea": 0.5833333333333334,
+     "semialba": 0.2845528455284553,
+     "slate": 0.6161616161616161,
+     "tipo": 0.33,
+     "vinicolor": 0.2483660130718954
+    },
+    "confusion": {
+     "alba": {
+      "carnea": 11,
+      "alba": 59,
+      "tipo": 2,
+      "vinicolor": 4,
+      "semialba": 11,
+      "roxobispo": 3,
+      "russelliana": 4,
+      "roxo": 7,
+      "slate": 4,
+      "sanguinea": 2
+     },
+     "carnea": {
+      "carnea": 310,
+      "vinicolor": 6,
+      "sanguinea": 6,
+      "roxobispo": 7,
+      "russelliana": 20,
+      "alba": 22,
+      "roxo": 4,
+      "slate": 22,
+      "semialba": 26,
+      "tipo": 11,
+      "rubra": 3
+     },
+     "roxo": {
+      "semialba": 18,
+      "slate": 15,
+      "sanguinea": 4,
+      "roxobispo": 13,
+      "roxo": 41,
+      "vinicolor": 4,
+      "tipo": 11,
+      "carnea": 3,
+      "alba": 2,
+      "russelliana": 1
+     },
+     "roxobispo": {
+      "russelliana": 2,
+      "semialba": 11,
+      "alba": 5,
+      "sanguinea": 2,
+      "rubra": 1,
+      "vinicolor": 1,
+      "roxo": 16,
+      "roxobispo": 5,
+      "slate": 4,
+      "tipo": 3,
+      "carnea": 2
+     },
+     "rubra": {
+      "sanguinea": 33,
+      "rubra": 17,
+      "slate": 1,
+      "semialba": 2,
+      "carnea": 1,
+      "russelliana": 4,
+      "roxobispo": 2,
+      "roxo": 2,
+      "tipo": 4,
+      "vinicolor": 1
+     },
+     "russelliana": {
+      "slate": 7,
+      "rubra": 3,
+      "roxo": 6,
+      "russelliana": 12,
+      "alba": 6,
+      "carnea": 7,
+      "vinicolor": 1,
+      "tipo": 3,
+      "roxobispo": 1,
+      "semialba": 4
+     },
+     "sanguinea": {
+      "sanguinea": 88,
+      "rubra": 45,
+      "carnea": 4,
+      "tipo": 2,
+      "roxobispo": 3,
+      "semialba": 4,
+      "slate": 1,
+      "roxo": 5,
+      "alba": 3,
+      "vinicolor": 1
+     },
+     "semialba": {
+      "russelliana": 5,
+      "semialba": 35,
+      "roxobispo": 16,
+      "roxo": 11,
+      "slate": 11,
+      "tipo": 13,
+      "vinicolor": 7,
+      "carnea": 12,
+      "alba": 8,
+      "rubra": 2,
+      "sanguinea": 3
+     },
+     "slate": {
+      "carnea": 23,
+      "slate": 162,
+      "roxo": 11,
+      "russelliana": 13,
+      "sanguinea": 7,
+      "alba": 17,
+      "roxobispo": 8,
+      "tipo": 11,
+      "vinicolor": 6,
+      "semialba": 4,
+      "rubra": 2
+     },
+     "tipo": {
+      "roxo": 9,
+      "tipo": 31,
+      "carnea": 5,
+      "rubra": 7,
+      "alba": 2,
+      "semialba": 19,
+      "slate": 9,
+      "russelliana": 5,
+      "vinicolor": 5,
+      "sanguinea": 5,
+      "roxobispo": 3
+     },
+     "vinicolor": {
+      "semialba": 9,
+      "alba": 4,
+      "vinicolor": 11,
+      "carnea": 14,
+      "tipo": 8,
+      "roxo": 1,
+      "sanguinea": 2,
+      "roxobispo": 2
+     }
+    },
+    "ci": [
+     0.3471664414297368,
+     0.4148945802415568
+    ]
+   }
+  },
+  "petal": {
+   "n": 518,
+   "groups": 106,
+   "classes": [
+    "flammea",
+    "striata",
+    "venosa"
+   ],
+   "chance": 0.3333333333333333,
+   "orchidclip": {
+    "ba": 0.5734109190517779,
+    "per_class": {
+     "flammea": 0.6776729559748429,
+     "striata": 0.6551724137931034,
+     "venosa": 0.38738738738738737
+    },
+    "confusion": {
+     "flammea": {
+      "flammea": 136,
+      "striata": 57,
+      "venosa": 19
+     },
+     "striata": {
+      "striata": 154,
+      "venosa": 31,
+      "flammea": 47
+     },
+     "venosa": {
+      "venosa": 29,
+      "striata": 34,
+      "flammea": 11
+     }
+    },
+    "ci": [
+     0.5195661314528573,
+     0.6231827176982333
+    ],
+    "delta_vs_hist": 0.12224268836175145,
+    "delta_ci": [
+     0.04142307366806727,
+     0.18743857455620724
+    ],
+    "delta_vs_grid": 0.1079911238499397,
+    "delta_grid_ci": [
+     0.030461727932077066,
+     0.17861187744426502
+    ],
+    "photo_split_ba": 0.6605891024401109,
+    "shuffled_mean": 0.3276233536724753,
+    "shuffled_q95": 0.3804003132931239,
+    "pass": true,
+    "clean_fail": false
+   },
+   "bioclip2": {
+    "ba": 0.5227347549240848,
+    "per_class": {
+     "flammea": 0.6839622641509434,
+     "striata": 0.6364942528735632,
+     "venosa": 0.24774774774774777
+    },
+    "confusion": {
+     "flammea": {
+      "flammea": 147,
+      "striata": 45,
+      "venosa": 20
+     },
+     "striata": {
+      "striata": 148,
+      "flammea": 51,
+      "venosa": 33
+     },
+     "venosa": {
+      "striata": 39,
+      "venosa": 17,
+      "flammea": 18
+     }
+    },
+    "ci": [
+     0.4864435608238866,
+     0.5704346612536909
+    ],
+    "delta_vs_hist": 0.0715665242340584,
+    "delta_ci": [
+     0.01712702239538878,
+     0.12416172815734758
+    ],
+    "delta_vs_grid": 0.05731495972224665,
+    "delta_grid_ci": [
+     0.014450348950914944,
+     0.10840324966522698
+    ],
+    "photo_split_ba": 0.6475994537152637,
+    "shuffled_mean": 0.32746038165686836,
+    "shuffled_q95": 0.3550648932927723,
+    "pass": true,
+    "clean_fail": false
+   },
+   "hist_global": {
+    "ba": 0.45116823069002643,
+    "per_class": {
+     "flammea": 0.5911949685534592,
+     "striata": 0.5100574712643677,
+     "venosa": 0.25225225225225223
+    },
+    "confusion": {
+     "flammea": {
+      "flammea": 123,
+      "venosa": 35,
+      "striata": 54
+     },
+     "striata": {
+      "venosa": 48,
+      "flammea": 52,
+      "striata": 132
+     },
+     "venosa": {
+      "venosa": 16,
+      "flammea": 19,
+      "striata": 39
+     }
+    },
+    "ci": [
+     0.4074425061360311,
+     0.5046105902575966
+    ]
+   },
+   "hist_grid": {
+    "ba": 0.4654197952018382,
+    "per_class": {
+     "flammea": 0.5880503144654088,
+     "striata": 0.5244252873563218,
+     "venosa": 0.28378378378378377
+    },
+    "confusion": {
+     "flammea": {
+      "flammea": 121,
+      "striata": 63,
+      "venosa": 28
+     },
+     "striata": {
+      "venosa": 58,
+      "flammea": 53,
+      "striata": 121
+     },
+     "venosa": {
+      "venosa": 19,
+      "flammea": 18,
+      "striata": 37
+     }
+    },
+    "ci": [
+     0.41239121497211095,
+     0.5230727401281458
+    ]
+   }
+  },
+  "lippattern": {
+   "n": 145,
+   "groups": 30,
+   "classes": [
+    "anellata",
+    "mandaiana",
+    "oculata"
+   ],
+   "chance": 0.3333333333333333,
+   "orchidclip": {
+    "ba": 0.9179395741895743,
+    "per_class": {
+     "anellata": 0.9234234234234235,
+     "mandaiana": 0.8645833333333333,
+     "oculata": 0.9658119658119657
+    },
+    "confusion": {
+     "anellata": {
+      "anellata": 69,
+      "oculata": 3,
+      "mandaiana": 2
+     },
+     "mandaiana": {
+      "mandaiana": 28,
+      "anellata": 4
+     },
+     "oculata": {
+      "oculata": 38,
+      "anellata": 1
+     }
+    },
+    "ci": [
+     0.8339214528513342,
+     0.9813653071786608
+    ],
+    "delta_vs_hist": 0.5396333833833834,
+    "delta_ci": [
+     0.4404299991601578,
+     0.6475058153153407
+    ],
+    "delta_vs_grid": 0.4861014861014862,
+    "delta_grid_ci": [
+     0.35384677678970816,
+     0.5851552327483699
+    ],
+    "photo_split_ba": 0.9824439824439825,
+    "shuffled_mean": 0.32352905790405795,
+    "shuffled_q95": 0.3962877541002541,
+    "pass": true,
+    "clean_fail": false
+   },
+   "bioclip2": {
+    "ba": 0.7407311157311157,
+    "per_class": {
+     "anellata": 0.7702702702702702,
+     "mandaiana": 0.7083333333333333,
+     "oculata": 0.7435897435897435
+    },
+    "confusion": {
+     "anellata": {
+      "oculata": 9,
+      "anellata": 59,
+      "mandaiana": 6
+     },
+     "mandaiana": {
+      "oculata": 1,
+      "anellata": 9,
+      "mandaiana": 22
+     },
+     "oculata": {
+      "oculata": 27,
+      "anellata": 11,
+      "mandaiana": 1
+     }
+    },
+    "ci": [
+     0.6285235752415269,
+     0.8363840118044384
+    ],
+    "delta_vs_hist": 0.36242492492492484,
+    "delta_ci": [
+     0.23953870407511021,
+     0.4849748083380544
+    ],
+    "delta_vs_grid": 0.3088930276430276,
+    "delta_grid_ci": [
+     0.1710401037905498,
+     0.39616521981629255
+    ],
+    "photo_split_ba": 0.8710152460152459,
+    "shuffled_mean": 0.3235846423346424,
+    "shuffled_q95": 0.38887336856086857,
+    "pass": true,
+    "clean_fail": false
+   },
+   "hist_global": {
+    "ba": 0.3783061908061909,
+    "per_class": {
+     "anellata": 0.4954954954954955,
+     "mandaiana": 0.22916666666666666,
+     "oculata": 0.4102564102564102
+    },
+    "confusion": {
+     "anellata": {
+      "oculata": 19,
+      "mandaiana": 19,
+      "anellata": 36
+     },
+     "mandaiana": {
+      "anellata": 16,
+      "mandaiana": 10,
+      "oculata": 6
+     },
+     "oculata": {
+      "anellata": 17,
+      "mandaiana": 5,
+      "oculata": 17
+     }
+    },
+    "ci": [
+     0.29382239781417413,
+     0.4524571091571144
+    ]
+   },
+   "hist_grid": {
+    "ba": 0.4318380880880881,
+    "per_class": {
+     "anellata": 0.6531531531531531,
+     "mandaiana": 0.19791666666666663,
+     "oculata": 0.4444444444444444
+    },
+    "confusion": {
+     "anellata": {
+      "oculata": 15,
+      "anellata": 48,
+      "mandaiana": 11
+     },
+     "mandaiana": {
+      "anellata": 13,
+      "mandaiana": 7,
+      "oculata": 12
+     },
+     "oculata": {
+      "anellata": 13,
+      "mandaiana": 8,
+      "oculata": 18
+     }
+    },
+    "ci": [
+     0.3509421422467399,
+     0.5449298045201797
+    ]
+   }
+  }
+ },
+ "counts": {
+  "lipcolor": {
+   "carnea": {
+    "n": 437,
+    "groups": 167
+   },
+   "slate": {
+    "n": 264,
+    "groups": 80
+   },
+   "sanguinea": {
+    "n": 156,
+    "groups": 38
+   },
+   "semialba": {
+    "n": 123,
+    "groups": 42
+   },
+   "roxo": {
+    "n": 112,
+    "groups": 44
+   },
+   "alba": {
+    "n": 107,
+    "groups": 40
+   },
+   "tipo": {
+    "n": 100,
+    "groups": 35
+   },
+   "rubra": {
+    "n": 67,
+    "groups": 16
+   },
+   "roxobispo": {
+    "n": 52,
+    "groups": 13
+   },
+   "vinicolor": {
+    "n": 51,
+    "groups": 15
+   },
+   "russelliana": {
+    "n": 50,
+    "groups": 18
+   },
+   "rosea": {
+    "n": 13,
+    "groups": 3
+   },
+   "suave": {
+    "n": 10,
+    "groups": 4
+   },
+   "concolor": {
+    "n": 8,
+    "groups": 5
+   },
+   "atropurpurea": {
+    "n": 3,
+    "groups": 3
+   }
+  },
+  "petal": {
+   "striata": {
+    "n": 232,
+    "groups": 67
+   },
+   "flammea": {
+    "n": 212,
+    "groups": 59
+   },
+   "venosa": {
+    "n": 74,
+    "groups": 19
+   }
+  },
+  "lippattern": {
+   "anellata": {
+    "n": 74,
+    "groups": 18
+   },
+   "oculata": {
+    "n": 39,
+    "groups": 10
+   },
+   "mandaiana": {
+    "n": 32,
+    "groups": 12
+   },
+   "marginata": {
+    "n": 14,
+    "groups": 4
+   },
+   "argolao": {
+    "n": 8,
+    "groups": 3
+   },
+   "aurea": {
+    "n": 7,
+    "groups": 4
+   },
+   "multiforme": {
+    "n": 7,
+    "groups": 3
+   },
+   "reginae": {
+    "n": 1,
+    "groups": 1
+   }
+  },
+  "intermedia": {
+   "orlata": {
+    "n": 119,
+    "groups": 50
+   },
+   "alba": {
+    "n": 117,
+    "groups": 61
+   },
+   "tipo": {
+    "n": 114,
+    "groups": 37
+   },
+   "coerulea": {
+    "n": 113,
+    "groups": 49
+   },
+   "aquinii": {
+    "n": 112,
+    "groups": 26
+   },
+   "marginata": {
+    "n": 52,
+    "groups": 13
+   }
+  }
+ },
+ "planted_species": {
+  "n": 1254,
+  "groups": 303,
+  "classes": [
+   "intermedia",
+   "purpurata"
+  ],
+  "chance": 0.5,
+  "orchidclip": {
+   "ba": 0.9941520467836259,
+   "per_class": {
+    "intermedia": 0.9936204146730463,
+    "purpurata": 0.9946836788942052
+   },
+   "confusion": {
+    "intermedia": {
+     "intermedia": 623,
+     "purpurata": 4
+    },
+    "purpurata": {
+     "purpurata": 623,
+     "intermedia": 4
+    }
+   },
+   "ci": [
+    0.989014964908844,
+    0.9975970376387515
+   ],
+   "delta_vs_hist": 0.3040935672514622,
+   "delta_ci": [
+    0.27330677507254125,
+    0.339405194293182
+   ],
+   "delta_vs_grid": 0.24800637958532723,
+   "delta_grid_ci": [
+    0.21410689053934742,
+    0.2828196868252606
+   ],
+   "photo_split_ba": 0.9960127591706539,
+   "pass": true,
+   "clean_fail": false
+  },
+  "bioclip2": {
+   "ba": 0.9883040935672515,
+   "per_class": {
+    "intermedia": 0.9904306220095693,
+    "purpurata": 0.9861775651249334
+   },
+   "confusion": {
+    "intermedia": {
+     "intermedia": 621,
+     "purpurata": 6
+    },
+    "purpurata": {
+     "purpurata": 620,
+     "intermedia": 7
+    }
+   },
+   "ci": [
+    0.9828798208817348,
+    0.9932567661416779
+   ],
+   "delta_vs_hist": 0.29824561403508776,
+   "delta_ci": [
+    0.2670338681828541,
+    0.33327131469639654
+   ],
+   "delta_vs_grid": 0.2421584263689528,
+   "delta_grid_ci": [
+    0.2081083071639216,
+    0.27747945348697944
+   ],
+   "photo_split_ba": 0.9912280701754386,
+   "pass": true,
+   "clean_fail": false
+  },
+  "hist_global": {
+   "ba": 0.6900584795321637,
+   "per_class": {
+    "intermedia": 0.696969696969697,
+    "purpurata": 0.6831472620946304
+   },
+   "confusion": {
+    "intermedia": {
+     "intermedia": 421,
+     "purpurata": 206
+    },
+    "purpurata": {
+     "purpurata": 439,
+     "intermedia": 188
+    }
+   },
+   "ci": [
+    0.6540554998757976,
+    0.7224592965832056
+   ]
+  },
+  "hist_grid": {
+   "ba": 0.7461456671982987,
+   "per_class": {
+    "intermedia": 0.7272727272727273,
+    "purpurata": 0.7650186071238703
+   },
+   "confusion": {
+    "intermedia": {
+     "intermedia": 454,
+     "purpurata": 173
+    },
+    "purpurata": {
+     "purpurata": 482,
+     "intermedia": 145
+    }
+   },
+   "ci": [
+    0.710793651775712,
+    0.7802337629106285
+   ]
+  }
+ },
+ "planted_alba": {
+  "n": 1553,
+  "groups": 296,
+  "classes": [
+   "alba",
+   "colored"
+  ],
+  "chance": 0.5,
+  "orchidclip": {
+   "ba": 0.9205079648229297,
+   "per_class": {
+    "alba": 0.8504672897196262,
+    "colored": 0.9905486399262334
+   },
+   "confusion": {
+    "alba": {
+     "colored": 17,
+     "alba": 90
+    },
+    "colored": {
+     "colored": 1429,
+     "alba": 17
+    }
+   },
+   "ci": [
+    0.8713757548170102,
+    0.9810294025163259
+   ],
+   "delta_vs_hist": 0.11262134667338852,
+   "delta_ci": [
+    0.05895946902232791,
+    0.19404045776918125
+   ],
+   "delta_vs_grid": 0.13065476575190782,
+   "delta_grid_ci": [
+    0.07476492293221149,
+    0.21680959796975935
+   ],
+   "photo_split_ba": 0.9577758819043187,
+   "pass": true,
+   "clean_fail": false
+  },
+  "bioclip2": {
+   "ba": 0.9319909256602164,
+   "per_class": {
+    "alba": 0.8785046728971962,
+    "colored": 0.9854771784232366
+   },
+   "confusion": {
+    "alba": {
+     "alba": 94,
+     "colored": 13
+    },
+    "colored": {
+     "colored": 1426,
+     "alba": 20
+    }
+   },
+   "ci": [
+    0.8867569766704126,
+    0.9885245413847665
+   ],
+   "delta_vs_hist": 0.12410430751067514,
+   "delta_ci": [
+    0.07321384637168946,
+    0.20759496833107846
+   ],
+   "delta_vs_grid": 0.14213772658919444,
+   "delta_grid_ci": [
+    0.0906097375334356,
+    0.2263262905507502
+   ],
+   "photo_split_ba": 0.9570843189720919,
+   "pass": true,
+   "clean_fail": false
+  },
+  "hist_global": {
+   "ba": 0.8078866181495412,
+   "per_class": {
+    "alba": 0.7165109034267911,
+    "colored": 0.8992623328722913
+   },
+   "confusion": {
+    "alba": {
+     "colored": 33,
+     "alba": 74
+    },
+    "colored": {
+     "colored": 1277,
+     "alba": 169
+    }
+   },
+   "ci": [
+    0.7545038036726539,
+    0.8502141953628095
+   ]
+  },
+  "hist_grid": {
+   "ba": 0.7898531990710219,
+   "per_class": {
+    "alba": 0.7258566978193145,
+    "colored": 0.8538497003227292
+   },
+   "confusion": {
+    "alba": {
+     "alba": 73,
+     "colored": 34
+    },
+    "colored": {
+     "colored": 1268,
+     "alba": 178
+    }
+   },
+   "ci": [
+    0.733020251242165,
+    0.837843335509363
+   ]
+  }
+ },
+ "intermedia_forms": {
+  "n": 627,
+  "groups": 167,
+  "classes": [
+   "alba",
+   "aquinii",
+   "coerulea",
+   "marginata",
+   "orlata",
+   "tipo"
+  ],
+  "chance": 0.16666666666666666,
+  "orchidclip": {
+   "ba": 0.6878542380491064,
+   "per_class": {
+    "alba": 0.9743589743589743,
+    "aquinii": 0.5416666666666667,
+    "coerulea": 0.8761061946902655,
+    "marginata": 0.1794871794871795,
+    "orlata": 0.8011204481792717,
+    "tipo": 0.7543859649122807
+   },
+   "confusion": {
+    "alba": {
+     "alba": 114,
+     "tipo": 2,
+     "coerulea": 1
+    },
+    "aquinii": {
+     "aquinii": 62,
+     "marginata": 6,
+     "coerulea": 9,
+     "tipo": 30,
+     "orlata": 4,
+     "alba": 1
+    },
+    "coerulea": {
+     "coerulea": 99,
+     "alba": 2,
+     "aquinii": 5,
+     "tipo": 2,
+     "marginata": 1,
+     "orlata": 4
+    },
+    "marginata": {
+     "aquinii": 5,
+     "orlata": 14,
+     "coerulea": 1,
+     "tipo": 20,
+     "marginata": 12
+    },
+    "orlata": {
+     "orlata": 93,
+     "tipo": 6,
+     "aquinii": 3,
+     "marginata": 12,
+     "coerulea": 2,
+     "alba": 3
+    },
+    "tipo": {
+     "tipo": 86,
+     "coerulea": 7,
+     "orlata": 14,
+     "marginata": 3,
+     "aquinii": 4
+    }
+   },
+   "ci": [
+    0.6463196522859553,
+    0.748054716216748
+   ],
+   "delta_vs_hist": 0.36330061062159885,
+   "delta_ci": [
+    0.31654188983898707,
+    0.4491872338992056
+   ],
+   "delta_vs_grid": 0.34386079135706976,
+   "delta_grid_ci": [
+    0.27825464601218486,
+    0.43027984883532616
+   ],
+   "photo_split_ba": 0.8557545051746948,
+   "pass": true,
+   "clean_fail": false
+  },
+  "bioclip2": {
+   "ba": 0.6179070481425796,
+   "per_class": {
+    "alba": 0.9544159544159543,
+    "aquinii": 0.5476190476190476,
+    "coerulea": 0.831858407079646,
+    "marginata": 0.12820512820512822,
+    "orlata": 0.7394957983193278,
+    "tipo": 0.5058479532163742
+   },
+   "confusion": {
+    "alba": {
+     "alba": 111,
+     "orlata": 2,
+     "tipo": 1,
+     "coerulea": 2,
+     "aquinii": 1
+    },
+    "aquinii": {
+     "aquinii": 57,
+     "tipo": 22,
+     "marginata": 12,
+     "coerulea": 11,
+     "orlata": 9,
+     "alba": 1
+    },
+    "coerulea": {
+     "coerulea": 94,
+     "tipo": 11,
+     "aquinii": 5,
+     "alba": 1,
+     "orlata": 2
+    },
+    "marginata": {
+     "orlata": 15,
+     "coerulea": 1,
+     "marginata": 8,
+     "tipo": 22,
+     "aquinii": 5,
+     "alba": 1
+    },
+    "orlata": {
+     "marginata": 12,
+     "orlata": 83,
+     "aquinii": 9,
+     "tipo": 12,
+     "alba": 2,
+     "coerulea": 1
+    },
+    "tipo": {
+     "orlata": 27,
+     "tipo": 61,
+     "marginata": 8,
+     "alba": 1,
+     "coerulea": 10,
+     "aquinii": 7
+    }
+   },
+   "ci": [
+    0.5960895195924913,
+    0.6664822387094215
+   ],
+   "delta_vs_hist": 0.29335342071507203,
+   "delta_ci": [
+    0.2638764240897497,
+    0.3676087339403718
+   ],
+   "delta_vs_grid": 0.27391360145054294,
+   "delta_grid_ci": [
+    0.22879266394063438,
+    0.33916257319347437
+   ],
+   "photo_split_ba": 0.7928339040304436,
+   "pass": true,
+   "clean_fail": false
+  },
+  "hist_global": {
+   "ba": 0.32455362742750754,
+   "per_class": {
+    "alba": 0.6068376068376068,
+    "aquinii": 0.28869047619047616,
+    "coerulea": 0.336283185840708,
+    "marginata": 0.0641025641025641,
+    "orlata": 0.4145658263305323,
+    "tipo": 0.23684210526315788
+   },
+   "confusion": {
+    "alba": {
+     "coerulea": 24,
+     "alba": 69,
+     "marginata": 6,
+     "orlata": 6,
+     "aquinii": 2,
+     "tipo": 10
+    },
+    "aquinii": {
+     "tipo": 7,
+     "orlata": 31,
+     "marginata": 27,
+     "alba": 4,
+     "aquinii": 36,
+     "coerulea": 7
+    },
+    "coerulea": {
+     "orlata": 5,
+     "coerulea": 39,
+     "alba": 40,
+     "tipo": 16,
+     "marginata": 4,
+     "aquinii": 9
+    },
+    "marginata": {
+     "orlata": 15,
+     "tipo": 4,
+     "coerulea": 7,
+     "aquinii": 20,
+     "marginata": 5,
+     "alba": 1
+    },
+    "orlata": {
+     "orlata": 48,
+     "aquinii": 20,
+     "tipo": 12,
+     "coerulea": 10,
+     "marginata": 26,
+     "alba": 3
+    },
+    "tipo": {
+     "orlata": 19,
+     "aquinii": 22,
+     "coerulea": 18,
+     "marginata": 17,
+     "alba": 12,
+     "tipo": 26
+    }
+   },
+   "ci": [
+    0.2794666700802519,
+    0.34792885141351976
+   ]
+  },
+  "hist_grid": {
+   "ba": 0.34399344669203663,
+   "per_class": {
+    "alba": 0.6011396011396011,
+    "aquinii": 0.23214285714285715,
+    "coerulea": 0.4395280235988201,
+    "marginata": 0.15384615384615385,
+    "orlata": 0.33613445378151263,
+    "tipo": 0.3011695906432748
+   },
+   "confusion": {
+    "alba": {
+     "coerulea": 25,
+     "alba": 72,
+     "marginata": 6,
+     "orlata": 4,
+     "aquinii": 6,
+     "tipo": 4
+    },
+    "aquinii": {
+     "aquinii": 29,
+     "orlata": 39,
+     "tipo": 22,
+     "marginata": 10,
+     "coerulea": 9,
+     "alba": 3
+    },
+    "coerulea": {
+     "aquinii": 8,
+     "coerulea": 47,
+     "orlata": 6,
+     "tipo": 16,
+     "alba": 31,
+     "marginata": 5
+    },
+    "marginata": {
+     "orlata": 11,
+     "tipo": 10,
+     "coerulea": 7,
+     "aquinii": 16,
+     "marginata": 8
+    },
+    "orlata": {
+     "orlata": 38,
+     "aquinii": 18,
+     "marginata": 15,
+     "tipo": 24,
+     "alba": 8,
+     "coerulea": 16
+    },
+    "tipo": {
+     "aquinii": 18,
+     "tipo": 35,
+     "orlata": 26,
+     "coerulea": 20,
+     "alba": 7,
+     "marginata": 8
+    }
+   },
+   "ci": [
+    0.3009802269728449,
+    0.3906751581259164
+   ]
+  }
+ },
+ "verdict": "SIGNAL",
+ "controls_ok": true
+}

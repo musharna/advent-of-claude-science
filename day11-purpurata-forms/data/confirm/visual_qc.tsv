@@ -1,0 +1,93 @@
+photo_id	check	verdict	note
+si_SG-2009-0269A-101	hash_pair	distinct	vs flickr:6276170067 (d5 p28); different flower on contact sheet, 2026-12-11
+si_SG-2015-1230A-101	hash_pair	distinct	vs flickr:6408152103 (d6 p18); different flower on contact sheet, 2026-12-11
+si_SG-2015-1292A-101	hash_pair	distinct	vs flickr:8609335230 (d6 p28); different flower on contact sheet, 2026-12-11
+caob_antiga7909_02	hash_pair	distinct	vs flickr:11671254566 (d5 p28); different flower on contact sheet, 2026-12-11
+caob_antiga8886_09	hash_pair	distinct	vs flickr:14037562720 (d6 p20); different flower on contact sheet, 2026-12-11
+caob_antiga9002_07	hash_pair	distinct	vs caob_antiga8309_02 (d6 p18); different flower on contact sheet, 2026-12-11
+caob_antiga9650_02	hash_pair	distinct	vs flickr:4106584319 (d6 p22); different flower on contact sheet, 2026-12-11
+caob_antiga9672_21	hash_pair	distinct	vs flickr:5010220956 (d6 p24); different flower on contact sheet, 2026-12-11
+caob_antiga9691_26	hash_pair	distinct	vs flickr:30584511410 (d6 p24); different flower on contact sheet, 2026-12-11
+caob_antiga9692_25	hash_pair	distinct	vs flickr:5187808418 (d22 p8); different flower on contact sheet, 2026-12-11
+caob_antiga9759_02	hash_pair	distinct	vs flickr:24091551627 (d5 p28); different flower on contact sheet, 2026-12-11
+caob_antiga9783_28	hash_pair	distinct	vs flickr:527786194 (d6 p24); different flower on contact sheet, 2026-12-11
+caob_antiga9783_29	hash_pair	distinct	vs flickr:30584511410 (d5 p12); different flower on contact sheet, 2026-12-11
+caob_antiga9786_28	hash_pair	distinct	vs flickr:3395863245 (d6 p26); different flower on contact sheet, 2026-12-11
+caob_antiga9871_21	hash_pair	distinct	vs flickr:30765635853 (d5 p18); different flower on contact sheet, 2026-12-11
+caob_antiga9871_22	hash_pair	distinct	vs flickr:5082845428 (d5 p22); different flower on contact sheet, 2026-12-11
+caob_antiga9871_23	hash_pair	distinct	vs flickr:51230320813 (d6 p24); different flower on contact sheet, 2026-12-11
+caob_antiga9872_22	hash_pair	distinct	vs flickr:23137649682 (d6 p18); different flower on contact sheet, 2026-12-11
+caob_antiga9872_23	hash_pair	distinct	vs flickr:3395863245 (d6 p28); different flower on contact sheet, 2026-12-11
+caob_antiga9874_22	hash_pair	distinct	vs flickr:15320405693 (d6 p18); different flower on contact sheet, 2026-12-11
+caob_antiga10021_21	hash_pair	distinct	vs flickr:31203232300 (d6 p24); different flower on contact sheet, 2026-12-11
+caob_nova219_19	hash_pair	distinct	vs flickr:6188868640 (d6 p24); different flower on contact sheet, 2026-12-11
+caob_nova291_02	hash_pair	distinct	vs flickr:29525276621 (d5 p36); different flower on contact sheet, 2026-12-11
+caob_nova353_02	hash_pair	distinct	vs flickr:18662463089 (d6 p24); different flower on contact sheet, 2026-12-11
+caob_nova377_01	hash_pair	distinct	vs flickr:52107574695 (d6 p16); different flower on contact sheet, 2026-12-11
+caob_antiga8309_02	wide_hash_pair	distinct	closest Flickr pair with dHash<=14 and pHash<=12 (crop control); different flower
+caob_antiga8868_10	wide_hash_pair	distinct	closest Flickr pair with dHash<=14 and pHash<=12 (crop control); different flower
+caob_antiga9687_22	wide_hash_pair	distinct	closest Flickr pair with dHash<=14 and pHash<=12 (crop control); different flower
+caob_antiga9689_24	wide_hash_pair	distinct	closest Flickr pair with dHash<=14 and pHash<=12 (crop control); different flower
+caob_antiga9691_24	wide_hash_pair	distinct	closest Flickr pair with dHash<=14 and pHash<=12 (crop control); different flower
+caob_antiga9750_02	wide_hash_pair	distinct	closest Flickr pair with dHash<=14 and pHash<=12 (crop control); different flower
+caob_antiga9781_29	wide_hash_pair	distinct	closest Flickr pair with dHash<=14 and pHash<=12 (crop control); different flower
+caob_antiga10089_00	wide_hash_pair	distinct	closest Flickr pair with dHash<=14 and pHash<=12 (crop control); different flower
+caob_antiga10093_23	wide_hash_pair	distinct	closest Flickr pair with dHash<=14 and pHash<=12 (crop control); different flower
+si_SG-2015-1227A-101	wide_hash_pair	distinct	closest Flickr pair with dHash<=14 and pHash<=12 (crop control); different flower
+si_SG-2008-2981A-101	flower_visible	no_flower	whole plant or pot only, no open flower
+si_SG-2009-0269A-101	flower_visible	no_flower	whole plant or pot only, no open flower
+si_SG-2014-0899A-101	flower_visible	no_flower	whole plant or pot only, no open flower
+si_SG-2015-1219A-101	flower_visible	no_flower	whole plant or pot only, no open flower
+si_SG-2015-1220A-101	flower_visible	no_flower	whole plant or pot only, no open flower
+si_SG-2015-1227A-101	flower_visible	no_flower	whole plant or pot only, no open flower
+si_SG-2015-1232A-101	flower_visible	no_flower	whole plant or pot only, no open flower
+si_SG-2015-1285A-101	flower_visible	no_flower	whole plant or pot only, no open flower
+si_SG-2015-1288A-101	flower_visible	no_flower	whole plant or pot only, no open flower
+si_SG-2015-1292A-101	flower_visible	no_flower	whole plant or pot only, no open flower
+aos_50894_1	hash_pair	distinct	vs flickr:3794795987 (d6 p24); different flower on contact sheet qc_aos #1, 2026-12-11
+aos_63293_1	hash_pair	distinct	vs flickr:6478158539 (d6 p20); different flower on contact sheet qc_aos #2, 2026-12-11
+aos_64899_1	hash_pair	same_photo	vs flickr:3410449281 (d1 p4); same photo on contact sheet qc_aos #3, 2026-12-11
+aos_69381_1	hash_pair	distinct	vs flickr:6289716243 (d6 p28); different flower on contact sheet qc_aos #4, 2026-12-11
+aos_76341_1	hash_pair	distinct	vs flickr:34288762650 (d5 p16); different flower on contact sheet qc_aos #5, 2026-12-11
+aos_77658_1	hash_pair	same_photo	vs flickr:9553749808 (d0 p0); same photo on contact sheet qc_aos #6, 2026-12-11
+aos_88502_1	hash_pair	distinct	vs flickr:5913720329 (d22 p8); different flower on contact sheet qc_aos #7, 2026-12-11
+aos_89409_2	hash_pair	distinct	vs flickr:6956078259 (d4 p30); different flower on contact sheet qc_aos #8, 2026-12-11
+aos_89512_1	hash_pair	same_photo	vs flickr:35800123672 (d0 p0); same photo on contact sheet qc_aos #9, 2026-12-11
+aos_96581_1	hash_pair	same_photo	vs flickr:40002562680 (d1 p2); same photo on contact sheet qc_aos #10, 2026-12-11
+aos_99220_1	hash_pair	distinct	vs flickr:30584511950 (d22 p8); different flower on contact sheet qc_aos #11, 2026-12-11
+aos_99585_1	hash_pair	same_photo	vs flickr:47953535528 (d0 p0); same photo on contact sheet qc_aos #12, 2026-12-11
+aos_102895_1	hash_pair	same_photo	vs flickr:53134915941 (d1 p0); same photo on contact sheet qc_aos #13, 2026-12-11
+aos_102896_1	hash_pair	same_photo	vs flickr:53135122789 (d0 p0); same photo on contact sheet qc_aos #14, 2026-12-11
+aos_102896_2	hash_pair	same_photo	vs flickr:53135324935 (d0 p0); same photo on contact sheet qc_aos #15, 2026-12-11
+aos_104597_2	hash_pair	distinct	vs flickr:4406028323 (d4 p20); different flower on contact sheet qc_aos #16, 2026-12-11
+aos_105225_1	hash_pair	same_photo	vs flickr:53135656543 (d0 p0); same photo on contact sheet qc_aos #17, 2026-12-11
+aos_105225_3	hash_pair	same_photo	vs flickr:53135387724 (d0 p0); same photo on contact sheet qc_aos #18, 2026-12-11
+aos_105277_1	hash_pair	distinct	vs flickr:36589551920 (d5 p24); different flower on contact sheet qc_aos #19, 2026-12-11
+aos_105287_4	hash_pair	same_photo	vs aos_105286_4 (d0 p0); same photo on contact sheet qc_aos #20, 2026-12-11
+aos_105287_5	hash_pair	same_photo	vs aos_105286_5 (d0 p0); same photo on contact sheet qc_aos #21, 2026-12-11
+aos_106887_1	hash_pair	distinct	vs flickr:6956076549 (d5 p24); different flower on contact sheet qc_aos #22, 2026-12-11
+aos_110817_3	hash_pair	distinct	vs aos_75504_1 (d5 p22); different flower on contact sheet qc_aos #23, 2026-12-11
+aos_110818_1	hash_pair	same_photo	vs aos_110817_2 (d0 p0); same photo on contact sheet qc_aos #24, 2026-12-11
+aos_110818_2	hash_pair	distinct	vs aos_75504_1 (d5 p22); different flower on contact sheet qc_aos #25, 2026-12-11
+aos_110818_3	hash_pair	same_photo	vs aos_110817_1 (d0 p0); same photo on contact sheet qc_aos #26, 2026-12-11
+aos_110766_2	hash_pair	distinct	vs flickr:90619753 (d6 p22); different flower on contact sheet qc_aos #27, 2026-12-11
+aos_113426_3	hash_pair	distinct	vs flickr:2071417809 (d6 p16); different flower on contact sheet qc_aos #28, 2026-12-11
+aos_113740_2	hash_pair	distinct	vs flickr:6276170067 (d5 p24); different flower on contact sheet qc_aos #29, 2026-12-11
+aos_114044_1	hash_pair	distinct	vs flickr:10869299546 (d6 p24); different flower on contact sheet qc_aos #30, 2026-12-11
+aos_114255_3	hash_pair	distinct	vs flickr:6188868640 (d6 p22); different flower on contact sheet qc_aos #31, 2026-12-11
+aos_116784_4	hash_pair	distinct	vs flickr:4593852700 (d5 p24); different flower on contact sheet qc_aos #32, 2026-12-11
+aos_116785_2	hash_pair	distinct	vs flickr:38870919290 (d6 p32); different flower on contact sheet qc_aos #33, 2026-12-11
+aos_117479_1	hash_pair	distinct	vs aos_19231_1 (d6 p20); different flower on contact sheet qc_aos #34, 2026-12-11
+aos_117493_3	hash_pair	distinct	vs flickr:6865664818 (d5 p20); different flower on contact sheet qc_aos #35, 2026-12-11
+aos_117493_4	hash_pair	same_photo	vs aos_117468_1 (d5 p6); same photo on contact sheet qc_aos #36, 2026-12-11; same flower, second award of same plant
+aos_118245_2	hash_pair	distinct	vs flickr:4172539697 (d6 p24); different flower on contact sheet qc_aos #37, 2026-12-11
+aos_118245_4	hash_pair	distinct	vs flickr:30885786945 (d6 p24); different flower on contact sheet qc_aos #38, 2026-12-11
+aos_118250_3	hash_pair	distinct	vs flickr:4772327105 (d5 p36); different flower on contact sheet qc_aos #39, 2026-12-11
+aos_118257_3	hash_pair	distinct	vs flickr:52392633548 (d6 p20); different flower on contact sheet qc_aos #40, 2026-12-11
+aos_120433_2	hash_pair	same_photo	vs aos_120432_2 (d0 p0); same photo on contact sheet qc_aos #41, 2026-12-11
+aos_121204_4	hash_pair	distinct	vs flickr:30765635853 (d5 p28); different flower on contact sheet qc_aos #42, 2026-12-11
+aos_121211_1	hash_pair	distinct	vs flickr:4482847149 (d6 p20); different flower on contact sheet qc_aos #43, 2026-12-11
+aos_121212_1	hash_pair	same_photo	vs aos_121211_4 (d0 p0); same photo on contact sheet qc_aos #44, 2026-12-11
+aos_121212_2	hash_pair	same_photo	vs aos_121211_3 (d0 p0); same photo on contact sheet qc_aos #45, 2026-12-11
+aos_121212_3	hash_pair	same_photo	vs flickr:4482847149 different, BUT same photo as aos_121211_1 (same plant, second award); kept out, 2026-12-11
+aos_121212_4	hash_pair	same_photo	vs aos_121211_2 (d0 p0); same photo on contact sheet qc_aos #47, 2026-12-11

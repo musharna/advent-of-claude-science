@@ -1,0 +1,1044 @@
+{
+ "axes": {
+  "lipcolor": {
+   "train_n": 1839,
+   "train_classes": [
+    "alba",
+    "carnea",
+    "roxo",
+    "roxobispo",
+    "rubra",
+    "russelliana",
+    "sanguinea",
+    "semialba",
+    "slate",
+    "suave",
+    "tipo",
+    "vinicolor"
+   ],
+   "test_counts": {
+    "carnea": {
+     "photos": 62,
+     "plants": 44
+    },
+    "slate": {
+     "photos": 27,
+     "plants": 21
+    },
+    "sanguinea": {
+     "photos": 36,
+     "plants": 20
+    },
+    "rubra": {
+     "photos": 19,
+     "plants": 12
+    },
+    "semialba": {
+     "photos": 13,
+     "plants": 12
+    },
+    "roxo": {
+     "photos": 15,
+     "plants": 11
+    },
+    "alba": {
+     "photos": 15,
+     "plants": 9
+    },
+    "russelliana": {
+     "photos": 8,
+     "plants": 6
+    },
+    "vinicolor": {
+     "photos": 2,
+     "plants": 2
+    },
+    "rosea": {
+     "photos": 2,
+     "plants": 2
+    },
+    "suave": {
+     "photos": 2,
+     "plants": 2
+    },
+    "tipo": {
+     "photos": 2,
+     "plants": 2
+    },
+    "roxobispo": {
+     "photos": 1,
+     "plants": 1
+    }
+   },
+   "eval_classes": [
+    "alba",
+    "carnea",
+    "roxo",
+    "rubra",
+    "russelliana",
+    "sanguinea",
+    "semialba",
+    "slate"
+   ],
+   "chance": 0.08333333333333333,
+   "n": 195,
+   "plants": 133,
+   "orchidclip": {
+    "ba": 0.7569762327137115,
+    "C": 0.001,
+    "ci": [
+     0.670358926512523,
+     0.831755651453627
+    ],
+    "plant_ba": 0.7640656565656565,
+    "per_class": {
+     "alba": 0.9333333333333333,
+     "carnea": 0.967741935483871,
+     "roxo": 0.5333333333333333,
+     "rubra": 0.5263157894736842,
+     "russelliana": 0.875,
+     "sanguinea": 0.5277777777777778,
+     "semialba": 0.6923076923076923,
+     "slate": 1.0
+    },
+    "confusion": {
+     "alba": {
+      "alba": 14,
+      "tipo": 1
+     },
+     "carnea": {
+      "carnea": 60,
+      "alba": 1,
+      "semialba": 1
+     },
+     "roxo": {
+      "slate": 3,
+      "roxo": 8,
+      "semialba": 3,
+      "vinicolor": 1
+     },
+     "rubra": {
+      "rubra": 10,
+      "sanguinea": 9
+     },
+     "russelliana": {
+      "russelliana": 7,
+      "carnea": 1
+     },
+     "sanguinea": {
+      "sanguinea": 19,
+      "rubra": 17
+     },
+     "semialba": {
+      "semialba": 9,
+      "slate": 1,
+      "tipo": 2,
+      "alba": 1
+     },
+     "slate": {
+      "slate": 27
+     }
+    },
+    "by_source": {
+     "aos": 0.8051810331767915,
+     "caob+si": 0.6994162087912088
+    },
+    "delta_vs_hist": 0.37836731942207324,
+    "delta_ci": [
+     0.2610929060122522,
+     0.4751834802819424
+    ],
+    "delta_vs_grid": 0.36934722040834095,
+    "delta_grid_ci": [
+     0.25763264899702465,
+     0.45790930923824813
+    ],
+    "shuffled_mean": 0.0943836582599316,
+    "shuffled_q95": 0.15590939920019928,
+    "shuffled_excess": 0.00944776082403417,
+    "pass": true,
+    "clean_fail": false
+   },
+   "bioclip2": {
+    "ba": 0.6858704997605676,
+    "C": 0.001,
+    "ci": [
+     0.614536835164635,
+     0.7752154682397536
+    ],
+    "plant_ba": 0.7152020202020202,
+    "per_class": {
+     "alba": 0.9333333333333333,
+     "carnea": 0.9032258064516129,
+     "roxo": 0.5333333333333333,
+     "rubra": 0.3157894736842105,
+     "russelliana": 0.75,
+     "sanguinea": 0.6666666666666666,
+     "semialba": 0.38461538461538464,
+     "slate": 1.0
+    },
+    "confusion": {
+     "alba": {
+      "alba": 14,
+      "tipo": 1
+     },
+     "carnea": {
+      "carnea": 56,
+      "vinicolor": 3,
+      "russelliana": 2,
+      "sanguinea": 1
+     },
+     "roxo": {
+      "slate": 5,
+      "roxo": 8,
+      "semialba": 1,
+      "tipo": 1
+     },
+     "rubra": {
+      "rubra": 6,
+      "sanguinea": 13
+     },
+     "russelliana": {
+      "russelliana": 6,
+      "roxobispo": 2
+     },
+     "sanguinea": {
+      "sanguinea": 24,
+      "rubra": 11,
+      "tipo": 1
+     },
+     "semialba": {
+      "semialba": 5,
+      "roxobispo": 1,
+      "tipo": 5,
+      "alba": 1,
+      "roxo": 1
+     },
+     "slate": {
+      "slate": 27
+     }
+    },
+    "by_source": {
+     "aos": 0.7302738221481593,
+     "caob+si": 0.6812042124542125
+    },
+    "delta_vs_hist": 0.3072615864689293,
+    "delta_ci": [
+     0.21498569158469832,
+     0.4138026361029639
+    ],
+    "delta_vs_grid": 0.298241487455197,
+    "delta_grid_ci": [
+     0.20780586964253156,
+     0.4006356368363916
+    ],
+    "shuffled_mean": 0.0873853576651398,
+    "shuffled_q95": 0.13698945741974175,
+    "shuffled_excess": 0.0055263833061654204,
+    "pass": true,
+    "clean_fail": false
+   },
+   "hist_global": {
+    "ba": 0.37860891329163826,
+    "C": 0.1,
+    "ci": [
+     0.30907819670457537,
+     0.46375313129526696
+    ],
+    "plant_ba": 0.38452200577200574,
+    "per_class": {
+     "alba": 0.4,
+     "carnea": 0.7419354838709677,
+     "roxo": 0.06666666666666667,
+     "rubra": 0.42105263157894735,
+     "russelliana": 0.125,
+     "sanguinea": 0.5277777777777778,
+     "semialba": 0.15384615384615385,
+     "slate": 0.5925925925925926
+    },
+    "confusion": {
+     "alba": {
+      "russelliana": 5,
+      "alba": 6,
+      "carnea": 2,
+      "semialba": 1,
+      "vinicolor": 1
+     },
+     "carnea": {
+      "carnea": 46,
+      "roxobispo": 2,
+      "alba": 6,
+      "tipo": 3,
+      "semialba": 2,
+      "slate": 1,
+      "russelliana": 1,
+      "vinicolor": 1
+     },
+     "roxo": {
+      "russelliana": 2,
+      "slate": 3,
+      "semialba": 3,
+      "carnea": 3,
+      "roxo": 1,
+      "roxobispo": 2,
+      "tipo": 1
+     },
+     "rubra": {
+      "sanguinea": 8,
+      "rubra": 8,
+      "roxobispo": 3
+     },
+     "russelliana": {
+      "alba": 4,
+      "carnea": 1,
+      "tipo": 1,
+      "russelliana": 1,
+      "vinicolor": 1
+     },
+     "sanguinea": {
+      "carnea": 2,
+      "rubra": 10,
+      "sanguinea": 19,
+      "roxobispo": 4,
+      "semialba": 1
+     },
+     "semialba": {
+      "slate": 2,
+      "alba": 2,
+      "tipo": 4,
+      "vinicolor": 3,
+      "semialba": 2
+     },
+     "slate": {
+      "alba": 7,
+      "suave": 1,
+      "slate": 16,
+      "rubra": 1,
+      "roxobispo": 1,
+      "russelliana": 1
+     }
+    },
+    "by_source": {
+     "aos": 0.32096652022420846,
+     "caob+si": 0.5604624542124542
+    }
+   },
+   "hist_grid": {
+    "ba": 0.38762901230537056,
+    "C": 0.1,
+    "ci": [
+     0.3184537618193117,
+     0.47575619736278163
+    ],
+    "plant_ba": 0.3952465127465128,
+    "per_class": {
+     "alba": 0.4,
+     "carnea": 0.5645161290322581,
+     "roxo": 0.2,
+     "rubra": 0.3157894736842105,
+     "russelliana": 0.125,
+     "sanguinea": 0.4444444444444444,
+     "semialba": 0.38461538461538464,
+     "slate": 0.6666666666666666
+    },
+    "confusion": {
+     "alba": {
+      "russelliana": 3,
+      "vinicolor": 1,
+      "alba": 6,
+      "carnea": 2,
+      "semialba": 2,
+      "roxobispo": 1
+     },
+     "carnea": {
+      "carnea": 35,
+      "roxo": 2,
+      "alba": 4,
+      "vinicolor": 4,
+      "russelliana": 6,
+      "semialba": 2,
+      "roxobispo": 7,
+      "slate": 2
+     },
+     "roxo": {
+      "slate": 5,
+      "roxobispo": 2,
+      "roxo": 3,
+      "semialba": 3,
+      "carnea": 1,
+      "russelliana": 1
+     },
+     "rubra": {
+      "rubra": 6,
+      "sanguinea": 9,
+      "roxobispo": 4
+     },
+     "russelliana": {
+      "alba": 2,
+      "roxobispo": 3,
+      "slate": 1,
+      "russelliana": 1,
+      "roxo": 1
+     },
+     "sanguinea": {
+      "slate": 1,
+      "sanguinea": 16,
+      "rubra": 14,
+      "roxobispo": 3,
+      "semialba": 2
+     },
+     "semialba": {
+      "semialba": 5,
+      "roxo": 2,
+      "roxobispo": 2,
+      "vinicolor": 3,
+      "alba": 1
+     },
+     "slate": {
+      "slate": 18,
+      "semialba": 2,
+      "suave": 1,
+      "alba": 2,
+      "russelliana": 4
+     }
+    },
+    "by_source": {
+     "aos": 0.39367267585719334,
+     "caob+si": 0.5078067765567766
+    }
+   },
+   "small_classes_orchidclip": {
+    "roxobispo": {
+     "n": 1,
+     "pred": {
+      "slate": 1
+     }
+    },
+    "suave": {
+     "n": 2,
+     "pred": {
+      "russelliana": 1,
+      "alba": 1
+     }
+    },
+    "tipo": {
+     "n": 2,
+     "pred": {
+      "tipo": 2
+     }
+    },
+    "vinicolor": {
+     "n": 2,
+     "pred": {
+      "vinicolor": 1,
+      "tipo": 1
+     }
+    }
+   }
+  },
+  "petal": {
+   "train_n": 632,
+   "train_classes": [
+    "flammea",
+    "striata",
+    "venosa"
+   ],
+   "test_counts": {
+    "flammea": {
+     "photos": 60,
+     "plants": 38
+    },
+    "striata": {
+     "photos": 42,
+     "plants": 35
+    },
+    "venosa": {
+     "photos": 9,
+     "plants": 8
+    }
+   },
+   "eval_classes": [
+    "flammea",
+    "striata",
+    "venosa"
+   ],
+   "chance": 0.3333333333333333,
+   "n": 111,
+   "plants": 81,
+   "orchidclip": {
+    "ba": 0.7470899470899471,
+    "C": 0.001,
+    "ci": [
+     0.6303226507811859,
+     0.8380583860147196
+    ],
+    "plant_ba": 0.7197368421052631,
+    "per_class": {
+     "flammea": 0.7333333333333333,
+     "striata": 0.6190476190476191,
+     "venosa": 0.8888888888888888
+    },
+    "confusion": {
+     "flammea": {
+      "flammea": 44,
+      "venosa": 12,
+      "striata": 4
+     },
+     "striata": {
+      "striata": 26,
+      "venosa": 12,
+      "flammea": 4
+     },
+     "venosa": {
+      "venosa": 8,
+      "striata": 1
+     }
+    },
+    "by_source": {
+     "aos": 0.8960863697705803,
+     "caob+si": 0.6052449965493444
+    },
+    "delta_vs_hist": 0.15000000000000002,
+    "delta_ci": [
+     0.020977765700667634,
+     0.30567865655869375
+    ],
+    "delta_vs_grid": 0.11746031746031749,
+    "delta_grid_ci": [
+     -0.007337950689289506,
+     0.2427205510799261
+    ],
+    "shuffled_mean": 0.32955026455026454,
+    "shuffled_q95": 0.42597883597883596,
+    "shuffled_excess": -0.003783068783068777,
+    "pass": true,
+    "clean_fail": false
+   },
+   "bioclip2": {
+    "ba": 0.583068783068783,
+    "C": 0.001,
+    "ci": [
+     0.44358196314263165,
+     0.7401073232323231
+    ],
+    "plant_ba": 0.5746031746031747,
+    "per_class": {
+     "flammea": 0.7333333333333333,
+     "striata": 0.5714285714285714,
+     "venosa": 0.4444444444444444
+    },
+    "confusion": {
+     "flammea": {
+      "venosa": 9,
+      "flammea": 44,
+      "striata": 7
+     },
+     "striata": {
+      "venosa": 13,
+      "flammea": 5,
+      "striata": 24
+     },
+     "venosa": {
+      "striata": 5,
+      "venosa": 4
+     }
+    },
+    "by_source": {
+     "aos": 0.6592442645074224,
+     "caob+si": 0.49137336093857836
+    },
+    "delta_vs_hist": -0.014021164021164156,
+    "delta_ci": [
+     -0.2247719478394444,
+     0.25133801383801374
+    ],
+    "delta_vs_grid": -0.04656084656084669,
+    "delta_grid_ci": [
+     -0.2113624053943484,
+     0.1667023234414539
+    ],
+    "shuffled_mean": 0.341331569664903,
+    "shuffled_q95": 0.4601719576719576,
+    "shuffled_excess": 0.007998236331569679,
+    "pass": false,
+    "clean_fail": false
+   },
+   "hist_global": {
+    "ba": 0.5970899470899471,
+    "C": 0.001,
+    "ci": [
+     0.4343093769765971,
+     0.7236259497287716
+    ],
+    "plant_ba": 0.5461988304093567,
+    "per_class": {
+     "flammea": 0.6166666666666667,
+     "striata": 0.6190476190476191,
+     "venosa": 0.5555555555555556
+    },
+    "confusion": {
+     "flammea": {
+      "striata": 15,
+      "venosa": 8,
+      "flammea": 37
+     },
+     "striata": {
+      "venosa": 13,
+      "flammea": 3,
+      "striata": 26
+     },
+     "venosa": {
+      "venosa": 5,
+      "striata": 2,
+      "flammea": 2
+     }
+    },
+    "by_source": {
+     "aos": 0.6340530814215025,
+     "caob+si": 0.5217391304347826
+    }
+   },
+   "hist_grid": {
+    "ba": 0.6296296296296297,
+    "C": 0.001,
+    "ci": [
+     0.5015190073613986,
+     0.745251957481322
+    ],
+    "plant_ba": 0.5962301587301587,
+    "per_class": {
+     "flammea": 0.6666666666666666,
+     "striata": 0.6666666666666666,
+     "venosa": 0.5555555555555556
+    },
+    "confusion": {
+     "flammea": {
+      "striata": 11,
+      "venosa": 9,
+      "flammea": 40
+     },
+     "striata": {
+      "striata": 28,
+      "flammea": 4,
+      "venosa": 10
+     },
+     "venosa": {
+      "venosa": 5,
+      "striata": 2,
+      "flammea": 2
+     }
+    },
+    "by_source": {
+     "aos": 0.642600089968511,
+     "caob+si": 0.5824706694271912
+    }
+   }
+  },
+  "lippattern": {
+   "train_n": 196,
+   "train_classes": [
+    "anellata",
+    "argolao",
+    "mandaiana",
+    "oculata"
+   ],
+   "test_counts": {
+    "anellata": {
+     "photos": 9,
+     "plants": 5
+    }
+   },
+   "eval_classes": [
+    "anellata"
+   ],
+   "chance": 0.25,
+   "untestable": true
+  },
+  "icolor": {
+   "train_n": 1121,
+   "train_classes": [
+    "alba",
+    "amethystina",
+    "coerulea",
+    "suave",
+    "tipo",
+    "vinicolor"
+   ],
+   "test_counts": {
+    "coerulea": {
+     "photos": 37,
+     "plants": 24
+    },
+    "alba": {
+     "photos": 11,
+     "plants": 7
+    },
+    "vinicolor": {
+     "photos": 7,
+     "plants": 3
+    }
+   },
+   "eval_classes": [
+    "alba",
+    "coerulea"
+   ],
+   "chance": 0.16666666666666666,
+   "n": 48,
+   "plants": 30,
+   "orchidclip": {
+    "ba": 0.687960687960688,
+    "C": 0.001,
+    "ci": [
+     0.45582625707625707,
+     0.8857305194805194
+    ],
+    "plant_ba": 0.7306547619047619,
+    "per_class": {
+     "alba": 0.7272727272727273,
+     "coerulea": 0.6486486486486487
+    },
+    "confusion": {
+     "alba": {
+      "suave": 3,
+      "alba": 8
+     },
+     "coerulea": {
+      "vinicolor": 3,
+      "coerulea": 24,
+      "amethystina": 9,
+      "suave": 1
+     }
+    },
+    "by_source": {
+     "aos": 0.8088235294117647,
+     "caob+si": 0.625
+    },
+    "delta_vs_hist": 0.43980343980343983,
+    "delta_ci": [
+     0.17773813166637523,
+     0.711111111111111
+    ],
+    "delta_vs_grid": 0.27149877149877155,
+    "delta_grid_ci": [
+     0.06521739130434778,
+     0.5027237876174045
+    ],
+    "shuffled_mean": 0.20913185913185917,
+    "shuffled_q95": 0.3394348894348893,
+    "shuffled_excess": 0.017465192465192465,
+    "pass": true,
+    "clean_fail": false
+   },
+   "bioclip2": {
+    "ba": 0.6203931203931203,
+    "C": 0.001,
+    "ci": [
+     0.3914243498817967,
+     0.8222395833333332
+    ],
+    "plant_ba": 0.669890873015873,
+    "per_class": {
+     "alba": 0.7272727272727273,
+     "coerulea": 0.5135135135135135
+    },
+    "confusion": {
+     "alba": {
+      "suave": 3,
+      "alba": 8
+     },
+     "coerulea": {
+      "coerulea": 19,
+      "suave": 6,
+      "amethystina": 12
+     }
+    },
+    "by_source": {
+     "aos": 0.7352941176470589,
+     "caob+si": 0.625
+    },
+    "delta_vs_hist": 0.3722358722358722,
+    "delta_ci": [
+     0.1374971846846847,
+     0.6250664893617017
+    ],
+    "delta_vs_grid": 0.2039312039312039,
+    "delta_grid_ci": [
+     0.010410315040650476,
+     0.43653273809523796
+    ],
+    "shuffled_mean": 0.18746928746928748,
+    "shuffled_q95": 0.29901719901719903,
+    "shuffled_excess": 0.003441509691509699,
+    "pass": true,
+    "clean_fail": false
+   },
+   "hist_global": {
+    "ba": 0.24815724815724816,
+    "C": 0.1,
+    "ci": [
+     0.12162162162162163,
+     0.39394451269451264
+    ],
+    "plant_ba": 0.2544642857142857,
+    "per_class": {
+     "alba": 0.09090909090909091,
+     "coerulea": 0.40540540540540543
+    },
+    "confusion": {
+     "alba": {
+      "amethystina": 3,
+      "suave": 5,
+      "coerulea": 2,
+      "alba": 1
+     },
+     "coerulea": {
+      "amethystina": 7,
+      "coerulea": 15,
+      "suave": 9,
+      "alba": 4,
+      "tipo": 2
+     }
+    },
+    "by_source": {
+     "aos": 0.2773109243697479,
+     "caob+si": 0.16666666666666666
+    }
+   },
+   "hist_grid": {
+    "ba": 0.41646191646191644,
+    "C": 0.01,
+    "ci": [
+     0.22815764023210833,
+     0.6468087380300958
+    ],
+    "plant_ba": 0.48263888888888884,
+    "per_class": {
+     "alba": 0.45454545454545453,
+     "coerulea": 0.3783783783783784
+    },
+    "confusion": {
+     "alba": {
+      "suave": 4,
+      "tipo": 1,
+      "amethystina": 1,
+      "alba": 5
+     },
+     "coerulea": {
+      "amethystina": 15,
+      "coerulea": 14,
+      "tipo": 1,
+      "alba": 3,
+      "suave": 4
+     }
+    },
+    "by_source": {
+     "aos": 0.4474789915966386,
+     "caob+si": 0.625
+    }
+   },
+   "small_classes_orchidclip": {
+    "vinicolor": {
+     "n": 7,
+     "pred": {
+      "coerulea": 1,
+      "vinicolor": 6
+     }
+    }
+   }
+  },
+  "ipattern": {
+   "train_n": 1029,
+   "train_classes": [
+    "aquinii",
+    "marginata",
+    "orlata"
+   ],
+   "test_counts": {
+    "orlata": {
+     "photos": 79,
+     "plants": 55
+    },
+    "aquinii": {
+     "photos": 48,
+     "plants": 27
+    },
+    "marginata": {
+     "photos": 7,
+     "plants": 3
+    }
+   },
+   "eval_classes": [
+    "aquinii",
+    "orlata"
+   ],
+   "chance": 0.3333333333333333,
+   "n": 127,
+   "plants": 82,
+   "orchidclip": {
+    "ba": 0.922204641350211,
+    "C": 0.01,
+    "ci": [
+     0.8687882099912703,
+     0.9679588607594937
+    ],
+    "plant_ba": 0.9214646464646464,
+    "per_class": {
+     "aquinii": 0.9583333333333334,
+     "orlata": 0.8860759493670886
+    },
+    "confusion": {
+     "aquinii": {
+      "aquinii": 46,
+      "marginata": 1,
+      "orlata": 1
+     },
+     "orlata": {
+      "orlata": 70,
+      "aquinii": 4,
+      "marginata": 5
+     }
+    },
+    "by_source": {
+     "aos": 0.9253048780487805,
+     "caob+si": 0.8952380952380952
+    },
+    "delta_vs_hist": 0.43842299578059074,
+    "delta_ci": [
+     0.3369764738335434,
+     0.5548352541371157
+    ],
+    "delta_vs_grid": 0.38858122362869196,
+    "delta_grid_ci": [
+     0.2933402091654404,
+     0.4874887048192771
+    ],
+    "shuffled_mean": 0.40720376230661043,
+    "shuffled_q95": 0.4955893987341771,
+    "shuffled_excess": -1.4085462418469049e-05,
+    "pass": true,
+    "clean_fail": false
+   },
+   "bioclip2": {
+    "ba": 0.8194883966244726,
+    "C": 0.01,
+    "ci": [
+     0.7458604922037758,
+     0.8822944194286557
+    ],
+    "plant_ba": 0.7872390572390572,
+    "per_class": {
+     "aquinii": 0.8541666666666666,
+     "orlata": 0.7848101265822784
+    },
+    "confusion": {
+     "aquinii": {
+      "marginata": 4,
+      "aquinii": 41,
+      "orlata": 3
+     },
+     "orlata": {
+      "orlata": 62,
+      "marginata": 10,
+      "aquinii": 7
+     }
+    },
+    "by_source": {
+     "aos": 0.8018292682926829,
+     "caob+si": 0.8952380952380952
+    },
+    "delta_vs_hist": 0.33570675105485237,
+    "delta_ci": [
+     0.21637181409295358,
+     0.4692159892803274
+    ],
+    "delta_vs_grid": 0.2858649789029536,
+    "delta_grid_ci": [
+     0.16888474385770716,
+     0.3988644001844699
+    ],
+    "shuffled_mean": 0.40953762306610403,
+    "shuffled_q95": 0.5008636603375527,
+    "shuffled_excess": 0.0010074393390699635,
+    "pass": true,
+    "clean_fail": false
+   },
+   "hist_global": {
+    "ba": 0.4837816455696202,
+    "C": 1.0,
+    "ci": [
+     0.36166817307017607,
+     0.5881436822379295
+    ],
+    "plant_ba": 0.41645342312008976,
+    "per_class": {
+     "aquinii": 0.5625,
+     "orlata": 0.4050632911392405
+    },
+    "confusion": {
+     "aquinii": {
+      "aquinii": 27,
+      "marginata": 11,
+      "orlata": 10
+     },
+     "orlata": {
+      "aquinii": 31,
+      "orlata": 32,
+      "marginata": 16
+     }
+    },
+    "by_source": {
+     "aos": 0.4811356707317073,
+     "caob+si": 0.4380952380952381
+    }
+   },
+   "hist_grid": {
+    "ba": 0.533623417721519,
+    "C": 0.01,
+    "ci": [
+     0.43854676500800627,
+     0.6241971570096569
+    ],
+    "plant_ba": 0.5255274971941638,
+    "per_class": {
+     "aquinii": 0.6875,
+     "orlata": 0.379746835443038
+    },
+    "confusion": {
+     "aquinii": {
+      "aquinii": 33,
+      "marginata": 6,
+      "orlata": 9
+     },
+     "orlata": {
+      "aquinii": 36,
+      "orlata": 30,
+      "marginata": 13
+     }
+    },
+    "by_source": {
+     "aos": 0.5133384146341464,
+     "caob+si": 0.6238095238095238
+    }
+   },
+   "small_classes_orchidclip": {
+    "marginata": {
+     "n": 7,
+     "pred": {
+      "orlata": 3,
+      "marginata": 2,
+      "aquinii": 2
+     }
+    }
+   }
+  }
+ },
+ "control_species": {
+  "n": 806,
+  "C": 0.01,
+  "ba": 0.992675755145683
+ },
+ "verdict_purpurata": "SIGNAL",
+ "controls_ok_purpurata": true,
+ "verdict_intermedia": "SIGNAL",
+ "controls_ok_intermedia": true
+}
