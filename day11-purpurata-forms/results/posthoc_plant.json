@@ -1,0 +1,522 @@
+{
+ "0.95": {
+  "threshold": 0.95,
+  "cross_group_pairs": 640,
+  "groups_purpurata": 179,
+  "lipcolor": {
+   "n": 1299,
+   "groups": 150,
+   "classes": [
+    "alba",
+    "carnea",
+    "roxo",
+    "sanguinea",
+    "semialba",
+    "slate",
+    "tipo"
+   ],
+   "chance": 0.14285714285714285,
+   "orchidclip": {
+    "ba": 0.7051198568205469,
+    "per_class": {
+     "alba": 0.8598130841121495,
+     "carnea": 0.9679633867276888,
+     "roxo": 0.20535714285714285,
+     "sanguinea": 0.9487179487179487,
+     "semialba": 0.5718157181571817,
+     "slate": 0.9255050505050504,
+     "tipo": 0.4566666666666667
+    },
+    "confusion": {
+     "alba": {
+      "slate": 1,
+      "alba": 92,
+      "semialba": 2,
+      "carnea": 10,
+      "tipo": 2
+     },
+     "carnea": {
+      "carnea": 423,
+      "tipo": 4,
+      "alba": 4,
+      "semialba": 2,
+      "slate": 2,
+      "roxo": 1,
+      "sanguinea": 1
+     },
+     "roxo": {
+      "semialba": 27,
+      "slate": 45,
+      "roxo": 24,
+      "tipo": 12,
+      "carnea": 2,
+      "sanguinea": 2
+     },
+     "sanguinea": {
+      "sanguinea": 148,
+      "roxo": 2,
+      "tipo": 5,
+      "slate": 1
+     },
+     "semialba": {
+      "semialba": 71,
+      "tipo": 27,
+      "sanguinea": 5,
+      "slate": 5,
+      "roxo": 5,
+      "carnea": 10
+     },
+     "slate": {
+      "slate": 244,
+      "carnea": 7,
+      "semialba": 4,
+      "roxo": 5,
+      "tipo": 2,
+      "sanguinea": 2
+     },
+     "tipo": {
+      "tipo": 47,
+      "semialba": 37,
+      "roxo": 8,
+      "sanguinea": 3,
+      "slate": 4,
+      "carnea": 1
+     }
+    },
+    "ci": [
+     0.674102870616619,
+     0.7926472300179827
+    ],
+    "delta_vs_hist": 0.28663269102658845,
+    "delta_ci": [
+     0.18781401063475187,
+     0.33672749271102287
+    ],
+    "delta_vs_grid": 0.30308988901645045,
+    "delta_grid_ci": [
+     0.19392302701970576,
+     0.32219510475654034
+    ],
+    "photo_split_ba": 0.8456086118974662,
+    "pass": true,
+    "clean_fail": false
+   },
+   "bioclip2": {
+    "ba": 0.7060178094395865,
+    "per_class": {
+     "alba": 0.8785046728971962,
+     "carnea": 0.9565217391304348,
+     "roxo": 0.17857142857142858,
+     "sanguinea": 0.9551282051282052,
+     "semialba": 0.5691056910569106,
+     "slate": 0.8876262626262627,
+     "tipo": 0.5166666666666666
+    },
+    "confusion": {
+     "alba": {
+      "alba": 94,
+      "semialba": 3,
+      "carnea": 9,
+      "tipo": 1
+     },
+     "carnea": {
+      "carnea": 417,
+      "semialba": 6,
+      "slate": 5,
+      "sanguinea": 3,
+      "tipo": 5,
+      "roxo": 1
+     },
+     "roxo": {
+      "semialba": 31,
+      "slate": 48,
+      "roxo": 20,
+      "tipo": 10,
+      "carnea": 1,
+      "sanguinea": 2
+     },
+     "sanguinea": {
+      "sanguinea": 149,
+      "tipo": 5,
+      "slate": 1,
+      "roxo": 1
+     },
+     "semialba": {
+      "semialba": 71,
+      "tipo": 20,
+      "sanguinea": 5,
+      "roxo": 7,
+      "slate": 7,
+      "carnea": 13
+     },
+     "slate": {
+      "slate": 234,
+      "carnea": 4,
+      "semialba": 8,
+      "roxo": 12,
+      "tipo": 2,
+      "sanguinea": 3,
+      "alba": 1
+     },
+     "tipo": {
+      "tipo": 52,
+      "slate": 5,
+      "semialba": 26,
+      "carnea": 5,
+      "sanguinea": 4,
+      "roxo": 7,
+      "alba": 1
+     }
+    },
+    "ci": [
+     0.6900620701115462,
+     0.8124290971640759
+    ],
+    "delta_vs_hist": 0.287530643645628,
+    "delta_ci": [
+     0.19856658686613463,
+     0.3521069948770123
+    ],
+    "delta_vs_grid": 0.30398784163549003,
+    "delta_grid_ci": [
+     0.20811226003081232,
+     0.3340106843617679
+    ],
+    "photo_split_ba": 0.8338534396703359,
+    "pass": true,
+    "clean_fail": false
+   },
+   "hist_global": {
+    "ba": 0.41848716579395845,
+    "per_class": {
+     "alba": 0.4922118380062306,
+     "carnea": 0.7162471395881007,
+     "roxo": 0.1577380952380952,
+     "sanguinea": 0.6645299145299146,
+     "semialba": 0.13550135501355012,
+     "slate": 0.6098484848484849,
+     "tipo": 0.15333333333333332
+    },
+    "confusion": {
+     "alba": {
+      "semialba": 12,
+      "alba": 52,
+      "tipo": 6,
+      "carnea": 24,
+      "roxo": 5,
+      "slate": 7,
+      "sanguinea": 1
+     },
+     "carnea": {
+      "alba": 49,
+      "slate": 16,
+      "carnea": 318,
+      "sanguinea": 9,
+      "tipo": 8,
+      "roxo": 16,
+      "semialba": 21
+     },
+     "roxo": {
+      "carnea": 10,
+      "slate": 35,
+      "sanguinea": 13,
+      "alba": 13,
+      "roxo": 18,
+      "semialba": 15,
+      "tipo": 8
+     },
+     "sanguinea": {
+      "sanguinea": 104,
+      "carnea": 10,
+      "roxo": 25,
+      "tipo": 7,
+      "alba": 4,
+      "semialba": 3,
+      "slate": 3
+     },
+     "semialba": {
+      "alba": 32,
+      "carnea": 27,
+      "slate": 13,
+      "sanguinea": 8,
+      "tipo": 7,
+      "roxo": 19,
+      "semialba": 17
+     },
+     "slate": {
+      "slate": 163,
+      "alba": 31,
+      "carnea": 18,
+      "tipo": 16,
+      "roxo": 14,
+      "semialba": 20,
+      "sanguinea": 2
+     },
+     "tipo": {
+      "carnea": 17,
+      "slate": 19,
+      "alba": 15,
+      "sanguinea": 18,
+      "roxo": 6,
+      "semialba": 10,
+      "tipo": 15
+     }
+    },
+    "ci": [
+     0.4054188494634909,
+     0.5357735609727322
+    ]
+   },
+   "hist_grid": {
+    "ba": 0.40202996780409644,
+    "per_class": {
+     "alba": 0.40809968847352024,
+     "carnea": 0.681159420289855,
+     "roxo": 0.15178571428571427,
+     "sanguinea": 0.7371794871794872,
+     "semialba": 0.16260162601626016,
+     "slate": 0.46338383838383834,
+     "tipo": 0.21
+    },
+    "confusion": {
+     "alba": {
+      "alba": 44,
+      "tipo": 6,
+      "carnea": 33,
+      "slate": 9,
+      "semialba": 7,
+      "roxo": 6,
+      "sanguinea": 2
+     },
+     "carnea": {
+      "alba": 49,
+      "tipo": 28,
+      "carnea": 286,
+      "sanguinea": 8,
+      "slate": 16,
+      "semialba": 34,
+      "roxo": 16
+     },
+     "roxo": {
+      "alba": 11,
+      "carnea": 24,
+      "slate": 19,
+      "roxo": 19,
+      "semialba": 17,
+      "sanguinea": 10,
+      "tipo": 12
+     },
+     "sanguinea": {
+      "sanguinea": 120,
+      "alba": 2,
+      "carnea": 8,
+      "tipo": 10,
+      "slate": 4,
+      "roxo": 10,
+      "semialba": 2
+     },
+     "semialba": {
+      "alba": 21,
+      "carnea": 29,
+      "slate": 13,
+      "semialba": 20,
+      "tipo": 10,
+      "sanguinea": 4,
+      "roxo": 26
+     },
+     "slate": {
+      "carnea": 53,
+      "slate": 120,
+      "alba": 40,
+      "tipo": 24,
+      "sanguinea": 4,
+      "roxo": 11,
+      "semialba": 12
+     },
+     "tipo": {
+      "carnea": 22,
+      "tipo": 20,
+      "sanguinea": 17,
+      "slate": 15,
+      "semialba": 8,
+      "alba": 12,
+      "roxo": 6
+     }
+    },
+    "ci": [
+     0.38767727813072766,
+     0.5388748226533846
+    ]
+   }
+  },
+  "petal": {
+   "n": 518,
+   "groups": 31,
+   "classes": [
+    "flammea",
+    "striata",
+    "venosa"
+   ],
+   "chance": 0.3333333333333333,
+   "orchidclip": {
+    "ba": 0.5244184490280782,
+    "per_class": {
+     "flammea": 0.6713836477987422,
+     "striata": 0.6451149425287356,
+     "venosa": 0.2567567567567567
+    },
+    "confusion": {
+     "flammea": {
+      "flammea": 129,
+      "striata": 59,
+      "venosa": 24
+     },
+     "striata": {
+      "striata": 146,
+      "venosa": 31,
+      "flammea": 55
+     },
+     "venosa": {
+      "venosa": 25,
+      "striata": 30,
+      "flammea": 19
+     }
+    },
+    "ci": [
+     0.5018521151562406,
+     0.8849630230880229
+    ],
+    "delta_vs_hist": 0.09682926257422031,
+    "delta_ci": [
+     0.06336614830662442,
+     0.4058913967397938
+    ],
+    "delta_vs_grid": 0.06841112420162526,
+    "delta_grid_ci": [
+     0.04567191009830597,
+     0.3844309703202625
+    ],
+    "photo_split_ba": 0.6605891024401109,
+    "pass": true,
+    "clean_fail": false
+   },
+   "bioclip2": {
+    "ba": 0.44779571373585686,
+    "per_class": {
+     "flammea": 0.5157232704402516,
+     "striata": 0.692528735632184,
+     "venosa": 0.13513513513513514
+    },
+    "confusion": {
+     "flammea": {
+      "striata": 95,
+      "flammea": 109,
+      "venosa": 8
+     },
+     "striata": {
+      "striata": 160,
+      "flammea": 51,
+      "venosa": 21
+     },
+     "venosa": {
+      "flammea": 16,
+      "striata": 48,
+      "venosa": 10
+     }
+    },
+    "ci": [
+     0.4242129870342785,
+     0.7944576023391812
+    ],
+    "delta_vs_hist": 0.020206527281998954,
+    "delta_ci": [
+     -0.0666826923076924,
+     0.2917648467432945
+    ],
+    "delta_vs_grid": -0.008211611090596094,
+    "delta_grid_ci": [
+     -0.051131560166886254,
+     0.27270898174084385
+    ],
+    "photo_split_ba": 0.6475994537152637,
+    "pass": false,
+    "clean_fail": false
+   },
+   "hist_global": {
+    "ba": 0.4275891864538579,
+    "per_class": {
+     "flammea": 0.6116352201257863,
+     "striata": 0.40086206896551724,
+     "venosa": 0.27027027027027023
+    },
+    "confusion": {
+     "flammea": {
+      "flammea": 135,
+      "venosa": 29,
+      "striata": 48
+     },
+     "striata": {
+      "striata": 88,
+      "venosa": 51,
+      "flammea": 93
+     },
+     "venosa": {
+      "flammea": 34,
+      "striata": 23,
+      "venosa": 17
+     }
+    },
+    "ci": [
+     0.4017010566188198,
+     0.626495545517284
+    ]
+   },
+   "hist_grid": {
+    "ba": 0.45600732482645295,
+    "per_class": {
+     "flammea": 0.6996855345911949,
+     "striata": 0.4295977011494253,
+     "venosa": 0.23873873873873874
+    },
+    "confusion": {
+     "flammea": {
+      "flammea": 145,
+      "striata": 45,
+      "venosa": 22
+     },
+     "striata": {
+      "striata": 98,
+      "venosa": 42,
+      "flammea": 92
+     },
+     "venosa": {
+      "venosa": 18,
+      "striata": 35,
+      "flammea": 21
+     }
+    },
+    "ci": [
+     0.3997768979386626,
+     0.6425679204048768
+    ]
+   }
+  },
+  "lippattern": {
+   "untestable": true
+  }
+ },
+ "0.9": {
+  "threshold": 0.9,
+  "cross_group_pairs": 184847,
+  "groups_purpurata": 15,
+  "lipcolor": {
+   "untestable": true
+  },
+  "petal": {
+   "untestable": true
+  },
+  "lippattern": {
+   "untestable": true
+  }
+ }
+}
