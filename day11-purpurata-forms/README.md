@@ -1,12 +1,12 @@
-# Day 11: Can a model learn orchid growers' form names from Flickr, and do they hold on judged plants?
+# Day 11: Can a model learn orchid growers' form names from Flickr, and do they hold on award, show and garden plants?
 
 Growers sort *Cattleya purpurata* and *C. intermedia* into named forms by lip color and pattern (carnea,
 sanguinea, coerulea, flammea, aquinii...). This trains classifiers on Flickr photos named by the people who
-posted them, then tests them once on photos of judged plants from other sources.
+posted them, then tests them once on photos of award, show and garden plants from other sources.
 
 ![Post still](media/forms_bars.png)
 
-![Balanced accuracy, Flickr cross-validation vs held-out judged plants](fig/accuracy.png)
+![Balanced accuracy, Flickr cross-validation vs held-out test plants](fig/accuracy.png)
 
 Video: [`media/forms.mp4`](media/forms.mp4).
 
@@ -21,7 +21,7 @@ Video: [`media/forms.mp4`](media/forms.mp4).
   [orchid-clip-v9cw05](https://huggingface.co/musharna/orchid-clip-v9cw05) embeddings), BioCLIP 2, and two
   color baselines (global HSV histogram, 3×3 grid histogram).
 
-## Results (held-out judged plants)
+## Results (held-out test plants)
 
 | Axis | Photos / plants | OrchidCLIP (95% CI) | Color histogram | Gain |
 |---|---|---|---|---|
@@ -41,7 +41,7 @@ Video: [`media/forms.mp4`](media/forms.mp4).
   Brazilian names roxo-violeta and aço, merged as in the SCOS summary of Budny's catalog; its 15 test photos are
   recorded as schusteriana (9), roxo-violeta (4) and aço (2). Descriptions of schusteriana's color vary (purple
   or bluish), and all 3 of the class's photos called coerulea are one Smithsonian schusteriana plant.
-- Lip pattern (anelata, argolão...) was not testable: only anelata had 5 or more judged plants.
+- Lip pattern (anelata, argolão...) was not testable: only anelata had 5 or more test plants.
 
 The test was written down before the test photos were scored (`PREREG_confirm.md`, with one amendment made
 before scoring) and run once. The Flickr training split (`RESULTS_U2b.md`, "rule B": groups by photographer,
