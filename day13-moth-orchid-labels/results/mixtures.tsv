@@ -1,0 +1,479 @@
+BioSample	Run	label	call	major	minor	sites	minor_frac	flag
+SAMD02087069	DRR1147860	Phalaenopsis equestris	MATCH	equestris	A	967	0.213	MIXTURE
+SAMEA11056092	ERR7622442	Phalaenopsis zhejiangensis	MATCH	zhejiangensis	B	395	0.081	
+SAMEA11056133	ERR7622483	Phalaenopsis lueddemanniana	NO_CLOSE_REF	mannii	cornu-cervi	280	0.428	MIXTURE
+SAMEA11056153	ERR7622503	Phalaenopsis fasciata	NO_CLOSE_REF	subparishii	yingjiangensis	377	0.498	MIXTURE
+SAMEA11056192	ERR7622541	Phalaenopsis amabilis	MATCH	A	equestris	852	0.029	
+SAMEA11056193	ERR7622542	Phalaenopsis cornu-cervi	MATCH	cornu-cervi	mannii	196	0.124	
+SAMEA11459523	ERR7599311	Phalaenopsis amabilis	MATCH	A	equestris	49	0.108	
+SAMN00216461	SRR139067	Phalaenopsis aphrodite	MATCH	A	equestris	65	0.004	
+SAMN02046388	SRR827636	Phalaenopsis equestris	MATCH	equestris	A	127	0.022	
+SAMN02445060	SRR1055198	Phalaenopsis hybrid cultivar	NO_CLOSE_REF	A	equestris	330	0.602	MIXTURE
+SAMN02445061	SRR1055945	Phalaenopsis hybrid cultivar	NO_CLOSE_REF	equestris	A	244	0.379	MIXTURE
+SAMN02445062	SRR1055946	Phalaenopsis hybrid cultivar	NO_CLOSE_REF	equestris	A	268	0.360	MIXTURE
+SAMN02445063	SRR1055947	Phalaenopsis hybrid cultivar	NO_CLOSE_REF	equestris	A	187	0.402	MIXTURE
+SAMN02445064	SRR1055948	Phalaenopsis hybrid cultivar	NO_CLOSE_REF	equestris	A	86	0.359	MIXTURE
+SAMN02445065	SRR1055949	Phalaenopsis hybrid cultivar	NO_CLOSE_REF	equestris	A	325	0.383	MIXTURE
+SAMN03275712	SRR1753944	Phalaenopsis hybrid cultivar	NO_CLOSE_REF	A	equestris	953	0.503	MIXTURE
+SAMN03284640	SRR1760428	Phalaenopsis aphrodite	MATCH	A	equestris	142	0.001	
+SAMN03284641	SRR1760429	Phalaenopsis aphrodite	MATCH	A	equestris	120	0.018	
+SAMN03284642	SRR1760430	Phalaenopsis aphrodite	MATCH	A	equestris	165	0.014	
+SAMN03284643	SRR1760432	Phalaenopsis aphrodite	MATCH	A	equestris	152	0.009	
+SAMN03284644	SRR1760433	Phalaenopsis aphrodite	MATCH	A	equestris	178	0.011	
+SAMN03284645	SRR1760435	Phalaenopsis aphrodite	MATCH	A	equestris	383	0.004	
+SAMN03284646	SRR1760436	Phalaenopsis aphrodite	MATCH	A	equestris	151	0.010	
+SAMN03284647	SRR1760438	Phalaenopsis hybrid cultivar	NO_CLOSE_REF	equestris	A	36	0.448	
+SAMN03284648	SRR1760439	Phalaenopsis hybrid cultivar	NO_CLOSE_REF	equestris	A	40	0.456	
+SAMN03284761	SRR1762751	Phalaenopsis pulcherrima	MATCH	pulcherrima	deliciosa	1021	0.033	
+SAMN03486844	SRR1997869	Phalaenopsis aphrodite subsp. formosana	MATCH	A	equestris	37	0.000	
+SAMN03799292	SRR2080194	Phalaenopsis equestris	MATCH	equestris	A	430	0.050	
+SAMN03799297	SRR2080200	Phalaenopsis equestris	MATCH	equestris	A	405	0.043	
+SAMN03799299	SRR2080202	Phalaenopsis equestris	MATCH	equestris	A	188	0.002	
+SAMN03799301	SRR2080204	Phalaenopsis equestris	MATCH	equestris	A	363	0.033	
+SAMN04093745	SRR2431793	Phalaenopsis aphrodite subsp. formosana	MATCH	A	equestris	45	0.003	
+SAMN04093746	SRR2431794	Phalaenopsis aphrodite subsp. formosana	MATCH	A	equestris	36	0.000	
+SAMN04957806	SRR3613481	Phalaenopsis equestris	MATCH	equestris	A	441	0.223	MIXTURE
+SAMN05185242	SRR3600816	Phalaenopsis equestris	MATCH	equestris	A	592	0.054	
+SAMN05185243	SRR3602277	Phalaenopsis equestris	MATCH	equestris	A	615	0.064	
+SAMN05185244	SRR3602299	Phalaenopsis equestris	MATCH	equestris	A	568	0.023	
+SAMN05185245	SRR3602300	Phalaenopsis equestris	MATCH	equestris	A	414	0.016	
+SAMN05185246	SRR3606734	Phalaenopsis equestris	MISMATCH	A	equestris	439	0.007	
+SAMN05185247	SRR3606742	Phalaenopsis equestris	MISMATCH	A	equestris	396	0.005	
+SAMN05185248	SRR3606718	Phalaenopsis equestris	MISMATCH	A	equestris	358	0.005	
+SAMN05504072	SRR3992752	Phalaenopsis equestris	MATCH	equestris	A	265	0.220	MIXTURE
+SAMN05504073	SRR3992886	Phalaenopsis equestris	MATCH	equestris	A	577	0.145	
+SAMN05504074	SRR3995494	Phalaenopsis equestris	MATCH	equestris	A	722	0.041	
+SAMN05504075	SRR4002887	Phalaenopsis equestris	MATCH	equestris	A	773	0.047	
+SAMN05504076	SRR4010892	Phalaenopsis equestris	MATCH	equestris	A	469	0.124	
+SAMN05707945	SRR4098702	Phalaenopsis aphrodite subsp. formosana	MATCH	A	equestris	841	0.001	
+SAMN05715378	SRR4098109	Phalaenopsis aphrodite subsp. formosana	MATCH	A	equestris	593	0.003	
+SAMN05823157	SRR4302009	Phalaenopsis aphrodite	MATCH	A	equestris	58	0.001	
+SAMN05823158	SRR4302010	Phalaenopsis aphrodite	MATCH	A	equestris	46	0.000	
+SAMN05823506	SRR4302012	Phalaenopsis aphrodite	MATCH	A	equestris	24	0.000	
+SAMN05858647	SRR4343838	Phalaenopsis bellina	NO_CLOSE_REF	mannii	cornu-cervi	147	0.490	MIXTURE
+SAMN05858651	SRR4343837	Phalaenopsis bellina	NO_CLOSE_REF	mannii	cornu-cervi	85	0.463	MIXTURE
+SAMN05858653	SRR4343836	Phalaenopsis bellina	UNTESTABLE_LABEL	mannii	cornu-cervi	19	0.245	
+SAMN05860318	SRR4343826	Phalaenopsis lueddemanniana	NO_CLOSE_REF	cornu-cervi	mannii	17	0.650	
+SAMN05860320	SRR4343828	Phalaenopsis lueddemanniana	NO_CLOSE_REF	mannii	cornu-cervi	78	0.482	MIXTURE
+SAMN05860330	SRR4343829	Phalaenopsis lueddemanniana	NO_CLOSE_REF	mannii	cornu-cervi	79	0.531	MIXTURE
+SAMN05860331	SRR4343832	Phalaenopsis modesta	UNTESTABLE_LABEL	mannii	cornu-cervi	26	0.410	
+SAMN05860332	SRR4343833	Phalaenopsis modesta	NO_CLOSE_REF	cornu-cervi	mannii	28	0.588	
+SAMN05860333	SRR4343834	Phalaenopsis modesta	UNTESTABLE_LABEL	mannii	cornu-cervi	26	0.381	
+SAMN05860340	SRR4343821	Phalaenopsis schilleriana	NO_CLOSE_REF	A	equestris	51	0.535	MIXTURE
+SAMN05860341	SRR4343822	Phalaenopsis schilleriana	NO_CLOSE_REF	A	equestris	44	0.507	
+SAMN05953635	SRR4691469	Phalaenopsis equestris	MATCH	equestris	A	43	0.137	
+SAMN05958441	SRR4996537	Phalaenopsis aphrodite subsp. formosana	MATCH	A	equestris	481	0.015	
+SAMN06109031	SRR5075717	Phalaenopsis aphrodite	MATCH	A	equestris	51	0.000	
+SAMN06109032	SRR5075718	Phalaenopsis aphrodite	MATCH	A	equestris	60	0.003	
+SAMN06174216	SRR5124909	Phalaenopsis aphrodite	MATCH	A	equestris	89	0.004	
+SAMN06174218	SRR5124912	Phalaenopsis aphrodite	MATCH	A	equestris	101	0.000	
+SAMN06174223	SRR5124913	Phalaenopsis aphrodite	MATCH	A	equestris	64	0.001	
+SAMN06768324	SRR5483068	Phalaenopsis aphrodite	MATCH	A	equestris	899	0.010	
+SAMN06768338	SRR5483073	Phalaenopsis aphrodite	MATCH	A	equestris	997	0.018	
+SAMN07191758	SRR5722144	Phalaenopsis equestris	NO_CLOSE_REF	A	equestris	71	0.536	MIXTURE
+SAMN07204496	SRR5809592	Phalaenopsis equestris	MATCH	equestris	A	943	0.209	MIXTURE
+SAMN09078901	SRR7125088	Phalaenopsis amabilis	MATCH	A	equestris	424	0.008	
+SAMN09078902	SRR7125087	Phalaenopsis amabilis	MATCH	A	equestris	415	0.010	
+SAMN09078903	SRR7125086	Phalaenopsis amabilis	MATCH	A	equestris	460	0.006	
+SAMN09078904	SRR7125085	Phalaenopsis amabilis	MATCH	A	equestris	425	0.029	
+SAMN09078905	SRR7125084	Phalaenopsis amabilis	MATCH	A	equestris	337	0.019	
+SAMN09079778	SRR7125083	Phalaenopsis amabilis	MATCH	A	equestris	300	0.042	
+SAMN10265123	SRR8082051	Phalaenopsis amabilis	MATCH	A	equestris	726	0.008	
+SAMN10265124	SRR8082050	Phalaenopsis amabilis	MATCH	A	equestris	680	0.016	
+SAMN10265125	SRR8082049	Phalaenopsis amabilis	MATCH	A	equestris	559	0.007	
+SAMN10265126	SRR8082048	Phalaenopsis amabilis	MATCH	A	equestris	679	0.007	
+SAMN11526353	SRR8984589	Phalaenopsis fasciata	NO_CLOSE_REF	cornu-cervi	mannii	26	0.538	
+SAMN11526354	SRR8984590	Phalaenopsis fasciata	NO_CLOSE_REF	mannii	cornu-cervi	103	0.409	MIXTURE
+SAMN11526355	SRR8984587	Phalaenopsis javanica	NO_CLOSE_REF	mannii	cornu-cervi	56	0.353	MIXTURE
+SAMN11526356	SRR8984588	Phalaenopsis javanica	NO_CLOSE_REF	mannii	cornu-cervi	37	0.403	
+SAMN11526357	SRR8984585	Phalaenopsis cornu-cervi	NO_CLOSE_REF	cornu-cervi	mannii	25	0.154	
+SAMN11526358	SRR8984586	Phalaenopsis cornu-cervi	NO_CLOSE_REF	cornu-cervi	mannii	32	0.141	
+SAMN11526359	SRR8984583	Phalaenopsis celebensis	NO_CLOSE_REF	equestris	A	12	0.106	
+SAMN11526360	SRR8984584	Phalaenopsis celebensis	NO_CLOSE_REF	equestris	A	56	0.404	MIXTURE
+SAMN12405023	SRR9900863	Phalaenopsis aphrodite	MATCH	A	equestris	493	0.008	
+SAMN12405024	SRR9900862	Phalaenopsis aphrodite	MATCH	A	equestris	407	0.011	
+SAMN13973767	SRR11028169	Phalaenopsis pulcherrima	NO_CLOSE_REF	pulcherrima	deliciosa	285	0.121	
+SAMN15183522	SRR11994068	Phalaenopsis aphrodite	MATCH	A	equestris	286	0.000	
+SAMN15183523	SRR11994067	Phalaenopsis aphrodite	MATCH	A	equestris	207	0.003	
+SAMN15183524	SRR11994056	Phalaenopsis aphrodite	MATCH	A	equestris	171	0.012	
+SAMN15183525	SRR11994045	Phalaenopsis aphrodite	MATCH	A	equestris	243	0.007	
+SAMN15183526	SRR11994044	Phalaenopsis aphrodite	MATCH	A	equestris	250	0.006	
+SAMN15183527	SRR11994043	Phalaenopsis aphrodite	MATCH	A	equestris	289	0.003	
+SAMN15183528	SRR11994042	Phalaenopsis aphrodite	MATCH	A	equestris	192	0.003	
+SAMN15183529	SRR11994041	Phalaenopsis aphrodite	MATCH	A	equestris	179	0.003	
+SAMN15183530	SRR11994040	Phalaenopsis aphrodite	MATCH	A	equestris	154	0.002	
+SAMN15183531	SRR11994039	Phalaenopsis aphrodite	MATCH	A	equestris	427	0.003	
+SAMN15183532	SRR11994066	Phalaenopsis aphrodite	MATCH	A	equestris	440	0.003	
+SAMN15183533	SRR11994065	Phalaenopsis aphrodite	MATCH	A	equestris	405	0.004	
+SAMN15183534	SRR11994064	Phalaenopsis aphrodite	MATCH	A	equestris	452	0.003	
+SAMN15183535	SRR11994063	Phalaenopsis aphrodite	MATCH	A	equestris	490	0.003	
+SAMN15183536	SRR11994062	Phalaenopsis aphrodite	MATCH	A	equestris	509	0.004	
+SAMN15183537	SRR11994061	Phalaenopsis aphrodite	MATCH	A	equestris	22	0.070	
+SAMN15183538	SRR11994060	Phalaenopsis aphrodite	MATCH	A	equestris	31	0.012	
+SAMN15183539	SRR11994059	Phalaenopsis aphrodite	MATCH	A	equestris	24	0.041	
+SAMN15183540	SRR11994058	Phalaenopsis aphrodite	NO_CLOSE_REF	A	equestris	50	0.157	
+SAMN15183541	SRR11994057	Phalaenopsis aphrodite	NO_CLOSE_REF	A	equestris	31	0.173	
+SAMN15183542	SRR11994055	Phalaenopsis aphrodite	MATCH	A	equestris	22	0.050	
+SAMN15183543	SRR11994054	Phalaenopsis aphrodite	MATCH	A	equestris	52	0.049	
+SAMN15183544	SRR11994053	Phalaenopsis aphrodite	MATCH	A	equestris	41	0.010	
+SAMN15183545	SRR11994052	Phalaenopsis aphrodite	MATCH	A	equestris	29	0.046	
+SAMN15183548	SRR11994049	Phalaenopsis aphrodite	MATCH	A	equestris	27	0.005	
+SAMN15183549	SRR11994048	Phalaenopsis aphrodite	MATCH	A	equestris	28	0.044	
+SAMN15183550	SRR11994047	Phalaenopsis aphrodite	MATCH	A	equestris	33	0.017	
+SAMN15183551	SRR11994046	Phalaenopsis aphrodite	MATCH	A	equestris	27	0.132	
+SAMN16587834	SRR12929239	Phalaenopsis wilsonii	NO_CLOSE_REF	B	zhejiangensis	614	0.378	MIXTURE
+SAMN16772287	SRR13039224	Phalaenopsis aphrodite subsp. formosana	MATCH	A	equestris	31	0.005	
+SAMN17234763	SRR13390761	Phalaenopsis aphrodite	MATCH	A	equestris	299	0.045	
+SAMN17840115	SRR13734117	Phalaenopsis equestris	MATCH	equestris	A	101	0.030	
+SAMN17840116	SRR13734098	Phalaenopsis equestris	MATCH	equestris	A	47	0.018	
+SAMN17840117	SRR13734083	Phalaenopsis equestris	MATCH	equestris	A	121	0.026	
+SAMN17840118	SRR13734119	Phalaenopsis equestris	MATCH	equestris	A	115	0.025	
+SAMN17840119	SRR13734090	Phalaenopsis equestris	MATCH	equestris	A	287	0.022	
+SAMN17840120	SRR13734088	Phalaenopsis equestris	MATCH	equestris	A	133	0.028	
+SAMN17840121	SRR13734097	Phalaenopsis equestris	MATCH	equestris	A	18	0.090	
+SAMN17840122	SRR13734095	Phalaenopsis equestris	MATCH	equestris	A	334	0.020	
+SAMN17840123	SRR13734093	Phalaenopsis equestris	MATCH	equestris	A	37	0.015	
+SAMN17840124	SRR13734113	Phalaenopsis equestris	MATCH	equestris	A	58	0.020	
+SAMN17840126	SRR13734100	Phalaenopsis equestris	MATCH	equestris	A	80	0.036	
+SAMN17840127	SRR13734108	Phalaenopsis equestris	MATCH	equestris	A	100	0.031	
+SAMN17840128	SRR13734105	Phalaenopsis equestris	MATCH	equestris	A	75	0.031	
+SAMN17840129	SRR13734110	Phalaenopsis equestris	MATCH	equestris	A	102	0.018	
+SAMN17840130	SRR13734101	Phalaenopsis equestris	MATCH	equestris	A	84	0.029	
+SAMN17840131	SRR13734114	Phalaenopsis equestris	MATCH	equestris	A	17	0.000	
+SAMN17840132	SRR13734104	Phalaenopsis equestris	MATCH	equestris	A	100	0.025	
+SAMN17840133	SRR13734085	Phalaenopsis equestris	MATCH	equestris	A	223	0.020	
+SAMN18297453	SRR13959507	Phalaenopsis	NO_CLOSE_REF	equestris	A	260	0.485	MIXTURE
+SAMN18924765	SRR14359625	Phalaenopsis wilsonii	MATCH	B	zhejiangensis	649	0.038	
+SAMN19079995	SRR14475092	Phalaenopsis aphrodite	MATCH	A	equestris	229	0.003	
+SAMN19079996	SRR14475091	Phalaenopsis aphrodite	MATCH	A	equestris	196	0.004	
+SAMN19079997	SRR14475090	Phalaenopsis aphrodite	MATCH	A	equestris	184	0.001	
+SAMN19079998	SRR14475089	Phalaenopsis aphrodite	MATCH	A	equestris	199	0.000	
+SAMN19079999	SRR14475088	Phalaenopsis aphrodite	MATCH	A	equestris	178	0.001	
+SAMN19080000	SRR14475087	Phalaenopsis aphrodite	MATCH	A	equestris	211	0.002	
+SAMN19080001	SRR14475086	Phalaenopsis aphrodite	MATCH	A	equestris	223	0.009	
+SAMN19080002	SRR14475085	Phalaenopsis aphrodite	MATCH	A	equestris	206	0.000	
+SAMN19080003	SRR14475084	Phalaenopsis aphrodite	MATCH	A	equestris	221	0.006	
+SAMN19088481	SRR14476507	Phalaenopsis aphrodite	MATCH	A	equestris	223	0.002	
+SAMN19088482	SRR14476506	Phalaenopsis aphrodite	MATCH	A	equestris	177	0.002	
+SAMN19088483	SRR14476505	Phalaenopsis aphrodite	MATCH	A	equestris	194	0.003	
+SAMN19088484	SRR14476504	Phalaenopsis aphrodite	MATCH	A	equestris	202	0.000	
+SAMN19088485	SRR14476503	Phalaenopsis aphrodite	MATCH	A	equestris	172	0.010	
+SAMN19088486	SRR14476511	Phalaenopsis aphrodite	MATCH	A	equestris	183	0.005	
+SAMN19088487	SRR14476510	Phalaenopsis aphrodite	MATCH	A	equestris	161	0.002	
+SAMN19088488	SRR14476509	Phalaenopsis aphrodite	MATCH	A	equestris	110	0.004	
+SAMN19088489	SRR14476508	Phalaenopsis aphrodite	MATCH	A	equestris	128	0.012	
+SAMN19491762	SRR14710950	Phalaenopsis zhejiangensis	MATCH	zhejiangensis	B	623	0.067	
+SAMN19580364	SRR14740371	Phalaenopsis x intermedia	UNLABELED	A	equestris	58	0.035	
+SAMN19580365	SRR14740370	Phalaenopsis x intermedia	UNLABELED	A	equestris	51	0.073	
+SAMN19580366	SRR14740369	Phalaenopsis x intermedia	NO_CLOSE_REF	A	equestris	95	0.026	
+SAMN19580367	SRR14740368	Phalaenopsis x intermedia	UNLABELED	A	equestris	72	0.020	
+SAMN20948080	SRR15584231	Phalaenopsis	UNLABELED	A	equestris	32	0.171	
+SAMN20948081	SRR15584230	Phalaenopsis	UNLABELED	A	equestris	25	0.185	
+SAMN21439087	SRR15902530	Phalaenopsis stobartiana	MATCH	B	zhejiangensis	627	0.026	
+SAMN23441829	SRR17039093	Phalaenopsis	UNLABELED	A	equestris	61	0.040	
+SAMN23441830	SRR17039092	Phalaenopsis	UNLABELED	A	equestris	185	0.003	
+SAMN23441831	SRR17039086	Phalaenopsis	UNLABELED	A	equestris	36	0.038	
+SAMN23441832	SRR17039085	Phalaenopsis	UNLABELED	A	equestris	45	0.017	
+SAMN23441833	SRR17039084	Phalaenopsis	UNLABELED	A	equestris	41	0.005	
+SAMN23441834	SRR17039083	Phalaenopsis	UNLABELED	A	equestris	38	0.022	
+SAMN23441835	SRR17039082	Phalaenopsis	UNLABELED	A	equestris	20	0.000	
+SAMN23441837	SRR17039080	Phalaenopsis	UNLABELED	A	equestris	24	0.021	
+SAMN23441838	SRR17039079	Phalaenopsis	UNLABELED	A	equestris	15	0.000	
+SAMN23441839	SRR17039091	Phalaenopsis	UNLABELED	A	equestris	20	0.011	
+SAMN23441840	SRR17039090	Phalaenopsis	UNLABELED	A	equestris	18	0.007	
+SAMN23441841	SRR17039089	Phalaenopsis	UNLABELED	A	equestris	33	0.000	
+SAMN23441842	SRR17039088	Phalaenopsis	UNLABELED	A	equestris	23	0.000	
+SAMN23441843	SRR17039087	Phalaenopsis	UNLABELED	A	equestris	30	0.004	
+SAMN24199872	SRR17270921	Phalaenopsis malipoensis	MATCH	malipoensis	lobbii	195	0.033	
+SAMN26237615	SRR18136583	Phalaenopsis deliciosa	MATCH	deliciosa	pulcherrima	1066	0.029	
+SAMN26564917	SRR18292615	Phalaenopsis aphrodite	MATCH	A	equestris	828	0.003	
+SAMN26564918	SRR18292616	Phalaenopsis aphrodite	MATCH	A	equestris	665	0.012	
+SAMN26564919	SRR18292617	Phalaenopsis aphrodite	MATCH	A	equestris	681	0.011	
+SAMN29262531	SRR19842872	Phalaenopsis yingjiangensis	MATCH	yingjiangensis	hygrochila	11	0.012	
+SAMN29921317	SRR20710656	Phalaenopsis wilsonii	MATCH	B	zhejiangensis	645	0.052	
+SAMN29921318	SRR20710655	Phalaenopsis stobartiana	MATCH	B	zhejiangensis	627	0.057	
+SAMN31650917	SRR22225474	Phalaenopsis equestris	MATCH	equestris	A	182	0.161	
+SAMN31650918	SRR22225471	Phalaenopsis equestris	MATCH	equestris	A	114	0.183	
+SAMN31662123	SRR22284830	Phalaenopsis equestris	MATCH	equestris	A	400	0.145	
+SAMN31662124	SRR22284829	Phalaenopsis equestris	MATCH	equestris	A	592	0.202	MIXTURE
+SAMN34165142	SRR24153846	Phalaenopsis amabilis	NO_CLOSE_REF	equestris	A	48	0.402	
+SAMN34165143	SRR24153847	Phalaenopsis amabilis	NO_CLOSE_REF	equestris	A	42	0.391	
+SAMN34165144	SRR24153848	Phalaenopsis amabilis	NO_CLOSE_REF	equestris	A	43	0.364	
+SAMN34165145	SRR24153849	Phalaenopsis amabilis	NO_CLOSE_REF	equestris	A	93	0.367	MIXTURE
+SAMN34165146	SRR24153850	Phalaenopsis amabilis	NO_CLOSE_REF	equestris	A	90	0.294	MIXTURE
+SAMN34165147	SRR24153851	Phalaenopsis amabilis	NO_CLOSE_REF	equestris	A	71	0.367	MIXTURE
+SAMN34165148	SRR24153852	Phalaenopsis amabilis	NO_CLOSE_REF	equestris	A	103	0.417	MIXTURE
+SAMN34165149	SRR24153853	Phalaenopsis amabilis	NO_CLOSE_REF	equestris	A	42	0.287	
+SAMN34165150	SRR24153854	Phalaenopsis amabilis	NO_CLOSE_REF	equestris	A	110	0.400	MIXTURE
+SAMN34165151	SRR24153855	Phalaenopsis amabilis	NO_CLOSE_REF	equestris	A	36	0.317	
+SAMN34165152	SRR24153856	Phalaenopsis amabilis	NO_CLOSE_REF	equestris	A	63	0.329	MIXTURE
+SAMN34165153	SRR24153857	Phalaenopsis amabilis	NO_CLOSE_REF	A	equestris	67	0.644	MIXTURE
+SAMN34165154	SRR24153858	Phalaenopsis amabilis	NO_CLOSE_REF	equestris	A	72	0.371	MIXTURE
+SAMN34165155	SRR24153859	Phalaenopsis amabilis	NO_CLOSE_REF	equestris	A	104	0.406	MIXTURE
+SAMN34165156	SRR24153860	Phalaenopsis amabilis	NO_CLOSE_REF	equestris	A	80	0.362	MIXTURE
+SAMN35689587	SRR24888498	Phalaenopsis zhejiangensis	MATCH	zhejiangensis	B	611	0.070	
+SAMN38043473	SRR26713131	Phalaenopsis sp.	UNLABELED	A	equestris	975	0.013	
+SAMN38810424	SRR27198257	Phalaenopsis subparishii	MATCH	subparishii	japonica	493	0.023	
+SAMN40024700	SRR28038137	Phalaenopsis	NO_CLOSE_REF	A	equestris	244	0.571	MIXTURE
+SAMN40024701	SRR28038131	Phalaenopsis	NO_CLOSE_REF	equestris	A	229	0.374	MIXTURE
+SAMN40024702	SRR28038128	Phalaenopsis	NO_CLOSE_REF	equestris	A	295	0.362	MIXTURE
+SAMN40024703	SRR28038136	Phalaenopsis	NO_CLOSE_REF	A	equestris	285	0.584	MIXTURE
+SAMN40589152	SRR28428261	Phalaenopsis	NO_CLOSE_REF	equestris	A	72	0.373	MIXTURE
+SAMN40589153	SRR28428260	Phalaenopsis	NO_CLOSE_REF	equestris	A	63	0.373	MIXTURE
+SAMN40589154	SRR28428259	Phalaenopsis	NO_CLOSE_REF	equestris	A	194	0.338	MIXTURE
+SAMN40589155	SRR28428258	Phalaenopsis	NO_CLOSE_REF	A	equestris	156	0.538	MIXTURE
+SAMN40589156	SRR28428257	Phalaenopsis	NO_CLOSE_REF	equestris	A	154	0.325	MIXTURE
+SAMN40589157	SRR28428256	Phalaenopsis	NO_CLOSE_REF	A	equestris	115	0.503	MIXTURE
+SAMN41206194	SRR29002581	Phalaenopsis wilsonii	MATCH	B	zhejiangensis	286	0.011	
+SAMN41206203	SRR29002571	Phalaenopsis subparishii	MATCH	subparishii	japonica	242	0.021	
+SAMN41831431	SRR29409544	Phalaenopsis difformis	MATCH	difformis	subparishii	1806	0.041	
+SAMN42821634	SRR29992034	Phalaenopsis aphrodite	MISMATCH	pulcherrima	deliciosa	14	0.293	
+SAMN42821636	SRR29992032	Phalaenopsis aphrodite	MISMATCH	pulcherrima	deliciosa	21	0.167	
+SAMN42821638	SRR29992030	Phalaenopsis aphrodite	MISMATCH	pulcherrima	deliciosa	24	0.192	
+SAMN42821639	SRR29992029	Phalaenopsis aphrodite	MISMATCH	pulcherrima	deliciosa	17	0.210	
+SAMN43142656	SRR30230677	Phalaenopsis hybrid cultivar	UNLABELED	A	equestris	101	0.015	
+SAMN43142658	SRR30230667	Phalaenopsis hybrid cultivar	UNLABELED	A	equestris	114	0.038	
+SAMN43142660	SRR30230674	Phalaenopsis hybrid cultivar	UNLABELED	A	equestris	117	0.015	
+SAMN43142662	SRR30230664	Phalaenopsis hybrid cultivar	UNLABELED	A	equestris	74	0.028	
+SAMN43142664	SRR30230663	Phalaenopsis hybrid cultivar	UNLABELED	A	equestris	76	0.011	
+SAMN43142666	SRR30230675	Phalaenopsis hybrid cultivar	UNLABELED	A	equestris	79	0.002	
+SAMN43142668	SRR30230673	Phalaenopsis hybrid cultivar	UNLABELED	A	equestris	47	0.011	
+SAMN43142670	SRR30230676	Phalaenopsis hybrid cultivar	UNLABELED	A	equestris	94	0.004	
+SAMN43142672	SRR30230665	Phalaenopsis hybrid cultivar	UNLABELED	A	equestris	67	0.023	
+SAMN43142674	SRR30230666	Phalaenopsis hybrid cultivar	UNLABELED	A	equestris	89	0.033	
+SAMN43142676	SRR30230668	Phalaenopsis hybrid cultivar	UNLABELED	A	equestris	30	0.011	
+SAMN43142678	SRR30230669	Phalaenopsis hybrid cultivar	UNLABELED	A	equestris	44	0.000	
+SAMN43142680	SRR30230670	Phalaenopsis hybrid cultivar	UNLABELED	A	equestris	45	0.019	
+SAMN43142682	SRR30230671	Phalaenopsis hybrid cultivar	UNLABELED	A	equestris	71	0.015	
+SAMN43142684	SRR30230672	Phalaenopsis hybrid cultivar	UNLABELED	A	equestris	40	0.015	
+SAMN44684365	SRR31313219	Phalaenopsis aphrodite	MISMATCH	pulcherrima	deliciosa	41	0.320	
+SAMN44684366	SRR31313218	Phalaenopsis aphrodite	MISMATCH	pulcherrima	deliciosa	63	0.306	MIXTURE
+SAMN44684367	SRR31313217	Phalaenopsis aphrodite	MISMATCH	pulcherrima	deliciosa	65	0.250	MIXTURE
+SAMN44684368	SRR31313216	Phalaenopsis aphrodite	MISMATCH	pulcherrima	deliciosa	31	0.362	
+SAMN44684369	SRR31313215	Phalaenopsis aphrodite	MISMATCH	pulcherrima	deliciosa	39	0.299	
+SAMN44684370	SRR31313214	Phalaenopsis aphrodite	MISMATCH	pulcherrima	deliciosa	26	0.328	
+SAMN44684371	SRR31313213	Phalaenopsis aphrodite	MISMATCH	pulcherrima	deliciosa	22	0.345	
+SAMN44684372	SRR31313212	Phalaenopsis aphrodite	MISMATCH	pulcherrima	deliciosa	21	0.275	
+SAMN44684373	SRR31313211	Phalaenopsis aphrodite	MISMATCH	pulcherrima	B	29	0.389	
+SAMN47409577	SRR32731684	Phalaenopsis	UNLABELED	pulcherrima	deliciosa	259	0.043	
+SAMN47409578	SRR32731683	Phalaenopsis	UNLABELED	pulcherrima	deliciosa	235	0.025	
+SAMN47409579	SRR32731682	Phalaenopsis	UNLABELED	pulcherrima	deliciosa	265	0.060	
+SAMN47409580	SRR32731681	Phalaenopsis	UNLABELED	pulcherrima	deliciosa	282	0.054	
+SAMN47409581	SRR32731680	Phalaenopsis	UNLABELED	pulcherrima	deliciosa	235	0.038	
+SAMN47409582	SRR32731679	Phalaenopsis	UNLABELED	pulcherrima	deliciosa	371	0.034	
+SAMN47409583	SRR32731678	Phalaenopsis	UNLABELED	pulcherrima	deliciosa	192	0.097	
+SAMN47409584	SRR32731677	Phalaenopsis	UNLABELED	pulcherrima	deliciosa	96	0.118	
+SAMN47409585	SRR32731675	Phalaenopsis	UNLABELED	pulcherrima	deliciosa	151	0.061	
+SAMN47409586	SRR32731674	Phalaenopsis	UNLABELED	pulcherrima	zhejiangensis	78	0.149	
+SAMN47409587	SRR32731673	Phalaenopsis	UNLABELED	pulcherrima	B	84	0.104	
+SAMN47409588	SRR32731672	Phalaenopsis	UNLABELED	pulcherrima	zhejiangensis	54	0.167	
+SAMN47409589	SRR32731688	Phalaenopsis	UNLABELED	A	equestris	89	0.000	
+SAMN47409590	SRR32731687	Phalaenopsis	UNLABELED	A	equestris	113	0.005	
+SAMN47409591	SRR32731676	Phalaenopsis	UNLABELED	A	equestris	82	0.019	
+SAMN47409592	SRR32731671	Phalaenopsis	UNLABELED	A	equestris	90	0.003	
+SAMN47409593	SRR32731670	Phalaenopsis	UNLABELED	A	equestris	85	0.004	
+SAMN47409594	SRR32731669	Phalaenopsis	UNLABELED	A	equestris	109	0.011	
+SAMN47409595	SRR32731668	Phalaenopsis	UNLABELED	A	zhejiangensis	32	0.002	
+SAMN47409596	SRR32731667	Phalaenopsis	UNLABELED	A	equestris	26	0.000	
+SAMN47409597	SRR32731666	Phalaenopsis	UNLABELED	A	equestris	79	0.006	
+SAMN47409598	SRR32731665	Phalaenopsis	UNLABELED	A	equestris	52	0.023	
+SAMN47409599	SRR32731686	Phalaenopsis	UNLABELED	A	equestris	47	0.001	
+SAMN47409600	SRR32731685	Phalaenopsis	UNLABELED	A	equestris	99	0.004	
+SAMN48155303	SRR33323962	Phalaenopsis pulcherrima	MATCH	pulcherrima	deliciosa	30	0.141	
+SAMN48155304	SRR33323960	Phalaenopsis pulcherrima	MATCH	pulcherrima	deliciosa	26	0.438	
+SAMN48155305	SRR33323958	Phalaenopsis pulcherrima	NO_CLOSE_REF	pulcherrima	deliciosa	40	0.138	
+SAMN48155306	SRR33323957	Phalaenopsis pulcherrima	MATCH	pulcherrima	A	30	0.121	
+SAMN51185395	SRR35277377	Phalaenopsis amabilis	MATCH	A	equestris	164	0.020	
+SAMN51185396	SRR35277376	Phalaenopsis amabilis	MATCH	A	equestris	267	0.023	
+SAMN51185397	SRR35277301	Phalaenopsis amabilis	MATCH	A	equestris	304	0.024	
+SAMN51185398	SRR35277290	Phalaenopsis amabilis	MATCH	A	equestris	217	0.022	
+SAMN51185399	SRR35277279	Phalaenopsis amabilis	MATCH	A	equestris	245	0.103	
+SAMN51185400	SRR35277268	Phalaenopsis amabilis	MATCH	A	equestris	228	0.069	
+SAMN51185401	SRR35277257	Phalaenopsis amabilis	MATCH	A	equestris	161	0.055	
+SAMN51185402	SRR35277246	Phalaenopsis amabilis	MATCH	A	equestris	268	0.056	
+SAMN51185403	SRR35277333	Phalaenopsis amabilis	MATCH	A	equestris	173	0.056	
+SAMN51185404	SRR35277322	Phalaenopsis amabilis	MATCH	A	equestris	469	0.053	
+SAMN51185405	SRR35277375	Phalaenopsis amabilis	MATCH	A	equestris	207	0.081	
+SAMN51185406	SRR35277403	Phalaenopsis amabilis	MATCH	A	equestris	191	0.064	
+SAMN51185407	SRR35277392	Phalaenopsis amabilis	MATCH	A	equestris	205	0.091	
+SAMN51185408	SRR35277381	Phalaenopsis amabilis	MATCH	A	equestris	452	0.084	
+SAMN51185409	SRR35277366	Phalaenopsis amabilis	MATCH	A	equestris	223	0.069	
+SAMN51185410	SRR35277355	Phalaenopsis amabilis	MATCH	A	equestris	447	0.056	
+SAMN51185411	SRR35277344	Phalaenopsis amabilis	MATCH	A	equestris	584	0.059	
+SAMN51185412	SRR35277307	Phalaenopsis amabilis	MATCH	A	equestris	395	0.048	
+SAMN51185413	SRR35277303	Phalaenopsis amabilis	MATCH	A	equestris	154	0.111	
+SAMN51185414	SRR35277302	Phalaenopsis amabilis	MATCH	A	equestris	192	0.087	
+SAMN51185415	SRR35277300	Phalaenopsis amabilis	MATCH	A	equestris	97	0.061	
+SAMN51185416	SRR35277299	Phalaenopsis amabilis	MATCH	A	equestris	136	0.075	
+SAMN51185417	SRR35277298	Phalaenopsis amabilis	MATCH	A	equestris	388	0.054	
+SAMN51185418	SRR35277297	Phalaenopsis amabilis	MATCH	A	equestris	309	0.064	
+SAMN51185419	SRR35277296	Phalaenopsis amabilis	MATCH	A	equestris	134	0.060	
+SAMN51185420	SRR35277295	Phalaenopsis amabilis	MATCH	A	equestris	493	0.046	
+SAMN51185421	SRR35277294	Phalaenopsis amabilis	MATCH	A	equestris	164	0.081	
+SAMN51185422	SRR35277293	Phalaenopsis amabilis	MATCH	A	equestris	274	0.073	
+SAMN51185423	SRR35277292	Phalaenopsis amabilis	MATCH	A	equestris	441	0.034	
+SAMN51185424	SRR35277291	Phalaenopsis amabilis	MATCH	A	equestris	457	0.040	
+SAMN51185425	SRR35277289	Phalaenopsis amabilis	MATCH	A	equestris	326	0.068	
+SAMN51185426	SRR35277288	Phalaenopsis amabilis	MATCH	A	equestris	152	0.057	
+SAMN51185427	SRR35277287	Phalaenopsis amabilis	MATCH	A	equestris	177	0.115	
+SAMN51185428	SRR35277286	Phalaenopsis amabilis	MATCH	A	equestris	444	0.053	
+SAMN51185429	SRR35277285	Phalaenopsis amabilis	MATCH	A	equestris	278	0.057	
+SAMN51185430	SRR35277284	Phalaenopsis amabilis	MATCH	A	equestris	484	0.046	
+SAMN51185431	SRR35277283	Phalaenopsis amabilis	MATCH	A	equestris	271	0.046	
+SAMN51185432	SRR35277282	Phalaenopsis amabilis	MATCH	A	equestris	535	0.044	
+SAMN51185433	SRR35277281	Phalaenopsis amabilis	MATCH	A	equestris	221	0.048	
+SAMN51185434	SRR35277280	Phalaenopsis amabilis	MATCH	A	equestris	227	0.047	
+SAMN51185435	SRR35277278	Phalaenopsis amabilis	MATCH	A	equestris	527	0.049	
+SAMN51185436	SRR35277277	Phalaenopsis amabilis	MATCH	A	equestris	320	0.057	
+SAMN51185437	SRR35277276	Phalaenopsis amabilis	MATCH	A	equestris	201	0.057	
+SAMN51185438	SRR35277275	Phalaenopsis amabilis	MATCH	A	equestris	596	0.054	
+SAMN51185439	SRR35277274	Phalaenopsis amabilis	MATCH	A	equestris	453	0.053	
+SAMN51185440	SRR35277273	Phalaenopsis amabilis	MATCH	A	equestris	486	0.042	
+SAMN51185441	SRR35277272	Phalaenopsis amabilis	MATCH	A	equestris	271	0.073	
+SAMN51185442	SRR35277271	Phalaenopsis amabilis	MATCH	A	equestris	449	0.060	
+SAMN51185443	SRR35277270	Phalaenopsis amabilis	MATCH	A	equestris	447	0.053	
+SAMN51185444	SRR35277269	Phalaenopsis amabilis	MATCH	A	equestris	488	0.048	
+SAMN51185445	SRR35277267	Phalaenopsis amabilis	MATCH	A	equestris	262	0.058	
+SAMN51185446	SRR35277266	Phalaenopsis amabilis	MATCH	A	equestris	367	0.049	
+SAMN51185447	SRR35277265	Phalaenopsis amabilis	MATCH	A	equestris	451	0.052	
+SAMN51185448	SRR35277264	Phalaenopsis amabilis	MATCH	A	equestris	220	0.062	
+SAMN51185449	SRR35277263	Phalaenopsis amabilis	MATCH	A	equestris	444	0.042	
+SAMN51185450	SRR35277262	Phalaenopsis amabilis	MATCH	A	equestris	428	0.056	
+SAMN51185451	SRR35277261	Phalaenopsis amabilis	MATCH	A	equestris	460	0.049	
+SAMN51185452	SRR35277260	Phalaenopsis amabilis	MATCH	A	equestris	407	0.054	
+SAMN51185453	SRR35277259	Phalaenopsis amabilis	MATCH	A	equestris	262	0.061	
+SAMN51185454	SRR35277258	Phalaenopsis amabilis	MATCH	A	equestris	175	0.038	
+SAMN51185455	SRR35277256	Phalaenopsis amabilis	MATCH	A	equestris	444	0.045	
+SAMN51185456	SRR35277255	Phalaenopsis amabilis	MATCH	A	equestris	425	0.049	
+SAMN51185457	SRR35277254	Phalaenopsis amabilis	MATCH	A	equestris	171	0.064	
+SAMN51185458	SRR35277253	Phalaenopsis amabilis	MATCH	A	equestris	536	0.046	
+SAMN51185459	SRR35277252	Phalaenopsis amabilis	MATCH	A	equestris	95	0.086	
+SAMN51185460	SRR35277251	Phalaenopsis amabilis	MATCH	A	equestris	381	0.086	
+SAMN51185461	SRR35277250	Phalaenopsis amabilis	MATCH	A	equestris	203	0.066	
+SAMN51185462	SRR35277249	Phalaenopsis amabilis	MATCH	A	equestris	157	0.062	
+SAMN51185463	SRR35277248	Phalaenopsis amabilis	MATCH	A	equestris	190	0.077	
+SAMN51185464	SRR35277247	Phalaenopsis amabilis	MATCH	A	equestris	190	0.069	
+SAMN51185465	SRR35277245	Phalaenopsis amabilis	MATCH	A	equestris	183	0.065	
+SAMN51185466	SRR35277244	Phalaenopsis amabilis	MATCH	A	equestris	317	0.060	
+SAMN51185467	SRR35277242	Phalaenopsis amabilis	MATCH	A	equestris	220	0.043	
+SAMN51185468	SRR35277241	Phalaenopsis amabilis	MATCH	A	equestris	420	0.053	
+SAMN51185469	SRR35277240	Phalaenopsis amabilis	MATCH	A	equestris	140	0.068	
+SAMN51185470	SRR35277239	Phalaenopsis amabilis	MATCH	A	equestris	166	0.054	
+SAMN51185471	SRR35277337	Phalaenopsis amabilis	MATCH	A	equestris	395	0.062	
+SAMN51185472	SRR35277336	Phalaenopsis amabilis	MATCH	A	equestris	337	0.053	
+SAMN51185473	SRR35277335	Phalaenopsis amabilis	MATCH	A	equestris	508	0.070	
+SAMN51185474	SRR35277334	Phalaenopsis amabilis	MATCH	A	equestris	519	0.069	
+SAMN51185475	SRR35277332	Phalaenopsis amabilis	MATCH	A	equestris	330	0.061	
+SAMN51185476	SRR35277331	Phalaenopsis amabilis	MATCH	A	equestris	49	0.068	
+SAMN51185477	SRR35277330	Phalaenopsis amabilis	MATCH	A	equestris	109	0.067	
+SAMN51185478	SRR35277329	Phalaenopsis amabilis	MATCH	A	equestris	79	0.120	
+SAMN51185479	SRR35277328	Phalaenopsis amabilis	MATCH	A	equestris	101	0.079	
+SAMN51185480	SRR35277327	Phalaenopsis amabilis	MATCH	A	equestris	438	0.056	
+SAMN51185481	SRR35277326	Phalaenopsis amabilis	MATCH	A	equestris	176	0.069	
+SAMN51185482	SRR35277325	Phalaenopsis amabilis	MATCH	A	equestris	476	0.049	
+SAMN51185483	SRR35277324	Phalaenopsis aphrodite	MATCH	A	equestris	160	0.008	
+SAMN51185484	SRR35277323	Phalaenopsis aphrodite	MATCH	A	equestris	261	0.008	
+SAMN51185485	SRR35277321	Phalaenopsis aphrodite	MATCH	A	equestris	217	0.009	
+SAMN51185486	SRR35277320	Phalaenopsis aphrodite	MATCH	A	equestris	454	0.010	
+SAMN51185487	SRR35277319	Phalaenopsis aphrodite	MATCH	A	equestris	426	0.010	
+SAMN51185488	SRR35277318	Phalaenopsis aphrodite	MATCH	A	equestris	205	0.005	
+SAMN51185489	SRR35277317	Phalaenopsis aphrodite	MATCH	A	equestris	206	0.009	
+SAMN51185490	SRR35277316	Phalaenopsis aphrodite	MATCH	A	equestris	307	0.005	
+SAMN51185491	SRR35277315	Phalaenopsis aphrodite	MATCH	A	equestris	232	0.008	
+SAMN51185492	SRR35277314	Phalaenopsis aphrodite	MATCH	A	equestris	460	0.015	
+SAMN51185493	SRR35277313	Phalaenopsis aphrodite	MATCH	A	equestris	494	0.011	
+SAMN51185494	SRR35277312	Phalaenopsis aphrodite	MATCH	A	equestris	141	0.004	
+SAMN51185495	SRR35277374	Phalaenopsis aphrodite	MATCH	A	equestris	264	0.008	
+SAMN51185496	SRR35277243	Phalaenopsis aphrodite	MATCH	A	equestris	244	0.018	
+SAMN51185497	SRR35277411	Phalaenopsis aphrodite	MATCH	A	equestris	441	0.017	
+SAMN51185498	SRR35277410	Phalaenopsis aphrodite	MATCH	A	equestris	99	0.010	
+SAMN51185499	SRR35277409	Phalaenopsis aphrodite	MATCH	A	equestris	506	0.050	
+SAMN51185500	SRR35277408	Phalaenopsis aphrodite	MATCH	A	equestris	234	0.058	
+SAMN51185501	SRR35277407	Phalaenopsis aphrodite	MATCH	A	equestris	175	0.061	
+SAMN51185502	SRR35277406	Phalaenopsis aphrodite	MATCH	A	equestris	285	0.133	
+SAMN51185503	SRR35277405	Phalaenopsis aphrodite	MATCH	A	equestris	493	0.016	
+SAMN51185504	SRR35277404	Phalaenopsis aphrodite	MATCH	A	equestris	527	0.006	
+SAMN51185505	SRR35277402	Phalaenopsis aphrodite	MATCH	A	equestris	517	0.013	
+SAMN51185506	SRR35277401	Phalaenopsis aphrodite	MATCH	A	equestris	474	0.013	
+SAMN51185507	SRR35277400	Phalaenopsis aphrodite	MATCH	A	equestris	155	0.066	
+SAMN51185508	SRR35277399	Phalaenopsis aphrodite	MATCH	A	equestris	471	0.020	
+SAMN51185509	SRR35277398	Phalaenopsis aphrodite	MATCH	A	equestris	206	0.027	
+SAMN51185510	SRR35277397	Phalaenopsis aphrodite	MATCH	A	equestris	189	0.034	
+SAMN51185511	SRR35277396	Phalaenopsis aphrodite	MATCH	A	equestris	457	0.018	
+SAMN51185512	SRR35277395	Phalaenopsis aphrodite	MATCH	A	equestris	448	0.013	
+SAMN51185513	SRR35277394	Phalaenopsis aphrodite	MATCH	A	equestris	257	0.082	
+SAMN51185514	SRR35277393	Phalaenopsis aphrodite	MATCH	A	equestris	144	0.022	
+SAMN51185515	SRR35277391	Phalaenopsis aphrodite	MATCH	A	equestris	318	0.051	
+SAMN51185516	SRR35277390	Phalaenopsis aphrodite	MATCH	A	equestris	278	0.059	
+SAMN51185517	SRR35277389	Phalaenopsis aphrodite	MATCH	A	equestris	136	0.019	
+SAMN51185518	SRR35277388	Phalaenopsis aphrodite	MATCH	A	equestris	445	0.027	
+SAMN51185519	SRR35277387	Phalaenopsis aphrodite	MATCH	A	equestris	399	0.022	
+SAMN51185520	SRR35277386	Phalaenopsis aphrodite	MATCH	A	equestris	418	0.021	
+SAMN51185521	SRR35277385	Phalaenopsis aphrodite	MATCH	A	equestris	173	0.026	
+SAMN51185522	SRR35277384	Phalaenopsis aphrodite	MATCH	A	equestris	421	0.024	
+SAMN51185523	SRR35277383	Phalaenopsis aphrodite	MATCH	A	equestris	245	0.011	
+SAMN51185524	SRR35277382	Phalaenopsis aphrodite	MATCH	A	equestris	191	0.045	
+SAMN51185525	SRR35277380	Phalaenopsis aphrodite	MATCH	A	equestris	215	0.014	
+SAMN51185526	SRR35277379	Phalaenopsis aphrodite	MATCH	A	equestris	206	0.023	
+SAMN51185527	SRR35277378	Phalaenopsis aphrodite	MATCH	A	equestris	463	0.022	
+SAMN51185528	SRR35277373	Phalaenopsis aphrodite	MATCH	A	equestris	166	0.042	
+SAMN51185529	SRR35277372	Phalaenopsis aphrodite	MATCH	A	equestris	168	0.039	
+SAMN51185530	SRR35277371	Phalaenopsis aphrodite	MATCH	A	equestris	439	0.017	
+SAMN51185531	SRR35277370	Phalaenopsis aphrodite	MATCH	A	equestris	224	0.016	
+SAMN51185532	SRR35277369	Phalaenopsis aphrodite	MATCH	A	equestris	481	0.018	
+SAMN51185533	SRR35277368	Phalaenopsis aphrodite	MATCH	A	equestris	209	0.014	
+SAMN51185534	SRR35277367	Phalaenopsis aphrodite	MATCH	A	equestris	155	0.006	
+SAMN51185535	SRR35277365	Phalaenopsis aphrodite	MATCH	A	equestris	413	0.025	
+SAMN51185536	SRR35277364	Phalaenopsis aphrodite	MATCH	A	equestris	471	0.026	
+SAMN51185537	SRR35277363	Phalaenopsis aphrodite	MATCH	A	equestris	149	0.016	
+SAMN51185538	SRR35277362	Phalaenopsis aphrodite	MATCH	A	equestris	147	0.020	
+SAMN51185539	SRR35277361	Phalaenopsis aphrodite	MATCH	A	equestris	504	0.019	
+SAMN51185540	SRR35277360	Phalaenopsis aphrodite	MATCH	A	equestris	476	0.019	
+SAMN51185541	SRR35277359	Phalaenopsis aphrodite	MATCH	A	equestris	361	0.031	
+SAMN51185542	SRR35277358	Phalaenopsis aphrodite	MATCH	A	equestris	442	0.029	
+SAMN51185543	SRR35277357	Phalaenopsis aphrodite	MATCH	A	equestris	431	0.013	
+SAMN51185544	SRR35277356	Phalaenopsis aphrodite	MATCH	A	equestris	152	0.032	
+SAMN51185545	SRR35277354	Phalaenopsis aphrodite	MATCH	A	equestris	394	0.030	
+SAMN51185546	SRR35277353	Phalaenopsis aphrodite	MATCH	A	equestris	295	0.020	
+SAMN51185547	SRR35277352	Phalaenopsis aphrodite	MATCH	A	equestris	277	0.043	
+SAMN51185548	SRR35277351	Phalaenopsis aphrodite	MATCH	A	equestris	286	0.024	
+SAMN51185549	SRR35277350	Phalaenopsis aphrodite	MATCH	A	equestris	205	0.053	
+SAMN51185550	SRR35277349	Phalaenopsis aphrodite	MATCH	A	equestris	451	0.046	
+SAMN51185551	SRR35277348	Phalaenopsis aphrodite	MATCH	A	equestris	114	0.023	
+SAMN51185552	SRR35277347	Phalaenopsis aphrodite	MATCH	A	equestris	471	0.039	
+SAMN51185553	SRR35277346	Phalaenopsis aphrodite	MATCH	A	equestris	488	0.033	
+SAMN51185554	SRR35277345	Phalaenopsis aphrodite	MATCH	A	equestris	205	0.055	
+SAMN51185555	SRR35277343	Phalaenopsis aphrodite	MATCH	A	equestris	479	0.042	
+SAMN51185556	SRR35277342	Phalaenopsis aphrodite	MATCH	A	equestris	227	0.049	
+SAMN51185557	SRR35277341	Phalaenopsis aphrodite	MATCH	A	equestris	492	0.012	
+SAMN51185558	SRR35277340	Phalaenopsis aphrodite	MATCH	A	equestris	272	0.043	
+SAMN51185559	SRR35277339	Phalaenopsis aphrodite	MATCH	A	equestris	451	0.033	
+SAMN51185560	SRR35277338	Phalaenopsis aphrodite	MATCH	A	equestris	226	0.027	
+SAMN51185561	SRR35277311	Phalaenopsis sanderiana	MATCH	A	equestris	189	0.060	
+SAMN51185562	SRR35277310	Phalaenopsis sanderiana	MATCH	A	equestris	158	0.034	
+SAMN51185563	SRR35277309	Phalaenopsis sanderiana	MATCH	A	equestris	434	0.039	
+SAMN51185564	SRR35277308	Phalaenopsis sanderiana	MATCH	A	equestris	152	0.048	
+SAMN51185565	SRR35277306	Phalaenopsis sanderiana	MATCH	A	equestris	194	0.031	
+SAMN51185566	SRR35277305	Phalaenopsis sanderiana	MATCH	A	equestris	409	0.038	
+SAMN51185567	SRR35277304	Phalaenopsis sanderiana	MATCH	A	equestris	409	0.030	
+SAMN52851899	SRR35845424	Phalaenopsis	UNLABELED	A	equestris	128	0.003	
+SAMN53249863	SRR36024622	Phalaenopsis aphrodite	MATCH	A	equestris	100	0.019	
+SAMN53249864	SRR36024621	Phalaenopsis aphrodite	MATCH	A	equestris	112	0.034	
+SAMN53249865	SRR36024616	Phalaenopsis aphrodite	MATCH	A	equestris	60	0.014	
+SAMN53249866	SRR36024615	Phalaenopsis aphrodite	MATCH	A	equestris	57	0.044	
+SAMN53249867	SRR36024614	Phalaenopsis aphrodite	MATCH	A	equestris	90	0.019	
+SAMN53249868	SRR36024613	Phalaenopsis aphrodite	MATCH	A	equestris	96	0.018	
+SAMN53249869	SRR36024612	Phalaenopsis aphrodite	MATCH	A	equestris	152	0.006	
+SAMN53249870	SRR36024611	Phalaenopsis aphrodite	MATCH	A	equestris	75	0.005	
+SAMN53249871	SRR36024610	Phalaenopsis aphrodite	MATCH	A	equestris	122	0.014	
+SAMN53249872	SRR36024609	Phalaenopsis aphrodite	MATCH	A	equestris	82	0.020	
+SAMN53249873	SRR36024620	Phalaenopsis aphrodite	MATCH	A	deliciosa	70	0.057	
+SAMN53249874	SRR36024619	Phalaenopsis aphrodite	MATCH	A	equestris	36	0.018	
+SAMN53249875	SRR36024618	Phalaenopsis aphrodite	MATCH	A	equestris	58	0.013	
+SAMN53249876	SRR36024617	Phalaenopsis aphrodite	MATCH	A	equestris	120	0.032	
+SAMN61975445	SRR39841610	Phalaenopsis equestris	MATCH	equestris	A	37	0.147	
+SAMN61975446	SRR39841609	Phalaenopsis equestris	MATCH	equestris	A	54	0.189	
+SAMN61975447	SRR39841608	Phalaenopsis equestris	MATCH	equestris	A	44	0.171	
+SAMN61975448	SRR39841607	Phalaenopsis equestris	MATCH	equestris	A	33	0.162	
+SAMN61975449	SRR39841606	Phalaenopsis equestris	MATCH	equestris	A	32	0.150	
+SAMN61975450	SRR39841605	Phalaenopsis equestris	MATCH	equestris	A	37	0.154	

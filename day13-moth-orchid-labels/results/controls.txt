@@ -1,0 +1,30 @@
+== Control 1 (full depth, pilot counts; rerun on full-run counts later)
+SRR827612 equestris MATCH NC_017609.1 0.0093 7514 margin vs runner-up class: 0.109
+SRR1762753 pulcherrima MATCH MG459020.1 0.013 7290 margin vs runner-up class: 0.1262
+SRR20710656 B MATCH NC_057488.1 0.0217 7204 margin vs runner-up class: 0.0797
+ERR7622442 zhejiangensis MATCH NC_081961.1 0.0287 3011 margin vs runner-up class: 0.0699
+SRR5483069 A MATCH OR753268.1 0.0099 7016 margin vs runner-up class: 0.1199
+== Control 2 (depth, 3 reads per site, 20 draws x 5 runs)
+50 MATCH 95 / 100 MISMATCH 0 other {'NO_CLOSE_REF': 5}
+100 MATCH 97 / 100 MISMATCH 0 other {'UNCERTAIN': 1, 'NO_CLOSE_REF': 2}
+150 MATCH 100 / 100 MISMATCH 0 other {}
+200 MATCH 99 / 100 MISMATCH 0 other {'NO_CLOSE_REF': 1}
+300 MATCH 99 / 100 MISMATCH 0 other {'NO_CLOSE_REF': 1}
+500 MATCH 100 / 100 MISMATCH 0 other {}
+N_min = 150
+== Control 3 (other accession, N_min sites, 10 draws; and full depth)
+MT800926.1 B full MATCH NC_057488.1 0.017 sub MATCH 10 /10 PASS
+MW194929.1 B full NO_CLOSE_REF NC_059917.1 0.0537 sub MATCH 7 /10 PASS
+MZ681481.1 B full MATCH NC_072257.1 0.0164 sub MATCH 10 /10 PASS
+OP723311.1 B full MATCH NC_057488.1 0.0173 sub MATCH 10 /10 PASS
+MZ326749.1 zhejiangensis full MATCH NC_081961.1 0.0192 sub MATCH 10 /10 PASS
+MZ681479.1 difformis full NO_CLOSE_REF PP868376.1 0.0689 sub MATCH 4 /10 PASS
+MZ681482.1 mannii full MATCH NC_050940.1 0.0131 sub MATCH 10 /10 PASS
+OP235488.1 B full MATCH NC_072257.1 0.0183 sub MATCH 10 /10 PASS
+Control 3 PASS
+== Control 4 (mixtures, aphrodite + equestris)
+planted 0.0 read 0.4 PASS
+planted 10.0 read 9.1 PASS
+planted 30.0 read 26.9 PASS
+planted 50.0 read 45.6 PASS
+Control 4 PASS

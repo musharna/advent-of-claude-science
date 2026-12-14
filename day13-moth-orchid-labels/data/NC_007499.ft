@@ -1,0 +1,1245 @@
+>Feature ref|NC_007499.1|
+70899	70786	gene
+101028	100224
+			gene	rps12
+			locus_tag	PhapfoPp057
+			trans_splicing
+			exception	trans-splicing
+			db_xref	GeneID:3741729
+70899	70786	CDS
+101028	100797
+100249	100224
+			product	ribosomal protein S12
+			prot_desc	rps12
+			transl_table	11
+			protein_id	ref|YP_358552.1|
+			trans_splicing
+			exception	trans-splicing
+1	85957	misc_feature
+			gene	-
+			note	large single copy region (LSC)
+1185	124	gene
+			gene	psbA
+			locus_tag	PhapfoPp001
+			db_xref	GeneID:3741761
+1185	124	CDS
+			product	photosystem II protein D1
+			prot_desc	psbA
+			transl_table	11
+			protein_id	ref|YP_358554.1|
+175	519	gene
+			locus_tag	PhapfoPp002
+			db_xref	GeneID:3741775
+175	519	CDS
+			product	hypothetical protein
+			prot_desc	ORF114
+			transl_table	11
+			protein_id	ref|YP_358555.1|
+4395	1428	gene
+			gene_desc	trnK(uuu)
+			locus_tag	PhapfoPp003
+			db_xref	GeneID:3741672
+3255	1720	gene
+			gene	matK
+			locus_tag	PhapfoPp004
+			db_xref	GeneID:3741671
+3255	1720	CDS
+			product	maturase K
+			prot_desc	ORF within trnK intron
+			transl_table	11
+			protein_id	ref|YP_358556.2|
+6082	4884	gene
+			gene	rps16
+			locus_tag	PhapfoPp006
+			db_xref	GeneID:3741657
+6082	6043	CDS
+5128	4884
+			product	ribosomal protein S16
+			prot_desc	rps16
+			transl_table	11
+			protein_id	ref|YP_358558.1|
+7019	6948	gene
+			gene_desc	trnQ(uug)
+			locus_tag	PhapfoPt001
+			db_xref	GeneID:3741658
+7019	6948	tRNA
+			product	tRNA-Gln
+7392	7577	gene
+			gene	psbK
+			locus_tag	PhapfoPp007
+			db_xref	GeneID:3741659
+7392	7577	CDS
+			product	photosystem II protein K
+			prot_desc	PSII K protein
+			transl_table	11
+			protein_id	ref|YP_358559.1|
+8053	8163	gene
+			gene	psbI
+			locus_tag	PhapfoPp008
+			db_xref	GeneID:3741660
+8053	8163	CDS
+			product	photosystem II protein I
+			prot_desc	psbI
+			transl_table	11
+			protein_id	ref|YP_358560.1|
+8442	8355	gene
+			gene_desc	trnS(gcu)
+			locus_tag	PhapfoPt002
+			db_xref	GeneID:3741661
+8442	8355	tRNA
+			product	tRNA-Ser
+9773	10530	gene
+			gene_desc	trnG(ucc)
+			locus_tag	PhapfoPt003
+			db_xref	GeneID:3741662
+9773	9795	tRNA
+10483	10530
+			product	tRNA-Gly
+10673	10744	gene
+			gene_desc	trnR(ucu)
+			locus_tag	PhapfoPt004
+			db_xref	GeneID:3741762
+10673	10744	tRNA
+			product	tRNA-Arg
+12439	10916	gene
+			gene	atpA
+			locus_tag	PhapfoPp009
+			db_xref	GeneID:3741663
+12439	10916	CDS
+			product	ATP synthase CF1 alpha subunit
+			prot_desc	ATP synthase CF1 alpha chain
+			transl_table	11
+			protein_id	ref|YP_358561.1|
+			note	ATPase alpha subunit
+14053	12513	gene
+			gene	atpF
+			locus_tag	PhapfoPp010
+			db_xref	GeneID:3741664
+14053	13909	CDS
+12922	12513
+			product	ATP synthase CF0 B subunit
+			prot_desc	ATPase subunit I
+			transl_table	11
+			protein_id	ref|YP_358562.1|
+14461	14216	gene
+			gene	atpH
+			locus_tag	PhapfoPp011
+			db_xref	GeneID:3741665
+14461	14216	CDS
+			product	ATP synthase CF0 C subunit
+			prot_desc	ATPase III subunit
+			transl_table	11
+			protein_id	ref|YP_358563.1|
+			note	ATP synthase CF0 C chain
+15907	15164	gene
+			gene	atpI
+			locus_tag	PhapfoPp012
+			db_xref	GeneID:3741666
+15907	15164	CDS
+			product	ATP synthase CF0 A subunit
+			prot_desc	ATPase IV subunit
+			transl_table	11
+			protein_id	ref|YP_358564.1|
+			note	ATP synthase CF0 A chain
+16915	16205	gene
+			gene	rps2
+			locus_tag	PhapfoPp013
+			db_xref	GeneID:3741667
+16915	16205	CDS
+			product	ribosomal protein S2
+			prot_desc	30S ribosomal protein S2
+			transl_table	11
+			protein_id	ref|YP_358565.1|
+21276	17122	gene
+			gene	rpoC2
+			locus_tag	PhapfoPp014
+			db_xref	GeneID:3741668
+21276	17122	CDS
+			product	RNA polymerase beta'' subunit
+			prot_desc	RNA polymerase beta'' chain
+			transl_table	11
+			protein_id	ref|YP_358566.2|
+			note	one of four subunits of the minimal PEP RNA polymerase catalytic core
+24273	21476	gene
+			gene	rpoC1
+			locus_tag	PhapfoPp015
+			db_xref	GeneID:3741669
+24273	23842	CDS
+23083	21476
+			product	RNA polymerase beta' subunit
+			prot_desc	RNA polymerase beta' chain
+			transl_table	11
+			protein_id	ref|YP_358567.2|
+23929	24192	gene
+			locus_tag	PhapfoPp017
+			db_xref	GeneID:3741777
+23929	24192	CDS
+			product	hypothetical protein
+			prot_desc	ORF87B
+			transl_table	11
+			protein_id	ref|YP_358569.1|
+27512	24300	gene
+			gene	rpoB
+			locus_tag	PhapfoPp018
+			db_xref	GeneID:3741670
+27512	24300	CDS
+			product	RNA polymerase beta subunit
+			prot_desc	RNA polymerase beta chain
+			transl_table	11
+			protein_id	ref|YP_358570.2|
+			note	one of four subunits of the minimal PEP RNA polymerase catalytic core
+29046	29116	gene
+			gene_desc	trnC(gca)
+			locus_tag	PhapfoPt005
+			db_xref	GeneID:3741646
+29046	29116	tRNA
+			product	tRNA-Cys
+29953	30042	gene
+			gene	petN
+			gene_syn	ycf6
+			locus_tag	PhapfoPp019
+			db_xref	GeneID:3741647
+29953	30042	CDS
+			product	cytochrome b6/f complex subunit VIII
+			prot_desc	cytochrome b6/f complex subunit N
+			transl_table	11
+			protein_id	ref|YP_358571.1|
+31043	30939	gene
+			gene	psbM
+			locus_tag	PhapfoPp020
+			db_xref	GeneID:3741648
+31043	30939	CDS
+			product	photosystem II protein M
+			prot_desc	psbM
+			transl_table	11
+			protein_id	ref|YP_358572.1|
+32022	31949	gene
+			gene_desc	trnD(guc)
+			locus_tag	PhapfoPt006
+			db_xref	GeneID:3741649
+32022	31949	tRNA
+			product	tRNA-Asp
+32415	32332	gene
+			gene_desc	trnY(gua)
+			locus_tag	PhapfoPt007
+			db_xref	GeneID:3741650
+32415	32332	tRNA
+			product	tRNA-Tyr
+32549	32477	gene
+			gene_desc	trnE(uuc)
+			locus_tag	PhapfoPt008
+			db_xref	GeneID:3741651
+32549	32477	tRNA
+			product	tRNA-Glu
+33369	33440	gene
+			gene_desc	trnT(GGU)
+			locus_tag	PhapfoPt009
+			db_xref	GeneID:3741652
+33369	33440	tRNA
+			product	tRNA-Thr
+34427	35488	gene
+			gene	psbD
+			locus_tag	PhapfoPp021
+			db_xref	GeneID:3741653
+34427	35488	CDS
+			product	photosystem II protein D2
+			prot_desc	psbD
+			transl_table	11
+			protein_id	ref|YP_358573.1|
+35436	36857	gene
+			gene	psbC
+			locus_tag	PhapfoPp022
+			db_xref	GeneID:3741654
+35436	36857	CDS
+			product	photosystem II 44 kDa protein
+			prot_desc	PSII 43 kDa protein
+			transl_table	11
+			protein_id	ref|YP_358574.1|
+			note	CP43
+37119	37027	gene
+			gene_desc	trnS(uga)
+			locus_tag	PhapfoPt010
+			db_xref	GeneID:3741655
+37119	37027	tRNA
+			product	tRNA-Ser
+37366	37554	gene
+			gene	psbZ
+			gene_desc	Ycf9
+			locus_tag	PhapfoPp023
+			db_xref	GeneID:3741763
+37366	37554	CDS
+			product	photosystem II protein Z
+			prot_desc	photosystem II reaction center Z protein
+			transl_table	11
+			protein_id	ref|YP_358575.1|
+			note	YCF9
+37824	37894	gene
+			gene_desc	trnG(gcc)
+			locus_tag	PhapfoPt011
+			db_xref	GeneID:3741656
+37824	37894	tRNA
+			product	tRNA-Gly
+38143	38070	gene
+			gene_desc	trnfM(cau)
+			locus_tag	PhapfoPt012
+			db_xref	GeneID:3741673
+38143	38070	tRNA
+			product	tRNA-Met
+38607	38305	gene
+			gene	rps14
+			locus_tag	PhapfoPp024
+			db_xref	GeneID:3741674
+38607	38305	CDS
+			product	ribosomal protein S14
+			prot_desc	30S ribosomal protein S14
+			transl_table	11
+			protein_id	ref|YP_358576.1|
+40948	38744	gene
+			gene	psaB
+			locus_tag	PhapfoPp025
+			db_xref	GeneID:3741675
+40948	38744	CDS
+			product	photosystem I P700 chlorophyll a apoprotein A2
+			prot_desc	PSI P700 apoprotein A2
+			transl_table	11
+			protein_id	ref|YP_358577.1|
+			note	PsaB
+43226	40974	gene
+			gene	psaA
+			locus_tag	PhapfoPp026
+			db_xref	GeneID:3741676
+43226	40974	CDS
+			product	photosystem I P700 chlorophyll a apoprotein A1
+			prot_desc	PSI P700 apoprotein A1
+			transl_table	11
+			protein_id	ref|YP_358578.1|
+			note	PsaA
+45801	43814	gene
+			gene	ycf3
+			locus_tag	PhapfoPp027
+			db_xref	GeneID:3741677
+45801	45678	CDS
+44946	44717
+43966	43814
+			product	photosystem I assembly protein Ycf3
+			transl_table	11
+			protein_id	ref|YP_358579.1|
+46382	46468	gene
+			gene_desc	trnS(gga)
+			locus_tag	PhapfoPt013
+			db_xref	GeneID:3741678
+46382	46468	tRNA
+			product	tRNA-Ser
+47360	46755	gene
+			gene	rps4
+			gene_desc	rps4
+			locus_tag	PhapfoPp028
+			db_xref	GeneID:3741679
+47360	46755	CDS
+			product	ribosomal protein S4
+			prot_desc	rps4
+			transl_table	11
+			protein_id	ref|YP_358580.1|
+47796	47724	gene
+			gene_desc	trnT(ugu)
+			locus_tag	PhapfoPt014
+			db_xref	GeneID:3741680
+47796	47724	tRNA
+			product	tRNA-Thr
+48429	49230	gene
+			gene_desc	trnL(uaa)
+			locus_tag	PhapfoPt015
+			db_xref	GeneID:3741681
+48429	48463	tRNA
+49181	49230
+			product	tRNA-Leu
+49633	49705	gene
+			gene_desc	trnF(gaa)
+			locus_tag	PhapfoPt016
+			db_xref	GeneID:3741682
+49633	49705	tRNA
+			product	tRNA-Phe
+50411	49976	gene
+			gene	ndhJ
+			gene_desc	NADH dehydrogenase subunit J
+			locus_tag	PhapfoPp029
+			note	may undergo RNA editing
+			evidence	not_experimental
+			db_xref	GeneID:3741770
+52080	50570	gene
+			gene	ndhK
+			gene_desc	NADH dehydrogenase subunit K
+			locus_tag	PhapfoPp030
+			note	may undergo RNA editing
+			evidence	not_experimental
+			db_xref	GeneID:3741769
+51311	50964	gene
+			gene	ndhC
+			gene_desc	NADH dehydrogenase D3
+			locus_tag	PhapfoPp031
+			note	may undergo RNA editing
+			evidence	not_experimental
+			db_xref	GeneID:3741768
+51817	52128	gene
+			locus_tag	PhapfoPp032
+			db_xref	GeneID:3741778
+51817	52128	CDS
+			product	hypothetical protein
+			prot_desc	ORF103
+			transl_table	11
+			protein_id	ref|YP_358581.1|
+52639	51984	gene
+			gene_desc	trnV(uac)
+			locus_tag	PhapfoPt017
+			db_xref	GeneID:3741683
+52639	52601	tRNA
+52018	51984
+			product	tRNA-Val
+52815	52887	gene
+			gene_desc	trnM(cau)
+			locus_tag	PhapfoPt018
+			db_xref	GeneID:3741684
+52815	52887	tRNA
+			product	tRNA-Met
+53475	53071	gene
+			gene	atpE
+			locus_tag	PhapfoPp033
+			db_xref	GeneID:3741685
+53475	53071	CDS
+			product	ATP synthase CF1 epsilon subunit
+			prot_desc	ATP synthase epsilon chain
+			transl_table	11
+			protein_id	ref|YP_358582.1|
+54968	53472	gene
+			gene	atpB
+			locus_tag	PhapfoPp034
+			db_xref	GeneID:3741686
+54968	53472	CDS
+			product	ATP synthase CF1 beta subunit
+			prot_desc	ATPase beta chain
+			transl_table	11
+			protein_id	ref|YP_358583.1|
+			note	ATP synthase CF1 beta subunit
+55930	57393	gene
+			gene	rbcL
+			locus_tag	PhapfoPp035
+			db_xref	GeneID:3741687
+55930	57393	CDS
+			product	ribulose-1,5-bisphosphate carboxylase/oxygenase large subunit
+			prot_desc	RuBisCO large subunit
+			transl_table	11
+			protein_id	ref|YP_358584.1|
+58231	59724	gene
+			gene	accD
+			gene_desc	accD
+			locus_tag	PhapfoPp036
+			db_xref	GeneID:3741688
+58231	59724	CDS
+			product	acetyl-CoA carboxylase beta subunit
+			prot_desc	accD
+			transl_table	11
+			protein_id	ref|YP_358585.1|
+60626	60736	gene
+			gene_desc	psaI
+			locus_tag	PhapfoPp037
+			db_xref	GeneID:3741689
+60626	60736	CDS
+			product	PSI reaction centre subunit VIII
+			product	photosystem I subunit VIII
+			prot_desc	psaI
+			transl_table	11
+			protein_id	ref|YP_358586.1|
+61133	61687	gene
+			gene	ycf4
+			gene_desc	Ycf4
+			locus_tag	PhapfoPp038
+			db_xref	GeneID:3741690
+61133	61687	CDS
+			product	photosystem I assembly protein Ycf4
+			prot_desc	ycf4 protein
+			transl_table	11
+			protein_id	ref|YP_358587.1|
+61993	61727	gene
+			locus_tag	PhapfoPp039
+			db_xref	GeneID:3741779
+61993	61727	CDS
+			product	hypothetical protein
+			prot_desc	ORF88
+			transl_table	11
+			protein_id	ref|YP_358588.1|
+62019	62708	gene
+			gene	cemA
+			gene_syn	ycf10
+			locus_tag	PhapfoPp040
+			db_xref	GeneID:3741691
+62019	62708	CDS
+			product	envelope membrane protein
+			prot_desc	heme-binding protein
+			transl_table	11
+			protein_id	ref|YP_358589.1|
+62957	63919	gene
+			gene	petA
+			locus_tag	PhapfoPp041
+			db_xref	GeneID:3741692
+62957	63919	CDS
+			product	cytochrome f
+			prot_desc	apocytochrome f precursor
+			transl_table	11
+			protein_id	ref|YP_358590.1|
+			note	component of cytochrome b6/f complex
+64106	64369	gene
+			locus_tag	PhapfoPp042
+			db_xref	GeneID:3741780
+64106	64369	CDS
+			product	hypothetical protein
+			prot_desc	ORF87C
+			transl_table	11
+			protein_id	ref|YP_358591.1|
+65026	64904	gene
+			gene	psbJ
+			locus_tag	PhapfoPp043
+			db_xref	GeneID:3741693
+65026	64904	CDS
+			product	photosystem II protein J
+			prot_desc	photosystem II reaction center subunit X
+			transl_table	11
+			protein_id	ref|YP_358592.1|
+65256	65140	gene
+			gene	psbL
+			locus_tag	PhapfoPp044
+			db_xref	GeneID:3741694
+65256	65140	CDS
+			product	photosystem II protein L
+			prot_desc	PSII reaction center subunit XII
+			transl_table	11
+			protein_id	ref|YP_358593.1|
+65398	65279	gene
+			gene	psbF
+			locus_tag	PhapfoPp045
+			db_xref	GeneID:3741695
+65398	65279	CDS
+			product	photosystem II protein VI
+			prot_desc	photosystem II reaction center subunit VI
+			transl_table	11
+			protein_id	ref|YP_358594.1|
+65660	65409	gene
+			gene	psbE
+			locus_tag	PhapfoPp046
+			db_xref	GeneID:3741696
+65660	65409	CDS
+			product	photosystem II protein V
+			prot_desc	cytochrome b559 alpha subunit
+			transl_table	11
+			protein_id	ref|YP_358595.1|
+66858	66953	gene
+			gene_desc	petL
+			locus_tag	PhapfoPp047
+			db_xref	GeneID:3741697
+66858	66953	CDS
+			product	cyt b6/f complex subunit VI; ycf7
+			product	cytochrome b6/f complex subunit VI
+			prot_desc	petL
+			transl_table	11
+			protein_id	ref|YP_358596.1|
+67137	67250	gene
+			gene	petG
+			locus_tag	PhapfoPp048
+			db_xref	GeneID:3741698
+67137	67250	CDS
+			product	cytochrome b6/f complex subunit V
+			prot_desc	cytochrome B6-F complex subunit 5
+			transl_table	11
+			protein_id	ref|YP_358597.1|
+			note	required for the either the stability or assembly of the cytochrome b6/f complex
+67442	67369	gene
+			gene_desc	trnW(cca)
+			locus_tag	PhapfoPt019
+			db_xref	GeneID:3741699
+67442	67369	tRNA
+			product	tRNA-Trp
+67679	67606	gene
+			gene_desc	trnP(ugg)
+			locus_tag	PhapfoPt020
+			db_xref	GeneID:3741700
+67679	67606	tRNA
+			product	tRNA-Pro
+68064	68198	gene
+			gene	psaJ
+			gene_desc	psaJ
+			locus_tag	PhapfoPp049
+			db_xref	GeneID:3741701
+68064	68198	CDS
+			product	photosystem I subunit IX
+			prot_desc	psaJ
+			transl_table	11
+			protein_id	ref|YP_358598.1|
+68671	68871	gene
+			gene_desc	rpl33
+			locus_tag	PhapfoPp050
+			db_xref	GeneID:3741702
+68671	68871	CDS
+			product	ribosomal protein L33
+			prot_desc	rpl33
+			transl_table	11
+			protein_id	ref|YP_358599.1|
+69056	69361	gene
+			gene	rps18
+			locus_tag	PhapfoPp051
+			db_xref	GeneID:3741703
+69056	69361	CDS
+			product	ribosomal protein S18
+			prot_desc	30S ribosomal protein S18
+			transl_table	11
+			protein_id	ref|YP_358600.1|
+69399	69142	gene
+			locus_tag	PhapfoPp052
+			db_xref	GeneID:3741781
+69399	69142	CDS
+			product	hypothetical protein
+			prot_desc	ORF85
+			transl_table	11
+			protein_id	ref|YP_358601.1|
+70008	69655	gene
+			gene	rpl20
+			locus_tag	PhapfoPp053
+			db_xref	GeneID:3741704
+70008	69655	CDS
+			product	ribosomal protein L20
+			prot_desc	50S ribosomal protein L20
+			transl_table	11
+			protein_id	ref|YP_358602.1|
+70354	70055	gene
+			locus_tag	PhapfoPp054
+			db_xref	GeneID:3741782
+70354	70055	CDS
+			product	hypothetical protein
+			prot_desc	ORF99
+			transl_table	11
+			protein_id	ref|YP_358603.1|
+70125	70364	gene
+			locus_tag	PhapfoPp055
+			db_xref	GeneID:3741783
+70125	70364	CDS
+			product	hypothetical protein
+			prot_desc	ORF79
+			transl_table	11
+			protein_id	ref|YP_358604.1|
+70899	70786	gene
+133894	134698
+			gene	rps12
+			locus_tag	PhapfoPp056
+			trans_splicing
+			exception	trans-splicing
+			db_xref	GeneID:3741773
+70899	70786	CDS
+133894	134125
+134673	134698
+			product	ribosomal protein S12
+			transl_table	11
+			protein_id	ref|YP_358553.1|
+			trans_splicing
+			exception	trans-splicing
+73317	71033	gene
+			gene	clpP
+			locus_tag	PhapfoPp058
+			db_xref	GeneID:3741705
+73317	73247	CDS
+72265	71974
+71284	71033
+			product	ATP-dependent Clp protease proteolytic subunit
+			prot_desc	clpP
+			transl_table	11
+			protein_id	ref|YP_358605.1|
+73940	75466	gene
+			gene	psbB
+			locus_tag	PhapfoPp059
+			db_xref	GeneID:3741706
+73940	75466	CDS
+			product	photosystem II 47 kDa protein
+			prot_desc	photosystem II P680 chlorophyll A apoprotein
+			transl_table	11
+			protein_id	ref|YP_358606.1|
+			note	PSII 47 kDa protein
+74208	73963	gene
+			locus_tag	PhapfoPp060
+			db_xref	GeneID:3741784
+74208	73963	CDS
+			product	hypothetical protein
+			prot_desc	ORF81C
+			transl_table	11
+			protein_id	ref|YP_358607.1|
+75769	75876	gene
+			gene	psbT
+			locus_tag	PhapfoPp061
+			db_xref	GeneID:3741707
+75769	75876	CDS
+			product	photosystem II protein T
+			prot_desc	psbT
+			transl_table	11
+			protein_id	ref|YP_358608.1|
+76077	75946	gene
+			gene	psbN
+			locus_tag	PhapfoPp062
+			db_xref	GeneID:3741708
+76077	75946	CDS
+			product	photosystem II protein N
+			prot_desc	photosystem II reaction center N protein
+			transl_table	11
+			protein_id	ref|YP_358609.1|
+76186	76407	gene
+			gene	psbH
+			locus_tag	PhapfoPp063
+			db_xref	GeneID:3741709
+76186	76407	CDS
+			product	photosystem II protein H
+			prot_desc	photosystem II reaction center protein H
+			transl_table	11
+			protein_id	ref|YP_358610.1|
+			note	photosystem II phosphoprotein
+76604	77977	gene
+			gene	petB
+			locus_tag	PhapfoPp064
+			db_xref	GeneID:3741710
+76604	76609	CDS
+77336	77977
+			product	cytochrome b6
+			prot_desc	petB
+			transl_table	11
+			protein_id	ref|YP_358611.1|
+78164	79520	gene
+			gene	petD
+			locus_tag	PhapfoPp065
+			db_xref	GeneID:3741711
+78164	78171	CDS
+79037	79520
+			product	cytochrome b6/f complex subunit IV
+			prot_desc	cytochrome b6/f complex subunit 4
+			transl_table	11
+			protein_id	ref|YP_358612.1|
+80715	79702	gene
+			gene	rpoA
+			locus_tag	PhapfoPp066
+			db_xref	GeneID:3741712
+80715	79702	CDS
+			product	RNA polymerase alpha subunit
+			prot_desc	RNA polymerase alpha chain
+			transl_table	11
+			protein_id	ref|YP_358613.1|
+81215	80799	gene
+			gene	rps11
+			locus_tag	PhapfoPp067
+			db_xref	GeneID:3741713
+81215	80799	CDS
+			product	ribosomal protein S11
+			prot_desc	30S ribosomal protein S11
+			transl_table	11
+			protein_id	ref|YP_358614.1|
+81497	81384	gene
+			gene	rpl36
+			gene_syn	secX
+			locus_tag	PhapfoPp068
+			db_xref	GeneID:3741714
+81497	81384	CDS
+			product	ribosomal protein L36
+			prot_desc	50S ribosomal protein L36
+			transl_table	11
+			protein_id	ref|YP_358615.1|
+81844	81611	gene
+			gene	infA
+			locus_tag	PhapfoPp069
+			db_xref	GeneID:3741715
+81844	81611	CDS
+			product	translation initiation factor 1
+			prot_desc	infA
+			transl_table	11
+			protein_id	ref|YP_358616.1|
+82353	81958	gene
+			gene	rps8
+			locus_tag	PhapfoPp070
+			db_xref	GeneID:3741716
+82353	81958	CDS
+			product	ribosomal protein S8
+			prot_desc	30S ribosomal protein S8
+			transl_table	11
+			protein_id	ref|YP_358617.1|
+82950	82582	gene
+			gene	rpl14
+			gene_desc	rps14
+			locus_tag	PhapfoPp071
+			db_xref	GeneID:3741717
+82950	82582	CDS
+			product	ribosomal protein L14
+			prot_desc	50S ribosomal protein L14
+			transl_table	11
+			protein_id	ref|YP_358618.1|
+84735	83077	gene
+			gene	rpl16
+			locus_tag	PhapfoPp072
+			db_xref	GeneID:3741718
+84735	84727	CDS
+83475	83077
+			product	ribosomal protein L16
+			prot_desc	rpl16
+			transl_table	11
+			protein_id	ref|YP_358619.1|
+85575	84919	gene
+			gene	rps3
+			locus_tag	PhapfoPp073
+			db_xref	GeneID:3741719
+85575	84919	CDS
+			product	ribosomal protein S3
+			prot_desc	30S ribosomal protein S3
+			transl_table	11
+			protein_id	ref|YP_358620.1|
+85988	85629	gene
+			gene	rpl22
+			locus_tag	PhapfoPp074
+			db_xref	GeneID:3741720
+85988	85629	CDS
+			product	ribosomal protein L22
+			prot_desc	rpl22
+			transl_table	11
+			protein_id	ref|YP_358621.1|
+85958	111689	repeat_region
+			gene	-
+			note	repeat B
+			rpt_type	inverted
+86518	86240	gene
+			gene	rps19
+			locus_tag	PhapfoPp075
+			db_xref	GeneID:3741721
+86518	86240	CDS
+			product	ribosomal protein S19
+			prot_desc	30S ribosomal protein S19
+			transl_table	11
+			protein_id	ref|YP_358622.1|
+86642	86715	gene
+			gene_desc	trnH(gug)
+			locus_tag	PhapfoPt021
+			db_xref	GeneID:3741722
+86642	86715	tRNA
+			product	tRNA-His
+86687	86947	gene
+			locus_tag	PhapfoPp076
+			db_xref	GeneID:3741785
+86687	86947	CDS
+			product	hypothetical protein
+			prot_desc	ORF86B
+			transl_table	11
+			protein_id	ref|YP_358623.1|
+88244	86759	gene
+			gene	rpl2
+			locus_tag	PhapfoPp077
+			db_xref	GeneID:3741723
+88244	87854	CDS
+87189	86759
+			product	ribosomal protein L2
+			prot_desc	50S ribosomal protein L2
+			transl_table	11
+			protein_id	ref|YP_358624.1|
+			exception	RNA editing
+88544	88263	gene
+			gene	rpl23
+			locus_tag	PhapfoPp078
+			db_xref	GeneID:3741724
+88544	88263	CDS
+			product	ribosomal protein L23
+			prot_desc	50S ribosomal protein L23
+			transl_table	11
+			protein_id	ref|YP_358625.1|
+88783	88710	gene
+			gene_desc	trnI(cau)
+			locus_tag	PhapfoPt022
+			db_xref	GeneID:3741725
+88783	88710	tRNA
+			product	tRNA-Ile
+88852	95724	gene
+			gene	ycf2
+			locus_tag	PhapfoPp079
+			db_xref	GeneID:3741772
+88852	95724	CDS
+			product	Ycf2
+			transl_table	11
+			protein_id	ref|YP_358626.1|
+			note	hypothetical protein RF2
+93146	92874	gene
+			locus_tag	PhapfoPp080
+			db_xref	GeneID:3741786
+93146	92874	CDS
+			product	hypothetical protein
+			prot_desc	ORF90
+			transl_table	11
+			protein_id	ref|YP_358627.1|
+96762	96682	gene
+			gene_desc	trnL(caa)
+			locus_tag	PhapfoPt023
+			db_xref	GeneID:3741726
+96762	96682	tRNA
+			product	tRNA-Leu
+99365	97337	gene
+			gene	ndhB
+			gene_desc	NADH dehydrogenase subunit 2
+			locus_tag	PhapfoPp081
+			note	may undergo RNA editing
+			evidence	not_experimental
+			db_xref	GeneID:3741727
+97939	98184	gene
+			locus_tag	PhapfoPp082
+			db_xref	GeneID:3741787
+97939	98184	CDS
+			product	hypothetical protein
+			prot_desc	ORF81B
+			transl_table	11
+			protein_id	ref|YP_358628.1|
+99557	99796	gene
+			locus_tag	PhapfoPp083
+			db_xref	GeneID:3741788
+99557	99796	CDS
+			product	hypothetical protein
+			prot_desc	ORF79
+			transl_table	11
+			protein_id	ref|YP_358629.1|
+100165	99698	gene
+			gene	rps7
+			locus_tag	PhapfoPp084
+			db_xref	GeneID:3741728
+100165	99698	CDS
+			product	ribosomal protein S7
+			prot_desc	30S ribosomal protein S7
+			transl_table	11
+			protein_id	ref|YP_358630.1|
+100484	100717	gene
+			locus_tag	PhapfoPp085
+			db_xref	GeneID:3741789
+100484	100717	CDS
+			product	hypothetical protein
+			prot_desc	ORF77A
+			transl_table	11
+			protein_id	ref|YP_358631.1|
+102606	102259	gene
+			locus_tag	PhapfoPp086
+			db_xref	GeneID:3741790
+102606	102259	CDS
+			product	hypothetical protein
+			prot_desc	ORF115
+			transl_table	11
+			protein_id	ref|YP_358632.1|
+102460	102705	gene
+			locus_tag	PhapfoPp087
+			db_xref	GeneID:3741791
+102460	102705	CDS
+			product	hypothetical protein
+			prot_desc	ORF81A
+			transl_table	11
+			protein_id	ref|YP_358633.1|
+102858	102929	gene
+			gene_desc	trnV(gac)
+			locus_tag	PhapfoPt024
+			db_xref	GeneID:3741730
+102858	102929	tRNA
+			product	tRNA-Val
+103168	104657	gene
+			gene_desc	16S rRNA
+			locus_tag	PhapfoPr001
+			db_xref	GeneID:3741731
+103168	104657	rRNA
+			product	16S ribosomal RNA
+104928	104668	gene
+			locus_tag	PhapfoPp088
+			db_xref	GeneID:3741792
+104928	104668	CDS
+			product	hypothetical protein
+			prot_desc	ORF86A
+			transl_table	11
+			protein_id	ref|YP_358634.1|
+104960	105975	gene
+			gene_desc	trnI(gau)
+			locus_tag	PhapfoPp089
+			db_xref	GeneID:3741732
+104960	104996	tRNA
+105941	105975
+			product	tRNA-Ile
+105185	105697	gene
+			locus_tag	PhapfoPp109
+			db_xref	GeneID:4836626
+105185	105697	CDS
+			product	ORF170
+			transl_table	11
+			protein_id	ref|YP_358635.1|
+106039	106913	gene
+			gene_desc	trnA(ugc)
+			locus_tag	PhapfoPt025
+			db_xref	GeneID:3741733
+106039	106076	tRNA
+106879	106913
+			product	tRNA-Ala
+107059	109865	gene
+			gene_desc	23S rRNA
+			locus_tag	PhapfoPr002
+			db_xref	GeneID:3741734
+107059	109865	rRNA
+			product	23S ribosomal RNA
+109119	108844	gene
+			locus_tag	PhapfoPp090
+			db_xref	GeneID:3741793
+109119	108844	CDS
+			product	hypothetical protein
+			prot_desc	ORF91
+			transl_table	11
+			protein_id	ref|YP_358636.1|
+110120	109725	gene
+			locus_tag	PhapfoPp091
+			db_xref	GeneID:3741794
+110120	109725	CDS
+			product	hypothetical protein
+			prot_desc	ORF131
+			transl_table	11
+			protein_id	ref|YP_358637.1|
+109964	110066	gene
+			gene_desc	4.5S rRNA
+			locus_tag	PhapfoPr003
+			db_xref	GeneID:3741735
+109964	110066	rRNA
+			product	4.5 ribosomal RNA
+110635	110708	gene
+			gene_desc	trnR(acg)
+			locus_tag	PhapfoPt026
+			db_xref	GeneID:3741736
+110635	110708	tRNA
+			product	tRNA-Arg
+111356	111285	gene
+			gene_desc	trnN(guu)
+			locus_tag	PhapfoPt027
+			db_xref	GeneID:3741767
+111356	111285	tRNA
+			product	tRNA-Asn
+111690	123232	misc_feature
+			gene	-
+			note	small single copy region (SSC)
+111894	112067	gene
+			gene_desc	rpl32
+			locus_tag	PhapfoPp092
+			db_xref	GeneID:3741737
+111894	112067	CDS
+			product	ribosomal protein L32
+			prot_desc	rpl32
+			transl_table	11
+			protein_id	ref|YP_358638.1|
+112628	112395	gene
+			locus_tag	PhapfoPp093
+			db_xref	GeneID:3741795
+112628	112395	CDS
+			product	hypothetical protein
+			prot_desc	ORF77B
+			transl_table	11
+			protein_id	ref|YP_358639.1|
+112696	112775	gene
+			gene_desc	trnL(uag)
+			locus_tag	PhapfoPt028
+			db_xref	GeneID:3741738
+112696	112775	tRNA
+			product	tRNA-Leu
+112920	113885	gene
+			gene	ccsA
+			gene_syn	ycf5
+			locus_tag	PhapfoPp094
+			db_xref	GeneID:3741739
+112920	113885	CDS
+			product	cytochrome c biogenesis protein
+			prot_desc	ccsA
+			transl_table	11
+			protein_id	ref|YP_358640.1|
+115317	114229	gene
+			gene	ndhD
+			gene_desc	NADH dehydrogenase subunit 4
+			locus_tag	PhapfoPp095
+			note	may undergo RNA editing
+			evidence	not_experimental
+			db_xref	GeneID:3741771
+115695	115450	gene
+			gene	psaC
+			locus_tag	PhapfoPp096
+			db_xref	GeneID:3741740
+115695	115450	CDS
+			product	photosystem I subunit VII
+			prot_desc	photosystem I iron-sulfur center
+			transl_table	11
+			protein_id	ref|YP_358641.1|
+			note	9 kDa protein
+116543	116419	gene
+			gene	ndhE
+			gene_desc	NADH dehydrogenase subunit 4L
+			locus_tag	PhapfoPp097
+			pseudo
+			evidence	not_experimental
+			db_xref	GeneID:3741743
+116830	116539	gene
+			gene	ndhG
+			gene_desc	NADH dehydrogenase subunit 6
+			locus_tag	PhapfoPp098
+			pseudo
+			evidence	not_experimental
+			db_xref	GeneID:3741744
+116908	116837	gene
+			gene	ndhI
+			gene_desc	NADH dehydrogenase subunit I
+			locus_tag	PhapfoPp099
+			pseudo
+			evidence	not_experimental
+			db_xref	GeneID:3741745
+117339	117064	gene
+			gene	rps15
+			locus_tag	PhapfoPp100
+			db_xref	GeneID:3741741
+117339	117064	CDS
+			product	ribosomal protein S15
+			prot_desc	rps15
+			transl_table	11
+			protein_id	ref|YP_358642.1|
+123211	117761	gene
+			gene	ycf1
+			locus_tag	PhapfoPp101
+			note	may undergo RNA editing
+			evidence	not_experimental
+			db_xref	GeneID:3741742
+122213	122476	gene
+			locus_tag	PhapfoPp102
+			db_xref	GeneID:3741796
+122213	122476	CDS
+			product	hypothetical protein
+			prot_desc	ORF87A
+			transl_table	11
+			protein_id	ref|YP_358643.1|
+123233	148964	repeat_region
+			gene	-
+			note	repeat A
+			rpt_type	inverted
+123566	123637	gene
+			gene_desc	trnN(guu)
+			locus_tag	PhapfoPt029
+			db_xref	GeneID:3741746
+123566	123637	tRNA
+			product	tRNA-Asn
+124287	124214	gene
+			gene_desc	trnR(acg)
+			locus_tag	PhapfoPt030
+			db_xref	GeneID:3741747
+124287	124214	tRNA
+			product	tRNA-Arg
+124642	124522	gene
+			gene_desc	5S rRNA
+			locus_tag	PhapfoPr004
+			db_xref	GeneID:3741749
+124642	124522	rRNA
+			product	5S ribosomal RNA
+124958	124856	gene
+			gene_desc	4.5S rRNA
+			locus_tag	PhapfoPr005
+			db_xref	GeneID:3741748
+124958	124856	rRNA
+			product	4.5S ribosomal RNA
+127863	125057	gene
+			gene_desc	23S rRNA
+			locus_tag	PhapfoPr006
+			db_xref	GeneID:3741750
+127863	125057	rRNA
+			product	23S ribosomal RNA
+128883	128009	gene
+			gene_desc	trnA(ugc)
+			locus_tag	PhapfoPt031
+			db_xref	GeneID:3741751
+128883	128846	tRNA
+128043	128009
+			product	tRNA-Ala
+129962	128947	gene
+			gene_desc	trnR(acg)
+			locus_tag	PhapfoPt032
+			db_xref	GeneID:3741764
+129962	129926	tRNA
+128981	128947
+			product	tRNA-Ile
+131754	130265	gene
+			gene_desc	16S rRNA
+			locus_tag	PhapfoPr007
+			db_xref	GeneID:3741752
+131754	130265	rRNA
+			product	16S ribosomal RNA
+132064	131993	gene
+			gene_desc	trnV(gac)
+			locus_tag	PhapfoPt033
+			db_xref	GeneID:3741753
+132064	131993	tRNA
+			product	tRNA-Val
+134757	135224	gene
+			gene	rps7
+			locus_tag	PhapfoPp103
+			db_xref	GeneID:3741754
+134757	135224	CDS
+			product	ribosomal protein S7
+			prot_desc	30S ribosomal protein S7
+			transl_table	11
+			protein_id	ref|YP_358644.1|
+135557	137585	gene
+			gene	ndhB
+			gene_desc	NADH dehydrogenase subunit 2
+			locus_tag	PhapfoPp104
+			note	may undergo RNA editing
+			evidence	not_experimental
+			db_xref	GeneID:3741765
+138160	138240	gene
+			gene_desc	trnL(caa)
+			locus_tag	PhapfoPt034
+			db_xref	GeneID:3741755
+138160	138240	tRNA
+			product	tRNA-Leu
+146070	139198	gene
+			gene	ycf2
+			locus_tag	PhapfoPp105
+			db_xref	GeneID:3741756
+146070	139198	CDS
+			product	Ycf2
+			transl_table	11
+			protein_id	ref|YP_358645.1|
+			note	hypothetical protein RF2
+146139	146212	gene
+			gene_desc	trnI(cau)
+			locus_tag	PhapfoPt035
+			db_xref	GeneID:3741757
+146139	146212	tRNA
+			product	tRNA-Ile
+146378	146659	gene
+			gene	rpl23
+			locus_tag	PhapfoPp106
+			db_xref	GeneID:3741758
+146378	146659	CDS
+			product	ribosomal protein L23
+			prot_desc	50S ribosomal protein L23
+			transl_table	11
+			protein_id	ref|YP_358646.1|
+146678	148163	gene
+			gene	rpl2
+			locus_tag	PhapfoPp107
+			db_xref	GeneID:3741766
+146678	147068	CDS
+147733	148163
+			product	ribosomal protein L2
+			prot_desc	50S ribosomal protein L2
+			transl_table	11
+			protein_id	ref|YP_358647.1|
+			exception	RNA editing
+148280	148207	gene
+			gene_desc	trnH(gug)
+			locus_tag	PhapfoPt036
+			db_xref	GeneID:3741759
+148280	148207	tRNA
+			product	tRNA-His
+148404	148682	gene
+			gene	rps19
+			locus_tag	PhapfoPp108
+			db_xref	GeneID:3741760
+148404	148682	CDS
+			product	ribosomal protein S19
+			prot_desc	30S ribosomal protein S19
+			transl_table	11
+			protein_id	ref|YP_358648.1|
+
