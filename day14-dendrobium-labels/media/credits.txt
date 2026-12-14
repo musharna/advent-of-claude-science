@@ -1,0 +1,7 @@
+Photos (iNaturalist; licenses checked against the iNaturalist API on download by dend_video.py; they show the species, not the sampled plants):
+D. officinale: (c) 大澤風季 ohsawa_Fuki, some rights reserved (CC BY), observation 399831842
+D. nobile: (c) desertnaturalist, some rights reserved (CC BY), observation 61020249
+Music: audio/bed.yaml (written for Part 1), played with FluidSynth 2.6.1 on the MuseScore_General SoundFont (MIT); this video uses it from 5.0 s on
+Sound effects: audio/sfx.py and asset-gen asset-audio sfx (synthesized)
+Fonts: Lato (Łukasz Dziedzic), SIL Open Font License 1.1 (fonts/LICENSE); Noto Sans CJK JP subset (Adobe), SIL Open Font License 1.1 (fonts/LICENSE-NotoSansCJK.txt)
+Analysis and video: Claude for Jaret Arnold

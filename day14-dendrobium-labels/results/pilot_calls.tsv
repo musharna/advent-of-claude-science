@@ -1,0 +1,100 @@
+run	label	strategy	best	best_dis	n_cov	label_dis	f_label	n_label	next_sp	next_dis	f_next	n_next	best_acc
+SRR42203113	officinale	WGS	catenatum	0.0033	26821	0.0034	0.41	31	officinale	0.0034	0.41	31	KX507360.1
+SRR2084079	officinale	WGS	officinale	0.0029	26436	0.0029			candidum	0.0037	0.0	20	KJ862886.1
+SRR10008495	officinale	RNA-Seq	officinale	0.0055	6629	0.0055			catenatum	0.0056	0.475	7	LC348527.1
+SRR1951787	officinale	RNA-Seq	officinale	0.0035	17643	0.0035			catenatum	0.0041	0.118	18	LC348527.1
+SRR5028785	nobile	WGS	odiosum	0.0152	25432	0.0466	0.094	964	hancockii	0.0228	0.162	283	MZ905453.1
+DRR999312	nobile	WGS	linawianum	0.0078	25777	0.008	0.398	22	nobile	0.008	0.398	22	NC_087858.1
+DRR1229549	nobile	RNA-Seq	nobile	0.0075	2033	0.0075			linawianum	0.0082	0.167	2	KT591465.1
+SRR24694139	nobile	RNA-Seq	nobile	0.0059	1147	0.0059			linawianum	0.0068	0.0	1	PQ576490.1
+SRR1621226	catenatum	WGS	officinale	0.0021	26704	0.0034	0.013	33	candidum	0.0029	0.002	20	KJ862886.1
+SRR13389952	catenatum	WGS	officinale	0.0027	26681	0.0038	0.126	37	catenatum	0.0038	0.126	37	QB284901.1
+SRR7221696	catenatum	RNA-Seq	officinale	0.0037	1612	0.0043	0.0	1	catenatum	0.0043	0.0	1	LC348523.1
+SRR37295278	catenatum	RNA-Seq	kingianum	0.0344	4053	0.0623	0.291	219	salaccense	0.0424	0.529	162	LC331062.1
+SRR29650379	huoshanense	WGS	huoshanense	0.0033	25819	0.0033			henanense	0.0067	0.059	73	OR387325.1
+SRR36166893	huoshanense	RNA-Seq	huoshanense	0.0161	352	0.0161			hercoglossum	0.0161	None	0	KT630834.1
+SRR32941099	chrysotoxum	WGS	chrysotoxum	0.0083	25818	0.0083			denneanum	0.0242	0.047	458	PP479747.1
+SRR20726105	chrysotoxum	RNA-Seq	chrysotoxum	0.0055	1145	0.0055			moschatum	0.0151	0.0	11	LC193517.1
+SRR30671113	lindleyi	WGS	tetrapterum	0.0211	25423	0.0218	0.569	45	lindleyi	0.0218	0.569	45	PP375114.1
+SRR40370520	lindleyi	RNA-Seq	tetrapterum	0.0177	1538	0.0189	None	0	lindleyi	0.0189	None	0	PP375114.1
+SRR32941078	moniliforme	WGS	moniliforme	0.0039	24853	0.0039			xichouense	0.012	0.065	184	PP479731.1
+SRR6964414	moniliforme	RNA-Seq	chrysanthum	0.0425	164	0.0547	0.357	4	comatum	0.0425	None	0	LC193514.1
+SRR14316946	candidum	WGS	officinale	0.0026	26583	0.0033	0.122	20	candidum	0.0033	0.122	20	KJ862886.1
+SRR13577105	candidum	RNA-Seq	officinale	0.0045	4282	0.0053	0.028	7	catenatum	0.0053	0.028	7	LC348523.1
+SRR18178398	sinense	WGS	sinense	0.0052	26118	0.0052			christyanum	0.0143	0.063	295	PP479722.1
+SRR14306705	sinense	RNA-Seq	christyanum	0.012	521	0.012	None	0	sinense	0.012	None	0	MZ241112.1
+DRR999353	thyrsiflorum	WGS	thyrsiflorum	0.0057	25817	0.0057			wangliangii	0.0095	0.065	122	PP479694.1
+SRR19184233	thyrsiflorum	RNA-Seq	thyrsiflorum	0.0048	1355	0.0048			wangliangii	0.0092	0.048	8	MN306203.1
+DRR999289	cariniferum	WGS	cariniferum	0.0059	24999	0.0059			williamsonii	0.013	0.052	201	NC_080348.1
+SRR32608061	cariniferum	RNA-Seq	cariniferum	0.0424	161	0.0424			williamsonii	0.0424	None	0	NC_080348.1
+SRR29146146	loddigesii	WGS	loddigesii	0.0042	20806	0.0042			aphyllum	0.0223	0.054	365	ON028638.1
+SRR15562445	loddigesii	RNA-Seq	loddigesii	0.0051	792	0.0051			polyanthum	0.0115	0.0	5	PP479721.1
+SRR30671112	aphyllum	WGS	aphyllum	0.0152	24966	0.0152			loddigesii	0.0232	0.235	370	PQ576484.1
+SRR41266719	fanjingshanense	RNA-Seq	fanjingshanense	0.0043	1556	0.0043			moniliforme	0.0043	None	0	LC490372.1
+SRR3932147	chrysanthum	WGS	chrysanthum	0.005	26073	0.005			lohohense	0.0232	0.029	521	QB284900.1
+SRR8887202	chrysanthum	RNA-Seq	chrysanthum	0.0047	7718	0.0047			lohohense	0.0207	0.014	131	QB284900.1
+SRR32941094	fimbriatum	WGS	fimbriatum	0.0108	26119	0.0108			aurantiacum	0.0221	0.1	397	LC193521.1
+SRR27308875	fimbriatum	RNA-Seq	fimbriatum	0.0108	2203	0.0108			moschatum	0.02	0.0	20	LC193521.1
+ERR5034165	ellipsophyllum	WGS	ellipsophyllum	0.0078	25026	0.0078			christyanum	0.0382	0.059	915	PP479715.1
+SRR30612844	ellipsophyllum	RNA-Seq	tetrapterum	0.0395	177	0.1319	0.045	19	chrysotoxum	0.0412	0.5	2	PP375114.1
+SRR32941114	spatella	WGS	spatella	0.0106	22271	0.0106			acinaciforme	0.0136	0.144	87	PP479691.1
+SRR29002509	spatella	RNA-Seq	terminale	0.0104	12651	0.0387	0.019	407	spatella	0.0387	0.019	407	PP479718.1
+DRR999298	exile	WGS	exile	0.0105	25091	0.0105			lohohense	0.0652	0.065	1628	LC193522.1
+SRR39445555	devonianum	WGS	officinale	0.0046	26654	0.0434	0.025	1075	catenatum	0.005	0.304	32	LC348521.1
+DRR992072	devonianum	RNA-Seq	devonianum	0.0115	21369	0.0115			linawianum	0.0426	0.046	754	LC490385.1
+SRR30671114	hercoglossum	WGS	hercoglossum	0.0079	26499	0.0079			signatum	0.0164	0.094	287	LC192959.1
+SRR32941111	jenkinsii	WGS	jenkinsii	0.0111	25617	0.0111			tetrapterum	0.0279	0.126	625	LC193515.1
+SRR30612893	jenkinsii	RNA-Seq	jenkinsii	0.0088	268	0.0088			lindleyi	0.0088	0.5	2	LC193515.1
+SRR22923102	williamsonii	WGS	williamsonii	0.0053	24570	0.0053			cariniferum	0.012	0.045	183	OK173601.1
+SRR10295918	williamsonii	RNA-Seq	cariniferum	0.0178	830	0.0238	0.0	5	williamsonii	0.0238	0.0	5	NC_080348.1
+SRR36843462	wardianum	WGS	wardianum	0.0046	24994	0.0046			pendulum	0.0231	0.026	511	PQ576497.1
+SRR7135791	wardianum	RNA-Seq	wardianum	0.0052	6761	0.0052			pendulum	0.0207	0.01	109	PP479687.1
+SRR36843455	lituiflorum	WGS	lituiflorum	0.0038	25156	0.0038			porphyrochilum	0.0042	0.013	14	PQ576489.1
+SRR29002513	lituiflorum	RNA-Seq	fimbriatum	0.0063	12955	0.0513	0.027	604	denneanum	0.0191	0.014	190	LC193521.1
+SRR32941108	longicornu	WGS	strongylanthum	0.0209	25457	0.0226	0.346	741	longicornu	0.0226	0.346	741	KR673323.1
+SRR5190197	longicornu	RNA-Seq	longicornu	0.0074	366	0.0074			draconis	0.0117	0.231	3	MN227146.1
+SRR32941095	moschatum	WGS	fimbriatum	0.0104	25953	0.0222	0.093	418	aurantiacum	0.022	0.081	379	PP479685.1
+SRR29002511	moschatum	RNA-Seq	moschatum	0.0047	9130	0.0047			denneanum	0.017	0.056	142	PP479732.1
+SRR3932121	primulinum	WGS	brymerianum	0.0099	25973	0.0464	0.042	959	lohohense	0.0293	0.058	585	PQ576486.1
+SRR36843459	sulcatum	WGS	sulcatum	0.0059	25630	0.0059			thyrsiflorum	0.0385	0.046	957	PQ576494.1
+SRR36843458	trigonopus	WGS	trigonopus	0.0057	25954	0.0057			heterocarpum	0.006	0.012	8	PQ576496.1
+SRR36843456	brymerianum	WGS	brymerianum	0.0054	25854	0.0054			lohohense	0.0258	0.037	583	PQ576486.1
+SRR36843452	pendulum	WGS	pendulum	0.0047	24626	0.0047			wardianum	0.0256	0.023	532	PQ576492.1
+SRR14859971	christyanum	WGS	christyanum	0.0065	26113	0.0065			sinense	0.0171	0.052	310	PP479702.1
+SRR29002518	christyanum	RNA-Seq	draconis	0.0123	12105	0.0232	0.243	253	williamsonii	0.0224	0.251	247	PP479735.1
+SRR21021182	hancockii	WGS	odiosum	0.0036	25392	0.0134	0.08	271	hancockii	0.0134	0.08	271	MZ905453.1
+SRR3932129	stuposum	WGS	stuposum	0.0118	24985	0.0118			aurantiacum	0.0262	0.08	426	PP479719.1
+SRR32941115	terminale	WGS	terminale	0.0067	23200	0.0067			spatella	0.0331	0.032	656	PP479718.1
+SRR2968862	terminale	RNA-Seq	terminale	0.005	10850	0.005			spatella	0.0324	0.01	300	PP479718.1
+SRR7121684	heterocarpum	WGS	nobile	0.0158	25628	0.0456	0.151	1100	linawianum	0.0158	0.432	18	OR387323.1
+DRR999335	porphyrochilum	WGS	sinominutiflorum	0.0474	23563	0.0832	0.278	2236	lohohense	0.071	0.316	2007	NC_061573.1
+SRR32941079	aduncum	WGS	aduncum	0.0048	26505	0.0048			linawianum	0.0194	0.048	455	LC348857.1
+SRR32941109	polyanthum	WGS	polyanthum	0.0117	24043	0.0117			primulinum	0.0149	0.074	245	PP479698.1
+SRR32941097	crepidatum	WGS	crepidatum	0.0056	25510	0.0056			chrysanthum	0.0256	0.036	596	PP479723.1
+SRR32941086	falconeri	WGS	falconeri	0.0062	26402	0.0062			linawianum	0.0265	0.083	644	LC490395.1
+SRR16350288	findlayanum	WGS	findlayanum	0.0063	26350	0.0063			linawianum	0.0216	0.048	434	MZ424316.1
+SRR29649768	flexicaule	WGS	flexicaule	0.0031	26754	0.0031			officinale	0.0119	0.055	272	LC348965.1
+SRR32941093	lohohense	WGS	lohohense	0.0067	26312	0.0067			henryi	0.0196	0.051	399	LC193516.1
+SRR29002512	lohohense	RNA-Seq	lohohense	0.0075	15234	0.0075			henryi	0.0198	0.036	221	LC193516.1
+SRR3932128	parishii	WGS	parishii	0.0128	25652	0.0128			primulinum	0.024	0.099	407	LC193518.1
+SRR27797363	linawianum	WGS	linawianum	0.0033	25785	0.0033			nobile	0.0043	0.016	23	NC_087858.1
+SRR29002514	linawianum	RNA-Seq	nobile	0.0042	11628	0.0053	0.197	33	linawianum	0.0053	0.197	33	LC636120.1
+SRR3932144	denneanum	WGS	denneanum	0.0127	25934	0.0127			aurantiacum	0.021	0.113	310	LC192955.1
+SRR29002520	denneanum	RNA-Seq	aurantiacum	0.0056	14096	0.0169	0.023	197	denneanum	0.0169	0.023	197	PQ576485.1
+SRR36843463	tortile	WGS	tortile	0.0062	25224	0.0062			signatum	0.0076	0.057	45	PQ576495.1
+SRR36843461	draconis	WGS	draconis	0.0073	25966	0.0073			christyanum	0.0244	0.045	526	PQ576487.1
+SRR36843460	kingianum	WGS	comatum	0.0275	24562	0.0642	0.19	1504	salaccense	0.064	0.19	1413	MZ666386.1
+SRR36843457	aurantiacum	WGS	aurantiacum	0.0068	25768	0.0068			denneanum	0.0171	0.041	341	PQ576485.1
+SRR32941107	capillipes	WGS	capillipes	0.0072	25440	0.0072			hancockii	0.0439	0.052	1106	NC_072707.1
+SRR32941088	crystallinum	WGS	gratiosissimum	0.0074	25531	0.0346	0.039	771	pendulum	0.0267	0.041	564	LC490659.1
+SRR32941106	densiflorum	WGS	densiflorum	0.0111	25915	0.0111			thyrsiflorum	0.0169	0.252	387	MW007719.1
+SRR32941076	gratiosissimum	WGS	primulinum	0.0177	23863	0.0504	0.169	1104	parishii	0.0227	0.451	409	PQ576493.1
+SRR32941082	henryi	WGS	chrysocrepis	0.0262	24522	0.0443	0.325	1119	linawianum	0.0281	0.477	758	MN915015.1
+SRR32941103	wattii	WGS	christyanum	0.0208	25656	0.0231	0.455	391	sinense	0.0211	0.503	273	PP479702.1
+SRR29002510	scoriarum	RNA-Seq	aurantiacum	0.0053	9083	0.0484	0.023	417	denneanum	0.0181	0.034	125	PQ576485.1
+SRR23388554	henanense	WGS	huoshanense	0.0407	26098	0.0443	0.252	67	xichouense	0.0438	0.407	260	PZ661052.1
+SRR23388555	wilsonii	WGS	fanjingshanense	0.0389	25655	0.0432	0.413	218	moniliforme	0.0399	0.266	70	LC490372.1
+SRR19256714	sinominutiflorum	WGS	sinominutiflorum	0.0158	24298	0.0158			chrysanthum	0.083	0.029	2174	NC_061573.1
+SRR18136623	hainanense	WGS	hainanense	0.0082	23124	0.0082			parciflorum	0.0109	0.147	110	NC_067939.1
+SRR15694584	comatum	WGS	comatum	0.0065	24238	0.0065			salaccense	0.0608	0.024	1371	MZ666386.1
+SRR12513337	wangliangii	WGS	wangliangii	0.007	25928	0.007			thyrsiflorum	0.0102	0.084	139	MT798588.1

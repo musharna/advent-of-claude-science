@@ -1,0 +1,42 @@
+{
+ "Dendrobium officinale": [
+  {
+   "obs": 399831842,
+   "photo": 733618186,
+   "lic": "cc-by",
+   "attr": "(c) \u5927\u6fa4\u98a8\u5b63 ohsawa_Fuki, some rights reserved (CC BY)",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/733618186/medium.jpg",
+   "taxon": "Dendrobium officinale",
+   "place": null
+  },
+  {
+   "obs": 399833703,
+   "photo": 733621797,
+   "lic": "cc-by",
+   "attr": "(c) \u5927\u6fa4\u98a8\u5b63 ohsawa_Fuki, some rights reserved (CC BY)",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/733621797/medium.jpg",
+   "taxon": "Dendrobium officinale",
+   "place": null
+  }
+ ],
+ "Dendrobium nobile": [
+  {
+   "obs": 61020249,
+   "photo": 97602994,
+   "lic": "cc-by",
+   "attr": "(c) desertnaturalist, some rights reserved (CC BY)",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/97602994/medium.jpg",
+   "taxon": "Dendrobium nobile",
+   "place": "Sally Lake, Arunachal Pradesh, India"
+  },
+  {
+   "obs": 357858013,
+   "photo": 652750982,
+   "lic": "cc-by",
+   "attr": "(c) Ramesh Shenai, some rights reserved (CC BY)",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/652750982/medium.jpg",
+   "taxon": "Dendrobium nobile",
+   "place": "Bumthang - Ura Hwy, Bhutan"
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+SRR42203113 WGS Dendrobium officinale | 5: MATCH Dendrobium officinale | 6: as Dendrobium flexicaule -> MISMATCH 0.015 227
+SRR2084079 WGS Dendrobium officinale | 5: MATCH Dendrobium officinale | 6: as Dendrobium flexicaule -> MISMATCH 0.015 226
+SRR10008495 RNA-Seq Dendrobium officinale | 5: MATCH Dendrobium officinale | 6: as Dendrobium signatum -> MISMATCH -1 100
+SRR1951787 RNA-Seq Dendrobium officinale | 5: MATCH Dendrobium officinale | 6: as Dendrobium flexicaule -> MISMATCH 0.001 148
+DRR1229549 RNA-Seq Dendrobium nobile | 5: MATCH Dendrobium nobile | 6: as Dendrobium exile -> MISMATCH 0.001 106
+SRR24694139 RNA-Seq Dendrobium nobile | 5: MATCH Dendrobium nobile | 6: as Dendrobium zhenghuoense -> MISMATCH 0.008 154
+SRR1621226 WGS Dendrobium officinale | 5: MATCH Dendrobium officinale | 6: as Dendrobium flexicaule -> MISMATCH 0.015 227
+SRR13389952 WGS Dendrobium officinale | 5: MATCH Dendrobium officinale | 6: as Dendrobium flexicaule -> MISMATCH 0.016 227
+SRR7221696 RNA-Seq Dendrobium officinale | 5: MATCH Dendrobium officinale | 6: as Dendrobium parciflorum -> MISMATCH 0.002 108
+SRR29650379 WGS Dendrobium huoshanense | 5: MATCH Dendrobium huoshanense | 6: as Dendrobium wilsonii -> MISMATCH 0.015 121
+SRR20726105 RNA-Seq Dendrobium chrysotoxum | 5: MATCH | 6: no species with >= 100 fixed sites
+SRR32941078 WGS Dendrobium moniliforme | 5: MATCH Dendrobium moniliforme | 6: as Dendrobium signatum -> MISMATCH 0.035 188
+SRR14306705 RNA-Seq Dendrobium christyanum | 5: MATCH | 6: no species with >= 100 fixed sites
+DRR999353 WGS Dendrobium thyrsiflorum | 5: MATCH Dendrobium thyrsiflorum | 6: as Dendrobium densiflorum -> LINKED 0.029 284
+SRR19184233 RNA-Seq Dendrobium thyrsiflorum | 5: MATCH Dendrobium thyrsiflorum | 6: as Dendrobium salaccense -> MISMATCH -1 111
+DRR999289 WGS Dendrobium cariniferum | 5: MATCH Dendrobium cariniferum | 6: as Dendrobium williamsonii -> MISMATCH 0.04 192
+SRR29146146 WGS Dendrobium loddigesii | 5: MATCH Dendrobium loddigesii | 6: as Dendrobium aphyllum -> MISMATCH 0.041 259
+SRR15562445 RNA-Seq Dendrobium loddigesii | 5: MATCH | 6: no species with >= 100 fixed sites
+SRR30671112 WGS Dendrobium aphyllum | 5: MATCH Dendrobium aphyllum | 6: as Dendrobium loddigesii -> UNCERTAIN 0.203 260
+SRR41266719 RNA-Seq Dendrobium fanjingshanense | 5: MATCH Dendrobium fanjingshanense | 6: as Dendrobium kingianum -> MISMATCH -1 104
+SRR3932147 WGS Dendrobium chrysanthum | 5: MATCH Dendrobium chrysanthum | 6: as Dendrobium lohohense -> MISMATCH 0.018 304
+SRR8887202 RNA-Seq Dendrobium chrysanthum | 5: MATCH Dendrobium chrysanthum | 6: as Dendrobium henryi -> MISMATCH 0.007 100
+SRR32941094 WGS Dendrobium fimbriatum | 5: MATCH Dendrobium fimbriatum | 6: as Dendrobium chryseum -> MISMATCH 0.051 332
+SRR27308875 RNA-Seq Dendrobium fimbriatum | 5: MATCH Dendrobium fimbriatum | 6: as Dendrobium terminale -> MISMATCH 0.015 102
+ERR5034165 WGS Dendrobium ellipsophyllum | 5: MATCH Dendrobium ellipsophyllum | 6: as Dendrobium christyanum -> MISMATCH 0.064 745
+SRR32941114 WGS Dendrobium spatella | 5: UNCERTAIN Dendrobium acinaciforme | 6: as Dendrobium terminale -> MISMATCH 0.049 584
+DRR999298 WGS Dendrobium exile | 5: MATCH Dendrobium exile | 6: as Dendrobium lohohense -> MISMATCH 0.065 1594
+DRR992072 RNA-Seq Dendrobium devonianum | 5: MATCH Dendrobium devonianum | 6: as Dendrobium linawianum -> MISMATCH 0.02 689
+SRR30671114 WGS Dendrobium hercoglossum | 5: MATCH Dendrobium hercoglossum | 6: as Dendrobium signatum -> MISMATCH 0.041 202
+SRR32941111 WGS Dendrobium jenkinsii | 5: MATCH Dendrobium jenkinsii | 6: as Dendrobium tetrapterum -> UNCERTAIN 0.126 625
+SRR22923102 WGS Dendrobium williamsonii | 5: UNTESTABLE Dendrobium cariniferum | 6: as Dendrobium cariniferum -> UNCERTAIN 0.045 180
+SRR36843462 WGS Dendrobium wardianum | 5: MATCH Dendrobium wardianum | 6: as Dendrobium pendulum -> MISMATCH 0.02 424
+SRR7135791 RNA-Seq Dendrobium wardianum | 5: MATCH Dendrobium wardianum | 6: as Dendrobium pendulum -> MISMATCH 0.007 106
+SRR36843455 WGS Dendrobium lituiflorum | 5: MATCH Dendrobium lituiflorum | 6: as Dendrobium bensoniae -> MISMATCH 0.021 660
+SRR29002511 RNA-Seq Dendrobium moschatum | 5: MATCH Dendrobium moschatum | 6: as Dendrobium denneanum -> MISMATCH 0.056 139
+SRR36843459 WGS Dendrobium sulcatum | 5: MATCH Dendrobium sulcatum | 6: as Dendrobium thyrsiflorum -> MISMATCH 0.021 622
+SRR36843458 WGS Dendrobium trigonopus | 5: UNTESTABLE Dendrobium heterocarpum | 6: as Dendrobium christyanum -> UNCERTAIN 0.028 826
+SRR36843452 WGS Dendrobium pendulum | 5: MATCH Dendrobium pendulum | 6: as Dendrobium wardianum -> MISMATCH 0.022 427
+SRR14859971 WGS Dendrobium christyanum | 5: MATCH Dendrobium christyanum | 6: as Dendrobium wattii -> MISMATCH 0.027 266
+SRR21021182 WGS Dendrobium hancockii | 5: MATCH Dendrobium hancockii | 6: as Dendrobium lohohense -> MISMATCH 0.015 679
+SRR3932129 WGS Dendrobium stuposum | 5: MATCH Dendrobium stuposum | 6: as Dendrobium chryseum -> MISMATCH 0.073 415
+SRR32941115 WGS Dendrobium terminale | 5: MATCH Dendrobium terminale | 6: as Dendrobium spatella -> MISMATCH 0.03 580
+SRR2968862 RNA-Seq Dendrobium terminale | 5: MATCH Dendrobium terminale | 6: as Dendrobium spatella -> MISMATCH 0.008 281
+SRR32941109 WGS Dendrobium polyanthum | 5: MATCH Dendrobium polyanthum | 6: as Dendrobium parishii -> MISMATCH 0.032 276
+SRR32941097 WGS Dendrobium crepidatum | 5: MATCH Dendrobium crepidatum | 6: as Dendrobium chrysanthum -> MISMATCH 0.041 389
+SRR16350288 WGS Dendrobium findlayanum | 5: MATCH Dendrobium findlayanum | 6: as Dendrobium linawianum -> MISMATCH 0.046 412
+SRR29649768 WGS Dendrobium flexicaule | 5: MATCH Dendrobium flexicaule | 6: as Dendrobium officinale -> MISMATCH 0.032 227
+SRR32941093 WGS Dendrobium lohohense | 5: MATCH Dendrobium lohohense | 6: as Dendrobium henryi -> MISMATCH 0.037 375
+SRR29002512 RNA-Seq Dendrobium lohohense | 5: MATCH Dendrobium lohohense | 6: as Dendrobium henryi -> MISMATCH 0.028 210
+SRR3932128 WGS Dendrobium parishii | 5: MATCH Dendrobium parishii | 6: as Dendrobium polyanthum -> UNCERTAIN 0.1 274
+SRR27797363 WGS Dendrobium linawianum | 5: MATCH Dendrobium linawianum | 6: as Dendrobium signatum -> MISMATCH 0.017 240
+SRR3932144 WGS Dendrobium denneanum | 5: MATCH Dendrobium denneanum | 6: as Dendrobium chryseum -> UNCERTAIN 0.113 310
+SRR36843463 WGS Dendrobium tortile | 5: MATCH Dendrobium tortile | 6: as Dendrobium linawianum -> MISMATCH 0.054 238
+SRR36843461 WGS Dendrobium draconis | 5: MATCH Dendrobium draconis | 6: as Dendrobium christyanum -> MISMATCH 0.053 305
+SRR36843457 WGS Dendrobium chryseum | 5: UNTESTABLE Dendrobium denneanum | 6: as Dendrobium denneanum -> UNCERTAIN 0.041 341
+SRR32941106 WGS Dendrobium densiflorum | 5: MATCH Dendrobium densiflorum | 6: as Dendrobium thyrsiflorum -> UNCERTAIN 0.221 283
+SRR19256714 WGS Dendrobium sinominutiflorum | 5: MATCH Dendrobium sinominutiflorum | 6: as Dendrobium chrysanthum -> MISMATCH 0.029 1900
+SRR18136623 WGS Dendrobium hainanense | 5: MATCH Dendrobium hainanense | 6: as Dendrobium parciflorum -> UNCERTAIN 0.147 110
+SRR15694584 WGS Dendrobium comatum | 5: MATCH Dendrobium comatum | 6: as Dendrobium salaccense -> MISMATCH 0.023 1322
+SRR12513337 WGS Dendrobium wangliangii | 5: MATCH Dendrobium wangliangii | 6: as Dendrobium densiflorum -> MISMATCH 0.05 354
+Check 5 (no MISMATCH): {'WGS': [0, 43], 'RNA-Seq': [0, 17]} PASS
+Check 6 (>= 80% MISMATCH): {'WGS': [33, 43], 'RNA-Seq': [14, 14]} 47/57 PASS
