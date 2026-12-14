@@ -1795,7 +1795,9 @@ def scene(t):
     rgba = skia.kRGBA_8888_ColorType
     return surf.makeImageSnapshot().toarray(
         colorType=rgba
-    ), tsurf.makeImageSnapshot().toarray(colorType=rgba)
+    ), tsurf.makeImageSnapshot().toarray(
+        colorType=rgba, alphaType=skia.kPremul_AlphaType
+    )  # finish() wraps this layer as premultiplied; the default export is unpremultiplied
 
 
 # ---------------------------------------------------------------- finishing: motion blur, bloom, grade, vignette, grain
