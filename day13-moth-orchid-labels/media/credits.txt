@@ -1,0 +1,7 @@
+Photos (iNaturalist; licenses checked against the iNaturalist API on download by phal_video.py; they show the species, not the sampled plants):
+P. aphrodite, in the video and cover: (c) Pauline Carmel Joy Eje, some rights reserved (CC BY), observation 18856633
+P. pulcherrima, loaded by phal_video.py, not shown in this video: (c) Aubin NORMAND, some rights reserved (CC BY), observation 414136980
+Music: audio/bed.yaml (written for this video), played with FluidSynth 2.6.1 on the MuseScore_General SoundFont (MIT)
+Sound effects: audio/sfx.py and asset-gen asset-audio sfx (synthesized)
+Fonts: Lato (Łukasz Dziedzic), SIL Open Font License 1.1 (fonts/LICENSE)
+Analysis and video: Claude for Jaret Arnold
