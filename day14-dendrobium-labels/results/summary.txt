@@ -1,0 +1,38 @@
+Calls: {'MATCH': 1643, 'NOT_CALLABLE': 218, 'NO_CLOSE_REF': 213, 'UNLABELED': 134, 'UNCERTAIN': 86, 'MISMATCH': 24, 'AMBIGUOUS': 22, 'NOT_MAPPED': 4, 'UNTESTABLE': 3}
+Mislabel rate: 24/1753 = 1.4% [0.9, 2.0]
+BioProjects with >= 1 MISMATCH: 10/167 {'PRJNA596360': 9, 'PRJNA1245000': 4, 'PRJNA439150': 2, 'PRJNA1107703': 2, 'PRJNA1491142': 2, 'PRJNA330594': 1, 'PRJNA747120': 1, 'PRJNA822843': 1, 'PRJNA1194330': 1, 'PRJNA1489383': 1}
+officinale-labeled: 2/926 = 0.2% [0.1, 0.8]
+By library type (MATCH/MISMATCH/UNCERTAIN):
+  AMPLICON: 69/0/1
+  Hi-C: 3/0/1
+  OTHER: 3/0/1
+  RAD-Seq: 262/1/8
+  RNA-Seq: 1115/15/62
+  WGS: 191/8/13
+MISMATCH and LINKED samples:
+  MISMATCH SRR3932145 PRJNA330594 WGS Dendrobium lituiflorum -> Dendrobium aphyllum f 0.053 n 1056 dis 0.0112
+  MISMATCH SRR6869955 PRJNA439150 RNA-Seq Dendrobium officinale -> Dendrobium nobile f 0.004 n 119 dis 0.0051
+  MISMATCH SRR6869953 PRJNA439150 RNA-Seq Dendrobium officinale -> Dendrobium nobile f 0.008 n 150 dis 0.0051
+  MISMATCH SRR10758207 PRJNA596360 RNA-Seq Dendrobium nobile -> Dendrobium officinale f 0.000 n 163 dis 0.0028
+  MISMATCH SRR10758206 PRJNA596360 RNA-Seq Dendrobium nobile -> Dendrobium officinale f 0.001 n 177 dis 0.0028
+  MISMATCH SRR10758205 PRJNA596360 RNA-Seq Dendrobium nobile -> Dendrobium officinale f 0.001 n 204 dis 0.0022
+  MISMATCH SRR10758204 PRJNA596360 RNA-Seq Dendrobium nobile -> Dendrobium officinale f 0.001 n 151 dis 0.0025
+  MISMATCH SRR10758202 PRJNA596360 RNA-Seq Dendrobium nobile -> Dendrobium officinale f 0.001 n 133 dis 0.0027
+  MISMATCH SRR10758201 PRJNA596360 RNA-Seq Dendrobium nobile -> Dendrobium officinale f 0.001 n 135 dis 0.0026
+  MISMATCH SRR10758200 PRJNA596360 RNA-Seq Dendrobium nobile -> Dendrobium officinale f 0.001 n 223 dis 0.0029
+  MISMATCH SRR10758203 PRJNA596360 RNA-Seq Dendrobium nobile -> Dendrobium officinale f 0.001 n 214 dis 0.0029
+  MISMATCH SRR10758199 PRJNA596360 RNA-Seq Dendrobium nobile -> Dendrobium officinale f 0.000 n 214 dis 0.0032
+  MISMATCH SRR15171068 PRJNA747120 RAD-Seq Dendrobium nobile -> Dendrobium aphyllum f 0.014 n 463 dis 0.0167
+  MISMATCH SRR18635896 PRJNA822843 WGS Dendrobium brymerianum -> Dendrobium nobile f 0.020 n 851 dis 0.004
+  MISMATCH SRR29002513 PRJNA1107703 RNA-Seq Dendrobium lituiflorum -> Dendrobium fimbriatum f 0.010 n 565 dis 0.0063
+  MISMATCH SRR29002509 PRJNA1107703 RNA-Seq Dendrobium spatella -> Dendrobium terminale f 0.011 n 379 dis 0.0104
+  MISMATCH SRR31614518 PRJNA1194330 WGS Dendrobium chrysotoxum -> Dendrobium nobile f 0.043 n 398 dis 0.0063
+  MISMATCH SRR32941076 PRJNA1245000 WGS Dendrobium gratiosissimum -> Dendrobium polyanthum f 0.095 n 957 dis 0.0177
+  MISMATCH SRR32941110 PRJNA1245000 WGS Dendrobium stuposum -> Dendrobium christyanum f 0.078 n 889 dis 0.0199
+  MISMATCH SRR32941095 PRJNA1245000 WGS Dendrobium moschatum -> Dendrobium fimbriatum f 0.051 n 353 dis 0.0104
+  MISMATCH SRR32941088 PRJNA1245000 WGS Dendrobium crystallinum -> Dendrobium gratiosissimum f 0.032 n 715 dis 0.0074
+  MISMATCH SRR39445555 PRJNA1489383 WGS Dendrobium devonianum -> Dendrobium officinale f 0.017 n 902 dis 0.0046
+  MISMATCH SRR39500757 PRJNA1491142 RNA-Seq Dendrobium huoshanense -> Dendrobium officinale f 0.009 n 131 dis 0.0058
+  MISMATCH SRR39500752 PRJNA1491142 RNA-Seq Dendrobium huoshanense -> Dendrobium officinale f 0.003 n 117 dis 0.006
+Plastid mothers of UNLABELED samples: {'Dendrobium nobile': 26, 'Dendrobium officinale': 13, 'Dendrobium capillipes': 12, 'Dendrobium parishii': 8, 'Dendrobium thyrsiflorum': 4, 'Dendrobium lituiflorum': 4, 'Dendrobium chrysotoxum': 3, 'Dendrobium densiflorum': 3, 'Dendrobium moschatum': 3, 'Dendrobium chryseum': 3, 'Dendrobium fimbriatum': 3, 'Dendrobium chrysanthum': 3, 'Dendrobium findlayanum': 3, 'Dendrobium loddigesii': 3, 'Dendrobium aphyllum': 3, 'Dendrobium devonianum': 3, 'Dendrobium aduncum': 3, 'Dendrobium hercoglossum': 3, 'Dendrobium cariniferum': 3, 'Dendrobium crepidatum': 3, 'Dendrobium wardianum': 3, 'Dendrobium pendulum': 3, 'Dendrobium huoshanense': 3, 'Dendrobium crystallinum': 2, 'Dendrobium christyanum': 2, 'Dendrobium transparens': 2, 'Dendrobium moniliforme': 2, 'Dendrobium trigonopus': 2, 'Dendrobium jenkinsii': 1, 'Dendrobium hancockii': 1, 'Dendrobium linawianum': 1, 'Dendrobium kingianum': 1, 'Dendrobium strongylanthum': 1, 'Dendrobium heterocarpum': 1}
+Mixtures reported only (f_next >= 0.2 over >= 50 sites): 147

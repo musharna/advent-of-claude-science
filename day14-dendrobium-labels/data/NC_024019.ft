@@ -1,0 +1,1017 @@
+>Feature ref|NC_024019.1|
+69894	69781	gene
+100371	99567
+			gene	rps12
+			locus_tag	DEOF_Cp044
+			trans_splicing
+			exception	trans-splicing
+			db_xref	GeneID:19046951
+69894	69781	CDS
+100371	100140
+99592	99567
+			product	ribosomal protein S12
+			transl_table	11
+			protein_id	ref|YP_009026419.1|
+1157	96	gene
+			gene	psbA
+			locus_tag	DEOF_Cp001
+			db_xref	GeneID:19046824
+1157	96	CDS
+			product	photosystem II protein D1
+			transl_table	11
+			protein_id	ref|YP_009026420.1|
+4284	1409	gene
+			gene	trnK(uuu)
+			locus_tag	DEOF_Ct001
+			db_xref	GeneID:19046952
+4284	4248	tRNA
+1443	1409
+			product	tRNA-Lys
+3253	1718	gene
+			gene	matK
+			locus_tag	DEOF_Cp002
+			db_xref	GeneID:19046825
+3253	1718	CDS
+			product	maturase K
+			transl_table	11
+			protein_id	ref|YP_009026421.1|
+			note	ORF within trnK intron
+5960	4782	gene
+			gene	rps16
+			locus_tag	DEOF_Cp003
+			db_xref	GeneID:19046826
+5960	5921	CDS
+5029	4782
+			product	ribosomal protein S16
+			transl_table	11
+			protein_id	ref|YP_009026422.1|
+7061	6990	gene
+			gene	trnQ-UUG
+			locus_tag	DEOF_Ct002
+			db_xref	GeneID:19046827
+7061	6990	tRNA
+			product	tRNA-Gln
+7421	7606	gene
+			gene	psbK
+			locus_tag	DEOF_Cp004
+			db_xref	GeneID:19046828
+7421	7606	CDS
+			product	photosystem II protein K
+			transl_table	11
+			protein_id	ref|YP_009026423.1|
+8114	8224	gene
+			gene	psbI
+			locus_tag	DEOF_Cp005
+			db_xref	GeneID:19046829
+8114	8224	CDS
+			product	photosystem II protein I
+			transl_table	11
+			protein_id	ref|YP_009026424.1|
+8469	8375	gene
+			gene	trnS(gcu)
+			locus_tag	DEOF_Ct003
+			db_xref	GeneID:19046830
+8469	8375	tRNA
+			product	tRNA-Ser
+9529	10289	gene
+			gene	trnG(ucc)
+			locus_tag	DEOF_Ct004
+			db_xref	GeneID:19046831
+9529	9559	tRNA
+10231	10289
+			product	tRNA-Gly
+10332	10403	gene
+			gene	trnR(ucu)
+			locus_tag	DEOF_Ct005
+			db_xref	GeneID:19046832
+10332	10403	tRNA
+			product	tRNA-Arg
+12104	10581	gene
+			gene	atpA
+			locus_tag	DEOF_Cp006
+			db_xref	GeneID:19046833
+12104	10581	CDS
+			product	ATP synthase CF1 alpha subunit
+			transl_table	11
+			protein_id	ref|YP_009026425.1|
+			note	ATP synthase CF1 alpha chain; ATPase alpha subunit
+13657	12177	gene
+			gene	atpF
+			locus_tag	DEOF_Cp007
+			db_xref	GeneID:19046834
+13657	13513	CDS
+12586	12177
+			product	ATP synthase CF0 B subunit
+			transl_table	11
+			protein_id	ref|YP_009026426.1|
+			note	ATPase subunit I
+14041	13796	gene
+			gene	atpH
+			locus_tag	DEOF_Cp008
+			db_xref	GeneID:19046835
+14041	13796	CDS
+			product	AtpH
+			transl_table	11
+			protein_id	ref|YP_009026427.1|
+15526	14783	gene
+			gene	atpI
+			locus_tag	DEOF_Cp009
+			db_xref	GeneID:19046836
+15526	14783	CDS
+			product	ATP synthase CF0 A subunit
+			transl_table	11
+			protein_id	ref|YP_009026428.1|
+16527	15817	gene
+			gene	rps2
+			locus_tag	DEOF_Cp010
+			db_xref	GeneID:19046837
+16527	15817	CDS
+			product	ribosomal protein S2
+			transl_table	11
+			protein_id	ref|YP_009026429.1|
+			note	30S ribosomal protein S2
+20917	16757	gene
+			gene	rpoC2
+			locus_tag	DEOF_Cp011
+			db_xref	GeneID:19046838
+20917	16757	CDS
+			product	RNA polymerase beta'' subunit
+			transl_table	11
+			protein_id	ref|YP_009026430.1|
+			note	RNA polymerase beta'' chain; one of four subunits of the minimal PEP RNA polymerase
+23926	21105	gene
+			gene	rpoC1
+			locus_tag	DEOF_Cp012
+			db_xref	GeneID:19046839
+23926	23474	CDS
+22712	21105
+			product	RNA polymerase beta' subunit
+			transl_table	11
+			protein_id	ref|YP_009026431.1|
+			note	RNA polymerase beta' chain
+27144	23932	gene
+			gene	rpoB
+			locus_tag	DEOF_Cp013
+			note	RNA polymerase beta chain; one of four subunits of the minimal PEP RNA polymerase
+			db_xref	GeneID:19046840
+27144	23932	CDS
+			product	RNA polymerase beta subunit
+			transl_table	11
+			protein_id	ref|YP_009026432.1|
+28237	28307	gene
+			gene	trnC(gca)
+			locus_tag	DEOF_Ct006
+			db_xref	GeneID:19046841
+28237	28307	tRNA
+			product	tRNA-Cys
+29135	29224	gene
+			gene	petN
+			locus_tag	DEOF_Cp014
+			db_xref	GeneID:19046842
+29135	29224	CDS
+			product	cytochrome b6/f complex subunit VIII
+			transl_table	11
+			protein_id	ref|YP_009026433.1|
+			note	cytochrome b6/f complex subunit N
+30085	29981	gene
+			gene	psbM
+			locus_tag	DEOF_p015
+			db_xref	GeneID:19046843
+30085	29981	CDS
+			product	photosystem II protein M
+			transl_table	11
+			protein_id	ref|YP_009026434.1|
+31059	30986	gene
+			gene	trnD(guc)
+			locus_tag	DEOF_Ct007
+			db_xref	GeneID:19046844
+31059	30986	tRNA
+			product	tRNA-Asp
+31440	31357	gene
+			gene	trnY(gua)
+			locus_tag	DEOF_Ct008
+			db_xref	GeneID:19046845
+31440	31357	tRNA
+			product	tRNA-Tyr
+31572	31500	gene
+			gene	trnE(uuc)
+			locus_tag	DEOF_Ct009
+			db_xref	GeneID:19046846
+31572	31500	tRNA
+			product	tRNA-Glu
+32246	32317	gene
+			gene	trnT(ggu)
+			locus_tag	DEOF_Ct010
+			db_xref	GeneID:19046847
+32246	32317	tRNA
+			product	tRNA-Thr
+33319	34380	gene
+			gene	psbD
+			locus_tag	DEOF_Cp016
+			db_xref	GeneID:19046848
+33319	34380	CDS
+			product	photosystem II protein D2
+			transl_table	11
+			protein_id	ref|YP_009026435.1|
+34328	35749	gene
+			gene	psbC
+			locus_tag	DEOF_Cp017
+			db_xref	GeneID:19046849
+34328	35749	CDS
+			product	photosystem II 44 kDa protein
+			transl_table	11
+			protein_id	ref|YP_009026436.1|
+			note	PSII 43 kDa protein; CP43
+35975	35883	gene
+			gene	trnS(uga)
+			locus_tag	DEOF_Ct011
+			db_xref	GeneID:19046850
+35975	35883	tRNA
+			product	tRNA-Ser
+36210	36398	gene
+			gene	psbZ
+			locus_tag	DEOF_Cp018
+			db_xref	GeneID:19046851
+36210	36398	CDS
+			product	photosystem II protein Z
+			transl_table	11
+			protein_id	ref|YP_009026437.1|
+			note	photosystem II reaction center Z protein; YCF9
+36673	36743	gene
+			gene	trnG(gcc)
+			locus_tag	DEOF_Ct012
+			db_xref	GeneID:19046852
+36673	36743	tRNA
+			product	tRNA-Gly
+36998	36925	gene
+			gene	trnfM(cau)
+			locus_tag	DEOF_Ct013
+			db_xref	GeneID:19046853
+36998	36925	tRNA
+			product	tRNA-Met
+37464	37162	gene
+			gene	rps14
+			locus_tag	DEOF_Cp019
+			db_xref	GeneID:19046854
+37464	37162	CDS
+			product	ribosomal protein S14
+			transl_table	11
+			protein_id	ref|YP_009026438.1|
+			note	30S ribosomal protein S14
+39813	37609	gene
+			gene	psaB
+			locus_tag	DEOF_Cp020
+			db_xref	GeneID:19046855
+39813	37609	CDS
+			product	photosystem I P700 chlorophyll a apoprotein A2
+			transl_table	11
+			protein_id	ref|YP_009026439.1|
+			note	PSI P700 apoprotein A2; PsaB
+42091	39839	gene
+			gene	psaA
+			locus_tag	DEOF_Cp021
+			db_xref	GeneID:19046856
+42091	39839	CDS
+			product	photosystem I P700 chlorophyll a apoprotein A1
+			transl_table	11
+			protein_id	ref|YP_009026440.1|
+			note	PSI P700 apoprotein A1; PsaA
+44732	42771	gene
+			gene	ycf3
+			locus_tag	DEOF_Cp022
+			db_xref	GeneID:19046857
+44732	44609	CDS
+43887	43658
+42923	42771
+			product	Ycf3
+			transl_table	11
+			protein_id	ref|YP_009026441.1|
+			note	photosystem I assembly protein Ycf3
+45292	45378	gene
+			gene	trnS(gga)
+			locus_tag	DEOF_Ct014
+			db_xref	GeneID:19046858
+45292	45378	tRNA
+			product	tRNA-Ser
+46289	45684	gene
+			gene	rps4
+			locus_tag	DEOF_Cp023
+			db_xref	GeneID:19046859
+46289	45684	CDS
+			product	ribosomal protein S4
+			transl_table	11
+			protein_id	ref|YP_009026442.1|
+46707	46635	gene
+			gene	trnT(ugu)
+			locus_tag	DEOF_Ct015
+			db_xref	GeneID:19046860
+46707	46635	tRNA
+			product	tRNA-Thr
+47393	48275	gene
+			gene	trnL(uaa)
+			locus_tag	DEOF_Ct016
+			db_xref	GeneID:19046861
+47393	47427	tRNA
+48226	48275
+			product	tRNA-Leu
+48660	48732	gene
+			gene	trnF(gaa)
+			locus_tag	DEOF_Ct017
+			db_xref	GeneID:19046862
+48660	48732	tRNA
+			product	tRNA-Phe
+49829	49377	gene
+			gene	ndhJ
+			locus_tag	DEOF_Cp024
+			pseudo
+			note	NADH dehydrogenase subunit J; may undergo RNA editing
+			db_xref	GeneID:19046863
+51263	50607	gene
+			gene	trnV(uac)
+			locus_tag	DEOF_Ct018
+			db_xref	GeneID:19046864
+51263	51225	tRNA
+50643	50607
+			product	tRNA-Val
+51439	51511	gene
+			gene	trnM(cau)
+			locus_tag	DEOF_Ct019
+			db_xref	GeneID:19046865
+51439	51511	tRNA
+			product	tRNA-Met
+52101	51697	gene
+			gene	atpE
+			locus_tag	DEOF_Cp025
+			db_xref	GeneID:19046866
+52101	51697	CDS
+			product	ATP synthase CF1 epsilon subunit
+			transl_table	11
+			protein_id	ref|YP_009026443.1|
+			note	ATP synthase epsilon chain
+53594	52098	gene
+			gene	atpB
+			locus_tag	DEOF_Cp026
+			db_xref	GeneID:19046867
+53594	52098	CDS
+			product	ATP synthase CF1 beta subunit
+			transl_table	11
+			protein_id	ref|YP_009026444.1|
+			note	ATPase beta chain
+54634	56106	gene
+			gene	rbcL
+			locus_tag	DEOF_Cp027
+			db_xref	GeneID:19046868
+54634	56106	CDS
+			product	ribulose-1,5-bisphosphate carboxylase/oxygenase large subunit
+			transl_table	11
+			protein_id	ref|YP_009026445.1|
+			note	RuBisCO large subunit
+56962	58410	gene
+			gene	accD
+			locus_tag	DEOF_Cp028
+			db_xref	GeneID:19046869
+56962	58410	CDS
+			product	AccD
+			transl_table	11
+			protein_id	ref|YP_009026446.1|
+59186	59296	gene
+			gene	psaI
+			locus_tag	DEOF_Cp029
+			db_xref	GeneID:19046870
+59186	59296	CDS
+			product	PSI reaction centre subunit VIII
+			transl_table	11
+			protein_id	ref|YP_009026447.1|
+			note	psaI; photosystem I subunit VIII
+59689	60243	gene
+			gene	ycf4
+			locus_tag	DEOF_Cp030
+			db_xref	GeneID:19046871
+59689	60243	CDS
+			product	Ycf4
+			transl_table	11
+			protein_id	ref|YP_009026448.1|
+60970	61659	gene
+			gene	cemA
+			gene_syn	ycf10
+			locus_tag	DEOF_Cp031
+			db_xref	GeneID:19046872
+60970	61659	CDS
+			product	envelope membrane protein
+			transl_table	11
+			protein_id	ref|YP_009026449.1|
+			note	heme-binding protein
+61895	62857	gene
+			gene	petA
+			locus_tag	DEOF_Cp032
+			db_xref	GeneID:19046873
+61895	62857	CDS
+			product	cytochrome f
+			transl_table	11
+			protein_id	ref|YP_009026450.1|
+			note	apocytochrome f precursor; component of cytochrome b6/f complex
+63997	63875	gene
+			gene	psbJ
+			locus_tag	DEOF_Cp033
+			db_xref	GeneID:19046874
+63997	63875	CDS
+			product	photosystem II protein J
+			transl_table	11
+			protein_id	ref|YP_009026451.1|
+			note	photosystem II reaction center subunit X
+64234	64118	gene
+			gene	psbL
+			locus_tag	DEOF_Cp034
+			db_xref	GeneID:19046875
+64234	64118	CDS
+			product	photosystem II protein L
+			transl_table	11
+			protein_id	ref|YP_009026452.1|
+			note	PSII reaction center subunit XII
+64376	64257	gene
+			gene	psbF
+			locus_tag	DEOF_Cp035
+			db_xref	GeneID:19046876
+64376	64257	CDS
+			product	photosystem II reaction center subunit VI
+			transl_table	11
+			protein_id	ref|YP_009026453.1|
+64638	64387	gene
+			gene	psbE
+			locus_tag	DEOF_Cp036
+			db_xref	GeneID:19046877
+64638	64387	CDS
+			product	photosystem II protein V
+			transl_table	11
+			protein_id	ref|YP_009026454.1|
+			note	cytochrome b559 alpha subunit
+65789	65884	gene
+			gene	petL
+			locus_tag	DEOF_Cp037
+			db_xref	GeneID:19046878
+65789	65884	CDS
+			product	cyt b6/f complex subunit VI
+			prot_desc	Ycf7
+			transl_table	11
+			protein_id	ref|YP_009026455.1|
+			note	petL; cytochrome b6/f complex subunit VI
+66074	66187	gene
+			gene	petG
+			locus_tag	DEOF_Cp038
+			db_xref	GeneID:19046879
+66074	66187	CDS
+			product	cytochrome b6/f complex subunit V
+			transl_table	11
+			protein_id	ref|YP_009026456.1|
+			note	cytochrome B6-F complex subunit 5; required for the either the stability or assembly of the cytochrome b6/f complex
+66379	66306	gene
+			gene	trnW(cca)
+			locus_tag	DEOF_Ct020
+			db_xref	GeneID:19046880
+66379	66306	tRNA
+			product	tRNA-Trp
+66621	66548	gene
+			gene	trnP(ugg)
+			locus_tag	DEOF_Ct021
+			db_xref	GeneID:19046881
+66621	66548	tRNA
+			product	tRNA-Pro
+66962	67090	gene
+			gene	psaJ
+			locus_tag	DEOF_Cp039
+			db_xref	GeneID:19046882
+66962	67090	CDS
+			product	photosystem I subunit IX
+			transl_table	11
+			protein_id	ref|YP_009026457.1|
+67680	67880	gene
+			gene	rpl33
+			locus_tag	DEOF_Cp040
+			db_xref	GeneID:19046883
+67680	67880	CDS
+			product	ribosomal protein L33
+			transl_table	11
+			protein_id	ref|YP_009026458.1|
+68070	68375	gene
+			gene	rps18
+			locus_tag	DEOF_Cp041
+			db_xref	GeneID:19046884
+68070	68375	CDS
+			product	ribosomal protein S18
+			transl_table	11
+			protein_id	ref|YP_009026459.1|
+			note	30S ribosomal protein S18
+69008	68634	gene
+			gene	rpl20
+			locus_tag	DEOF_Cp042
+			db_xref	GeneID:19046885
+69008	68634	CDS
+			product	ribosomal protein L20
+			transl_table	11
+			protein_id	ref|YP_009026460.1|
+			note	50S ribosomal protein L20
+69894	69781	gene
+136960	137764
+			gene	rps12
+			locus_tag	DEOF_Cp043
+			trans_splicing
+			exception	trans-splicing
+			db_xref	GeneID:19046886
+69894	69781	CDS
+136960	137191
+137739	137764
+			product	ribosomal protein S12
+			transl_table	11
+			protein_id	ref|YP_009026461.1|
+			trans_splicing
+			exception	trans-splicing
+72269	70049	gene
+			gene	clpP
+			locus_tag	DEOF_Cp045
+			db_xref	GeneID:19046887
+72269	72199	CDS
+71243	70952
+70279	70049
+			product	ATP-dependent Clp protease proteolytic subunit
+			transl_table	11
+			protein_id	ref|YP_009026462.1|
+72988	74514	gene
+			gene	psbB
+			locus_tag	DEOF_Cp046
+			db_xref	GeneID:19046888
+72988	74514	CDS
+			product	photosystem II 47 kDa protein
+			transl_table	11
+			protein_id	ref|YP_009026463.1|
+			note	photosystem II P680 chlorophyll A apoprotein; PSII 47 kDa protein
+75007	75108	gene
+			gene	psbT
+			locus_tag	DEOF_Cp047
+			db_xref	GeneID:19046889
+75007	75108	CDS
+			product	photosystem II protein T
+			transl_table	11
+			protein_id	ref|YP_009026464.1|
+75308	75177	gene
+			gene	psbN
+			locus_tag	DEOF_Cp048
+			db_xref	GeneID:19046890
+75308	75177	CDS
+			product	photosystem II protein N
+			transl_table	11
+			protein_id	ref|YP_009026465.1|
+			note	photosystem II reaction center N protein
+75420	75641	gene
+			gene	psbH
+			locus_tag	DEOF_Cp049
+			db_xref	GeneID:19046891
+75420	75641	CDS
+			product	photosystem II protein H
+			transl_table	11
+			protein_id	ref|YP_009026466.1|
+			note	photosystem II reaction center protein H;photosystem II phosphoprotein
+75818	77192	gene
+			gene	petB
+			locus_tag	DEOF_Cp050
+			db_xref	GeneID:19046892
+75818	75823	CDS
+76551	77192
+			product	cytochrome b6
+			transl_table	11
+			protein_id	ref|YP_009026467.1|
+77378	78731	gene
+			gene	petD
+			locus_tag	DEOF_Cp051
+			db_xref	GeneID:19046893
+77378	77385	CDS
+78248	78731
+			product	cytochrome b6/f complex subunit IV
+			transl_table	11
+			protein_id	ref|YP_009026468.1|
+			note	cytochrome b6/f complex subunit 4
+79928	78909	gene
+			gene	rpoA
+			locus_tag	DEOF_Cp052
+			db_xref	GeneID:19046894
+79928	78909	CDS
+			product	RNA polymerase alpha subunit
+			transl_table	11
+			protein_id	ref|YP_009026469.1|
+			note	RNA polymerase alpha chain
+80428	80012	gene
+			gene	rps11
+			locus_tag	DEOF_Cp053
+			db_xref	GeneID:19046895
+80428	80012	CDS
+			product	ribosomal protein S11
+			transl_table	11
+			protein_id	ref|YP_009026470.1|
+			note	30S ribosomal protein S11
+80706	80593	gene
+			gene	rpl36
+			gene_syn	secX
+			locus_tag	DEOF_Cp054
+			db_xref	GeneID:19046896
+80706	80593	CDS
+			product	ribosomal protein L36
+			transl_table	11
+			protein_id	ref|YP_009026471.1|
+			note	50S ribosomal protein L36
+81057	80824	gene
+			gene	infA
+			locus_tag	DEOF_Cp055
+			db_xref	GeneID:19046897
+81057	80824	CDS
+			product	translation initiation factor 1
+			transl_table	11
+			protein_id	ref|YP_009026472.1|
+81566	81171	gene
+			gene	rps8
+			locus_tag	DEOF_Cp056
+			db_xref	GeneID:19046898
+81566	81171	CDS
+			product	ribosomal protein S8
+			transl_table	11
+			protein_id	ref|YP_009026473.1|
+			note	30S ribosomal protein S8
+82158	81790	gene
+			gene	rpl14
+			locus_tag	DEOF_Cp057
+			db_xref	GeneID:19046899
+82158	81790	CDS
+			product	ribosomal protein L14
+			transl_table	11
+			protein_id	ref|YP_009026474.1|
+			note	50S ribosomal protein L14
+83897	82295	gene
+			gene	rpl16
+			locus_tag	DEOF_Cp058
+			db_xref	GeneID:19046900
+83897	83889	CDS
+82693	82295
+			product	ribosomal protein L16
+			transl_table	11
+			protein_id	ref|YP_009026475.1|
+84736	84080	gene
+			gene	rps3
+			locus_tag	DEOF_Cp059
+			db_xref	GeneID:19046901
+84736	84080	CDS
+			product	ribosomal protein S3
+			transl_table	11
+			protein_id	ref|YP_009026476.1|
+			note	30S ribosomal protein S3
+85146	84781	gene
+			gene	rpl22
+			locus_tag	DEOF_Cp060
+			db_xref	GeneID:19046902
+85146	84781	CDS
+			product	ribosomal protein L22
+			transl_table	11
+			protein_id	ref|YP_009026477.1|
+85634	85356	gene
+			gene	rps19
+			locus_tag	DEOF_Cp061
+			db_xref	GeneID:19046903
+85634	85356	CDS
+			product	ribosomal protein S19
+			transl_table	11
+			protein_id	ref|YP_009026478.1|
+			note	30S ribosomal protein S19
+85758	85831	gene
+			gene	trnH(gug)
+			locus_tag	DEOF_Ct022
+			db_xref	GeneID:19046904
+85758	85831	tRNA
+			product	tRNA-His
+87383	85875	gene
+			gene	rpl2
+			locus_tag	DEOF_Cp062
+			db_xref	GeneID:19046905
+87383	86993	CDS
+86305	85875
+			product	ribosomal protein L2
+			transl_table	11
+			protein_id	ref|YP_009026479.1|
+			note	50S ribosomal protein L2
+			exception	RNA editing
+87671	87402	gene
+			gene	rpl23
+			locus_tag	DEOF_Cp063
+			db_xref	GeneID:19046906
+87671	87402	CDS
+			product	ribosomal protein L23
+			transl_table	11
+			protein_id	ref|YP_009026480.1|
+			note	50S ribosomal protein L23
+87910	87837	gene
+			gene	trnI(cau)
+			locus_tag	DEOF_Ct023
+			db_xref	GeneID:19046907
+87910	87837	tRNA
+			product	tRNA-Ile
+87979	94848	gene
+			gene	ycf2
+			locus_tag	DEOF_Cp064
+			db_xref	GeneID:19046908
+87979	94848	CDS
+			product	Ycf2
+			transl_table	11
+			protein_id	ref|YP_009026481.1|
+			note	hypothetical protein RF2
+95907	95827	gene
+			gene	trnL(caa)
+			locus_tag	DEOF_Ct024
+			db_xref	GeneID:19046909
+95907	95827	tRNA
+			product	tRNA-Leu
+98717	96486	gene
+			gene	ndhB
+			locus_tag	DEOF_Cp065
+			db_xref	GeneID:19046910
+98717	97941	CDS
+97241	96486
+			product	NADH dehydrogenase subunit 2
+			transl_table	11
+			protein_id	ref|YP_009026482.1|
+99508	99041	gene
+			gene	rps7
+			locus_tag	DEOF_Cp066
+			db_xref	GeneID:19046911
+99508	99041	CDS
+			product	ribosomal protein S7
+			transl_table	11
+			protein_id	ref|YP_009026483.1|
+			note	30S ribosomal protein S7
+102336	102407	gene
+			gene	trnV(gac)
+			locus_tag	DEOF_Ct025
+			db_xref	GeneID:19046912
+102336	102407	tRNA
+			product	tRNA-Val
+102637	104115	gene
+			gene	rrn16
+			locus_tag	DEOF_Cr001
+			db_xref	GeneID:19046913
+102637	104115	rRNA
+			product	16S ribosomal RNA
+104418	105433	gene
+			gene	trnI(gau)
+			locus_tag	DEOF_Ct026
+			db_xref	GeneID:19046914
+104418	104454	tRNA
+105399	105433
+			product	tRNA-Ile
+105498	106371	gene
+			gene	trnA(ugc)
+			locus_tag	DEOF_Ct027
+			db_xref	GeneID:19046915
+105498	105535	tRNA
+106337	106371
+			product	tRNA-Ala
+106517	109323	gene
+			gene	rrn23
+			locus_tag	DEOF_Cr002
+			db_xref	GeneID:19046916
+106517	109323	rRNA
+			product	23S ribosomal RNA
+109423	109525	gene
+			gene	rrn4.5
+			locus_tag	DEOF_Cr003
+			db_xref	GeneID:19046917
+109423	109525	rRNA
+			product	4.5S ribosomal RNA
+109738	109858	gene
+			gene	rrn5
+			locus_tag	DEOF_Cr004
+			db_xref	GeneID:19046918
+109738	109858	rRNA
+			product	5S ribosomal RNA
+110093	110166	gene
+			gene	trnR(acg)
+			locus_tag	DEOF_Ct028
+			db_xref	GeneID:19046919
+110093	110166	tRNA
+			product	tRNA-Arg
+110773	110702	gene
+			gene	trnN(guu)
+			locus_tag	DEOF_Ct029
+			db_xref	GeneID:19046920
+110773	110702	tRNA
+			product	tRNA-Asn
+112420	111411	gene
+			gene	ndhF
+			locus_tag	DEOF_Cp067
+			pseudo
+			note	NADH dehydrogenase subunit 5
+			db_xref	GeneID:19046921
+113024	113197	gene
+			gene	rpl32
+			locus_tag	DEOF_Cp068
+			db_xref	GeneID:19046922
+113024	113197	CDS
+			product	ribosomal protein L32
+			transl_table	11
+			protein_id	ref|YP_009026484.1|
+113942	114021	gene
+			gene	trnL(uag)
+			locus_tag	DEOF_Ct030
+			db_xref	GeneID:19046923
+113942	114021	tRNA
+			product	tRNA-Leu
+114156	115121	gene
+			gene	ccsA
+			gene_syn	ycf5
+			locus_tag	DEOF_Cp069
+			db_xref	GeneID:19046924
+114156	115121	CDS
+			product	cytochrome c biogenesis protein
+			transl_table	11
+			protein_id	ref|YP_009026485.1|
+116449	115404	gene
+			gene	ndhD
+			locus_tag	DEOF_Cp070
+			pseudo
+			note	NADH dehydrogenase subunit 4; may undergo RNA editing
+			db_xref	GeneID:19046925
+116827	116582	gene
+			gene	psaC
+			locus_tag	DEOF_Cp071
+			db_xref	GeneID:19046926
+116827	116582	CDS
+			product	photosystem I subunit VII
+			transl_table	11
+			protein_id	ref|YP_009026486.1|
+			note	photosystem I iron-sulfur center; 9 kDa protein
+117621	117337	gene
+			gene	ndhE
+			locus_tag	DEOF_Cp072
+			pseudo
+			note	NADH dehydrogenase subunit 4L
+			db_xref	GeneID:19046927
+118010	117813	gene
+			gene	ndhG
+			locus_tag	DEOF_Cp073
+			pseudo
+			note	NADH dehydrogenase subunit 6
+			db_xref	GeneID:19046928
+118721	118170	gene
+			gene	ndhA
+			locus_tag	DEOF_Cp074
+			pseudo
+			note	NADH dehydrogenase subunit 1
+			db_xref	GeneID:19046929
+119905	118723	gene
+			gene	ndhH
+			locus_tag	DEOF_Cp075
+			pseudo
+			note	NADH dehydrogenase subunit 7
+			db_xref	GeneID:19046930
+120334	120062	gene
+			gene	rps15
+			locus_tag	DEOF_Cp076
+			db_xref	GeneID:19046931
+120334	120062	CDS
+			product	ribosomal protein S15
+			transl_table	11
+			protein_id	ref|YP_009026487.1|
+126232	120713	gene
+			gene	ycf1
+			locus_tag	DEOF_Cp077
+			db_xref	GeneID:19046932
+126232	120713	CDS
+			product	Ycf1
+			transl_table	11
+			protein_id	ref|YP_009026488.1|
+126558	126629	gene
+			gene	trnN(guu)
+			locus_tag	DEOF_Ct031
+			db_xref	GeneID:19046933
+126558	126629	tRNA
+			product	tRNA-Asn
+127238	127165	gene
+			gene	trnR(acg)
+			locus_tag	DEOF_Ct032
+			db_xref	GeneID:19046934
+127238	127165	tRNA
+			product	tRNA-Arg
+127593	127473	gene
+			gene	rrn5
+			locus_tag	DEOF_Cr005
+			note	5S ribosomal RNA
+			db_xref	GeneID:19046935
+127593	127473	rRNA
+			product	5S ribosomal RNA
+127908	127806	gene
+			gene	rrn4.5
+			locus_tag	DEOF_Cr006
+			db_xref	GeneID:19046936
+127908	127806	rRNA
+			product	4.5S ribosomal RNA
+130814	128008	gene
+			gene	rrn23
+			locus_tag	DEOF_Cr007
+			db_xref	GeneID:19046937
+130814	128008	rRNA
+			product	23S ribosomal RNA
+131833	130960	gene
+			gene	trnA(ugc)
+			locus_tag	DEOF_Ct033
+			db_xref	GeneID:19046938
+131833	131796	tRNA
+130994	130960
+			product	tRNA-Ala
+132913	131898	gene
+			gene	trnI(gau)
+			locus_tag	DEOF_Ct034
+			db_xref	GeneID:19046939
+132913	132877	tRNA
+131932	131898
+			product	tRNA-Ile
+134694	133216	gene
+			gene	rrn16
+			locus_tag	DEOF_Cr008
+			db_xref	GeneID:19046940
+134694	133216	rRNA
+			product	16S ribosomal RNA
+134995	134924	gene
+			gene	trnV(gac)
+			locus_tag	DEOF_Ct035
+			db_xref	GeneID:19046941
+134995	134924	tRNA
+			product	tRNA-Val
+137823	138290	gene
+			gene	rps7
+			locus_tag	DEOF_Cp078
+			db_xref	GeneID:19046942
+137823	138290	CDS
+			product	ribosomal protein S7
+			transl_table	11
+			protein_id	ref|YP_009026489.1|
+			note	30S ribosomal protein S7
+138614	140845	gene
+			gene	ndhB
+			locus_tag	DEOF_Cp079
+			db_xref	GeneID:19046943
+138614	139390	CDS
+140090	140845
+			product	NADH dehydrogenase subunit 2
+			transl_table	11
+			protein_id	ref|YP_009026490.1|
+141424	141504	gene
+			gene	trnL(caa)
+			locus_tag	DEOF_Ct036
+			db_xref	GeneID:19046944
+141424	141504	tRNA
+			product	tRNA-Leu
+149352	142483	gene
+			gene	ycf2
+			locus_tag	DEOF_Cp080
+			db_xref	GeneID:19046945
+149352	142483	CDS
+			product	Ycf2
+			transl_table	11
+			protein_id	ref|YP_009026491.1|
+			note	hypothetical protein RF2
+149494	149421	gene
+			gene	trnI(cau)
+			locus_tag	DEOF_Ct037
+			db_xref	GeneID:19046946
+149494	149421	tRNA
+			product	tRNA-Ile
+149660	149929	gene
+			gene	rpl23
+			locus_tag	DEOF_Cp081
+			db_xref	GeneID:19046947
+149660	149929	CDS
+			product	ribosomal protein L23
+			transl_table	11
+			protein_id	ref|YP_009026492.1|
+			note	50S ribosomal protein L23
+149948	151456	gene
+			gene	rpl2
+			locus_tag	DEOF_Cp082
+			db_xref	GeneID:19046948
+149948	150338	CDS
+151026	151456
+			product	ribosomal protein L2
+			transl_table	11
+			protein_id	ref|YP_009026493.1|
+			note	50S ribosomal protein L2
+			exception	RNA editing
+151573	151500	gene
+			gene	trnH(gug)
+			locus_tag	DEOF_Ct038
+			db_xref	GeneID:19046949
+151573	151500	tRNA
+			product	tRNA-His
+151697	151975	gene
+			gene	rps19
+			locus_tag	DEOF_Cp083
+			db_xref	GeneID:19046950
+151697	151975	CDS
+			product	ribosomal protein S19
+			transl_table	11
+			protein_id	ref|YP_009026494.1|
+			note	30S ribosomal protein S19
+

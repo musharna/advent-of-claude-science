@@ -1,0 +1,198 @@
+{
+ "duration": 29.95,
+ "cues": [
+  {
+   "t": 0.5,
+   "kind": "read_snap"
+  },
+  {
+   "t": 0.583,
+   "kind": "read_snap"
+  },
+  {
+   "t": 0.667,
+   "kind": "read_snap"
+  },
+  {
+   "t": 0.75,
+   "kind": "read_snap"
+  },
+  {
+   "t": 0.833,
+   "kind": "read_snap"
+  },
+  {
+   "t": 0.917,
+   "kind": "read_snap"
+  },
+  {
+   "t": 1.0,
+   "kind": "read_snap"
+  },
+  {
+   "t": 1.083,
+   "kind": "read_snap"
+  },
+  {
+   "t": 1.167,
+   "kind": "read_snap"
+  },
+  {
+   "t": 1.25,
+   "kind": "read_snap"
+  },
+  {
+   "t": 1.333,
+   "kind": "read_snap"
+  },
+  {
+   "t": 1.417,
+   "kind": "read_snap"
+  },
+  {
+   "t": 1.5,
+   "kind": "read_snap"
+  },
+  {
+   "t": 1.583,
+   "kind": "read_snap"
+  },
+  {
+   "t": 1.667,
+   "kind": "read_snap"
+  },
+  {
+   "t": 1.75,
+   "kind": "read_snap"
+  },
+  {
+   "t": 1.833,
+   "kind": "read_snap"
+  },
+  {
+   "t": 1.917,
+   "kind": "read_snap"
+  },
+  {
+   "t": 2.0,
+   "kind": "read_snap"
+  },
+  {
+   "t": 2.083,
+   "kind": "read_snap"
+  },
+  {
+   "t": 2.167,
+   "kind": "read_snap"
+  },
+  {
+   "t": 2.25,
+   "kind": "read_snap"
+  },
+  {
+   "t": 2.333,
+   "kind": "read_snap"
+  },
+  {
+   "t": 2.417,
+   "kind": "read_snap"
+  },
+  {
+   "t": 3.4,
+   "kind": "whoosh_start"
+  },
+  {
+   "t": 5.4,
+   "kind": "whoosh_end"
+  },
+  {
+   "t": 6.4,
+   "kind": "light_24",
+   "db": -4
+  },
+  {
+   "t": 7.3,
+   "kind": "callout",
+   "db": -4
+  },
+  {
+   "t": 8.15,
+   "kind": "whoosh_start"
+  },
+  {
+   "t": 8.45,
+   "kind": "tile_tint"
+  },
+  {
+   "t": 8.85,
+   "kind": "tile_photo"
+  },
+  {
+   "t": 9.25,
+   "kind": "whoosh_end"
+  },
+  {
+   "t": 11.05,
+   "kind": "whoosh_start"
+  },
+  {
+   "t": 12.3,
+   "kind": "callout"
+  },
+  {
+   "t": 12.45,
+   "kind": "whoosh_end"
+  },
+  {
+   "t": 13.2,
+   "kind": "callout"
+  },
+  {
+   "t": 14.2,
+   "kind": "reveal_chloroplasts"
+  },
+  {
+   "t": 15.7,
+   "kind": "bar_fill"
+  },
+  {
+   "t": 17.7,
+   "kind": "punchline",
+   "db": 6
+  },
+  {
+   "t": 20.45,
+   "kind": "numbers"
+  },
+  {
+   "t": 21.05,
+   "kind": "whoosh_start"
+  },
+  {
+   "t": 21.3,
+   "kind": "light_24",
+   "db": -4
+  },
+  {
+   "t": 22.05,
+   "kind": "tile_rings"
+  },
+  {
+   "t": 22.45,
+   "kind": "whoosh_end"
+  },
+  {
+   "t": 23.8,
+   "kind": "whoosh_start"
+  },
+  {
+   "t": 24.1,
+   "kind": "reveal_close",
+   "db": -6
+  },
+  {
+   "t": 24.9,
+   "kind": "whoosh_end"
+  }
+ ]
+}

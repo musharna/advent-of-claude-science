@@ -1,0 +1,62 @@
+# Music bed for the orchid dive video. D major, 96 BPM, 24 bars = 60 s.
+title: Mother Line
+tempo: 96
+meter: 4/4
+key: D
+unit: 1/8
+tracks:
+  - name: arp
+    instrument: pluck
+    gain: 0.55
+    pan: 0.2
+    abc: >-
+      D A d f a f d A | B, F B d f d B F | G, D G B d B G D | A, E A c e c A E |
+      D A d f a f d A | B, F B d f d B F | G, D G B d B G D | A, E A c e c A E |
+      D A d f a f d A | B, F B d f d B F | G, D G B d B G D | A, E A c e c A E |
+      D A d f a f d A | B, F B d f d B F | z8 | A, E A c e c A E |
+      D A d f a f d A | B, F B d f d B F | G, D G B d B G D | A, E A c e c A E |
+      D A d f a f d A | B, F B d f d B F | G, D G B d B G D | [DFAd]8 |
+  - name: pad
+    instrument: pad
+    gain: 0.4
+    pan: 0
+    abc: >-
+      z8 | z8 | [G,B,DF]8 | [A,DEA]8 |
+      [DFAc]8 | [B,DFA]8 | [G,B,DF]8 | [A,DEA]8 |
+      [DFAc]8 | [B,DFA]8 | [G,B,DF]8 | [A,DEA]8 |
+      [DFAc]8 | [B,DFA]8 | [G,B,DF]8 | [A,DEA]8 |
+      [DFAc]8 | [B,DFA]8 | [G,B,DF]8 | [A,DEA]8 |
+      [DFAc]8 | [B,DFA]8 | [G,B,DF]8 | [DFAc]8 |
+  - name: bass
+    instrument: saw_bass
+    gain: 0.55
+    pan: 0
+    abc: >-
+      z8 | z8 | z8 | z8 |
+      z8 | z8 | G,,4 G,,2 D,2 | A,,4 A,,2 E,2 |
+      D,4 D,2 A,,2 | B,,4 B,,2 F,2 | G,,4 G,,2 D,2 | A,,4 A,,2 E,2 |
+      D,4 D,2 A,,2 | B,,4 B,,2 F,2 | z8 | A,,4 A,,2 E,2 |
+      D,4 D,2 A,,2 | B,,4 B,,2 F,2 | G,,4 G,,2 D,2 | A,,4 A,,2 E,2 |
+      D,4 D,2 A,,2 | z8 | z8 | D,8 |
+  - name: keys
+    instrument: epiano
+    gain: 0.35
+    pan: -0.25
+    abc: >-
+      z8 | z8 | z8 | z8 |
+      z8 | z8 | [DGB]3 [DGB]3 [DGB]2 | [CEA]3 [CEA]3 [CEA]2 |
+      [FAc]3 [FAc]3 [FAc]2 | [DFB]3 [DFB]3 [DFB]2 | [DGB]3 [DGB]3 [DGB]2 | [CEA]3 [CEA]3 [CEA]2 |
+      [FAc]3 [FAc]3 [FAc]2 | [DFB]3 [DFB]3 [DFB]2 | z8 | [CEA]3 [CEA]3 [CEA]2 |
+      [FAc]3 [FAc]3 [FAc]2 | [DFB]3 [DFB]3 [DFB]2 | [DGB]3 [DGB]3 [DGB]2 | [CEA]3 [CEA]3 [CEA]2 |
+      [FAc]3 [FAc]3 [FAc]2 | z8 | z8 | z8 |
+  - name: drums
+    instrument: drums
+    gain: 0.35
+    pan: 0
+    abc: >-
+      z8 | z8 | z8 | z8 |
+      z8 | z8 | z ^F z ^F z ^F z ^F | z ^F z ^F z ^F z ^F |
+      z ^F z ^F z ^F z ^F | z ^F z ^F z ^F z ^F | z ^F z ^F z ^F z ^F | z ^F z ^F z ^F z ^F |
+      z ^F z ^F z ^F z ^F | z ^F z ^F z ^F z ^F | z8 | C ^F z ^F C ^F z ^F |
+      C ^F z ^F C ^F z ^F | C ^F z ^F C ^F z ^F | C ^F z ^F C ^F z ^F | C ^F z ^F C ^F z ^F |
+      C ^F z ^F C ^F z ^F | z8 | z8 | z8 |
