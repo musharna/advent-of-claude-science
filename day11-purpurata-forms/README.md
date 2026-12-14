@@ -4,11 +4,11 @@ Growers sort *Cattleya purpurata* and *C. intermedia* into named forms by lip co
 sanguinea, coerulea, flammea, aquinii...). This trains classifiers on Flickr photos named by the people who
 posted them, then tests them once on photos of award, show and garden plants from other sources.
 
-![Post still](media/forms_bars.png)
+![The map step of the video](media/explainer_learn.png)
 
 ![Balanced accuracy, Flickr cross-validation vs held-out test plants](fig/accuracy.png)
 
-Video: [`media/forms.mp4`](media/forms.mp4).
+Video: [`media/explainer.mp4`](media/explainer.mp4), how the lip-color model was trained and tested, in five steps.
 
 ## Data
 
@@ -59,7 +59,7 @@ Earlier runs: `PREREG.md`/`RESULTS.md` (2,903 photos), `PREREG_U2b.md`/`RESULTS_
 | `scripts/preds_confirm.py` | Per-photo lip-color calls (`results/preds_confirm_lipcolor.csv`), checked against the scored run |
 | `results/` | All results JSON; `results_confirm.json` is the held-out test |
 | `fig/` | `make_csv.py` → `accuracy.csv`; `fig_accuracy.R <../theme_lobelia.R>` → `accuracy.png` |
-| `media/make_media.py` | Post video and stills; downloads its photos (6 lip close-ups, the 10 Smithsonian lip-color test photos) and checks their licenses; tag font Kalam in `media/fonts/` (SIL OFL) |
+| `media/fetch_photos.py` → `mapdata.py` → `explainer.py` | Post video and stills: downloads the 4 shown photos and checks their licenses; refits the lip-color model (reproduces all 195 scored calls) and projects photos to the video's 2-D map (`media/data/`); draws the video. Fonts Inter and IBM Plex Mono in `media/fonts/` (SIL OFL) |
 
 Python 3.11 with scikit-learn 1.9, numpy 2.4; R 4.5 with ggplot2 4.0; skia-python 144. Scripts are as run and
 read photos, embeddings and model weights from local paths.
@@ -68,6 +68,8 @@ read photos, embeddings and model weights from local paths.
 
 - PREREG and RESULTS files are kept as written and name scripts without `scripts/`.
 - AOS, CAOB and most Flickr photos are all rights reserved: used for analysis only, not shown or shared.
+- The video's map is a 2-D view (LDA of the model's 128 numbers) drawn to separate the names; for 59 of 195
+  test photos its nearest name is not the model's call.
 - AOS's *C. intermedia* "Flamea" is scored as aquinii (22 of 23); the model does not separate the two names.
 - Test photos were checked against the Flickr training photos only. OrchidCLIP itself was fine-tuned on
   species-labeled (not form-labeled) open-license photos, including Flickr CC and Smithsonian; the 13
