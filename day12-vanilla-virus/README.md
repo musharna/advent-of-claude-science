@@ -58,7 +58,7 @@ virus with any reads).
 
 ## Known issues
 
-- Shares use the first 1M spots of each run, not the whole run (the vanilla runs have about 23M).
+- Shares use the first 1M spots of each run, not the whole run (vanilla runs have 28-32M spots). Full-depth recounts of three vanilla runs gave the same shares to within 0.05 points (first 1M vs all reads: 43.49 vs 43.52, 66.80 vs 66.76, 83.20 vs 83.19).
 - Scripts are as run and use the absolute paths of the working directory; `count_sam2.py`, called by
   `ov_screen_one.sh`, writes a count not used here.
 
