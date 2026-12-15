@@ -1,0 +1,6 @@
+run	total_reads	virus	family	reads	rpm	top_contig_len	breadth
+SRR36725604	1000000	DfaDLV	Betaflexiviridae	44714	44714.00	7491	0.955
+SRR36725604	1000000	GBFV1	Betaflexiviridae	335	335.00	7528	0.012
+SRR36725604	1000000	DVAL	Betaflexiviridae	29	29.00	7964	0.101
+SRR36725604	1000000	PhaBV	Betaflexiviridae	9	9.00	7045	0.020
+SRR36725604	1000000	ORSV	Virgaviridae	15	15.00	7514	0.036
