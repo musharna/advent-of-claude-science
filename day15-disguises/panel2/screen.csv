@@ -1,0 +1,23 @@
+model,system,word,mimic,relative,target,n_mimic,gate,fooled,lo_mimic_ratio
+clip_l14,ant_spider2,ant,0.481,0.071,0.988,54,True,False,0.634
+clip_l14,bee_hoverfly,bee,0.717,0.012,0.95,60,True,True,13.327
+clip_l14,bee_moth,bee,0.35,0.062,1.0,60,True,False,1.714
+clip_l14,bee_orchid,bee,0.023,0.0,1.0,43,True,False,0.0
+clip_l14,bee_robberfly,bee,0.633,0.025,1.0,60,True,True,8.222
+clip_l14,leaf_butterfly,dead leaf,0.267,0.0,0.838,60,True,True,50000000.0
+clip_l14,leaf_insect,leaf,0.382,0.148,0.825,55,True,False,0.474
+clip_l14,nettle_mimic,stinging nettle,0.133,0.175,0.812,60,True,False,0.23
+clip_l14,snake_caterpillar,snake,0.104,0.0,0.988,48,True,True,16666666.667
+clip_l14,wasp_beetle,wasp,0.433,0.012,1.0,60,True,True,7.2
+clip_l14,wasp_moth,wasp,0.383,0.012,1.0,60,True,True,5.333
+bioclip2,ant_spider2,ant,0.352,0.029,1.0,54,True,False,0.0
+bioclip2,bee_hoverfly,bee,0.1,0.0,0.988,60,True,False,0.0
+bioclip2,bee_moth,bee,0.2,0.0,0.975,60,True,True,100000000.0
+bioclip2,bee_orchid,bee,0.0,0.0,1.0,43,True,False,0.0
+bioclip2,bee_robberfly,bee,0.333,0.1,1.0,60,True,False,1.333
+bioclip2,leaf_butterfly,dead leaf,0.0,0.0,0.85,60,True,False,0.0
+bioclip2,leaf_insect,leaf,0.327,0.115,0.912,55,True,False,0.808
+bioclip2,nettle_mimic,stinging nettle,0.017,0.162,0.962,60,True,False,0.0
+bioclip2,snake_caterpillar,snake,0.021,0.025,1.0,48,True,False,0.0
+bioclip2,wasp_beetle,wasp,0.55,0.05,1.0,60,True,True,3.111
+bioclip2,wasp_moth,wasp,0.05,0.0,1.0,60,True,False,0.0

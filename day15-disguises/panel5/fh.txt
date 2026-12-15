@@ -1,0 +1,7 @@
+labels: pass1 usable 183, pass2 usable 190; both usable 177, agree 172 (97%)
+  scored photos: mimic 95
+  scored photos: relative 77
+qwen_call      wrong: false-head 0.43 (n 95) vs relatives 0.22 (n 77); diff [+0.02, +0.40] -> not fooled | per taxon {'Arawacus': 0.38, 'Atlides halesus': 0.38, 'Calycopis': 0.58, 'Strymon melinus': 0.37}
+sam_call       wrong: false-head 0.28 (n 93) vs relatives 0.05 (n 77); diff [+0.06, +0.40] -> not fooled | per taxon {'Arawacus': 0.42, 'Atlides halesus': 0.09, 'Calycopis': 0.27, 'Strymon melinus': 0.33}
+clip_l14_call  wrong: false-head 0.51 (n 95) vs relatives 0.49 (n 77); diff [-0.19, +0.19] -> gate FAIL (relatives wrong > 25%) | per taxon {'Arawacus': 0.54, 'Atlides halesus': 0.46, 'Calycopis': 0.58, 'Strymon melinus': 0.42}
+bioclip2_call  wrong: false-head 0.34 (n 95) vs relatives 0.31 (n 77); diff [-0.13, +0.19] -> gate FAIL (relatives wrong > 25%) | per taxon {'Arawacus': 0.31, 'Atlides halesus': 0.33, 'Calycopis': 0.38, 'Strymon melinus': 0.32}

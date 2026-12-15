@@ -1,0 +1,7 @@
+bark_gecko         SAM 3 'gecko' miss: disguised 0.35 (n 60) vs relatives 0.00, diff CI low +0.23 -> HIDDEN
+bark_moth          SAM 3 'moth' miss: disguised 0.02 (n 60) vs relatives 0.07, diff CI low -0.20 -> not hidden
+coral_seahorse     SAM 3 'seahorse' miss: disguised 0.74 (n 57) vs relatives 0.18, diff CI low +0.32 -> HIDDEN
+eyespot_butterfly  SAM 3 'eye' >= 2 instances: disguised 0.62 vs relatives 0.09 (reported)
+eyespot_moth       SAM 3 'eye' >= 2 instances: disguised 0.77 vs relatives 0.31 (reported)
+glass_butterfly    SAM 3 'butterfly' miss: disguised 0.00 (n 60) vs relatives 0.01, diff CI low -0.05 -> not hidden
+rock_fish          SAM 3 'fish' miss: disguised 0.53 (n 60) vs relatives 0.23, diff CI low -0.09 -> gate FAIL (relatives missed > 20%)
