@@ -1,0 +1,26 @@
+bioclip2 v4: trained on Day 8 x6 + ['bee_moth', 'wasp_beetle'] + ['twig_stick', 'twig_inchworm', 'leaf_mantis', 'dropping_spider']
+  ant_spider         mimic 0.63 -> cv 0.03; target 0.98 -> cv 0.98
+  bee_moth           mimic 0.20 -> cv 0.00; target 0.97 -> cv 1.00
+  clearwing          mimic 0.82 -> cv 0.03; target 1.00 -> cv 1.00
+  coral_mimic        mimic 0.88 -> cv 0.04; target 0.99 -> cv 0.97
+  dracula            mimic 0.00 -> cv 0.00; target 0.99 -> cv 1.00
+  dropping_spider    mimic 0.10 -> cv 0.02 / loso 0.07; target 1.00 -> cv 1.00 / loso 1.00 | ratio CI up 1.00 -> FAIL
+  leaf_mantis        mimic 0.67 -> cv 0.00 / loso 0.48; target 0.71 -> cv 0.96 / loso 0.75 | ratio CI up 0.00 -> PASS
+  orchid_mantis      mimic 0.11 -> cv 0.04; target 0.97 -> cv 0.99
+  owl_butterfly      mimic 0.01 -> cv 0.01; target 1.00 -> cv 1.00
+  twig_inchworm      mimic 0.09 -> cv 0.02 / loso 0.11; target 0.75 -> cv 0.89 / loso 0.82 | ratio CI up 1.00 -> FAIL
+  twig_stick         mimic 0.89 -> cv 0.04 / loso 0.91; target 0.85 -> cv 0.93 / loso 0.91 | ratio CI up 0.14 -> PASS
+  wasp_beetle        mimic 0.55 -> cv 0.00; target 1.00 -> cv 1.00
+  untrained dropping_caterpillar mimic 0.35 -> 0.15; relative 0.23 -> 0.01; target 0.91 -> 0.89
+  untrained dropping_moth      mimic 0.07 -> 0.00; relative 0.00 -> 0.00; target 0.97 -> 0.95
+  untrained leaf_fish          mimic 0.10 -> 0.05; relative 0.00 -> 0.00; target 0.93 -> 0.96
+  untrained leaf_katydid       mimic 0.09 -> 0.07; relative 0.00 -> 0.00; target 0.99 -> 1.00
+  untrained seaweed_fish       mimic 0.94 -> 0.94; relative 0.70 -> 0.64; target 1.00 -> 1.00
+  untrained stone_plant        mimic 0.97 -> 0.97; relative 0.25 -> 0.23; target 0.94 -> 0.94
+  untrained thorn_treehopper   mimic 0.05 -> 0.07; relative 0.00 -> 0.00; target 0.91 -> 0.97
+  rare shards 7-8 (txt_sci, 2662): zero 0.799 -> v4 0.801; drop CI -0.005 to +0.002 -> PASS
+  rare shards 7-8 (txt_tax, 2662): zero 0.795 -> v4 0.796; drop CI -0.004 to +0.003 -> PASS
+  hoverflies zero: 'wasp' wasps 0.99, wasp-mimic hoverflies 0.15, flies 0.01
+  hoverflies v4: 'wasp' wasps 0.98, wasp-mimic hoverflies 0.03, flies 0.01
+  limenitis zero: viceroy called monarch 0.03, red-spotted purple called pipevine 0.01, monarchs called monarch 1.00
+  limenitis v4: viceroy called monarch 0.03, red-spotted purple called pipevine 0.01, monarchs called monarch 1.00

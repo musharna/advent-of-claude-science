@@ -1,0 +1,4 @@
+answers: {"The butterfly's head is on the left side of the image.": 121, "The butterfly's head is on the right side of the image.": 51}
+call rate 1.00; mirror consistent 0.56 (of 172)
+photo: false-head 0.43 (n 95) vs relatives 0.26 (n 77); diff [-0.04, +0.37] -> gate FAIL (relatives wrong > 25%) | {'Arawacus': 0.46, 'Atlides halesus': 0.33, 'Calycopis': 0.42, 'Strymon melinus': 0.53}
+photo, mirror-consistent only: false-head 0.40 (n 50) vs relatives 0.07 (n 46); diff [+0.15, +0.54] -> FOOLED | {'Arawacus': 0.38, 'Atlides halesus': 0.29, 'Calycopis': 0.45, 'Strymon melinus': 0.56}

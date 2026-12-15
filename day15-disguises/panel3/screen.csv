@@ -1,0 +1,23 @@
+model,system,word,mimic,relative,target,n_mimic,gate,fooled,lo_mimic_ratio
+clip_l14,dropping_caterpillar,bird droppings,0.083,0.075,0.8,60,True,False,0.0
+clip_l14,dropping_moth,bird droppings,0.167,0.025,0.8,60,True,False,1.556
+clip_l14,dropping_spider,bird droppings,0.35,0.0,0.861,60,True,True,150000000.0
+clip_l14,leaf_fish,dead leaf,0.0,0.0,0.938,40,True,False,0.0
+clip_l14,leaf_katydid,leaf,0.086,0.012,0.838,58,True,False,0.276
+clip_l14,leaf_mantis,dead leaf,0.383,0.025,0.95,60,True,True,3.111
+clip_l14,seaweed_fish,seaweed,0.647,0.513,0.988,51,False,False,0.706
+clip_l14,stone_plant,stone,0.367,0.025,0.938,60,True,False,0.667
+clip_l14,thorn_treehopper,thorn,0.083,0.025,0.95,60,True,False,0.0
+clip_l14,twig_inchworm,twig,0.316,0.038,0.95,57,True,True,2.667
+clip_l14,twig_stick,twig,0.756,0.038,0.85,45,True,True,7.111
+bioclip2,dropping_caterpillar,bird droppings,0.35,0.225,0.909,60,False,False,0.0
+bioclip2,dropping_moth,bird droppings,0.067,0.0,0.975,60,True,False,0.0
+bioclip2,dropping_spider,bird droppings,0.1,0.0,1.0,60,True,True,16666666.667
+bioclip2,leaf_fish,dead leaf,0.1,0.0,0.925,40,True,False,0.0
+bioclip2,leaf_katydid,leaf,0.086,0.0,0.988,58,True,False,0.0
+bioclip2,leaf_mantis,dead leaf,0.667,0.0,0.712,60,True,True,450000000.0
+bioclip2,seaweed_fish,seaweed,0.941,0.697,1.0,51,False,False,1.018
+bioclip2,stone_plant,stone,0.967,0.25,0.938,60,False,True,2.017
+bioclip2,thorn_treehopper,thorn,0.05,0.0,0.912,60,True,False,0.0
+bioclip2,twig_inchworm,twig,0.088,0.0,0.75,57,True,True,16666666.667
+bioclip2,twig_stick,twig,0.889,0.0,0.85,45,True,True,755555555.556
