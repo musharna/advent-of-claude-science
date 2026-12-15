@@ -1,0 +1,6 @@
+run	total_reads	virus	family	reads	rpm	top_contig_len	breadth
+SRR12850908	2000000	LaAEDV1	Endornaviridae	98	49.00	13078	0.262
+SRR12850908	2000000	ORSV	Virgaviridae	28	14.00	7514	0.044
+SRR12850908	2000000	PhaBV	Betaflexiviridae	25	12.50	8082	0.035
+SRR12850908	2000000	DVAL	Betaflexiviridae	13	6.50	7964	0.035
+SRR12850908	2000000	DendrDPV2	Partitiviridae	3	1.50	1718	0.042

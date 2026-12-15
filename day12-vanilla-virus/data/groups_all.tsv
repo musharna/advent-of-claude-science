@@ -1,0 +1,1497 @@
+bioproject	stratum	design	biosample	run	group
+PRJNA732289	P	treatment (MeJA x Sclerotium)	SAMN19316033	SRR14635797	CK
+PRJNA732289	P	treatment (MeJA x Sclerotium)	SAMN19316034	SRR14635796	CK
+PRJNA732289	P	treatment (MeJA x Sclerotium)	SAMN19316035	SRR14635793	CK
+PRJNA732289	P	treatment (MeJA x Sclerotium)	SAMN19316036	SRR14635792	JA
+PRJNA732289	P	treatment (MeJA x Sclerotium)	SAMN19316037	SRR14635791	JA
+PRJNA732289	P	treatment (MeJA x Sclerotium)	SAMN19316038	SRR14635790	JA
+PRJNA732289	P	treatment (MeJA x Sclerotium)	SAMN19316039	SRR14635789	P1
+PRJNA732289	P	treatment (MeJA x Sclerotium)	SAMN19316040	SRR14635788	P1
+PRJNA732289	P	treatment (MeJA x Sclerotium)	SAMN19316041	SRR14635787	P1
+PRJNA732289	P	treatment (MeJA x Sclerotium)	SAMN19316042	SRR14635786	P1+JA
+PRJNA732289	P	treatment (MeJA x Sclerotium)	SAMN19316043	SRR14635795	P1+JA
+PRJNA732289	P	treatment (MeJA x Sclerotium)	SAMN19316044	SRR14635794	P1+JA
+PRJNA899374	P	tissue x genotype	SAMN31655390	SRR22284840	SL
+PRJNA899374	P	tissue x genotype	SAMN31655391	SRR22284839	SL
+PRJNA899374	P	tissue x genotype	SAMN31655392	SRR22284838	SL
+PRJNA899374	P	tissue x genotype	SAMN31655393	SRR22284837	SP
+PRJNA899374	P	tissue x genotype	SAMN31655394	SRR22284836	SP
+PRJNA899374	P	tissue x genotype	SAMN31655395	SRR22284835	SP
+PRJNA899374	P	tissue x genotype	SAMN31655396	SRR22284834	TPL
+PRJNA899374	P	tissue x genotype	SAMN31655397	SRR22284833	TPL
+PRJNA899374	P	tissue x genotype	SAMN31655398	SRR22284832	TPL
+PRJNA343607	P	symbiosis (mycorrhizal vs asymbiotic)	SAMN05791233	SRR4270985	tissue=Mycorrhizal protocorm stage P2
+PRJNA343607	P	symbiosis (mycorrhizal vs asymbiotic)	SAMN05791234	SRR4270984	tissue=Mycorrhizal protocorm stage P2
+PRJNA343607	P	symbiosis (mycorrhizal vs asymbiotic)	SAMN05791235	SRR4270983	tissue=Mycorrhizal protocorm stage P2
+PRJNA343607	P	symbiosis (mycorrhizal vs asymbiotic)	SAMN05791236	SRR4270982	tissue=Asymbiotic, achlorophyllous protocorm stage P2
+PRJNA343607	P	symbiosis (mycorrhizal vs asymbiotic)	SAMN05791237	SRR4270981	tissue=Asymbiotic, achlorophyllous protocorm stage P2
+PRJNA343607	P	symbiosis (mycorrhizal vs asymbiotic)	SAMN05791238	SRR4270980	tissue=Asymbiotic, achlorophyllous protocorm stage P2
+PRJNA675957	P	cultivar	SAMN16740762	SRR13069646	k18
+PRJNA675957	P	cultivar	SAMN16740947	SRR13069645	k18
+PRJNA675957	P	cultivar	SAMN16741068	SRR13069644	k18
+PRJNA675957	P	cultivar	SAMN16741201	SRR13069643	k24
+PRJNA675957	P	cultivar	SAMN16741330	SRR13069642	k24
+PRJNA675957	P	cultivar	SAMN16741432	SRR13069641	k24
+PRJNA762946	P	time (symbiotic germination)	SAMN21419642	SRR15887019	Sym0
+PRJNA762946	P	time (symbiotic germination)	SAMN21419643	SRR15887018	Sym0
+PRJNA762946	P	time (symbiotic germination)	SAMN21419644	SRR15887016	Sym6
+PRJNA762946	P	time (symbiotic germination)	SAMN21419645	SRR15887015	Sym6
+PRJNA762946	P	time (symbiotic germination)	SAMN21419646	SRR15887014	Sym6
+PRJNA762946	P	time (symbiotic germination)	SAMN21419647	SRR15887013	Sym12
+PRJNA762946	P	time (symbiotic germination)	SAMN21419648	SRR15887012	Sym12
+PRJNA762946	P	time (symbiotic germination)	SAMN21419649	SRR15887011	Sym12
+PRJNA762946	P	time (symbiotic germination)	SAMN21419650	SRR15887010	Sym25
+PRJNA762946	P	time (symbiotic germination)	SAMN21419651	SRR15887009	Sym25
+PRJNA762946	P	time (symbiotic germination)	SAMN21419652	SRR15887017	Sym25
+PRJNA703321	P	cultivar	SAMN18012355	SRR13753809	Wanhu No.5
+PRJNA703321	P	cultivar	SAMN18012356	SRR13753808	Wanhu No.5
+PRJNA703321	P	cultivar	SAMN18012357	SRR13753807	Wanhu No.5
+PRJNA703321	P	cultivar	SAMN18012358	SRR13753806	Wanhu No.6
+PRJNA703321	P	cultivar	SAMN18012359	SRR13753805	Wanhu No.6
+PRJNA703321	P	cultivar	SAMN18012360	SRR13753804	Wanhu No.6
+PRJNA975329	P	genotype x stage	SAMN35174373	SRR24694141	age=Budding stage | cultivar=Dendrobium nobile-Purple Flower
+PRJNA975329	P	genotype x stage	SAMN35174374	SRR24694140	age=Budding stage | cultivar=Dendrobium nobile-Purple Flower
+PRJNA975329	P	genotype x stage	SAMN35174375	SRR24694131	age=Budding stage | cultivar=Dendrobium nobile-Purple Flower
+PRJNA975329	P	genotype x stage	SAMN35174376	SRR24694130	age=Chromogenic period | cultivar=Dendrobium nobile-Purple Flower
+PRJNA975329	P	genotype x stage	SAMN35174377	SRR24694129	age=Chromogenic period | cultivar=Dendrobium nobile-Purple Flower
+PRJNA975329	P	genotype x stage	SAMN35174378	SRR24694128	age=Chromogenic period | cultivar=Dendrobium nobile-Purple Flower
+PRJNA975329	P	genotype x stage	SAMN35174379	SRR24694127	age=Opening period | cultivar=Dendrobium nobile-Purple Flower
+PRJNA975329	P	genotype x stage	SAMN35174380	SRR24694126	age=Opening period | cultivar=Dendrobium nobile-Purple Flower
+PRJNA975329	P	genotype x stage	SAMN35174381	SRR24694125	age=Opening period | cultivar=Dendrobium nobile-Purple Flower
+PRJNA975329	P	genotype x stage	SAMN35174382	SRR24694124	age=Budding stage | cultivar=Dendrobium nobile-White Flower
+PRJNA975329	P	genotype x stage	SAMN35174383	SRR24694139	age=Budding stage | cultivar=Dendrobium nobile-White Flower
+PRJNA975329	P	genotype x stage	SAMN35174384	SRR24694138	age=Budding stage | cultivar=Dendrobium nobile-White Flower
+PRJNA975329	P	genotype x stage	SAMN35174385	SRR24694137	age=Chromogenic period | cultivar=Dendrobium nobile-White Flower
+PRJNA975329	P	genotype x stage	SAMN35174386	SRR24694136	age=Chromogenic period | cultivar=Dendrobium nobile-White Flower
+PRJNA975329	P	genotype x stage	SAMN35174387	SRR24694135	age=Chromogenic period | cultivar=Dendrobium nobile-White Flower
+PRJNA975329	P	genotype x stage	SAMN35174388	SRR24694134	age=Opening period | cultivar=Dendrobium nobile-White Flower
+PRJNA975329	P	genotype x stage	SAMN35174389	SRR24694133	age=Opening period | cultivar=Dendrobium nobile-White Flower
+PRJNA975329	P	genotype x stage	SAMN35174390	SRR24694132	age=Opening period | cultivar=Dendrobium nobile-White Flower
+PRJNA783745	P	stage	SAMN23444831	SRR17041737	dev_stage=30 DAP
+PRJNA783745	P	stage	SAMN23444832	SRR17041736	dev_stage=30 DAP
+PRJNA783745	P	stage	SAMN23444833	SRR17041727	dev_stage=30 DAP
+PRJNA783745	P	stage	SAMN23444834	SRR17041726	dev_stage=35 DAP
+PRJNA783745	P	stage	SAMN23444835	SRR17041725	dev_stage=35 DAP
+PRJNA783745	P	stage	SAMN23444836	SRR17041724	dev_stage=35 DAP
+PRJNA783745	P	stage	SAMN23444837	SRR17041723	dev_stage=42 DAP
+PRJNA783745	P	stage	SAMN23444838	SRR17041722	dev_stage=42 DAP
+PRJNA783745	P	stage	SAMN23444839	SRR17041721	dev_stage=42 DAP
+PRJNA783745	P	stage	SAMN23444840	SRR17041720	dev_stage=46 DAP
+PRJNA783745	P	stage	SAMN23444841	SRR17041735	dev_stage=46 DAP
+PRJNA783745	P	stage	SAMN23444842	SRR17041734	dev_stage=46 DAP
+PRJNA783745	P	stage	SAMN23444843	SRR17041733	dev_stage=53 DAP
+PRJNA783745	P	stage	SAMN23444844	SRR17041732	dev_stage=53 DAP
+PRJNA783745	P	stage	SAMN23444845	SRR17041731	dev_stage=53 DAP
+PRJNA783745	P	stage	SAMN23444846	SRR17041730	dev_stage=60 DAP
+PRJNA783745	P	stage	SAMN23444847	SRR17041729	dev_stage=60 DAP
+PRJNA783745	P	stage	SAMN23444848	SRR17041728	dev_stage=60 DAP
+PRJNA1039539	P	morph x tissue	SAMN38221156	SRR26799550	ecotype=White morph | tissue=Petal
+PRJNA1039539	P	morph x tissue	SAMN38221157	SRR26799549	ecotype=White morph | tissue=Petal
+PRJNA1039539	P	morph x tissue	SAMN38221158	SRR26799543	ecotype=White morph | tissue=Stem
+PRJNA1039539	P	morph x tissue	SAMN38221159	SRR26799546	ecotype=White morph | tissue=Stem
+PRJNA1039539	P	morph x tissue	SAMN38221160	SRR26799542	ecotype=White morph | tissue=Leaf
+PRJNA1039539	P	morph x tissue	SAMN38221161	SRR26799541	ecotype=purple morph | tissue=Petal
+PRJNA1039539	P	morph x tissue	SAMN38221162	SRR26799540	ecotype=purple morph | tissue=Petal
+PRJNA1039539	P	morph x tissue	SAMN38221163	SRR26799539	ecotype=purple morph | tissue=Petal
+PRJNA1039539	P	morph x tissue	SAMN38221164	SRR26799538	ecotype=purple morph | tissue=Stem
+PRJNA1039539	P	morph x tissue	SAMN38221165	SRR26799537	ecotype=purple morph | tissue=Stem
+PRJNA1039539	P	morph x tissue	SAMN38221166	SRR26799548	ecotype=purple morph | tissue=Stem
+PRJNA1039539	P	morph x tissue	SAMN38221167	SRR26799547	ecotype=purple morph | tissue=Leaf
+PRJNA1039539	P	morph x tissue	SAMN38221168	SRR26799545	ecotype=purple morph | tissue=Leaf
+PRJNA1039539	P	morph x tissue	SAMN38221169	SRR26799544	ecotype=purple morph | tissue=Leaf
+PRJNA764569	P	tissue	SAMN26149115	SRR18095156	PMJ_leaf
+PRJNA764569	P	tissue	SAMN26149116	SRR18095155	PMJ_leaf
+PRJNA764569	P	tissue	SAMN26149117	SRR18095159	PMJ_La
+PRJNA764569	P	tissue	SAMN26149118	SRR18095158	PMJ_La
+PRJNA764569	P	tissue	SAMN26149119	SRR18095157	PMJ_La
+PRJNA764569	P	tissue	SAMN26149120	SRR18095166	PMJ_Gy
+PRJNA764569	P	tissue	SAMN26149121	SRR18095165	PMJ_Gy
+PRJNA764569	P	tissue	SAMN26149122	SRR18095164	PMJ_root
+PRJNA764569	P	tissue	SAMN26149123	SRR18095163	PMJ_root
+PRJNA764569	P	tissue	SAMN26149124	SRR18095154	PMJ_petal_ds
+PRJNA764569	P	tissue	SAMN26149125	SRR18095152	PMJ_petal_ls
+PRJNA764569	P	tissue	SAMN26149126	SRR18095153	PMJ_petal_lp
+PRJNA684752	P	stage	SAMN17066631	SRR13330707	dev_stage=callus | tissue=callus
+PRJNA684752	P	stage	SAMN17066632	SRR13330706	dev_stage=callus | tissue=callus
+PRJNA684752	P	stage	SAMN17066633	SRR13330703	dev_stage=callus | tissue=callus
+PRJNA684752	P	stage	SAMN17066634	SRR13330702	dev_stage=PLBs | tissue=PLBs
+PRJNA684752	P	stage	SAMN17066635	SRR13330701	dev_stage=PLBs | tissue=PLBs
+PRJNA684752	P	stage	SAMN17066636	SRR13330700	dev_stage=PLBs | tissue=PLBs
+PRJNA684752	P	stage	SAMN17066637	SRR13330699	dev_stage=Mixture of PLBs and buds | tissue=Mixture of PLBs and buds
+PRJNA684752	P	stage	SAMN17066638	SRR13330698	dev_stage=Mixture of PLBs and buds | tissue=Mixture of PLBs and buds
+PRJNA684752	P	stage	SAMN17066639	SRR13330697	dev_stage=Mixture of PLBs and buds | tissue=Mixture of PLBs and buds
+PRJNA684752	P	stage	SAMN17066640	SRR13330696	dev_stage=cluster buds | tissue=cluster buds
+PRJNA684752	P	stage	SAMN17066641	SRR13330705	dev_stage=cluster buds | tissue=cluster buds
+PRJNA684752	P	stage	SAMN17066642	SRR13330704	dev_stage=cluster buds | tissue=cluster buds
+PRJNA668448	P	stage	SAMN16409522	SRR12805748	age=about 2-3 months after sprouting | dev_stage=about 2-3 months after sprouting
+PRJNA668448	P	stage	SAMN16409523	SRR12805747	age=about 2-3 months after sprouting | dev_stage=about 2-3 months after sprouting
+PRJNA668448	P	stage	SAMN16409524	SRR12805746	age=about 5-6 months after sprouting | dev_stage=about 5-6 months after sprouting
+PRJNA668448	P	stage	SAMN16409525	SRR12805745	age=about 5-6 months after sprouting | dev_stage=about 5-6 months after sprouting
+PRJNA668448	P	stage	SAMN16409526	SRR12805744	age=about 8-9 months after sprouting | dev_stage=about 8-9 months after sprouting
+PRJNA668448	P	stage	SAMN16409527	SRR12805743	age=about 8-9 months after sprouting | dev_stage=about 8-9 months after sprouting
+PRJNA668448	P	stage	SAMN16409528	SRR12805742	age=about 11-12 months after sprouting | dev_stage=about 11-12 months after sprouting
+PRJNA668448	P	stage	SAMN16409529	SRR12805741	age=about 11-12 months after sprouting | dev_stage=about 11-12 months after sprouting
+PRJNA790719	P	cultivar (leaf color mutant)	SAMN24220685	SRR17325720	cultivar=Xiaotaohong
+PRJNA790719	P	cultivar (leaf color mutant)	SAMN24223602	SRR17325719	cultivar=Xiaotaohong
+PRJNA790719	P	cultivar (leaf color mutant)	SAMN24223604	SRR17325718	cultivar=Xiaotaohong
+PRJNA790719	P	cultivar (leaf color mutant)	SAMN24223614	SRR17325717	cultivar=Jinqi
+PRJNA790719	P	cultivar (leaf color mutant)	SAMN24223615	SRR17325716	cultivar=Jinqi
+PRJNA790719	P	cultivar (leaf color mutant)	SAMN24223616	SRR17325715	cultivar=Jinqi
+PRJNA474994	P	stage	SAMN09378472	SRR7275405	dev_stage=Germination | tissue=annual pseudobulb
+PRJNA474994	P	stage	SAMN09378473	SRR7275406	dev_stage=Germination | tissue=annual pseudobulb
+PRJNA474994	P	stage	SAMN09378474	SRR7275403	dev_stage=Germination | tissue=annual pseudobulb
+PRJNA474994	P	stage	SAMN09378475	SRR7275404	dev_stage=dormancy | tissue=biennial pseudobulb
+PRJNA474994	P	stage	SAMN09378476	SRR7275401	dev_stage=dormancy | tissue=biennial pseudobulb
+PRJNA474994	P	stage	SAMN09378477	SRR7275402	dev_stage=dormancy | tissue=biennial pseudobulb
+PRJNA474994	P	stage	SAMN09378478	SRR7275399	dev_stage=transition | tissue=biennial pseudobulb
+PRJNA474994	P	stage	SAMN09378479	SRR7275400	dev_stage=transition | tissue=biennial pseudobulb
+PRJNA474994	P	stage	SAMN09378480	SRR7275407	dev_stage=transition | tissue=biennial pseudobulb
+PRJNA474994	P	stage	SAMN09378481	SRR7275408	dev_stage=sprouting | tissue=biennial pseudobulb
+PRJNA474994	P	stage	SAMN09378482	SRR7275397	dev_stage=sprouting | tissue=biennial pseudobulb
+PRJNA474994	P	stage	SAMN09378483	SRR7275398	dev_stage=sprouting | tissue=biennial pseudobulb
+PRJNA486025	N	tissue	SAMN09834452	SRR7694025	tissue=Calli
+PRJNA486025	N	tissue	SAMN09834453	SRR7694026	tissue=Calli
+PRJNA486025	N	tissue	SAMN09834454	SRR7694023	tissue=Calli
+PRJNA486025	N	tissue	SAMN09834455	SRR7694024	tissue=Glandular sepals
+PRJNA486025	N	tissue	SAMN09834456	SRR7694029	tissue=Glandular sepals
+PRJNA486025	N	tissue	SAMN09834457	SRR7694030	tissue=Sepal_petal remains
+PRJNA486025	N	tissue	SAMN09834458	SRR7694027	tissue=Sepal_petal remains
+PRJNA486025	N	tissue	SAMN09834459	SRR7694028	tissue=Sepal_petal remains
+PRJNA1280520	N	line (growth difference)	SAMN49525824	SRR34094879	ZJSY_E
+PRJNA1280520	N	line (growth difference)	SAMN49525825	SRR34094878	ZJSY_E
+PRJNA1280520	N	line (growth difference)	SAMN49525826	SRR34094877	ZJSY_E
+PRJNA1280520	N	line (growth difference)	SAMN49525827	SRR34094876	ZJSY_H
+PRJNA1280520	N	line (growth difference)	SAMN49525828	SRR34094875	ZJSY_H
+PRJNA1280520	N	line (growth difference)	SAMN49525829	SRR34094874	ZJSY_H
+PRJNA1231755	N	time x fungal strain	SAMN47220001	SRR32573392	0_N2
+PRJNA1231755	N	time x fungal strain	SAMN47220002	SRR32573391	0_N2
+PRJNA1231755	N	time x fungal strain	SAMN47220003	SRR32573382	0_N2
+PRJNA1231755	N	time x fungal strain	SAMN47220004	SRR32573381	0_R3
+PRJNA1231755	N	time x fungal strain	SAMN47220005	SRR32573380	0_R3
+PRJNA1231755	N	time x fungal strain	SAMN47220006	SRR32573379	0_R3
+PRJNA1231755	N	time x fungal strain	SAMN47220007	SRR32573378	2w_N2
+PRJNA1231755	N	time x fungal strain	SAMN47220008	SRR32573377	2w_N2
+PRJNA1231755	N	time x fungal strain	SAMN47220009	SRR32573376	2w_N2
+PRJNA1231755	N	time x fungal strain	SAMN47220010	SRR32573375	2w_R3
+PRJNA1231755	N	time x fungal strain	SAMN47220011	SRR32573390	2w_R3
+PRJNA1231755	N	time x fungal strain	SAMN47220012	SRR32573389	2w_R3
+PRJNA1231755	N	time x fungal strain	SAMN47220013	SRR32573388	1m_N2
+PRJNA1231755	N	time x fungal strain	SAMN47220014	SRR32573387	1m_N2
+PRJNA1231755	N	time x fungal strain	SAMN47220015	SRR32573386	1m_N2
+PRJNA1231755	N	time x fungal strain	SAMN47220016	SRR32573385	1m_R3
+PRJNA1231755	N	time x fungal strain	SAMN47220017	SRR32573384	1m_R3
+PRJNA1231755	N	time x fungal strain	SAMN47220018	SRR32573383	1m_R3
+PRJNA864082	N	stage	SAMN30073247	SRR20726108	dev_stage=budding stage | tissue=floral organs in budding stage
+PRJNA864082	N	stage	SAMN30073248	SRR20726107	dev_stage=budding stage | tissue=floral organs in budding stage
+PRJNA864082	N	stage	SAMN30073249	SRR20726106	dev_stage=budding stage | tissue=floral organs in budding stage
+PRJNA864082	N	stage	SAMN30073250	SRR20726105	dev_stage=half-open stage | tissue=floral organs in half-open stage
+PRJNA864082	N	stage	SAMN30073251	SRR20726104	dev_stage=half-open stage | tissue=floral organs in half-open stage
+PRJNA864082	N	stage	SAMN30073252	SRR20726103	dev_stage=half-open stage | tissue=floral organs in half-open stage
+PRJNA864082	N	stage	SAMN30073253	SRR20726102	dev_stage=full-bloom stage | tissue=floral organs in full-bloom stage
+PRJNA864082	N	stage	SAMN30073254	SRR20726101	dev_stage=full-bloom stage | tissue=floral organs in full-bloom stage
+PRJNA864082	N	stage	SAMN30073255	SRR20726100	dev_stage=full-bloom stage | tissue=floral organs in full-bloom stage
+PRJNA1192056	N	tissue	SAMN45097983	SRR31551310	tissue=leaf
+PRJNA1192056	N	tissue	SAMN45097984	SRR31551309	tissue=leaf
+PRJNA1192056	N	tissue	SAMN45097985	SRR31551308	tissue=root
+PRJNA1192056	N	tissue	SAMN45097986	SRR31551307	tissue=root
+PRJNA1192056	N	tissue	SAMN45097987	SRR31551306	tissue=root
+PRJNA1192056	N	tissue	SAMN45097988	SRR31551305	tissue=leaf
+PRJNA1017809	N	stage	SAMN37408322	SRR26070032	NP
+PRJNA1017809	N	stage	SAMN37408323	SRR26070031	NP
+PRJNA1017809	N	stage	SAMN37408324	SRR26070022	NP
+PRJNA1017809	N	stage	SAMN37408325	SRR26070021	P6
+PRJNA1017809	N	stage	SAMN37408326	SRR26070020	P6
+PRJNA1017809	N	stage	SAMN37408327	SRR26070019	P6
+PRJNA1017809	N	stage	SAMN37408328	SRR26070018	P12
+PRJNA1017809	N	stage	SAMN37408329	SRR26070017	P12
+PRJNA1017809	N	stage	SAMN37408330	SRR26070016	P12
+PRJNA1017809	N	stage	SAMN37408331	SRR26070015	P24
+PRJNA1017809	N	stage	SAMN37408332	SRR26070030	P24
+PRJNA1017809	N	stage	SAMN37408333	SRR26070029	P24
+PRJNA1017809	N	stage	SAMN37408334	SRR26070028	P36
+PRJNA1017809	N	stage	SAMN37408335	SRR26070027	P36
+PRJNA1017809	N	stage	SAMN37408336	SRR26070026	P36
+PRJNA1017809	N	stage	SAMN37408337	SRR26070025	P48
+PRJNA1017809	N	stage	SAMN37408338	SRR26070024	P48
+PRJNA1017809	N	stage	SAMN37408339	SRR26070023	P48
+PRJNA551555	N	root zone/stage	SAMN12158186	SRR9610213	TA
+PRJNA551555	N	root zone/stage	SAMN12158190	SRR9610220	TA
+PRJNA551555	N	root zone/stage	SAMN12158192	SRR9610221	TA
+PRJNA551555	N	root zone/stage	SAMN12158195	SRR9610309	TB
+PRJNA551555	N	root zone/stage	SAMN12158197	SRR9610311	TB
+PRJNA551555	N	root zone/stage	SAMN12158198	SRR9610313	TB
+PRJNA551555	N	root zone/stage	SAMN12158202	SRR9610315	TC
+PRJNA551555	N	root zone/stage	SAMN12158205	SRR9610316	TC
+PRJNA551555	N	root zone/stage	SAMN12158206	SRR9610317	TC
+PRJNA851113	N	treatment (salicylic acid)	SAMN29211997	SRR19759123	treatment=control
+PRJNA851113	N	treatment (salicylic acid)	SAMN29211998	SRR19759122	treatment=control
+PRJNA851113	N	treatment (salicylic acid)	SAMN29211999	SRR19759121	treatment=control
+PRJNA851113	N	treatment (salicylic acid)	SAMN29212000	SRR19759120	treatment=Salicylic acid
+PRJNA851113	N	treatment (salicylic acid)	SAMN29212001	SRR19759119	treatment=Salicylic acid
+PRJNA851113	N	treatment (salicylic acid)	SAMN29212002	SRR19759118	treatment=Salicylic acid
+PRJNA783677	P	stage (flower bud)	SAMN23441829	SRR17039093	PhDBB
+PRJNA783677	P	stage (flower bud)	SAMN23441830	SRR17039092	PhDBB
+PRJNA783677	P	stage (flower bud)	SAMN23441831	SRR17039086	PhDBB
+PRJNA783677	P	stage (flower bud)	SAMN23441832	SRR17039085	PhDB
+PRJNA783677	P	stage (flower bud)	SAMN23441833	SRR17039084	PhDB
+PRJNA783677	P	stage (flower bud)	SAMN23441834	SRR17039083	PhDB
+PRJNA783677	P	stage (flower bud)	SAMN23441835	SRR17039082	PhIFB
+PRJNA783677	P	stage (flower bud)	SAMN23441836	SRR17039081	PhIFB
+PRJNA783677	P	stage (flower bud)	SAMN23441837	SRR17039080	PhIFB
+PRJNA783677	P	stage (flower bud)	SAMN23441838	SRR17039079	PhFBD
+PRJNA783677	P	stage (flower bud)	SAMN23441839	SRR17039091	PhFBD
+PRJNA783677	P	stage (flower bud)	SAMN23441840	SRR17039090	PhFBD
+PRJNA783677	P	stage (flower bud)	SAMN23441841	SRR17039089	PhFB
+PRJNA783677	P	stage (flower bud)	SAMN23441842	SRR17039088	PhFB
+PRJNA783677	P	stage (flower bud)	SAMN23441843	SRR17039087	PhFB
+PRJNA680456	P	tissue	SAMN16880817	SRR13124385	tissue=Flower
+PRJNA680456	P	tissue	SAMN16880818	SRR13124384	tissue=Flower
+PRJNA680456	P	tissue	SAMN16880819	SRR13124381	tissue=Flower
+PRJNA680456	P	tissue	SAMN16880820	SRR13124380	tissue=Stem
+PRJNA680456	P	tissue	SAMN16880821	SRR13124379	tissue=Stem
+PRJNA680456	P	tissue	SAMN16880822	SRR13124378	tissue=Stem
+PRJNA680456	P	tissue	SAMN16880823	SRR13124377	tissue=Root
+PRJNA680456	P	tissue	SAMN16880824	SRR13124376	tissue=Root
+PRJNA680456	P	tissue	SAMN16880825	SRR13124375	tissue=Root
+PRJNA680456	P	tissue	SAMN16880826	SRR13124374	tissue=Leaf
+PRJNA680456	P	tissue	SAMN16880827	SRR13124383	tissue=Leaf
+PRJNA680456	P	tissue	SAMN16880828	SRR13124382	tissue=Leaf
+PRJNA431671	P	stage	SAMN08397843	SRR6513341	dev_stage=floral bud
+PRJNA431671	P	stage	SAMN08397844	SRR6513340	dev_stage=floral bud
+PRJNA431671	P	stage	SAMN08397845	SRR6513339	dev_stage=floral bud
+PRJNA431671	P	stage	SAMN08397846	SRR6513338	dev_stage=floral bud
+PRJNA431671	P	stage	SAMN08397847	SRR6513337	dev_stage=floral bud
+PRJNA431671	P	stage	SAMN08397848	SRR6513336	dev_stage=floral bud
+PRJNA431671	P	stage	SAMN08397849	SRR6513335	dev_stage=floral bud
+PRJNA431671	P	stage	SAMN08397850	SRR6513334	dev_stage=floral bud
+PRJNA431671	P	stage	SAMN08397851	SRR6513343	dev_stage=floral bud
+PRJNA431671	P	stage	SAMN08397852	SRR6513342	dev_stage=mature flower
+PRJNA431671	P	stage	SAMN08397853	SRR6513333	dev_stage=mature flower
+PRJNA431671	P	stage	SAMN08397854	SRR6513332	dev_stage=mature flower
+PRJNA771426	P	sepal color morph (codes R/P/W/YG)	SAMN22310756	SRR16349014	P
+PRJNA771426	P	sepal color morph (codes R/P/W/YG)	SAMN22310757	SRR16349013	P
+PRJNA771426	P	sepal color morph (codes R/P/W/YG)	SAMN22310758	SRR16349010	P
+PRJNA771426	P	sepal color morph (codes R/P/W/YG)	SAMN22310759	SRR16349009	R
+PRJNA771426	P	sepal color morph (codes R/P/W/YG)	SAMN22310760	SRR16349008	R
+PRJNA771426	P	sepal color morph (codes R/P/W/YG)	SAMN22310761	SRR16349006	R
+PRJNA771426	P	sepal color morph (codes R/P/W/YG)	SAMN22310762	SRR16349004	W
+PRJNA771426	P	sepal color morph (codes R/P/W/YG)	SAMN22310763	SRR16349001	W
+PRJNA771426	P	sepal color morph (codes R/P/W/YG)	SAMN22310764	SRR16348999	W
+PRJNA771426	P	sepal color morph (codes R/P/W/YG)	SAMN22310765	SRR16348996	YG
+PRJNA771426	P	sepal color morph (codes R/P/W/YG)	SAMN22310766	SRR16349012	YG
+PRJNA771426	P	sepal color morph (codes R/P/W/YG)	SAMN22310767	SRR16349011	YG
+PRJNA955177	P	photoperiod x time	SAMN34165142	SRR24153846	treatment=Short photoperiod treatment_20d
+PRJNA955177	P	photoperiod x time	SAMN34165143	SRR24153847	treatment=Short photoperiod treatment_20d
+PRJNA955177	P	photoperiod x time	SAMN34165144	SRR24153848	treatment=Short photoperiod treatment_20d
+PRJNA955177	P	photoperiod x time	SAMN34165145	SRR24153849	treatment=Short photoperiod treatment_40d
+PRJNA955177	P	photoperiod x time	SAMN34165146	SRR24153850	treatment=Short photoperiod treatment_40d
+PRJNA955177	P	photoperiod x time	SAMN34165147	SRR24153851	treatment=Short photoperiod treatment_40d
+PRJNA955177	P	photoperiod x time	SAMN34165148	SRR24153852	treatment=Control
+PRJNA955177	P	photoperiod x time	SAMN34165149	SRR24153853	treatment=Control
+PRJNA955177	P	photoperiod x time	SAMN34165150	SRR24153854	treatment=Control
+PRJNA955177	P	photoperiod x time	SAMN34165151	SRR24153855	treatment=Long photoperiod treatment_20d
+PRJNA955177	P	photoperiod x time	SAMN34165152	SRR24153856	treatment=Long photoperiod treatment_20d
+PRJNA955177	P	photoperiod x time	SAMN34165153	SRR24153857	treatment=Long photoperiod treatment_20d
+PRJNA955177	P	photoperiod x time	SAMN34165154	SRR24153858	treatment=Long photoperiod treatment_40d
+PRJNA955177	P	photoperiod x time	SAMN34165155	SRR24153859	treatment=Long photoperiod treatment_40d
+PRJNA955177	P	photoperiod x time	SAMN34165156	SRR24153860	treatment=Long photoperiod treatment_40d
+PRJNA685926	P	cultivar	SAMN17101192	SRR13300163	cultivar=Sharry Baby
+PRJNA685926	P	cultivar	SAMN17101193	SRR13300162	cultivar=Sharry Baby
+PRJNA685926	P	cultivar	SAMN17101194	SRR13300161	cultivar=jinhui
+PRJNA685926	P	cultivar	SAMN17101201	SRR13300160	cultivar=jinhui
+PRJNA685926	P	cultivar	SAMN17101202	SRR13300159	cultivar=jinhui
+PRJNA685926	P	cultivar	SAMN17101259	SRR13300164	cultivar=Jinhui and Oncidium Sharry Baby
+PRJNA464197	P	flower color	SAMN09078901	SRR7125088	red
+PRJNA464197	P	flower color	SAMN09078902	SRR7125087	red
+PRJNA464197	P	flower color	SAMN09078903	SRR7125086	red
+PRJNA464197	P	flower color	SAMN09078904	SRR7125085	white
+PRJNA464197	P	flower color	SAMN09078905	SRR7125084	white
+PRJNA464197	P	flower color	SAMN09079778	SRR7125083	white
+PRJNA776418	P	age	SAMN22789555	SRR16643617	age=1
+PRJNA776418	P	age	SAMN22789556	SRR16643616	age=1
+PRJNA776418	P	age	SAMN22789557	SRR16643625	age=1
+PRJNA776418	P	age	SAMN22789558	SRR16643624	age=2
+PRJNA776418	P	age	SAMN22789559	SRR16643623	age=2
+PRJNA776418	P	age	SAMN22789560	SRR16643622	age=2
+PRJNA776418	P	age	SAMN22789561	SRR16643621	age=3
+PRJNA776418	P	age	SAMN22789562	SRR16643620	age=3
+PRJNA776418	P	age	SAMN22789563	SRR16643619	age=3
+PRJNA776418	P	age	SAMN22789564	SRR16643618	age=4
+PRJNA776418	P	age	SAMN22789565	SRR16643615	age=4
+PRJNA776418	P	age	SAMN22789566	SRR16643614	age=4
+PRJNA550294	P	stage (days after pollination)	SAMN12123529	SRR9842184	dev_stage=66th day after polliniation
+PRJNA550294	P	stage (days after pollination)	SAMN12123530	SRR9842185	dev_stage=66th day after polliniation
+PRJNA550294	P	stage (days after pollination)	SAMN12123531	SRR9842182	dev_stage=66th day after polliniation
+PRJNA550294	P	stage (days after pollination)	SAMN12123532	SRR9842183	dev_stage=87th day after polliniation
+PRJNA550294	P	stage (days after pollination)	SAMN12123533	SRR9842180	dev_stage=87th day after polliniation
+PRJNA550294	P	stage (days after pollination)	SAMN12123534	SRR9842181	dev_stage=87th day after polliniation
+PRJNA550294	P	stage (days after pollination)	SAMN12123535	SRR9842178	dev_stage=108th day after polliniation
+PRJNA550294	P	stage (days after pollination)	SAMN12123536	SRR9842179	dev_stage=108th day after polliniation
+PRJNA550294	P	stage (days after pollination)	SAMN12123537	SRR9842186	dev_stage=108th day after polliniation
+PRJNA550294	P	stage (days after pollination)	SAMN12123538	SRR9842187	dev_stage=122th day after polliniation
+PRJNA550294	P	stage (days after pollination)	SAMN12123539	SRR9842191	dev_stage=122th day after polliniation
+PRJNA550294	P	stage (days after pollination)	SAMN12123540	SRR9842192	dev_stage=122th day after polliniation
+PRJNA550294	P	stage (days after pollination)	SAMN12123541	SRR9842189	dev_stage=150th day after polliniation
+PRJNA550294	P	stage (days after pollination)	SAMN12123542	SRR9842190	dev_stage=150th day after polliniation
+PRJNA550294	P	stage (days after pollination)	SAMN12123543	SRR9842188	dev_stage=150th day after polliniation
+PRJNA715099	P	tissue x time after treatment	SAMN18331992	SRR13987006	growth_protocol=The root samples at 0 h after treatment were harvested, frozen in liquid nitrogen and used for RNA isolation. | tissue=root
+PRJNA715099	P	tissue x time after treatment	SAMN18331993	SRR13987005	growth_protocol=The root samples at 0 h after treatment were harvested, frozen in liquid nitrogen and used for RNA isolation. | tissue=root
+PRJNA715099	P	tissue x time after treatment	SAMN18331994	SRR13986996	growth_protocol=The root samples at 0 h after treatment were harvested, frozen in liquid nitrogen and used for RNA isolation. | tissue=root
+PRJNA715099	P	tissue x time after treatment	SAMN18331995	SRR13986995	growth_protocol=The root samples at 4 h after treatment were harvested, frozen in liquid nitrogen and used for RNA isolation. | tissue=root
+PRJNA715099	P	tissue x time after treatment	SAMN18331996	SRR13986994	growth_protocol=The root samples at 4 h after treatment were harvested, frozen in liquid nitrogen and used for RNA isolation. | tissue=root
+PRJNA715099	P	tissue x time after treatment	SAMN18331997	SRR13986993	growth_protocol=The root samples at 4 h after treatment were harvested, frozen in liquid nitrogen and used for RNA isolation. | tissue=root
+PRJNA715099	P	tissue x time after treatment	SAMN18331998	SRR13986992	growth_protocol=The leaf samples at 0 h after treatment were harvested, frozen in liquid nitrogen and used for RNA isolation. | tissue=leaf
+PRJNA715099	P	tissue x time after treatment	SAMN18331999	SRR13986991	growth_protocol=The leaf samples at 0 h after treatment were harvested, frozen in liquid nitrogen and used for RNA isolation. | tissue=leaf
+PRJNA715099	P	tissue x time after treatment	SAMN18332000	SRR13986990	growth_protocol=The leaf samples at 0 h after treatment were harvested, frozen in liquid nitrogen and used for RNA isolation. | tissue=leaf
+PRJNA715099	P	tissue x time after treatment	SAMN18332001	SRR13986989	growth_protocol=The root samples at 12 h after treatment were harvested, frozen in liquid nitrogen and used for RNA isolation. | tissue=root
+PRJNA715099	P	tissue x time after treatment	SAMN18332002	SRR13987004	growth_protocol=The root samples at 12 h after treatment were harvested, frozen in liquid nitrogen and used for RNA isolation. | tissue=root
+PRJNA715099	P	tissue x time after treatment	SAMN18332003	SRR13987003	growth_protocol=The root samples at 12 h after treatment were harvested, frozen in liquid nitrogen and used for RNA isolation. | tissue=root
+PRJNA715099	P	tissue x time after treatment	SAMN18332004	SRR13987002	growth_protocol=The leaf samples at 4 h after treatment were harvested, frozen in liquid nitrogen and used for RNA isolation. | tissue=leaf
+PRJNA715099	P	tissue x time after treatment	SAMN18332005	SRR13987001	growth_protocol=The leaf samples at 4 h after treatment were harvested, frozen in liquid nitrogen and used for RNA isolation. | tissue=leaf
+PRJNA715099	P	tissue x time after treatment	SAMN18332006	SRR13987000	growth_protocol=The leaf samples at 4 h after treatment were harvested, frozen in liquid nitrogen and used for RNA isolation. | tissue=leaf
+PRJNA715099	P	tissue x time after treatment	SAMN18332007	SRR13986999	growth_protocol=The leaf samples at 12 h after treatment were harvested, frozen in liquid nitrogen and used for RNA isolation. | tissue=leaf
+PRJNA715099	P	tissue x time after treatment	SAMN18332008	SRR13986998	growth_protocol=The leaf samples at 12 h after treatment were harvested, frozen in liquid nitrogen and used for RNA isolation. | tissue=leaf
+PRJNA715099	P	tissue x time after treatment	SAMN18332009	SRR13986997	growth_protocol=The leaf samples at 12 h after treatment were harvested, frozen in liquid nitrogen and used for RNA isolation. | tissue=leaf
+PRJNA670210	P	mycorrhizal vs not	SAMN16486132	SRR12850913	mycorrhizal=No
+PRJNA670210	P	mycorrhizal vs not	SAMN16486133	SRR12850912	mycorrhizal=No
+PRJNA670210	P	mycorrhizal vs not	SAMN16486134	SRR12850911	mycorrhizal=No
+PRJNA670210	P	mycorrhizal vs not	SAMN16486135	SRR12850910	mycorrhizal=Yes
+PRJNA670210	P	mycorrhizal vs not	SAMN16486136	SRR12850909	mycorrhizal=Yes
+PRJNA670210	P	mycorrhizal vs not	SAMN16486137	SRR12850908	mycorrhizal=Yes
+PRJNA737079	P	tissue	SAMN19679025	SRR14793834	tissue=labellum
+PRJNA737079	P	tissue	SAMN19679026	SRR14793833	tissue=labellum
+PRJNA737079	P	tissue	SAMN19679027	SRR14793829	tissue=labellum
+PRJNA737079	P	tissue	SAMN19679028	SRR14793828	tissue=petals
+PRJNA737079	P	tissue	SAMN19679029	SRR14793827	tissue=petals
+PRJNA737079	P	tissue	SAMN19679030	SRR14793830	tissue=petals
+PRJNA737079	P	tissue	SAMN19679031	SRR14793826	tissue=labellum
+PRJNA737079	P	tissue	SAMN19679032	SRR14793825	tissue=labellum
+PRJNA737079	P	tissue	SAMN19679033	SRR14793824	tissue=labellum
+PRJNA737079	P	tissue	SAMN19679034	SRR14793823	tissue=petals
+PRJNA737079	P	tissue	SAMN19679035	SRR14793832	tissue=petals
+PRJNA737079	P	tissue	SAMN19679036	SRR14793831	tissue=petals
+PRJNA952313	P	line x time	SAMN34072225	SRR24083846	M_0D
+PRJNA952313	P	line x time	SAMN34072226	SRR24083845	M_0D
+PRJNA952313	P	line x time	SAMN34072227	SRR24083834	M_0D
+PRJNA952313	P	line x time	SAMN34072228	SRR24083829	M_7D
+PRJNA952313	P	line x time	SAMN34072229	SRR24083828	M_7D
+PRJNA952313	P	line x time	SAMN34072230	SRR24083827	M_7D
+PRJNA952313	P	line x time	SAMN34072231	SRR24083826	M_20D
+PRJNA952313	P	line x time	SAMN34072232	SRR24083825	M_20D
+PRJNA952313	P	line x time	SAMN34072233	SRR24083824	M_20D
+PRJNA952313	P	line x time	SAMN34072234	SRR24083823	M_45D
+PRJNA952313	P	line x time	SAMN34072235	SRR24083844	M_45D
+PRJNA952313	P	line x time	SAMN34072236	SRR24083843	M_45D
+PRJNA952313	P	line x time	SAMN34072237	SRR24083842	O_0D
+PRJNA952313	P	line x time	SAMN34072238	SRR24083841	O_0D
+PRJNA952313	P	line x time	SAMN34072239	SRR24083840	O_0D
+PRJNA952313	P	line x time	SAMN34072240	SRR24083839	O_7D
+PRJNA952313	P	line x time	SAMN34072241	SRR24083838	O_7D
+PRJNA952313	P	line x time	SAMN34072242	SRR24083837	O_7D
+PRJNA952313	P	line x time	SAMN34072243	SRR24083836	O_20D
+PRJNA952313	P	line x time	SAMN34072244	SRR24083835	O_20D
+PRJNA952313	P	line x time	SAMN34072245	SRR24083833	O_20D
+PRJNA952313	P	line x time	SAMN34072246	SRR24083832	O_45D
+PRJNA952313	P	line x time	SAMN34072247	SRR24083831	O_45D
+PRJNA952313	P	line x time	SAMN34072248	SRR24083830	O_45D
+PRJNA1269745	N	cultivar	SAMN48799101	SRR33835814	Xiaoyuanye
+PRJNA1269745	N	cultivar	SAMN48799102	SRR33835813	Xiaoyuanye
+PRJNA1269745	N	cultivar	SAMN48799103	SRR33835802	Xiaoyuanye
+PRJNA1269745	N	cultivar	SAMN48799104	SRR33835794	Caixia
+PRJNA1269745	N	cultivar	SAMN48799105	SRR33835793	Caixia
+PRJNA1269745	N	cultivar	SAMN48799106	SRR33835792	Caixia
+PRJNA1269745	N	cultivar	SAMN48799107	SRR33835791	Hongxiadaye
+PRJNA1269745	N	cultivar	SAMN48799108	SRR33835790	Hongxiadaye
+PRJNA1269745	N	cultivar	SAMN48799109	SRR33835789	Hongxiadaye
+PRJNA1269745	N	cultivar	SAMN48799110	SRR33835788	Jianye
+PRJNA1269745	N	cultivar	SAMN48799111	SRR33835812	Jianye
+PRJNA1269745	N	cultivar	SAMN48799112	SRR33835811	Jianye
+PRJNA1269745	N	cultivar	SAMN48799113	SRR33835810	Hongxia
+PRJNA1269745	N	cultivar	SAMN48799114	SRR33835809	Hongxia
+PRJNA1269745	N	cultivar	SAMN48799115	SRR33835808	Hongxia
+PRJNA1269745	N	cultivar	SAMN48799116	SRR33835807	Dayuanye
+PRJNA1269745	N	cultivar	SAMN48799117	SRR33835806	Dayuanye
+PRJNA1269745	N	cultivar	SAMN48799118	SRR33835805	Dayuanye
+PRJNA1269745	N	cultivar	SAMN48799119	SRR33835804	J6gong
+PRJNA1269745	N	cultivar	SAMN48799120	SRR33835803	J6gong
+PRJNA1269745	N	cultivar	SAMN48799121	SRR33835801	J6gong
+PRJNA1269745	N	cultivar	SAMN48799122	SRR33835800	J6mu
+PRJNA1269745	N	cultivar	SAMN48799123	SRR33835799	J6mu
+PRJNA1269745	N	cultivar	SAMN48799124	SRR33835798	J6mu
+PRJNA1269745	N	cultivar	SAMN48799125	SRR33835797	Jinmai
+PRJNA1269745	N	cultivar	SAMN48799126	SRR33835796	Jinmai
+PRJNA1269745	N	cultivar	SAMN48799127	SRR33835795	Jinmai
+PRJNA805043	N	stage	SAMN25851856	SRR18329185	dev_stage=stage0
+PRJNA805043	N	stage	SAMN25851857	SRR18329184	dev_stage=stage2
+PRJNA805043	N	stage	SAMN25851858	SRR18329181	dev_stage=stage3
+PRJNA805043	N	stage	SAMN25851859	SRR18329180	dev_stage=stage4
+PRJNA805043	N	stage	SAMN25851860	SRR18329179	dev_stage=stage2
+PRJNA805043	N	stage	SAMN25851861	SRR18329178	dev_stage=stage3
+PRJNA805043	N	stage	SAMN25851862	SRR18329177	dev_stage=stage4
+PRJNA805043	N	stage	SAMN25851863	SRR18329176	dev_stage=stage2
+PRJNA805043	N	stage	SAMN25851864	SRR18329175	dev_stage=stage3
+PRJNA805043	N	stage	SAMN25851865	SRR18329174	dev_stage=stage4
+PRJNA532798	N	tissue/stage	SAMN11412400	SRR8929870	dev_stage=Periods of young pseudobulb, inflated pseudobulb before inflorescence, flowering and after flowering | tissue=Pseudobulb
+PRJNA532798	N	tissue/stage	SAMN11412401	SRR8929869	dev_stage=Periods of young pseudobulb, inflated pseudobulb before inflorescence, flowering and after flowering | tissue=Pseudobulb
+PRJNA532798	N	tissue/stage	SAMN11412402	SRR8929872	dev_stage=Periods of young pseudobulb, inflated pseudobulb before inflorescence, flowering and after flowering | tissue=Pseudobulb
+PRJNA532798	N	tissue/stage	SAMN11412403	SRR8929871	dev_stage=Periods of young pseudobulb, inflated pseudobulb before inflorescence, flowering and after flowering | tissue=Pseudobulb
+PRJNA532798	N	tissue/stage	SAMN11412404	SRR8929873	dev_stage=Periods of young pseudobulb, inflated pseudobulb before inflorescence, flowering and after flowering | tissue=Pseudobulb
+PRJNA532798	N	tissue/stage	SAMN11412405	SRR8929874	dev_stage=Periods of young pseudobulb, inflated pseudobulb before inflorescence, flowering and after flowering | tissue=Pseudobulb
+PRJNA532798	N	tissue/stage	SAMN11415295	SRR8929876	dev_stage=Periods of young pseudobulb, inflated pseudobulb before inflorescence, flowering and after flowering | tissue=Pseudobulb
+PRJNA532798	N	tissue/stage	SAMN11415299	SRR8929863	dev_stage=Periods of young pseudobulb, inflated pseudobulb before inflorescence and flowering | tissue=Leaf
+PRJNA532798	N	tissue/stage	SAMN11415301	SRR8929866	dev_stage=Periods of young pseudobulb, inflated pseudobulb before inflorescence and flowering | tissue=Leaf
+PRJNA532798	N	tissue/stage	SAMN11415303	SRR8929865	dev_stage=Periods of young pseudobulb, inflated pseudobulb before inflorescence and flowering | tissue=Leaf
+PRJNA532798	N	tissue/stage	SAMN11415305	SRR8929868	dev_stage=Stages of young pseudobulb, inflated pseudobulb before inflorescence, flowering and after flowering | tissue=Leaf
+PRJNA532798	N	tissue/stage	SAMN11415307	SRR8929867	dev_stage=Stages of young pseudobulb, inflated pseudobulb before inflorescence and flowering | tissue=Leaf
+PRJNA532798	N	tissue/stage	SAMN11415319	SRR8929886	dev_stage=Flowering | tissue=Flower
+PRJNA532798	N	tissue/stage	SAMN11415321	SRR8929885	dev_stage=Flowering | tissue=Flower
+PRJNA532798	N	tissue/stage	SAMN11415323	SRR8929882	dev_stage=Flowering | tissue=Flower
+PRJNA532798	N	tissue/stage	SAMN11415331	SRR8929881	dev_stage=Flowering | tissue=Flower
+PRJNA532798	N	tissue/stage	SAMN11415332	SRR8929884	dev_stage=Flowering | tissue=Flower
+PRJNA532798	N	tissue/stage	SAMN11415345	SRR8929883	dev_stage=Flowering | tissue=Flower
+PRJNA532798	N	tissue/stage	SAMN11415348	SRR8929878	dev_stage=Flowering | tissue=Flower
+PRJNA532798	N	tissue/stage	SAMN11415349	SRR8929877	dev_stage=Flowering | tissue=Flower
+PRJNA532798	N	tissue/stage	SAMN11415350	SRR8929880	dev_stage=Flowering | tissue=Flower
+PRJNA532798	N	tissue/stage	SAMN11415351	SRR8929875	dev_stage=Periods of young pseudobulb, inflated pseudobulb before inflorescence, flowering and after flowering | tissue=Pseudobulb
+PRJNA532798	N	tissue/stage	SAMN11415352	SRR8929879	dev_stage=Flowering | tissue=Flower
+PRJNA532798	N	tissue/stage	SAMN11415609	SRR8929864	dev_stage=Stages of young pseudobulb, inflated pseudobulb before inflorescence and flowering | tissue=Leaf
+PRJNA1502789	N	UV-B treatment	SAMN61985113	SRR39849598	CK
+PRJNA1502789	N	UV-B treatment	SAMN61985114	SRR39849597	CK
+PRJNA1502789	N	UV-B treatment	SAMN61985115	SRR39849596	CK
+PRJNA1502789	N	UV-B treatment	SAMN61985116	SRR39849595	T1
+PRJNA1502789	N	UV-B treatment	SAMN61985117	SRR39849594	T1
+PRJNA1502789	N	UV-B treatment	SAMN61985118	SRR39849593	T1
+PRJNA1502789	N	UV-B treatment	SAMN61985119	SRR39849592	T3
+PRJNA1502789	N	UV-B treatment	SAMN61985120	SRR39849591	T3
+PRJNA1502789	N	UV-B treatment	SAMN61985121	SRR39849590	T3
+PRJNA1537275	N	nitrogen form	SAMN63676786	SRR41027836	treatment=mixed nitrogen
+PRJNA1537275	N	nitrogen form	SAMN63676787	SRR41027835	treatment=mixed nitrogen
+PRJNA1537275	N	nitrogen form	SAMN63676788	SRR41027834	treatment=mixed nitrogen
+PRJNA1537275	N	nitrogen form	SAMN63676789	SRR41027833	treatment=nitrate nitrogen
+PRJNA1537275	N	nitrogen form	SAMN63676790	SRR41027832	treatment=nitrate nitrogen
+PRJNA1537275	N	nitrogen form	SAMN63676791	SRR41027831	treatment=nitrate nitrogen
+PRJNA1537275	N	nitrogen form	SAMN63676792	SRR41027830	treatment=ammonium nitrogen
+PRJNA1537275	N	nitrogen form	SAMN63676793	SRR41027829	treatment=ammonium nitrogen
+PRJNA1537275	N	nitrogen form	SAMN63676794	SRR41027828	treatment=ammonium nitrogen
+PRJNA1164652	N	pollinated vs not	SAMN43903927	SRR33999272	treatment=not pollinated
+PRJNA1164652	N	pollinated vs not	SAMN43903928	SRR33999271	treatment=not pollinated
+PRJNA1164652	N	pollinated vs not	SAMN43903929	SRR33999268	treatment=not pollinated
+PRJNA1164652	N	pollinated vs not	SAMN43903930	SRR33999267	treatment=pollinated
+PRJNA1164652	N	pollinated vs not	SAMN43903931	SRR33999266	treatment=pollinated
+PRJNA1164652	N	pollinated vs not	SAMN43903932	SRR33999265	treatment=pollinated
+PRJNA1164652	N	pollinated vs not	SAMN43903933	SRR33999264	treatment=not pollinated
+PRJNA1164652	N	pollinated vs not	SAMN43903934	SRR33999263	treatment=not pollinated
+PRJNA1164652	N	pollinated vs not	SAMN43903935	SRR33999262	treatment=not pollinated
+PRJNA1164652	N	pollinated vs not	SAMN43903936	SRR33999261	treatment=pollinated
+PRJNA1164652	N	pollinated vs not	SAMN43903937	SRR33999270	treatment=pollinated
+PRJNA1164652	N	pollinated vs not	SAMN43903938	SRR33999269	treatment=pollinated
+PRJNA880415	N	tissue	SAMN30839956	SRR21577892	tissue=petal
+PRJNA880415	N	tissue	SAMN30839957	SRR21577891	tissue=petal
+PRJNA880415	N	tissue	SAMN30839958	SRR21577890	tissue=petal
+PRJNA880415	N	tissue	SAMN30839959	SRR21577889	tissue=labellum
+PRJNA880415	N	tissue	SAMN30839960	SRR21577888	tissue=labellum
+PRJNA880415	N	tissue	SAMN30839961	SRR21577887	tissue=labellum
+PRJNA880415	N	tissue	SAMN30839962	SRR21577886	tissue=sepal
+PRJNA880415	N	tissue	SAMN30839963	SRR21577885	tissue=sepal
+PRJNA880415	N	tissue	SAMN30839964	SRR21577884	tissue=sepal
+PRJNA943365	N	line x age	SAMN33717779	SRR23814896	A-S1
+PRJNA943365	N	line x age	SAMN33717780	SRR23814895	A-S1
+PRJNA943365	N	line x age	SAMN33717781	SRR23814892	A-S1
+PRJNA943365	N	line x age	SAMN33717782	SRR23814891	A-S2
+PRJNA943365	N	line x age	SAMN33717783	SRR23814890	A-S2
+PRJNA943365	N	line x age	SAMN33717784	SRR23814889	A-S2
+PRJNA943365	N	line x age	SAMN33717785	SRR23814888	S-S1
+PRJNA943365	N	line x age	SAMN33717786	SRR23814887	S-S1
+PRJNA943365	N	line x age	SAMN33717787	SRR23814886	S-S1
+PRJNA943365	N	line x age	SAMN33717788	SRR23814885	S-S2
+PRJNA943365	N	line x age	SAMN33717789	SRR23814894	S-S2
+PRJNA943365	N	line x age	SAMN33717790	SRR23814893	S-S2
+PRJNA1228257	N	fungal inoculation (AMF, Fusarium)	SAMN47447489	SRR32769001	CK
+PRJNA1228257	N	fungal inoculation (AMF, Fusarium)	SAMN47447490	SRR32769000	CK
+PRJNA1228257	N	fungal inoculation (AMF, Fusarium)	SAMN47447491	SRR32768999	CK
+PRJNA1228257	N	fungal inoculation (AMF, Fusarium)	SAMN47447492	SRR32768998	FO
+PRJNA1228257	N	fungal inoculation (AMF, Fusarium)	SAMN47447493	SRR32768997	FO
+PRJNA1228257	N	fungal inoculation (AMF, Fusarium)	SAMN47447494	SRR32768996	FO
+PRJNA1228257	N	fungal inoculation (AMF, Fusarium)	SAMN47447495	SRR32768995	AMF
+PRJNA1228257	N	fungal inoculation (AMF, Fusarium)	SAMN47447496	SRR32768994	AMF
+PRJNA1228257	N	fungal inoculation (AMF, Fusarium)	SAMN47447497	SRR32768993	AMF
+PRJNA1228257	N	fungal inoculation (AMF, Fusarium)	SAMN47447498	SRR32768992	AMF+FO
+PRJNA1228257	N	fungal inoculation (AMF, Fusarium)	SAMN47447499	SRR32804355	AMF+FO
+PRJNA1228257	N	fungal inoculation (AMF, Fusarium)	SAMN47447500	SRR32804354	AMF+FO
+PRJNA776680	N	age	SAMN22814501	SRR16687877	age=1
+PRJNA776680	N	age	SAMN22814502	SRR16687876	age=1
+PRJNA776680	N	age	SAMN22814503	SRR16687873	age=1
+PRJNA776680	N	age	SAMN22814504	SRR16687872	age=2
+PRJNA776680	N	age	SAMN22814505	SRR16687871	age=2
+PRJNA776680	N	age	SAMN22814506	SRR16687870	age=2
+PRJNA776680	N	age	SAMN22814507	SRR16687869	age=3
+PRJNA776680	N	age	SAMN22814508	SRR16687868	age=3
+PRJNA776680	N	age	SAMN22814509	SRR16687867	age=3
+PRJNA776680	N	age	SAMN22814510	SRR16687866	age=4
+PRJNA776680	N	age	SAMN22814511	SRR16687875	age=4
+PRJNA776680	N	age	SAMN22814512	SRR16687874	age=4
+PRJNA554104	N	Fusarium x time	SAMN12255727	SRR9671132	timepoint=10 days | treatment=Fusarium oxysporum f. sp. vanillae infection
+PRJNA554104	N	Fusarium x time	SAMN12255729	SRR9671131	timepoint=10 days | treatment=Fusarium oxysporum f. sp. vanillae infection
+PRJNA554104	N	Fusarium x time	SAMN12255730	SRR9671135	timepoint=2 days | treatment=Fusarium oxysporum f. sp. vanillae infection
+PRJNA554104	N	Fusarium x time	SAMN12255731	SRR9671134	timepoint=2 days | treatment=Fusarium oxysporum f. sp. vanillae infection
+PRJNA554104	N	Fusarium x time	SAMN12255733	SRR9671133	timepoint=2 days | treatment=Fusarium oxysporum f. sp. vanillae infection
+PRJNA554104	N	Fusarium x time	SAMN12255734	SRR9671130	timepoint=10 days | treatment=Fusarium oxysporum f. sp. vanillae infection
+PRJNA554104	N	Fusarium x time	SAMN12255736	SRR9671129	timepoint=2 days | treatment=Control
+PRJNA554104	N	Fusarium x time	SAMN12255737	SRR9671128	timepoint=2 days | treatment=Control
+PRJNA554104	N	Fusarium x time	SAMN12255738	SRR9671127	timepoint=2 days | treatment=Control
+PRJNA554104	N	Fusarium x time	SAMN12255740	SRR9671126	timepoint=10 hr | treatment=Control
+PRJNA554104	N	Fusarium x time	SAMN12255742	SRR9671125	timepoint=10 hr | treatment=Control
+PRJNA554104	N	Fusarium x time	SAMN12255743	SRR9671124	timepoint=10 hr | treatment=Control
+PRJNA668552	N	cultivar	SAMN16414966	SRR12822957	cultivar=Zhenge
+PRJNA668552	N	cultivar	SAMN16414967	SRR12822956	cultivar=Zhenge
+PRJNA668552	N	cultivar	SAMN16414968	SRR12822955	cultivar=Zhenge
+PRJNA668552	N	cultivar	SAMN16414969	SRR12822954	cultivar=Diehua
+PRJNA668552	N	cultivar	SAMN16414970	SRR12822953	cultivar=Diehua
+PRJNA668552	N	cultivar	SAMN16414971	SRR12822952	cultivar=Diehua
+PRJNA841044	N	tissue	SAMN28688154	SRR19440832	tissue=Roots
+PRJNA841044	N	tissue	SAMN28688155	SRR19440831	tissue=Roots
+PRJNA841044	N	tissue	SAMN28688156	SRR19440828	tissue=Roots
+PRJNA841044	N	tissue	SAMN28688157	SRR19440827	tissue=Rhizomes
+PRJNA841044	N	tissue	SAMN28688158	SRR19440826	tissue=Rhizomes
+PRJNA841044	N	tissue	SAMN28688159	SRR19440825	tissue=Rhizomes
+PRJNA841044	N	tissue	SAMN28688160	SRR19440824	tissue=Pseudobulbs
+PRJNA841044	N	tissue	SAMN28688161	SRR19440823	tissue=Pseudobulbs
+PRJNA841044	N	tissue	SAMN28688162	SRR19440822	tissue=Pseudobulbs
+PRJNA841044	N	tissue	SAMN28688163	SRR19440821	tissue=Leaves
+PRJNA841044	N	tissue	SAMN28688164	SRR19440830	tissue=Leaves
+PRJNA841044	N	tissue	SAMN28688165	SRR19440829	tissue=Leaves
+PRJNA1091187	N	color	SAMN40589152	SRR28428261	Green
+PRJNA1091187	N	color	SAMN40589153	SRR28428260	Green
+PRJNA1091187	N	color	SAMN40589154	SRR28428259	Green
+PRJNA1091187	N	color	SAMN40589155	SRR28428258	Yellow
+PRJNA1091187	N	color	SAMN40589156	SRR28428257	Yellow
+PRJNA1091187	N	color	SAMN40589157	SRR28428256	Yellow
+PRJNA1559860	N	tissue	SAMN64998447	SRR41677994	leaves
+PRJNA1559860	N	tissue	SAMN64998448	SRR41677993	leaves
+PRJNA1559860	N	tissue	SAMN64998449	SRR41677992	leaves
+PRJNA1559860	N	tissue	SAMN64998450	SRR41677991	stems
+PRJNA1559860	N	tissue	SAMN64998451	SRR41677996	stems
+PRJNA1559860	N	tissue	SAMN64998452	SRR41677995	stems
+PRJNA1307821	N	tissue x cold	SAMN50675717	SRR35062188	tissue=root | treatment=control
+PRJNA1307821	N	tissue x cold	SAMN50675718	SRR35062187	tissue=root | treatment=control
+PRJNA1307821	N	tissue x cold	SAMN50675719	SRR35062178	tissue=root | treatment=control
+PRJNA1307821	N	tissue x cold	SAMN50675720	SRR35062177	tissue=root | treatment=4℃ 06h treatment
+PRJNA1307821	N	tissue x cold	SAMN50675721	SRR35062176	tissue=root | treatment=4℃ 06h treatment
+PRJNA1307821	N	tissue x cold	SAMN50675722	SRR35062175	tissue=root | treatment=4℃ 06h treatment
+PRJNA1307821	N	tissue x cold	SAMN50675723	SRR35062174	tissue=root | treatment=4℃ 12h treatment
+PRJNA1307821	N	tissue x cold	SAMN50675724	SRR35062173	tissue=root | treatment=4℃ 12h treatment
+PRJNA1307821	N	tissue x cold	SAMN50675725	SRR35062172	tissue=root | treatment=4℃ 12h treatment
+PRJNA1307821	N	tissue x cold	SAMN50675726	SRR35062171	tissue=leaf | treatment=control
+PRJNA1307821	N	tissue x cold	SAMN50675727	SRR35062186	tissue=leaf | treatment=control
+PRJNA1307821	N	tissue x cold	SAMN50675728	SRR35062185	tissue=leaf | treatment=control
+PRJNA1307821	N	tissue x cold	SAMN50675729	SRR35062184	tissue=leaf | treatment=4℃ 06h treatment
+PRJNA1307821	N	tissue x cold	SAMN50675730	SRR35062183	tissue=leaf | treatment=4℃ 06h treatment
+PRJNA1307821	N	tissue x cold	SAMN50675731	SRR35062182	tissue=leaf | treatment=4℃ 06h treatment
+PRJNA1307821	N	tissue x cold	SAMN50675732	SRR35062181	tissue=leaf | treatment=4℃ 12h treatment
+PRJNA1307821	N	tissue x cold	SAMN50675733	SRR35062180	tissue=leaf | treatment=4℃ 12h treatment
+PRJNA1307821	N	tissue x cold	SAMN50675734	SRR35062179	tissue=leaf | treatment=4℃ 12h treatment
+PRJNA1218826	N	time (seed days)	SAMN46535079	SRR32217705	Se0
+PRJNA1218826	N	time (seed days)	SAMN46535080	SRR32217704	Se0
+PRJNA1218826	N	time (seed days)	SAMN46535081	SRR32217693	Se0
+PRJNA1218826	N	time (seed days)	SAMN46535082	SRR32217682	Se3
+PRJNA1218826	N	time (seed days)	SAMN46535083	SRR32217678	Se3
+PRJNA1218826	N	time (seed days)	SAMN46535084	SRR32217677	Se3
+PRJNA1218826	N	time (seed days)	SAMN46535085	SRR32217676	Se6
+PRJNA1218826	N	time (seed days)	SAMN46535086	SRR32217675	Se6
+PRJNA1218826	N	time (seed days)	SAMN46535087	SRR32217674	Se6
+PRJNA1218826	N	time (seed days)	SAMN46535088	SRR32217673	Se9
+PRJNA1218826	N	time (seed days)	SAMN46535089	SRR32217703	Se9
+PRJNA1218826	N	time (seed days)	SAMN46535090	SRR32217702	Se9
+PRJNA1218826	N	time (seed days)	SAMN46535091	SRR32217701	Se12
+PRJNA1218826	N	time (seed days)	SAMN46535092	SRR32217700	Se12
+PRJNA1218826	N	time (seed days)	SAMN46535093	SRR32217699	Se12
+PRJNA1218826	N	time (seed days)	SAMN46535094	SRR32217698	Se15
+PRJNA1218826	N	time (seed days)	SAMN46535095	SRR32217697	Se15
+PRJNA1218826	N	time (seed days)	SAMN46535096	SRR32217696	Se15
+PRJNA1218826	N	time (seed days)	SAMN46535097	SRR32217695	Se18
+PRJNA1218826	N	time (seed days)	SAMN46535098	SRR32217694	Se18
+PRJNA1218826	N	time (seed days)	SAMN46535099	SRR32217692	Se18
+PRJNA1218826	N	time (seed days)	SAMN46535100	SRR32217691	Se21
+PRJNA1218826	N	time (seed days)	SAMN46535101	SRR32217690	Se21
+PRJNA1218826	N	time (seed days)	SAMN46535102	SRR32217689	Se21
+PRJNA1218826	N	time (seed days)	SAMN46535103	SRR32217688	Se24
+PRJNA1218826	N	time (seed days)	SAMN46535104	SRR32217687	Se24
+PRJNA1218826	N	time (seed days)	SAMN46535105	SRR32217686	Se24
+PRJNA1218826	N	time (seed days)	SAMN46535106	SRR32217685	Se27
+PRJNA1218826	N	time (seed days)	SAMN46535107	SRR32217684	Se27
+PRJNA1218826	N	time (seed days)	SAMN46535108	SRR32217683	Se27
+PRJNA1218826	N	time (seed days)	SAMN46535109	SRR32217681	Se30
+PRJNA1218826	N	time (seed days)	SAMN46535110	SRR32217680	Se30
+PRJNA1218826	N	time (seed days)	SAMN46535111	SRR32217679	Se30
+PRJNA1004067	N	tissue x line	SAMN36900077	SRR25948799	IS
+PRJNA1004067	N	tissue x line	SAMN36900078	SRR25948798	IS
+PRJNA1004067	N	tissue x line	SAMN36900079	SRR25948787	IS
+PRJNA1004067	N	tissue x line	SAMN36900080	SRR25948776	IS
+PRJNA1004067	N	tissue x line	SAMN36900081	SRR25948775	IS
+PRJNA1004067	N	tissue x line	SAMN36900082	SRR25948774	HS
+PRJNA1004067	N	tissue x line	SAMN36900083	SRR25948773	HS
+PRJNA1004067	N	tissue x line	SAMN36900084	SRR25948772	HS
+PRJNA1004067	N	tissue x line	SAMN36900085	SRR25948771	HS
+PRJNA1004067	N	tissue x line	SAMN36900086	SRR25948770	HS
+PRJNA1004067	N	tissue x line	SAMN36900087	SRR25948797	I
+PRJNA1004067	N	tissue x line	SAMN36900088	SRR25948796	I
+PRJNA1004067	N	tissue x line	SAMN36900089	SRR25948795	I
+PRJNA1004067	N	tissue x line	SAMN36900090	SRR25948794	I
+PRJNA1004067	N	tissue x line	SAMN36900091	SRR25948793	I
+PRJNA1004067	N	tissue x line	SAMN36900092	SRR25948792	H
+PRJNA1004067	N	tissue x line	SAMN36900093	SRR25948791	H
+PRJNA1004067	N	tissue x line	SAMN36900094	SRR25948790	H
+PRJNA1004067	N	tissue x line	SAMN36900095	SRR25948789	H
+PRJNA1004067	N	tissue x line	SAMN36900096	SRR25948788	H
+PRJNA1004067	N	tissue x line	SAMN36900097	SRR25948786	IL
+PRJNA1004067	N	tissue x line	SAMN36900098	SRR25948785	IL
+PRJNA1004067	N	tissue x line	SAMN36900099	SRR25948784	IL
+PRJNA1004067	N	tissue x line	SAMN36900100	SRR25948783	IL
+PRJNA1004067	N	tissue x line	SAMN36900101	SRR25948782	IL
+PRJNA1004067	N	tissue x line	SAMN36900102	SRR25948781	HL
+PRJNA1004067	N	tissue x line	SAMN36900103	SRR25948780	HL
+PRJNA1004067	N	tissue x line	SAMN36900104	SRR25948779	HL
+PRJNA1004067	N	tissue x line	SAMN36900105	SRR25948778	HL
+PRJNA1004067	N	tissue x line	SAMN36900106	SRR25948777	HL
+PRJNA1454189	N	treatment	SAMN57295088	SRR38123161	CK
+PRJNA1454189	N	treatment	SAMN57295089	SRR38123160	CK
+PRJNA1454189	N	treatment	SAMN57295090	SRR38123157	CK
+PRJNA1454189	N	treatment	SAMN57295091	SRR38123156	CK
+PRJNA1454189	N	treatment	SAMN57295092	SRR38123155	CK
+PRJNA1454189	N	treatment	SAMN57295093	SRR38123154	CK
+PRJNA1454189	N	treatment	SAMN57295094	SRR38123153	T3
+PRJNA1454189	N	treatment	SAMN57295095	SRR38123152	T3
+PRJNA1454189	N	treatment	SAMN57295096	SRR38123151	T3
+PRJNA1454189	N	treatment	SAMN57295097	SRR38123150	T3
+PRJNA1454189	N	treatment	SAMN57295098	SRR38123159	T3
+PRJNA1454189	N	treatment	SAMN57295099	SRR38123158	T3
+PRJNA1266615	N	stage	SAMN48737399	SRR33697511	dev_stage=early vegetative
+PRJNA1266615	N	stage	SAMN48737400	SRR33697510	dev_stage=early vegetative
+PRJNA1266615	N	stage	SAMN48737401	SRR33697504	dev_stage=early vegetative
+PRJNA1266615	N	stage	SAMN48737402	SRR33697503	dev_stage=vigorous vegetative growth
+PRJNA1266615	N	stage	SAMN48737403	SRR33697502	dev_stage=vigorous vegetative growth
+PRJNA1266615	N	stage	SAMN48737404	SRR33697501	dev_stage=vigorous vegetative growth
+PRJNA1266615	N	stage	SAMN48737405	SRR33697500	dev_stage=cessation of apical growth
+PRJNA1266615	N	stage	SAMN48737406	SRR33697499	dev_stage=cessation of apical growth
+PRJNA1266615	N	stage	SAMN48737407	SRR33697498	dev_stage=cessation of apical growth
+PRJNA1266615	N	stage	SAMN48737408	SRR33697497	dev_stage=full anthesis
+PRJNA1266615	N	stage	SAMN48737409	SRR33697509	dev_stage=full anthesis
+PRJNA1266615	N	stage	SAMN48737410	SRR33697508	dev_stage=full anthesis
+PRJNA1266615	N	stage	SAMN48737411	SRR33697507	dev_stage=senescence stages
+PRJNA1266615	N	stage	SAMN48737412	SRR33697506	dev_stage=senescence stages
+PRJNA1266615	N	stage	SAMN48737413	SRR33697505	dev_stage=senescence stages
+PRJNA1126431	N	cultivar (codes)	SAMN41942268	SRR29497655	AB
+PRJNA1126431	N	cultivar (codes)	SAMN41942269	SRR29497654	AB
+PRJNA1126431	N	cultivar (codes)	SAMN41942270	SRR29497653	AB
+PRJNA1126431	N	cultivar (codes)	SAMN41942271	SRR29497652	AR
+PRJNA1126431	N	cultivar (codes)	SAMN41942272	SRR29497651	AR
+PRJNA1126431	N	cultivar (codes)	SAMN41942273	SRR29497650	AR
+PRJNA1126431	N	cultivar (codes)	SAMN41942274	SRR29497649	GC
+PRJNA1126431	N	cultivar (codes)	SAMN41942275	SRR29497648	GC
+PRJNA1126431	N	cultivar (codes)	SAMN41942276	SRR29497647	GC
+PRJNA825667	N	age x form	SAMN27532917	SRR19071505	age=one year lod | ecotype=Gastrodia elata.f.elata | tissue=young tuber
+PRJNA825667	N	age x form	SAMN27532918	SRR19071504	age=one year lod | ecotype=Gastrodia elata.f.elata | tissue=young tuber
+PRJNA825667	N	age x form	SAMN27532919	SRR19071501	age=one year lod | ecotype=Gastrodia elata.f.elata | tissue=young tuber
+PRJNA825667	N	age x form	SAMN27532920	SRR19071500	age=two years old | ecotype=Gastrodia elata.f.elata | tissue=mature tuber
+PRJNA825667	N	age x form	SAMN27532921	SRR19071499	age=two years old | ecotype=Gastrodia elata.f.elata | tissue=mature tuber
+PRJNA825667	N	age x form	SAMN27532922	SRR19071498	age=two years old | ecotype=Gastrodia elata.f.elata | tissue=mature tuber
+PRJNA825667	N	age x form	SAMN27532923	SRR19071497	age=one year lod | ecotype=Gastrodia elata.f.glauca | tissue=young tuber
+PRJNA825667	N	age x form	SAMN27532924	SRR19071496	age=one year lod | ecotype=Gastrodia elata.f.glauca | tissue=young tuber
+PRJNA825667	N	age x form	SAMN27532925	SRR19071495	age=one year lod | ecotype=Gastrodia elata.f.glauca | tissue=young tuber
+PRJNA825667	N	age x form	SAMN27532926	SRR19071494	age=two years old | ecotype=Gastrodia elata.f.glauca | tissue=mature tuber
+PRJNA825667	N	age x form	SAMN27532927	SRR19071503	age=two years old | ecotype=Gastrodia elata.f.glauca | tissue=mature tuber
+PRJNA825667	N	age x form	SAMN27532928	SRR19071502	age=two years old | ecotype=Gastrodia elata.f.glauca | tissue=mature tuber
+PRJNA1014709	N	leaf color	SAMN37339219	SRR25992880	G
+PRJNA1014709	N	leaf color	SAMN37339220	SRR25992879	G
+PRJNA1014709	N	leaf color	SAMN37339221	SRR25992878	G
+PRJNA1014709	N	leaf color	SAMN37339222	SRR25992877	P
+PRJNA1014709	N	leaf color	SAMN37339223	SRR25992876	P
+PRJNA1014709	N	leaf color	SAMN37339224	SRR25992875	P
+PRJNA1172094	N	treatment	SAMN44263468	SRR30965861	CK
+PRJNA1172094	N	treatment	SAMN44263469	SRR30965860	CK
+PRJNA1172094	N	treatment	SAMN44263470	SRR30965859	CK
+PRJNA1172094	N	treatment	SAMN44263471	SRR30965858	B4
+PRJNA1172094	N	treatment	SAMN44263472	SRR30965857	B4
+PRJNA1172094	N	treatment	SAMN44263473	SRR30965856	B4
+PRJNA1417457	N	treatment x stage	SAMN54995534	SRR37160352	DoCk0
+PRJNA1417457	N	treatment x stage	SAMN54995535	SRR37160351	DoCk0
+PRJNA1417457	N	treatment x stage	SAMN54995536	SRR37160340	DoCk0
+PRJNA1417457	N	treatment x stage	SAMN54995537	SRR37160329	DoCkS1
+PRJNA1417457	N	treatment x stage	SAMN54995538	SRR37160325	DoCkS1
+PRJNA1417457	N	treatment x stage	SAMN54995539	SRR37160324	DoCkS1
+PRJNA1417457	N	treatment x stage	SAMN54995540	SRR37160323	DoCkS2
+PRJNA1417457	N	treatment x stage	SAMN54995541	SRR37160322	DoCkS2
+PRJNA1417457	N	treatment x stage	SAMN54995542	SRR37160321	DoCkS2
+PRJNA1417457	N	treatment x stage	SAMN54995543	SRR37160320	DoCkS3
+PRJNA1417457	N	treatment x stage	SAMN54995544	SRR37160350	DoCkS3
+PRJNA1417457	N	treatment x stage	SAMN54995545	SRR37160349	DoCkS3
+PRJNA1417457	N	treatment x stage	SAMN54995546	SRR37160348	DoCkS4
+PRJNA1417457	N	treatment x stage	SAMN54995547	SRR37160347	DoCkS4
+PRJNA1417457	N	treatment x stage	SAMN54995548	SRR37160346	DoCkS4
+PRJNA1417457	N	treatment x stage	SAMN54995549	SRR37160345	DoCkS5
+PRJNA1417457	N	treatment x stage	SAMN54995550	SRR37160344	DoCkS5
+PRJNA1417457	N	treatment x stage	SAMN54995551	SRR37160343	DoCkS5
+PRJNA1417457	N	treatment x stage	SAMN54995552	SRR37160342	DoTuS1
+PRJNA1417457	N	treatment x stage	SAMN54995553	SRR37160341	DoTuS1
+PRJNA1417457	N	treatment x stage	SAMN54995554	SRR37160339	DoTuS1
+PRJNA1417457	N	treatment x stage	SAMN54995555	SRR37160338	DoTuS2
+PRJNA1417457	N	treatment x stage	SAMN54995556	SRR37160337	DoTuS2
+PRJNA1417457	N	treatment x stage	SAMN54995557	SRR37160336	DoTuS2
+PRJNA1417457	N	treatment x stage	SAMN54995558	SRR37160335	DoTuS3
+PRJNA1417457	N	treatment x stage	SAMN54995559	SRR37160334	DoTuS3
+PRJNA1417457	N	treatment x stage	SAMN54995560	SRR37160333	DoTuS3
+PRJNA1417457	N	treatment x stage	SAMN54995561	SRR37160332	DoTuS4
+PRJNA1417457	N	treatment x stage	SAMN54995562	SRR37160331	DoTuS4
+PRJNA1417457	N	treatment x stage	SAMN54995563	SRR37160330	DoTuS4
+PRJNA1417457	N	treatment x stage	SAMN54995564	SRR37160328	DoTuS5
+PRJNA1417457	N	treatment x stage	SAMN54995565	SRR37160327	DoTuS5
+PRJNA1417457	N	treatment x stage	SAMN54995566	SRR37160326	DoTuS5
+PRJNA1242420	N	treatment	SAMN47590363	SRR32883239	CK
+PRJNA1242420	N	treatment	SAMN47590364	SRR32883238	CK
+PRJNA1242420	N	treatment	SAMN47590365	SRR32883237	CK
+PRJNA1242420	N	treatment	SAMN47590366	SRR32883236	Gly
+PRJNA1242420	N	treatment	SAMN47590367	SRR32883235	Gly
+PRJNA1242420	N	treatment	SAMN47590368	SRR32883234	Gly
+PRJNA1553371	N	mutant vs WT	SAMN64536401	SRR41458341	wt
+PRJNA1553371	N	mutant vs WT	SAMN64536402	SRR41458340	wt
+PRJNA1553371	N	mutant vs WT	SAMN64536403	SRR41458339	wt
+PRJNA1553371	N	mutant vs WT	SAMN64536404	SRR41458338	wt
+PRJNA1553371	N	mutant vs WT	SAMN64536405	SRR41458337	lci1
+PRJNA1553371	N	mutant vs WT	SAMN64536406	SRR41458336	lci1
+PRJNA1553371	N	mutant vs WT	SAMN64536407	SRR41458335	lci1
+PRJNA1553371	N	mutant vs WT	SAMN64536408	SRR41458334	lci1
+PRJNA746740	N	heat	SAMN20239679	SRR15145524	treatment=heat treatment
+PRJNA746740	N	heat	SAMN20239680	SRR15145523	treatment=heat treatment
+PRJNA746740	N	heat	SAMN20239681	SRR15145522	treatment=heat treatment
+PRJNA746740	N	heat	SAMN20239682	SRR15145521	treatment=control
+PRJNA746740	N	heat	SAMN20239683	SRR15145520	treatment=control
+PRJNA746740	N	heat	SAMN20239684	SRR15145525	treatment=control
+PRJNA594793	N	mutant vs parent	SAMN13530330	SRR10723754	JXL
+PRJNA594793	N	mutant vs parent	SAMN13530331	SRR10723753	JXL
+PRJNA594793	N	mutant vs parent	SAMN13530332	SRR10723752	JXL
+PRJNA594793	N	mutant vs parent	SAMN13530335	SRR10723751	YSTB
+PRJNA594793	N	mutant vs parent	SAMN13530336	SRR10723750	YSTB
+PRJNA594793	N	mutant vs parent	SAMN13530341	SRR10723749	YSTB
+PRJNA1502433	N	irradiated vs WT	SAMN61975445	SRR39841610	WT
+PRJNA1502433	N	irradiated vs WT	SAMN61975446	SRR39841609	WT
+PRJNA1502433	N	irradiated vs WT	SAMN61975447	SRR39841608	WT
+PRJNA1502433	N	irradiated vs WT	SAMN61975448	SRR39841607	FZ_40Gy
+PRJNA1502433	N	irradiated vs WT	SAMN61975449	SRR39841606	FZ_40Gy
+PRJNA1502433	N	irradiated vs WT	SAMN61975450	SRR39841605	FZ_40Gy
+PRJNA1311640	N	light intensity	SAMN50838152	SRR35171368	treatment=2000x light Iintensity
+PRJNA1311640	N	light intensity	SAMN50838153	SRR35171367	treatment=2000x light Iintensity
+PRJNA1311640	N	light intensity	SAMN50838154	SRR35171366	treatment=2000x light Iintensity
+PRJNA1311640	N	light intensity	SAMN50838155	SRR35171365	treatment=11000x light Iintensity
+PRJNA1311640	N	light intensity	SAMN50838156	SRR35171364	treatment=11000x light Iintensity
+PRJNA1311640	N	light intensity	SAMN50838157	SRR35171363	treatment=11000x light Iintensity
+PRJNA1311640	N	light intensity	SAMN50838158	SRR35171362	treatment=20000x light Iintensity
+PRJNA1311640	N	light intensity	SAMN50838159	SRR35171361	treatment=20000x light Iintensity
+PRJNA1311640	N	light intensity	SAMN50838160	SRR35171360	treatment=20000x light Iintensity
+PRJNA757191	N	petal color	SAMN20948079	SRR15584232	P
+PRJNA757191	N	petal color	SAMN20948080	SRR15584231	P
+PRJNA757191	N	petal color	SAMN20948081	SRR15584230	P
+PRJNA757191	N	petal color	SAMN20948082	SRR15584229	W
+PRJNA757191	N	petal color	SAMN20948083	SRR15584228	W
+PRJNA757191	N	petal color	SAMN20948084	SRR15584227	W
+PRJNA1215031	N	pseudobulb size class	SAMN46392726	SRR32106359	LP
+PRJNA1215031	N	pseudobulb size class	SAMN46392727	SRR32106358	LP
+PRJNA1215031	N	pseudobulb size class	SAMN46392728	SRR32106357	LP
+PRJNA1215031	N	pseudobulb size class	SAMN46392729	SRR32106356	MP
+PRJNA1215031	N	pseudobulb size class	SAMN46392730	SRR32106355	MP
+PRJNA1215031	N	pseudobulb size class	SAMN46392731	SRR32106354	MP
+PRJNA1215031	N	pseudobulb size class	SAMN46392732	SRR32106353	HP
+PRJNA1215031	N	pseudobulb size class	SAMN46392733	SRR32106352	HP
+PRJNA1215031	N	pseudobulb size class	SAMN46392734	SRR32106351	HP
+PRJNA1207207	N	treatment x time	SAMN46117391	SRR31908125	O_0d
+PRJNA1207207	N	treatment x time	SAMN46117392	SRR31908124	O_0d
+PRJNA1207207	N	treatment x time	SAMN46117393	SRR31908118	O_0d
+PRJNA1207207	N	treatment x time	SAMN46117394	SRR31908117	O_10d_C
+PRJNA1207207	N	treatment x time	SAMN46117395	SRR31908116	O_10d_C
+PRJNA1207207	N	treatment x time	SAMN46117396	SRR31908115	O_10d_C
+PRJNA1207207	N	treatment x time	SAMN46117397	SRR31908114	O_10d_T
+PRJNA1207207	N	treatment x time	SAMN46117398	SRR31908113	O_10d_T
+PRJNA1207207	N	treatment x time	SAMN46117399	SRR31908112	O_10d_T
+PRJNA1207207	N	treatment x time	SAMN46117400	SRR31908111	O_15d_C
+PRJNA1207207	N	treatment x time	SAMN46117401	SRR31908123	O_15d_C
+PRJNA1207207	N	treatment x time	SAMN46117402	SRR31908122	O_15d_C
+PRJNA1207207	N	treatment x time	SAMN46117403	SRR31908121	O_15d_T
+PRJNA1207207	N	treatment x time	SAMN46117404	SRR31908120	O_15d_T
+PRJNA1207207	N	treatment x time	SAMN46117405	SRR31908119	O_15d_T
+PRJNA1210824	N	treatment time	SAMN46257865	SRR32031876	CK
+PRJNA1210824	N	treatment time	SAMN46257866	SRR32031875	CK
+PRJNA1210824	N	treatment time	SAMN46257867	SRR32031874	CK
+PRJNA1210824	N	treatment time	SAMN46257868	SRR32031873	T_12h
+PRJNA1210824	N	treatment time	SAMN46257869	SRR32031872	T_12h
+PRJNA1210824	N	treatment time	SAMN46257870	SRR32031871	T_12h
+PRJNA1210824	N	treatment time	SAMN46257871	SRR32031870	T_24h
+PRJNA1210824	N	treatment time	SAMN46257872	SRR32031869	T_24h
+PRJNA1210824	N	treatment time	SAMN46257873	SRR32031868	T_24h
+PRJNA1416868	N	leaf sector x cultivar	SAMN54979418	SRR37051686	CK
+PRJNA1416868	N	leaf sector x cultivar	SAMN54979419	SRR37051685	CK
+PRJNA1416868	N	leaf sector x cultivar	SAMN54979420	SRR37051679	CK
+PRJNA1416868	N	leaf sector x cultivar	SAMN54979421	SRR37051678	B
+PRJNA1416868	N	leaf sector x cultivar	SAMN54979422	SRR37051677	B
+PRJNA1416868	N	leaf sector x cultivar	SAMN54979423	SRR37051676	B
+PRJNA1416868	N	leaf sector x cultivar	SAMN54979424	SRR37051675	BL
+PRJNA1416868	N	leaf sector x cultivar	SAMN54979425	SRR37051674	BL
+PRJNA1416868	N	leaf sector x cultivar	SAMN54979426	SRR37051673	BL
+PRJNA1416868	N	leaf sector x cultivar	SAMN54979427	SRR37051672	X
+PRJNA1416868	N	leaf sector x cultivar	SAMN54979428	SRR37051684	X
+PRJNA1416868	N	leaf sector x cultivar	SAMN54979429	SRR37051683	X
+PRJNA1416868	N	leaf sector x cultivar	SAMN54979430	SRR37051682	XL
+PRJNA1416868	N	leaf sector x cultivar	SAMN54979431	SRR37051681	XL
+PRJNA1416868	N	leaf sector x cultivar	SAMN54979432	SRR37051680	XL
+PRJNA1205347	N	heat	SAMN46046897	SRR31865906	heat treated
+PRJNA1205347	N	heat	SAMN46046898	SRR31865905	heat treated
+PRJNA1205347	N	heat	SAMN46046899	SRR31865904	heat treated
+PRJNA1205347	N	heat	SAMN46046900	SRR31865903	Control
+PRJNA1205347	N	heat	SAMN46046901	SRR31865902	Control
+PRJNA1205347	N	heat	SAMN46046902	SRR31865901	Control
+PRJNA1065130	N	symbiosis stage	SAMN39456312	SRR27869191	Sym
+PRJNA1065130	N	symbiosis stage	SAMN39456313	SRR27869190	Sym
+PRJNA1065130	N	symbiosis stage	SAMN39456314	SRR27869189	Sym
+PRJNA1065130	N	symbiosis stage	SAMN39456315	SRR27869188	CA
+PRJNA1065130	N	symbiosis stage	SAMN39456316	SRR27869187	CA
+PRJNA1065130	N	symbiosis stage	SAMN39456317	SRR27869186	CA
+PRJNA1065130	N	symbiosis stage	SAMN39456318	SRR27869185	CD
+PRJNA1065130	N	symbiosis stage	SAMN39456319	SRR27869184	CD
+PRJNA1065130	N	symbiosis stage	SAMN39456320	SRR27869183	CD
+PRJNA806377	N	species x age x tissue	SAMN25875944	SRR19994895	age=1 | cultivar=Dendrobium capillipes | tissue=Root
+PRJNA806377	N	species x age x tissue	SAMN25875945	SRR19994894	age=1 | cultivar=Dendrobium capillipes | tissue=Root
+PRJNA806377	N	species x age x tissue	SAMN25875946	SRR19994883	age=1 | cultivar=Dendrobium capillipes | tissue=Root
+PRJNA806377	N	species x age x tissue	SAMN25875947	SRR19994872	age=1 | cultivar=Dendrobium capillipes | tissue=young leaf
+PRJNA806377	N	species x age x tissue	SAMN25875948	SRR19994865	age=1 | cultivar=Dendrobium capillipes | tissue=young leaf
+PRJNA806377	N	species x age x tissue	SAMN25875949	SRR19994864	age=1 | cultivar=Dendrobium capillipes | tissue=young leaf
+PRJNA806377	N	species x age x tissue	SAMN25875950	SRR19994863	age=2 | cultivar=Dendrobium capillipes | tissue=mature leaf
+PRJNA806377	N	species x age x tissue	SAMN25875951	SRR19994862	age=2 | cultivar=Dendrobium capillipes | tissue=mature leaf
+PRJNA806377	N	species x age x tissue	SAMN25875952	SRR19994861	age=2 | cultivar=Dendrobium capillipes | tissue=mature leaf
+PRJNA806377	N	species x age x tissue	SAMN25875953	SRR19994860	age=1 | cultivar=Dendrobium capillipes | tissue=annual stem
+PRJNA806377	N	species x age x tissue	SAMN25875954	SRR19994893	age=1 | cultivar=Dendrobium capillipes | tissue=annual stem
+PRJNA806377	N	species x age x tissue	SAMN25875955	SRR19994892	age=1 | cultivar=Dendrobium capillipes | tissue=annual stem
+PRJNA806377	N	species x age x tissue	SAMN25875956	SRR19994891	age=2 | cultivar=Dendrobium capillipes | tissue=biennial stem
+PRJNA806377	N	species x age x tissue	SAMN25875957	SRR19994890	age=2 | cultivar=Dendrobium capillipes | tissue=biennial stem
+PRJNA806377	N	species x age x tissue	SAMN25875958	SRR19994889	age=2 | cultivar=Dendrobium capillipes | tissue=biennial stem
+PRJNA806377	N	species x age x tissue	SAMN25875959	SRR19994888	age=3 | cultivar=Dendrobium capillipes | tissue=triennial stem
+PRJNA806377	N	species x age x tissue	SAMN25875960	SRR19994887	age=3 | cultivar=Dendrobium capillipes | tissue=triennial stem
+PRJNA806377	N	species x age x tissue	SAMN25875961	SRR19994886	age=3 | cultivar=Dendrobium capillipes | tissue=triennial stem
+PRJNA806377	N	species x age x tissue	SAMN25875962	SRR19994885	age=1 | cultivar=Dendrobium nobile | tissue=Root
+PRJNA806377	N	species x age x tissue	SAMN25875963	SRR19994884	age=1 | cultivar=Dendrobium nobile | tissue=Root
+PRJNA806377	N	species x age x tissue	SAMN25875964	SRR19994882	age=1 | cultivar=Dendrobium nobile | tissue=Root
+PRJNA806377	N	species x age x tissue	SAMN25875965	SRR19994881	age=1 | cultivar=Dendrobium nobile | tissue=young leaf
+PRJNA806377	N	species x age x tissue	SAMN25875966	SRR19994880	age=1 | cultivar=Dendrobium nobile | tissue=young leaf
+PRJNA806377	N	species x age x tissue	SAMN25875967	SRR19994879	age=1 | cultivar=Dendrobium nobile | tissue=young leaf
+PRJNA806377	N	species x age x tissue	SAMN25875968	SRR19994878	age=2 | cultivar=Dendrobium nobile | tissue=mature leaf
+PRJNA806377	N	species x age x tissue	SAMN25875969	SRR19994877	age=2 | cultivar=Dendrobium nobile | tissue=mature leaf
+PRJNA806377	N	species x age x tissue	SAMN25875970	SRR19994876	age=2 | cultivar=Dendrobium nobile | tissue=mature leaf
+PRJNA806377	N	species x age x tissue	SAMN25875971	SRR19994875	age=1 | cultivar=Dendrobium nobile | tissue=annual stem
+PRJNA806377	N	species x age x tissue	SAMN25875972	SRR19994874	age=1 | cultivar=Dendrobium nobile | tissue=annual stem
+PRJNA806377	N	species x age x tissue	SAMN25875973	SRR19994873	age=1 | cultivar=Dendrobium nobile | tissue=annual stem
+PRJNA806377	N	species x age x tissue	SAMN25875974	SRR19994871	age=2 | cultivar=Dendrobium nobile | tissue=biennial stem
+PRJNA806377	N	species x age x tissue	SAMN25875975	SRR19994870	age=2 | cultivar=Dendrobium nobile | tissue=biennial stem
+PRJNA806377	N	species x age x tissue	SAMN25875976	SRR19994869	age=2 | cultivar=Dendrobium nobile | tissue=biennial stem
+PRJNA806377	N	species x age x tissue	SAMN25875977	SRR19994868	age=3 | cultivar=Dendrobium nobile | tissue=triennial stem
+PRJNA806377	N	species x age x tissue	SAMN25875978	SRR19994867	age=3 | cultivar=Dendrobium nobile | tissue=triennial stem
+PRJNA806377	N	species x age x tissue	SAMN25875979	SRR19994866	age=3 | cultivar=Dendrobium nobile | tissue=triennial stem
+PRJNA1027883	N	tissue	SAMN37807278	SRR26406499	tissue=root
+PRJNA1027883	N	tissue	SAMN37807279	SRR26406498	tissue=epichile
+PRJNA1027883	N	tissue	SAMN37807280	SRR26406496	tissue=hypochile day
+PRJNA1027883	N	tissue	SAMN37807281	SRR26406495	tissue=hypochile night
+PRJNA1027883	N	tissue	SAMN37807282	SRR26406494	tissue=young inflorescence
+PRJNA1027883	N	tissue	SAMN37807283	SRR26406493	tissue=epichile
+PRJNA1027883	N	tissue	SAMN37807284	SRR26406492	tissue=hypochile day
+PRJNA1027883	N	tissue	SAMN37807285	SRR26406491	tissue=epichile
+PRJNA1027883	N	tissue	SAMN37807286	SRR26406490	tissue=hypochile day
+PRJNA1027883	N	tissue	SAMN37807287	SRR26406489	tissue=hypochile night
+PRJNA1027883	N	tissue	SAMN37807288	SRR26406497	tissue=pseudobulb
+PRJNA1191381	N	stage	SAMN45077676	SRR31527460	tissue=bud
+PRJNA1191381	N	stage	SAMN45077677	SRR31527459	tissue=flower
+PRJNA1191381	N	stage	SAMN45077678	SRR31527458	tissue=bud
+PRJNA1191381	N	stage	SAMN45077679	SRR31527457	tissue=bud
+PRJNA1191381	N	stage	SAMN45077680	SRR31527456	tissue=flower
+PRJNA1191381	N	stage	SAMN45077681	SRR31527455	tissue=flower
+PRJNA1129577	N	tissue x stage	SAMN42162241	SRR29672181	sepal1
+PRJNA1129577	N	tissue x stage	SAMN42162242	SRR29672180	sepal1
+PRJNA1129577	N	tissue x stage	SAMN42162243	SRR29672169	sepal1
+PRJNA1129577	N	tissue x stage	SAMN42162244	SRR29672163	sepal2
+PRJNA1129577	N	tissue x stage	SAMN42162245	SRR29672162	sepal2
+PRJNA1129577	N	tissue x stage	SAMN42162246	SRR29672161	sepal2
+PRJNA1129577	N	tissue x stage	SAMN42162247	SRR29672160	sepal3
+PRJNA1129577	N	tissue x stage	SAMN42162248	SRR29672159	sepal3
+PRJNA1129577	N	tissue x stage	SAMN42162249	SRR29672158	sepal3
+PRJNA1129577	N	tissue x stage	SAMN42162250	SRR29672157	sepal4
+PRJNA1129577	N	tissue x stage	SAMN42162251	SRR29672179	sepal4
+PRJNA1129577	N	tissue x stage	SAMN42162252	SRR29672178	sepal4
+PRJNA1129577	N	tissue x stage	SAMN42162253	SRR29672177	petal1
+PRJNA1129577	N	tissue x stage	SAMN42162254	SRR29672176	petal1
+PRJNA1129577	N	tissue x stage	SAMN42162255	SRR29672175	petal1
+PRJNA1129577	N	tissue x stage	SAMN42162256	SRR29672174	petal2
+PRJNA1129577	N	tissue x stage	SAMN42162257	SRR29672173	petal2
+PRJNA1129577	N	tissue x stage	SAMN42162258	SRR29672172	petal2
+PRJNA1129577	N	tissue x stage	SAMN42162259	SRR29672171	petal3
+PRJNA1129577	N	tissue x stage	SAMN42162260	SRR29672170	petal3
+PRJNA1129577	N	tissue x stage	SAMN42162261	SRR29672168	petal3
+PRJNA1129577	N	tissue x stage	SAMN42162262	SRR29672167	petal4
+PRJNA1129577	N	tissue x stage	SAMN42162263	SRR29672166	petal4
+PRJNA1129577	N	tissue x stage	SAMN42162264	SRR29672165	petal4
+PRJNA1216970	N	age x tissue	SAMN46474203	SRR32178196	age=1 year | tissue=stem
+PRJNA1216970	N	age x tissue	SAMN46474204	SRR32178195	age=1 year | tissue=stem
+PRJNA1216970	N	age x tissue	SAMN46474205	SRR32178186	age=1 year | tissue=stem
+PRJNA1216970	N	age x tissue	SAMN46474206	SRR32178185	age=1 year | tissue=leaf
+PRJNA1216970	N	age x tissue	SAMN46474207	SRR32178184	age=1 year | tissue=leaf
+PRJNA1216970	N	age x tissue	SAMN46474208	SRR32178183	age=1 year | tissue=leaf
+PRJNA1216970	N	age x tissue	SAMN46474209	SRR32178182	age=2 years | tissue=stem
+PRJNA1216970	N	age x tissue	SAMN46474210	SRR32178181	age=2 years | tissue=stem
+PRJNA1216970	N	age x tissue	SAMN46474211	SRR32178180	age=2 years | tissue=stem
+PRJNA1216970	N	age x tissue	SAMN46474212	SRR32178179	age=2 years | tissue=leaf
+PRJNA1216970	N	age x tissue	SAMN46474213	SRR32178194	age=2 years | tissue=leaf
+PRJNA1216970	N	age x tissue	SAMN46474214	SRR32178193	age=2 years | tissue=leaf
+PRJNA1216970	N	age x tissue	SAMN46474215	SRR32178192	age=3 years | tissue=stem
+PRJNA1216970	N	age x tissue	SAMN46474216	SRR32178191	age=3 years | tissue=stem
+PRJNA1216970	N	age x tissue	SAMN46474217	SRR32178190	age=3 years | tissue=stem
+PRJNA1216970	N	age x tissue	SAMN46474218	SRR32178189	age=3 years | tissue=leaf
+PRJNA1216970	N	age x tissue	SAMN46474219	SRR32178188	age=3 years | tissue=leaf
+PRJNA1216970	N	age x tissue	SAMN46474220	SRR32178187	age=3 years | tissue=leaf
+PRJNA680948	N	freezing	SAMN16927499	SRR13150673	CK
+PRJNA680948	N	freezing	SAMN16927500	SRR13150672	CK
+PRJNA680948	N	freezing	SAMN16927501	SRR13150671	CK
+PRJNA680948	N	freezing	SAMN16927502	SRR13150670	freezing
+PRJNA680948	N	freezing	SAMN16927503	SRR13150669	freezing
+PRJNA680948	N	freezing	SAMN16927504	SRR13150668	freezing
+PRJNA680948	N	freezing	SAMN22590284	SRR16588121	Assembly
+PRJNA1103245	N	ploidy x time	SAMN41049739	SRR28874235	diploid rnaseq 0h biological
+PRJNA1103245	N	ploidy x time	SAMN41049740	SRR28874234	diploid rnaseq 0h biological
+PRJNA1103245	N	ploidy x time	SAMN41049741	SRR28874223	diploid rnaseq 0h biological
+PRJNA1103245	N	ploidy x time	SAMN41049742	SRR28874218	diploid rnaseq 4h biological
+PRJNA1103245	N	ploidy x time	SAMN41049743	SRR28874217	diploid rnaseq 4h biological
+PRJNA1103245	N	ploidy x time	SAMN41049744	SRR28874216	diploid rnaseq 4h biological
+PRJNA1103245	N	ploidy x time	SAMN41049745	SRR28874215	rnaseq 0h biological
+PRJNA1103245	N	ploidy x time	SAMN41049746	SRR28874214	rnaseq 0h biological
+PRJNA1103245	N	ploidy x time	SAMN41049747	SRR28874213	rnaseq 0h biological
+PRJNA1103245	N	ploidy x time	SAMN41049748	SRR28874212	rnaseq 1h biological
+PRJNA1103245	N	ploidy x time	SAMN41049749	SRR28874233	rnaseq 1h biological
+PRJNA1103245	N	ploidy x time	SAMN41049750	SRR28874232	rnaseq 1h biological
+PRJNA1103245	N	ploidy x time	SAMN41049751	SRR28874231	rnaseq 2h biological
+PRJNA1103245	N	ploidy x time	SAMN41049752	SRR28874230	rnaseq 2h biological
+PRJNA1103245	N	ploidy x time	SAMN41049753	SRR28874229	rnaseq 2h biological
+PRJNA1103245	N	ploidy x time	SAMN41049754	SRR28874228	rnaseq 4h biological
+PRJNA1103245	N	ploidy x time	SAMN41049755	SRR28874227	rnaseq 4h biological
+PRJNA1103245	N	ploidy x time	SAMN41049756	SRR28874226	rnaseq 4h biological
+PRJNA1103245	N	ploidy x time	SAMN41049757	SRR28874225	tetraploid rnaseq 0h biological
+PRJNA1103245	N	ploidy x time	SAMN41049758	SRR28874224	tetraploid rnaseq 0h biological
+PRJNA1103245	N	ploidy x time	SAMN41049759	SRR28874222	tetraploid rnaseq 0h biological
+PRJNA1103245	N	ploidy x time	SAMN41049760	SRR28874221	tetraploid rnaseq 4h biological
+PRJNA1103245	N	ploidy x time	SAMN41049761	SRR28874220	tetraploid rnaseq 4h biological
+PRJNA1103245	N	ploidy x time	SAMN41049762	SRR28874219	tetraploid rnaseq 4h biological
+PRJNA1535829	N	population x cold	SAMN63620050	SRR40873177	population=Danhong | treatment=control (0 h, before -10 degree Celsius cold treatment)
+PRJNA1535829	N	population x cold	SAMN63620051	SRR40873176	population=Danhong | treatment=control (0 h, before -10 degree Celsius cold treatment)
+PRJNA1535829	N	population x cold	SAMN63620052	SRR40873167	population=Danhong | treatment=control (0 h, before -10 degree Celsius cold treatment)
+PRJNA1535829	N	population x cold	SAMN63620053	SRR40873166	population=Danhong | treatment=-10 degree Celsius cold treatment for 3 h
+PRJNA1535829	N	population x cold	SAMN63620054	SRR40873165	population=Danhong | treatment=-10 degree Celsius cold treatment for 3 h
+PRJNA1535829	N	population x cold	SAMN63620055	SRR40873164	population=Danhong | treatment=-10 degree Celsius cold treatment for 3 h
+PRJNA1535829	N	population x cold	SAMN63620056	SRR40873163	population=Danhong | treatment=-10 degree Celsius cold treatment for 6 h
+PRJNA1535829	N	population x cold	SAMN63620057	SRR40873162	population=Danhong | treatment=-10 degree Celsius cold treatment for 6 h
+PRJNA1535829	N	population x cold	SAMN63620058	SRR40873161	population=Danhong | treatment=-10 degree Celsius cold treatment for 6 h
+PRJNA1535829	N	population x cold	SAMN63620059	SRR40873160	population=Yandang | treatment=control (0 h, before -10 degree Celsius cold treatment)
+PRJNA1535829	N	population x cold	SAMN63620060	SRR40873175	population=Yandang | treatment=control (0 h, before -10 degree Celsius cold treatment)
+PRJNA1535829	N	population x cold	SAMN63620061	SRR40873174	population=Yandang | treatment=control (0 h, before -10 degree Celsius cold treatment)
+PRJNA1535829	N	population x cold	SAMN63620062	SRR40873173	population=Yandang | treatment=-10 degree Celsius cold treatment for 3 h
+PRJNA1535829	N	population x cold	SAMN63620063	SRR40873172	population=Yandang | treatment=-10 degree Celsius cold treatment for 3 h
+PRJNA1535829	N	population x cold	SAMN63620064	SRR40873171	population=Yandang | treatment=-10 degree Celsius cold treatment for 3 h
+PRJNA1535829	N	population x cold	SAMN63620065	SRR40873170	population=Yandang | treatment=-10 degree Celsius cold treatment for 6 h
+PRJNA1535829	N	population x cold	SAMN63620066	SRR40873169	population=Yandang | treatment=-10 degree Celsius cold treatment for 6 h
+PRJNA1535829	N	population x cold	SAMN63620067	SRR40873168	population=Yandang | treatment=-10 degree Celsius cold treatment for 6 h
+PRJNA1124018	N	stage	SAMN41834046	SRR29507896	dev_stage=Growing period
+PRJNA1124018	N	stage	SAMN41834047	SRR29507895	dev_stage=Growing period
+PRJNA1124018	N	stage	SAMN41834048	SRR29507894	dev_stage=Growing period
+PRJNA1124018	N	stage	SAMN41834049	SRR29507893	dev_stage=Rapid development stage
+PRJNA1124018	N	stage	SAMN41834050	SRR29507892	dev_stage=Rapid development stage
+PRJNA1124018	N	stage	SAMN41834051	SRR29507891	dev_stage=Rapid development stage
+PRJNA1124018	N	stage	SAMN41834052	SRR29507890	dev_stage=Quiescent stage
+PRJNA1124018	N	stage	SAMN41834053	SRR29507889	dev_stage=Quiescent stage
+PRJNA1124018	N	stage	SAMN41834054	SRR29507888	dev_stage=Quiescent stage
+PRJNA955407	N	cadmium	SAMN34177111	SRR24186949	HX_Cd
+PRJNA955407	N	cadmium	SAMN34177112	SRR24186948	HX_Cd
+PRJNA955407	N	cadmium	SAMN34177113	SRR24186947	HX_Cd
+PRJNA955407	N	cadmium	SAMN34177114	SRR24186946	HX_CK
+PRJNA955407	N	cadmium	SAMN34177115	SRR24186945	HX_CK
+PRJNA955407	N	cadmium	SAMN34177116	SRR24186944	HX_CK
+PRJNA1199150	N	temperature	SAMN45866184	SRR31744669	temp=20/15 | treatment=T1
+PRJNA1199150	N	temperature	SAMN45866185	SRR31744668	temp=20/15 | treatment=T1
+PRJNA1199150	N	temperature	SAMN45866186	SRR31744667	temp=20/15 | treatment=T1
+PRJNA1199150	N	temperature	SAMN45866187	SRR31744666	temp=28/23 | treatment=T2
+PRJNA1199150	N	temperature	SAMN45866188	SRR31744665	temp=28/23 | treatment=T2
+PRJNA1199150	N	temperature	SAMN45866189	SRR31744664	temp=28/23 | treatment=T2
+PRJNA1199150	N	temperature	SAMN45866190	SRR31744663	temp=36/31 | treatment=T3
+PRJNA1199150	N	temperature	SAMN45866191	SRR31744662	temp=36/31 | treatment=T3
+PRJNA1199150	N	temperature	SAMN45866192	SRR31744661	temp=36/31 | treatment=T3
+PRJNA1331930	N	hypoxia	SAMN51698698	SRR35525959	treatment=Air
+PRJNA1331930	N	hypoxia	SAMN51698699	SRR35525958	treatment=Air
+PRJNA1331930	N	hypoxia	SAMN51698700	SRR35525956	treatment=Air
+PRJNA1331930	N	hypoxia	SAMN51698701	SRR35525955	treatment=Hypoxia
+PRJNA1331930	N	hypoxia	SAMN51698702	SRR35525954	treatment=Hypoxia
+PRJNA1331930	N	hypoxia	SAMN51698703	SRR35525953	treatment=Hypoxia
+PRJNA1276718	N	stage	SAMN49082504	SRR33980774	dev_stage=Buds without long leaves
+PRJNA1276718	N	stage	SAMN49082505	SRR33980773	dev_stage=Buds without long leaves
+PRJNA1276718	N	stage	SAMN49082506	SRR33980772	dev_stage=Buds without long leaves
+PRJNA1276718	N	stage	SAMN49082507	SRR33980771	dev_stage=Buds of 1-2 leaves
+PRJNA1276718	N	stage	SAMN49082508	SRR33980770	dev_stage=Buds of 1-2 leaves
+PRJNA1276718	N	stage	SAMN49082509	SRR33980769	dev_stage=Buds of 1-2 leaves
+PRJNA1016469	N	treatment x time (Sclerotium)	SAMN37386242	SRR26056398	treatment=0.25% ethanol solution (the solvent) for 1 h
+PRJNA1016469	N	treatment x time (Sclerotium)	SAMN37386243	SRR26056397	treatment=0.25% ethanol solution (the solvent) for 1 h
+PRJNA1016469	N	treatment x time (Sclerotium)	SAMN37386244	SRR26056386	treatment=0.25% ethanol solution (the solvent) for 1 h
+PRJNA1016469	N	treatment x time (Sclerotium)	SAMN37386245	SRR26056375	treatment=0.25% ethanol solution (the solvent) +P1 (Sclerotium delphinii) for 1 h
+PRJNA1016469	N	treatment x time (Sclerotium)	SAMN37386246	SRR26056368	treatment=0.25% ethanol solution (the solvent) +P1 (Sclerotium delphinii) for 1 h
+PRJNA1016469	N	treatment x time (Sclerotium)	SAMN37386247	SRR26056367	treatment=0.25% ethanol solution (the solvent) +P1 (Sclerotium delphinii) for 1 h
+PRJNA1016469	N	treatment x time (Sclerotium)	SAMN37386248	SRR26056366	treatment=100 uM MeJA +P1 (Sclerotium delphinii) for 1 h
+PRJNA1016469	N	treatment x time (Sclerotium)	SAMN37386249	SRR26056365	treatment=100 uM MeJA +P1 (Sclerotium delphinii) for 1 h
+PRJNA1016469	N	treatment x time (Sclerotium)	SAMN37386250	SRR26056364	treatment=100 uM MeJA +P1 (Sclerotium delphinii) for 1 h
+PRJNA1016469	N	treatment x time (Sclerotium)	SAMN37386251	SRR26056363	treatment=0.25% ethanol solution (the solvent) for 3 h
+PRJNA1016469	N	treatment x time (Sclerotium)	SAMN37386252	SRR26056396	treatment=0.25% ethanol solution (the solvent) for 3 h
+PRJNA1016469	N	treatment x time (Sclerotium)	SAMN37386253	SRR26056395	treatment=0.25% ethanol solution (the solvent) for 3 h
+PRJNA1016469	N	treatment x time (Sclerotium)	SAMN37386254	SRR26056394	treatment=0.25% ethanol solution (the solvent) +P1 (Sclerotium delphinii) for 3 h
+PRJNA1016469	N	treatment x time (Sclerotium)	SAMN37386255	SRR26056393	treatment=0.25% ethanol solution (the solvent) +P1 (Sclerotium delphinii) for 3 h
+PRJNA1016469	N	treatment x time (Sclerotium)	SAMN37386256	SRR26056392	treatment=0.25% ethanol solution (the solvent) +P1 (Sclerotium delphinii) for 3 h
+PRJNA1016469	N	treatment x time (Sclerotium)	SAMN37386257	SRR26056391	treatment=100 uM MeJA +P1 (Sclerotium delphinii) for 3 h
+PRJNA1016469	N	treatment x time (Sclerotium)	SAMN37386258	SRR26056390	treatment=100 uM MeJA +P1 (Sclerotium delphinii) for 3 h
+PRJNA1016469	N	treatment x time (Sclerotium)	SAMN37386259	SRR26056389	treatment=100 uM MeJA +P1 (Sclerotium delphinii) for 3 h
+PRJNA1016469	N	treatment x time (Sclerotium)	SAMN37386260	SRR26056388	treatment=0.25% ethanol solution (the solvent) for 12 h
+PRJNA1016469	N	treatment x time (Sclerotium)	SAMN37386261	SRR26056387	treatment=0.25% ethanol solution (the solvent) for 12 h
+PRJNA1016469	N	treatment x time (Sclerotium)	SAMN37386262	SRR26056385	treatment=0.25% ethanol solution (the solvent) for 12 h
+PRJNA1016469	N	treatment x time (Sclerotium)	SAMN37386263	SRR26056384	treatment=0.25% ethanol solution (the solvent) +P1 (Sclerotium delphinii) for 12 h
+PRJNA1016469	N	treatment x time (Sclerotium)	SAMN37386264	SRR26056383	treatment=0.25% ethanol solution (the solvent) +P1 (Sclerotium delphinii) for 12 h
+PRJNA1016469	N	treatment x time (Sclerotium)	SAMN37386265	SRR26056382	treatment=0.25% ethanol solution (the solvent) +P1 (Sclerotium delphinii) for 12 h
+PRJNA1016469	N	treatment x time (Sclerotium)	SAMN37386266	SRR26056381	treatment=100 uM MeJA +P1 (Sclerotium delphinii) for 12 h
+PRJNA1016469	N	treatment x time (Sclerotium)	SAMN37386267	SRR26056380	treatment=100 uM MeJA +P1 (Sclerotium delphinii) for 12 h
+PRJNA1016469	N	treatment x time (Sclerotium)	SAMN37386268	SRR26056379	treatment=100 uM MeJA +P1 (Sclerotium delphinii) for 12 h
+PRJNA1016469	N	treatment x time (Sclerotium)	SAMN37386269	SRR26056378	treatment=0.25% ethanol solution (the solvent) for 24 h
+PRJNA1016469	N	treatment x time (Sclerotium)	SAMN37386270	SRR26056377	treatment=0.25% ethanol solution (the solvent) for 24 h
+PRJNA1016469	N	treatment x time (Sclerotium)	SAMN37386271	SRR26056376	treatment=0.25% ethanol solution (the solvent) for 24 h
+PRJNA1016469	N	treatment x time (Sclerotium)	SAMN37386272	SRR26056374	treatment=0.25% ethanol solution (the solvent) +P1 (Sclerotium delphinii) for 24 h
+PRJNA1016469	N	treatment x time (Sclerotium)	SAMN37386273	SRR26056373	treatment=0.25% ethanol solution (the solvent) +P1 (Sclerotium delphinii) for 24 h
+PRJNA1016469	N	treatment x time (Sclerotium)	SAMN37386274	SRR26056372	treatment=0.25% ethanol solution (the solvent) +P1 (Sclerotium delphinii) for 24 h
+PRJNA1016469	N	treatment x time (Sclerotium)	SAMN37386275	SRR26056371	treatment=100 uM MeJA +P1 (Sclerotium delphinii) for 24 h
+PRJNA1016469	N	treatment x time (Sclerotium)	SAMN37386276	SRR26056370	treatment=100 uM MeJA +P1 (Sclerotium delphinii) for 24 h
+PRJNA1016469	N	treatment x time (Sclerotium)	SAMN37386277	SRR26056369	treatment=100 uM MeJA +P1 (Sclerotium delphinii) for 24 h
+PRJNA974693	N	cultivar x tissue x time	SAMN35294557	SRR24677817	age=Month 6 after pollination | cultivar=AC23 | tissue=Epicarp
+PRJNA974693	N	cultivar x tissue x time	SAMN35294558	SRR24677816	age=Month 6 after pollination | cultivar=AC23 | tissue=Epicarp
+PRJNA974693	N	cultivar x tissue x time	SAMN35294559	SRR24677805	age=Month 6 after pollination | cultivar=AC23 | tissue=Epicarp
+PRJNA974693	N	cultivar x tissue x time	SAMN35294560	SRR24677794	age=Month 6 after pollination | cultivar=AC23 | tissue=mesocarp, endocarp, placental and seed
+PRJNA974693	N	cultivar x tissue x time	SAMN35294561	SRR24677787	age=Month 6 after pollination | cultivar=AC23 | tissue=mesocarp, endocarp, placental and seed
+PRJNA974693	N	cultivar x tissue x time	SAMN35294562	SRR24677786	age=Month 6 after pollination | cultivar=AC23 | tissue=mesocarp, endocarp, placental and seed
+PRJNA974693	N	cultivar x tissue x time	SAMN35294563	SRR24677785	age=Month 7 after pollination | cultivar=AC23 | tissue=Epicarp
+PRJNA974693	N	cultivar x tissue x time	SAMN35294564	SRR24677784	age=Month 7 after pollination | cultivar=AC23 | tissue=Epicarp
+PRJNA974693	N	cultivar x tissue x time	SAMN35294565	SRR24677783	age=Month 7 after pollination | cultivar=AC23 | tissue=Epicarp
+PRJNA974693	N	cultivar x tissue x time	SAMN35294566	SRR24677782	age=Month 7 after pollination | cultivar=AC23 | tissue=mesocarp, endocarp, placental and seed
+PRJNA974693	N	cultivar x tissue x time	SAMN35294567	SRR24677815	age=Month 7 after pollination | cultivar=AC23 | tissue=mesocarp, endocarp, placental and seed
+PRJNA974693	N	cultivar x tissue x time	SAMN35294568	SRR24677814	age=Month 7 after pollination | cultivar=AC23 | tissue=mesocarp, endocarp, placental and seed
+PRJNA974693	N	cultivar x tissue x time	SAMN35294569	SRR24677813	age=Month 8 after pollination | cultivar=AC23 | tissue=Epicarp
+PRJNA974693	N	cultivar x tissue x time	SAMN35294570	SRR24677812	age=Month 8 after pollination | cultivar=AC23 | tissue=Epicarp
+PRJNA974693	N	cultivar x tissue x time	SAMN35294571	SRR24677811	age=Month 8 after pollination | cultivar=AC23 | tissue=Epicarp
+PRJNA974693	N	cultivar x tissue x time	SAMN35294572	SRR24677810	age=Month 8 after pollination | cultivar=AC23 | tissue=mesocarp, endocarp, placental and seed
+PRJNA974693	N	cultivar x tissue x time	SAMN35294573	SRR24677809	age=Month 8 after pollination | cultivar=AC23 | tissue=mesocarp, endocarp, placental and seed
+PRJNA974693	N	cultivar x tissue x time	SAMN35294574	SRR24677808	age=Month 8 after pollination | cultivar=AC23 | tissue=mesocarp, endocarp, placental and seed
+PRJNA974693	N	cultivar x tissue x time	SAMN35294575	SRR24677807	age=Month 6 after pollination | cultivar=AC85 | tissue=Epicarp
+PRJNA974693	N	cultivar x tissue x time	SAMN35294576	SRR24677806	age=Month 6 after pollination | cultivar=AC85 | tissue=Epicarp
+PRJNA974693	N	cultivar x tissue x time	SAMN35294577	SRR24677804	age=Month 6 after pollination | cultivar=AC85 | tissue=Epicarp
+PRJNA974693	N	cultivar x tissue x time	SAMN35294578	SRR24677803	age=Month 6 after pollination | cultivar=AC85 | tissue=mesocarp, endocarp, placental and seed
+PRJNA974693	N	cultivar x tissue x time	SAMN35294579	SRR24677802	age=Month 6 after pollination | cultivar=AC85 | tissue=mesocarp, endocarp, placental and seed
+PRJNA974693	N	cultivar x tissue x time	SAMN35294580	SRR24677801	age=Month 6 after pollination | cultivar=AC85 | tissue=mesocarp, endocarp, placental and seed
+PRJNA974693	N	cultivar x tissue x time	SAMN35294581	SRR24677800	age=Month 7 after pollination | cultivar=AC85 | tissue=Epicarp
+PRJNA974693	N	cultivar x tissue x time	SAMN35294582	SRR24677799	age=Month 7 after pollination | cultivar=AC85 | tissue=Epicarp
+PRJNA974693	N	cultivar x tissue x time	SAMN35294583	SRR24677798	age=Month 7 after pollination | cultivar=AC85 | tissue=Epicarp
+PRJNA974693	N	cultivar x tissue x time	SAMN35294584	SRR24677797	age=Month 7 after pollination | cultivar=AC85 | tissue=mesocarp, endocarp, placental and seed
+PRJNA974693	N	cultivar x tissue x time	SAMN35294585	SRR24677796	age=Month 7 after pollination | cultivar=AC85 | tissue=mesocarp, endocarp, placental and seed
+PRJNA974693	N	cultivar x tissue x time	SAMN35294586	SRR24677795	age=Month 7 after pollination | cultivar=AC85 | tissue=mesocarp, endocarp, placental and seed
+PRJNA974693	N	cultivar x tissue x time	SAMN35294587	SRR24677793	age=Month 8 after pollination | cultivar=AC85 | tissue=Epicarp
+PRJNA974693	N	cultivar x tissue x time	SAMN35294588	SRR24677792	age=Month 8 after pollination | cultivar=AC85 | tissue=Epicarp
+PRJNA974693	N	cultivar x tissue x time	SAMN35294589	SRR24677791	age=Month 8 after pollination | cultivar=AC85 | tissue=Epicarp
+PRJNA974693	N	cultivar x tissue x time	SAMN35294590	SRR24677790	age=Month 8 after pollination | cultivar=AC85 | tissue=mesocarp, endocarp, placental and seed
+PRJNA974693	N	cultivar x tissue x time	SAMN35294591	SRR24677789	age=Month 8 after pollination | cultivar=AC85 | tissue=mesocarp, endocarp, placental and seed
+PRJNA974693	N	cultivar x tissue x time	SAMN35294592	SRR24677788	age=Month 8 after pollination | cultivar=AC85 | tissue=mesocarp, endocarp, placental and seed
+PRJNA1364299	N	tissue	SAMN53249863	SRR36024622	Outer_tepal
+PRJNA1364299	N	tissue	SAMN53249864	SRR36024621	Outer_tepal
+PRJNA1364299	N	tissue	SAMN53249865	SRR36024616	Inner_tepal
+PRJNA1364299	N	tissue	SAMN53249866	SRR36024615	Inner_tepal
+PRJNA1364299	N	tissue	SAMN53249867	SRR36024614	Lip_Callus
+PRJNA1364299	N	tissue	SAMN53249868	SRR36024613	Lip_Callus
+PRJNA1364299	N	tissue	SAMN53249869	SRR36024612	Lip_Lateral_lobes
+PRJNA1364299	N	tissue	SAMN53249870	SRR36024611	Lip_Lateral_lobes
+PRJNA1364299	N	tissue	SAMN53249871	SRR36024610	Lip_Central_lobe
+PRJNA1364299	N	tissue	SAMN53249872	SRR36024609	Lip_Central_lobe
+PRJNA1364299	N	tissue	SAMN53249873	SRR36024620	Column
+PRJNA1364299	N	tissue	SAMN53249874	SRR36024619	Column
+PRJNA1364299	N	tissue	SAMN53249875	SRR36024618	Ovary
+PRJNA1364299	N	tissue	SAMN53249876	SRR36024617	Ovary
+PRJNA1236945	N	cultivar	SAMN47409577	SRR32731684	cultivar=Zishuijing | ecotype=horticultural species
+PRJNA1236945	N	cultivar	SAMN47409578	SRR32731683	cultivar=Zishuijing | ecotype=horticultural species
+PRJNA1236945	N	cultivar	SAMN47409579	SRR32731682	cultivar=Zishuijing | ecotype=horticultural species
+PRJNA1236945	N	cultivar	SAMN47409580	SRR32731681	cultivar=Zishuijing | ecotype=horticultural species
+PRJNA1236945	N	cultivar	SAMN47409581	SRR32731680	cultivar=Zishuijing | ecotype=horticultural species
+PRJNA1236945	N	cultivar	SAMN47409582	SRR32731679	cultivar=Zishuijing | ecotype=horticultural species
+PRJNA1236945	N	cultivar	SAMN47409583	SRR32731678	cultivar=Zishuijing | ecotype=horticultural species
+PRJNA1236945	N	cultivar	SAMN47409584	SRR32731677	cultivar=Zishuijing | ecotype=horticultural species
+PRJNA1236945	N	cultivar	SAMN47409585	SRR32731675	cultivar=Zishuijing | ecotype=horticultural species
+PRJNA1236945	N	cultivar	SAMN47409586	SRR32731674	cultivar=Zishuijing | ecotype=horticultural species
+PRJNA1236945	N	cultivar	SAMN47409587	SRR32731673	cultivar=Zishuijing | ecotype=horticultural species
+PRJNA1236945	N	cultivar	SAMN47409588	SRR32731672	cultivar=Zishuijing | ecotype=horticultural species
+PRJNA1236945	N	cultivar	SAMN47409589	SRR32731688	cultivar=ES L20 | ecotype=native plant
+PRJNA1236945	N	cultivar	SAMN47409590	SRR32731687	cultivar=ES L20 | ecotype=native plant
+PRJNA1236945	N	cultivar	SAMN47409591	SRR32731676	cultivar=ES L20 | ecotype=native plant
+PRJNA1236945	N	cultivar	SAMN47409592	SRR32731671	cultivar=ES L20 | ecotype=native plant
+PRJNA1236945	N	cultivar	SAMN47409593	SRR32731670	cultivar=ES L20 | ecotype=native plant
+PRJNA1236945	N	cultivar	SAMN47409594	SRR32731669	cultivar=ES L20 | ecotype=native plant
+PRJNA1236945	N	cultivar	SAMN47409595	SRR32731668	cultivar=ES L20 | ecotype=native plant
+PRJNA1236945	N	cultivar	SAMN47409596	SRR32731667	cultivar=ES L20 | ecotype=native plant
+PRJNA1236945	N	cultivar	SAMN47409597	SRR32731666	cultivar=ES L20 | ecotype=native plant
+PRJNA1236945	N	cultivar	SAMN47409598	SRR32731665	cultivar=ES L20 | ecotype=native plant
+PRJNA1236945	N	cultivar	SAMN47409599	SRR32731686	cultivar=ES L20 | ecotype=native plant
+PRJNA1236945	N	cultivar	SAMN47409600	SRR32731685	cultivar=ES L20 | ecotype=native plant
+PRJNA1399969	N	symbiosis/environment	SAMN54510979	SRR36725604	group=in vitro, symbiotic
+PRJNA1399969	N	symbiosis/environment	SAMN54510980	SRR36725605	group=in vitro, symbiotic
+PRJNA1399969	N	symbiosis/environment	SAMN54510981	SRR36725606	group=in vitro, symbiotic
+PRJNA1399969	N	symbiosis/environment	SAMN54510982	SRR36725607	group=in vitro, symbiotic
+PRJNA1399969	N	symbiosis/environment	SAMN54510983	SRR36725611	group=in vitro, asymbiotic
+PRJNA1399969	N	symbiosis/environment	SAMN54510984	SRR36725608	group=in vitro, asymbiotic
+PRJNA1399969	N	symbiosis/environment	SAMN54510985	SRR36725609	group=in vitro, asymbiotic
+PRJNA1399969	N	symbiosis/environment	SAMN54510986	SRR36725610	group=in vitro, asymbiotic
+PRJNA1399969	N	symbiosis/environment	SAMN54510987	SRR36725612	group=field, symbiotic
+PRJNA1399969	N	symbiosis/environment	SAMN54510988	SRR36725613	group=field, symbiotic
+PRJNA1399969	N	symbiosis/environment	SAMN54510989	SRR36725614	group=field, symbiotic
+PRJNA1399969	N	symbiosis/environment	SAMN54510990	SRR36725615	group=field, symbiotic
+PRJNA1266617	N	time	SAMN50309533	SRR34829938	RNA-Seq-XL2-0
+PRJNA1266617	N	time	SAMN50309534	SRR34829937	RNA-Seq-XL2-0
+PRJNA1266617	N	time	SAMN50309535	SRR34829936	RNA-Seq-XL2-0
+PRJNA1266617	N	time	SAMN50309536	SRR34829935	RNA-Seq-XL2-12
+PRJNA1266617	N	time	SAMN50309537	SRR34829934	RNA-Seq-XL2-12
+PRJNA1266617	N	time	SAMN50309538	SRR34829933	RNA-Seq-XL2-12
+PRJNA449178	N	tissue	SAMN08888800	SRR6964409	tissue=leaf
+PRJNA449178	N	tissue	SAMN08888801	SRR6964410	tissue=leaf
+PRJNA449178	N	tissue	SAMN08888802	SRR6964407	tissue=leaf
+PRJNA449178	N	tissue	SAMN08888803	SRR6964408	tissue=root
+PRJNA449178	N	tissue	SAMN08888804	SRR6964413	tissue=root
+PRJNA449178	N	tissue	SAMN08888805	SRR6964414	tissue=root
+PRJNA449178	N	tissue	SAMN08888806	SRR6964411	tissue=stem
+PRJNA449178	N	tissue	SAMN08888807	SRR6964412	tissue=stem
+PRJNA449178	N	tissue	SAMN08888808	SRR6964405	tissue=stem
+PRJNA449178	N	tissue	SAMN08888809	SRR6964406	tissue=stem and leaf
+PRJNA513345	N	MeJA	SAMN10711357	SRR8405042	treatment=100 uM of MeJA (in ethanol solvent) for 24 h
+PRJNA513345	N	MeJA	SAMN10711358	SRR8405043	treatment=100 uM of MeJA (in ethanol solvent) for 24 h
+PRJNA513345	N	MeJA	SAMN10711359	SRR8405041	treatment=100 uM of MeJA (in ethanol solvent) for 24 h
+PRJNA513345	N	MeJA	SAMN10711360	SRR8405040	treatment=Control
+PRJNA513345	N	MeJA	SAMN10711361	SRR8405039	treatment=Control
+PRJNA513345	N	MeJA	SAMN10711362	SRR8405038	treatment=Control
+PRJNA943073	N	tissue x unnamed factor	SAMN33707000	SRR23795277	BSNP
+PRJNA943073	N	tissue x unnamed factor	SAMN33707001	SRR23795278	BSNP
+PRJNA943073	N	tissue x unnamed factor	SAMN33707002	SRR23795279	BSNP
+PRJNA943073	N	tissue x unnamed factor	SAMN33707003	SRR23795276	BSNF
+PRJNA943073	N	tissue x unnamed factor	SAMN33707004	SRR23795275	BSNF
+PRJNA943073	N	tissue x unnamed factor	SAMN33707005	SRR23795274	BSNF
+PRJNA943073	N	tissue x unnamed factor	SAMN33707056	SRR23796184	BSMP
+PRJNA943073	N	tissue x unnamed factor	SAMN33707057	SRR23796185	BSMP
+PRJNA943073	N	tissue x unnamed factor	SAMN33707058	SRR23796186	BSMP
+PRJNA943073	N	tissue x unnamed factor	SAMN33707059	SRR23796183	BSMF
+PRJNA943073	N	tissue x unnamed factor	SAMN33707060	SRR23796182	BSMF
+PRJNA943073	N	tissue x unnamed factor	SAMN33707061	SRR23796181	BSMF
+PRJNA1330263	N	cadmium x treatment	SAMN51492860	SRR35502484	CK
+PRJNA1330263	N	cadmium x treatment	SAMN51492861	SRR35502483	CK
+PRJNA1330263	N	cadmium x treatment	SAMN51492862	SRR35502482	CK
+PRJNA1330263	N	cadmium x treatment	SAMN51492863	SRR35502481	Cd
+PRJNA1330263	N	cadmium x treatment	SAMN51492864	SRR35502480	Cd
+PRJNA1330263	N	cadmium x treatment	SAMN51492865	SRR35502479	Cd
+PRJNA1330263	N	cadmium x treatment	SAMN51492866	SRR35502478	Cd_M
+PRJNA1330263	N	cadmium x treatment	SAMN51492867	SRR35502477	Cd_M
+PRJNA1330263	N	cadmium x treatment	SAMN51492868	SRR35502476	Cd_M
+PRJNA1275612	N	tissue	SAMN56314987	SRR37463683	Dcps-pro
+PRJNA1275612	N	tissue	SAMN56314988	SRR37463682	Dcps-pro
+PRJNA1275612	N	tissue	SAMN56314989	SRR37463671	Dcps-pro
+PRJNA1275612	N	tissue	SAMN56314990	SRR37463666	Dcps-intact
+PRJNA1275612	N	tissue	SAMN56314991	SRR37463665	Dcps-intact
+PRJNA1275612	N	tissue	SAMN56314992	SRR37463664	Dcps-intact
+PRJNA1275612	N	tissue	SAMN56314993	SRR37463663	Dcps-An
+PRJNA1275612	N	tissue	SAMN56314994	SRR37463662	Dcps-An
+PRJNA1275612	N	tissue	SAMN56314995	SRR37463661	Dcps-An
+PRJNA1275612	N	tissue	SAMN56314996	SRR37463660	Dcps-St
+PRJNA1275612	N	tissue	SAMN56314997	SRR37463681	Dcps-St
+PRJNA1275612	N	tissue	SAMN56314998	SRR37463680	Dcps-St
+PRJNA1275612	N	tissue	SAMN56314999	SRR37463679	Dcps-Ov
+PRJNA1275612	N	tissue	SAMN56315000	SRR37463678	Dcps-Ov
+PRJNA1275612	N	tissue	SAMN56315001	SRR37463677	Dcps-Ov
+PRJNA1275612	N	tissue	SAMN56315002	SRR37463676	Dcps-Se
+PRJNA1275612	N	tissue	SAMN56315003	SRR37463675	Dcps-Se
+PRJNA1275612	N	tissue	SAMN56315004	SRR37463674	Dcps-Se
+PRJNA1275612	N	tissue	SAMN56315005	SRR37463673	Dcps-Pe
+PRJNA1275612	N	tissue	SAMN56315006	SRR37463672	Dcps-Pe
+PRJNA1275612	N	tissue	SAMN56315007	SRR37463670	Dcps-Pe
+PRJNA1275612	N	tissue	SAMN56315008	SRR37463669	Dcps-Li
+PRJNA1275612	N	tissue	SAMN56315009	SRR37463668	Dcps-Li
+PRJNA1275612	N	tissue	SAMN56315010	SRR37463667	Dcps-Li
+PRJNA1474331	N	overexpression	SAMN60590445	SRR38968131	group=OE
+PRJNA1474331	N	overexpression	SAMN60590446	SRR38968132	group=OE
+PRJNA1474331	N	overexpression	SAMN60590447	SRR38968133	group=OE
+PRJNA1474331	N	overexpression	SAMN60590448	SRR38968134	group=OE
+PRJNA1474331	N	overexpression	SAMN60590449	SRR38968135	group=OE
+PRJNA1474331	N	overexpression	SAMN60590450	SRR38968136	group=OE
+PRJNA1474331	N	overexpression	SAMN60590451	SRR38968137	group=EV
+PRJNA1474331	N	overexpression	SAMN60590452	SRR38968138	group=EV
+PRJNA1474331	N	overexpression	SAMN60590453	SRR38968139	group=EV
+PRJNA918555	N	stage x tissue	SAMN32595770	SRR22982245	dev_stage=bub length 2-2.5cm | tissue=labellums
+PRJNA918555	N	stage x tissue	SAMN32595771	SRR22982244	dev_stage=bub length 2-2.5cm | tissue=labellums
+PRJNA918555	N	stage x tissue	SAMN32595772	SRR22982240	dev_stage=bub length 2-2.5cm | tissue=labellums
+PRJNA918555	N	stage x tissue	SAMN32595773	SRR22982239	dev_stage=bub length 2-2.5cm | tissue=petals
+PRJNA918555	N	stage x tissue	SAMN32595774	SRR22982238	dev_stage=bub length 2-2.5cm | tissue=petals
+PRJNA918555	N	stage x tissue	SAMN32595775	SRR22982237	dev_stage=bub length 2-2.5cm | tissue=petals
+PRJNA918555	N	stage x tissue	SAMN32595776	SRR22982236	dev_stage=full-bloom stage | tissue=labellum
+PRJNA918555	N	stage x tissue	SAMN32595777	SRR22982235	dev_stage=full-bloom stage | tissue=labellum
+PRJNA918555	N	stage x tissue	SAMN32595778	SRR22982234	dev_stage=full-bloom stage | tissue=labellum
+PRJNA918555	N	stage x tissue	SAMN32595779	SRR22982233	dev_stage=full-bloom stage | tissue=petals
+PRJNA918555	N	stage x tissue	SAMN32595780	SRR22982243	dev_stage=full-bloom stage | tissue=petals
+PRJNA918555	N	stage x tissue	SAMN32595781	SRR22982242	dev_stage=full-bloom stage | tissue=petals
+PRJNA390683	N	stage x tissue	SAMN07248585	SRR5690576	dev_stage=flower | tissue=callus | treatment=Covered
+PRJNA390683	N	stage x tissue	SAMN07248586	SRR5690578	dev_stage=flower | tissue=callus | treatment=Covered
+PRJNA390683	N	stage x tissue	SAMN07248587	SRR5690577	dev_stage=flower | tissue=callus | treatment=Covered
+PRJNA390683	N	stage x tissue	SAMN07248588	SRR5690575	dev_stage=flower | tissue=callus | treatment=
+PRJNA390683	N	stage x tissue	SAMN07248685	SRR5690574	dev_stage=flower | tissue=callus | treatment=UV-B
+PRJNA390683	N	stage x tissue	SAMN07248696	SRR5690573	dev_stage=flower | tissue=callus | treatment=UV-B
+PRJNA390683	N	stage x tissue	SAMN07248697	SRR5690562	dev_stage=Very mature bud | tissue=Callus | treatment=Manually opened+Covered
+PRJNA390683	N	stage x tissue	SAMN07248698	SRR5690561	dev_stage=Very mature bud | tissue=Callus | treatment=Manually opened+Covered
+PRJNA390683	N	stage x tissue	SAMN07248699	SRR5690556	dev_stage=Very mature bud | tissue=callus | treatment=Manually opened+Covered
+PRJNA390683	N	stage x tissue	SAMN07248700	SRR5690555	dev_stage=Very mature bud | tissue=Callus | treatment=Manually opened+UV-B
+PRJNA390683	N	stage x tissue	SAMN07248701	SRR5690558	dev_stage=Very mature bud | tissue=Callus | treatment=Manually opened+UV-B
+PRJNA390683	N	stage x tissue	SAMN07248702	SRR5690557	dev_stage=Very mature bud | tissue=Callus | treatment=Manually opened+UV-B
+PRJNA390683	N	stage x tissue	SAMN07248704	SRR5690572	dev_stage=flower | tissue=Labellum | treatment=Covered
+PRJNA390683	N	stage x tissue	SAMN07248705	SRR5690571	dev_stage=flower | tissue=Labellum | treatment=Covered
+PRJNA390683	N	stage x tissue	SAMN07248706	SRR5690570	dev_stage=flower | tissue=Labellum | treatment=Covered
+PRJNA390683	N	stage x tissue	SAMN07248707	SRR5690569	dev_stage=flower | tissue=Labellum | treatment=UV-B
+PRJNA390683	N	stage x tissue	SAMN07248708	SRR5690560	dev_stage=flower | tissue=Labellum | treatment=UV-B
+PRJNA390683	N	stage x tissue	SAMN07248709	SRR5690559	dev_stage=flower | tissue=Labellum | treatment=UV-B
+PRJNA390683	N	stage x tissue	SAMN07248710	SRR5690564	dev_stage=Very mature bud | tissue=Labellum | treatment=Manually opened+Covered
+PRJNA390683	N	stage x tissue	SAMN07248711	SRR5690563	dev_stage=Very mature bud | tissue=Labellum | treatment=Manually opened+Covered
+PRJNA390683	N	stage x tissue	SAMN07248712	SRR5690565	dev_stage=Very mature bud | tissue=Labellum | treatment=Manually opened+Covered
+PRJNA390683	N	stage x tissue	SAMN07248713	SRR5690566	dev_stage=Very mature bud | tissue=Labellum | treatment=Manually opened+UV-B
+PRJNA390683	N	stage x tissue	SAMN07248714	SRR5690567	dev_stage=Very mature bud | tissue=Labellum | treatment=Manually opened+UV-B
+PRJNA390683	N	stage x tissue	SAMN07248715	SRR5690568	dev_stage=Very mature bud | tissue=Labellum | treatment=Manually opened+UV-B
+PRJNA390683	N	stage x tissue	SAMN08817952	SRR6917461	dev_stage=Very young bud | tissue=Callus | treatment=Manually opened+Covered
+PRJNA390683	N	stage x tissue	SAMN08817953	SRR6917460	dev_stage=Very young bud | tissue=Labellum | treatment=Manually opened+Covered
+PRJNA390683	N	stage x tissue	SAMN08817956	SRR6917463	dev_stage=Very young bud | tissue=Callus | treatment=Manually opened+Covered
+PRJNA390683	N	stage x tissue	SAMN08817957	SRR6917462	dev_stage=Very young bud | tissue=Labellum | treatment=Manually opened+Covered
+PRJNA390683	N	stage x tissue	SAMN08817965	SRR6917465	dev_stage=Very young bud | tissue=Callus | treatment=Manually opened+Covered
+PRJNA390683	N	stage x tissue	SAMN08817966	SRR6917464	dev_stage=Very young bud | tissue=Labellum | treatment=Manually opened+Covered
+PRJNA1506404	N	overexpression	SAMN62135413	SRR40127273	EV
+PRJNA1506404	N	overexpression	SAMN62135414	SRR40127272	EV
+PRJNA1506404	N	overexpression	SAMN62135415	SRR40127271	EV
+PRJNA1506404	N	overexpression	SAMN62135416	SRR40127270	OE-W10
+PRJNA1506404	N	overexpression	SAMN62135417	SRR40127269	OE-W10
+PRJNA1506404	N	overexpression	SAMN62135418	SRR40127268	OE-W10
+PRJNA1042877	N	tissue	SAMN38323622	SRR26934845	tissue=leaf
+PRJNA1042877	N	tissue	SAMN38323623	SRR26934844	tissue=leaf
+PRJNA1042877	N	tissue	SAMN38323624	SRR26934843	tissue=leaf
+PRJNA1042877	N	tissue	SAMN38323625	SRR26934842	tissue=corm
+PRJNA1042877	N	tissue	SAMN38323626	SRR26934841	tissue=corm
+PRJNA1042877	N	tissue	SAMN38323627	SRR26934840	tissue=corm
+PRJNA1042877	N	tissue	SAMN38323628	SRR26934839	tissue=petiole
+PRJNA1042877	N	tissue	SAMN38323629	SRR26934838	tissue=petiole
+PRJNA1042877	N	tissue	SAMN38323630	SRR26934837	tissue=petiole
+PRJNA476016	N	tissue	SAMN09425114	SRR7339997	tissue=leaf
+PRJNA476016	N	tissue	SAMN09425115	SRR7339998	tissue=leaf
+PRJNA476016	N	tissue	SAMN09425116	SRR7339999	tissue=leaf
+PRJNA476016	N	tissue	SAMN09425117	SRR7340000	tissue=root
+PRJNA476016	N	tissue	SAMN09425118	SRR7339993	tissue=root
+PRJNA476016	N	tissue	SAMN09425119	SRR7339994	tissue=root
+PRJNA476016	N	tissue	SAMN09425120	SRR7339995	tissue=stem
+PRJNA476016	N	tissue	SAMN09425121	SRR7339996	tissue=stem
+PRJNA476016	N	tissue	SAMN09425122	SRR7340001	tissue=stem
+PRJNA476016	N	tissue	SAMN09425123	SRR7340002	tissue=stem and leaf
+PRJNA816308	N	time	SAMN26668853	SRR18338814	age=0h
+PRJNA816308	N	time	SAMN26668854	SRR18338813	age=0h
+PRJNA816308	N	time	SAMN26668855	SRR18338807	age=0h
+PRJNA816308	N	time	SAMN26668856	SRR18338806	age=4h
+PRJNA816308	N	time	SAMN26668857	SRR18338805	age=4h
+PRJNA816308	N	time	SAMN26668858	SRR18338804	age=4h
+PRJNA816308	N	time	SAMN26668859	SRR18338803	age=4h
+PRJNA816308	N	time	SAMN26668860	SRR18338802	age=4h
+PRJNA816308	N	time	SAMN26668861	SRR18338801	age=4h
+PRJNA816308	N	time	SAMN26668862	SRR18338800	age=24h
+PRJNA816308	N	time	SAMN26668863	SRR18338812	age=24h
+PRJNA816308	N	time	SAMN26668864	SRR18338811	age=24h
+PRJNA816308	N	time	SAMN26668865	SRR18338810	age=24h
+PRJNA816308	N	time	SAMN26668866	SRR18338809	age=24h
+PRJNA816308	N	time	SAMN26668867	SRR18338808	age=24h
+PRJNA1432760	N	nitrogen form	SAMN56349382	SRR37487394	treatment=nitrogen-free
+PRJNA1432760	N	nitrogen form	SAMN56349383	SRR37487393	treatment=nitrogen-free
+PRJNA1432760	N	nitrogen form	SAMN56349384	SRR37487392	treatment=nitrogen-free
+PRJNA1432760	N	nitrogen form	SAMN56349385	SRR37487391	treatment=nitrate nitrogen
+PRJNA1432760	N	nitrogen form	SAMN56349386	SRR37487390	treatment=nitrate nitrogen
+PRJNA1432760	N	nitrogen form	SAMN56349387	SRR37487389	treatment=nitrate nitrogen
+PRJNA1432760	N	nitrogen form	SAMN56349388	SRR37487388	treatment=ammonium nitrogen
+PRJNA1432760	N	nitrogen form	SAMN56349389	SRR37487387	treatment=ammonium nitrogen
+PRJNA1432760	N	nitrogen form	SAMN56349390	SRR37487386	treatment=ammonium nitrogen
+PRJNA732250	N	elicitor	SAMN19314855	SRR14630319	env_medium=MS Medium
+PRJNA732250	N	elicitor	SAMN19314856	SRR14630318	env_medium=MS Medium
+PRJNA732250	N	elicitor	SAMN19314857	SRR14630307	env_medium=MS Medium
+PRJNA732250	N	elicitor	SAMN19314858	SRR14630305	env_medium=MS Medium with 1-G4 elicitor
+PRJNA732250	N	elicitor	SAMN19314859	SRR14630304	env_medium=MS Medium with 1-G4 elicitor
+PRJNA732250	N	elicitor	SAMN19314860	SRR14630303	env_medium=MS Medium with 1-G4 elicitor
+PRJNA732250	N	elicitor	SAMN19314861	SRR14630302	env_medium=MS Medium with 1-G4 elicitor
+PRJNA732250	N	elicitor	SAMN19314862	SRR14630301	env_medium=MS Medium with 1-G4 elicitor
+PRJNA732250	N	elicitor	SAMN19314863	SRR14630300	env_medium=MS Medium with 1-G4 elicitor
+PRJNA732250	N	elicitor	SAMN19314864	SRR14630299	env_medium=MS Medium with 1-G4 elicitor
+PRJNA732250	N	elicitor	SAMN19314865	SRR14630317	env_medium=MS Medium with 1-G4 elicitor
+PRJNA732250	N	elicitor	SAMN19314866	SRR14630316	env_medium=MS Medium with 1-G4 elicitor
+PRJNA732250	N	elicitor	SAMN19314867	SRR14630315	env_medium=MS Medium with MeJA
+PRJNA732250	N	elicitor	SAMN19314868	SRR14630314	env_medium=MS Medium with MeJA
+PRJNA732250	N	elicitor	SAMN19314869	SRR14630313	env_medium=MS Medium with MeJA
+PRJNA732250	N	elicitor	SAMN19314870	SRR14630312	env_medium=MS Medium with MeJA
+PRJNA732250	N	elicitor	SAMN19314871	SRR14630311	env_medium=MS Medium with MeJA
+PRJNA732250	N	elicitor	SAMN19314872	SRR14630310	env_medium=MS Medium with MeJA
+PRJNA732250	N	elicitor	SAMN19314873	SRR14630309	env_medium=MS Medium with MeJA
+PRJNA732250	N	elicitor	SAMN19314874	SRR14630308	env_medium=MS Medium with MeJA
+PRJNA732250	N	elicitor	SAMN19314875	SRR14630306	env_medium=MS Medium with MeJA
+PRJNA655709	N	mycorrhizal vs not	SAMN15750803	SRR12403214	sample_type=non-myc
+PRJNA655709	N	mycorrhizal vs not	SAMN15750810	SRR12403234	sample_type=myc
+PRJNA655709	N	mycorrhizal vs not	SAMN15750811	SRR12403230	sample_type=myc
+PRJNA655709	N	mycorrhizal vs not	SAMN15750812	SRR12403226	sample_type=myc
+PRJNA655709	N	mycorrhizal vs not	SAMN15750813	SRR12403222	sample_type=non-myc
+PRJNA655709	N	mycorrhizal vs not	SAMN15750814	SRR12403218	sample_type=non-myc
+PRJNA279934	N	germination type	SAMN03453574	SRR1951787	Dendrobium officinale_seed germination_stage
+PRJNA279934	N	germination type	SAMN03453575	SRR1951788	Dendrobium officinale_asymbiotic germination_stage
+PRJNA279934	N	germination type	SAMN03453576	SRR1951789	Dendrobium officinale_asymbiotic germination_stage
+PRJNA279934	N	germination type	SAMN03453577	SRR1951790	Dendrobium officinale_asymbiotic germination_stage
+PRJNA279934	N	germination type	SAMN03453578	SRR1951791	Dendrobium officinale_symbiotic germination_stage
+PRJNA279934	N	germination type	SAMN03453579	SRR1951792	Dendrobium officinale_symbiotic germination_stage
+PRJNA279934	N	germination type	SAMN03453580	SRR1951794	Dendrobium officinale_symbiotic germination_stage
+PRJNA1280953	N	tissue/stage	SAMN49538831	SRR34107922	dev_stage=3-month old | tissue=Root
+PRJNA1280953	N	tissue/stage	SAMN49538832	SRR34107921	dev_stage=3-month old | tissue=Root
+PRJNA1280953	N	tissue/stage	SAMN49538833	SRR34107918	dev_stage=3-month old | tissue=Root
+PRJNA1280953	N	tissue/stage	SAMN49538834	SRR34107917	dev_stage=3-month old | tissue=Stem
+PRJNA1280953	N	tissue/stage	SAMN49538835	SRR34107916	dev_stage=3-month old | tissue=Stem
+PRJNA1280953	N	tissue/stage	SAMN49538836	SRR34107915	dev_stage=3-month old | tissue=Stem
+PRJNA1280953	N	tissue/stage	SAMN49538837	SRR34107914	dev_stage=3-month old | tissue=leaf
+PRJNA1280953	N	tissue/stage	SAMN49538838	SRR34107913	dev_stage=3-month old | tissue=leaf
+PRJNA1280953	N	tissue/stage	SAMN49538839	SRR34107912	dev_stage=3-month old | tissue=leaf
+PRJNA1280953	N	tissue/stage	SAMN49538840	SRR34107911	dev_stage=Primary shoot | tissue=PLB
+PRJNA1280953	N	tissue/stage	SAMN49538841	SRR34107920	dev_stage=Primary shoot | tissue=PLB
+PRJNA1280953	N	tissue/stage	SAMN49538842	SRR34107919	dev_stage=Primary shoot | tissue=PLB
+PRJNA1121962	N	harvest time (codes; collection dates differ)	SAMN41770053	SRR29340078	HQ
+PRJNA1121962	N	harvest time (codes; collection dates differ)	SAMN41770054	SRR29340077	HQ
+PRJNA1121962	N	harvest time (codes; collection dates differ)	SAMN41770055	SRR29340076	HQ
+PRJNA1121962	N	harvest time (codes; collection dates differ)	SAMN41770056	SRR29340075	GQ
+PRJNA1121962	N	harvest time (codes; collection dates differ)	SAMN41770057	SRR29340074	GQ
+PRJNA1121962	N	harvest time (codes; collection dates differ)	SAMN41770058	SRR29340073	GQ
+PRJNA1121962	N	harvest time (codes; collection dates differ)	SAMN41770059	SRR29340072	CSQ
+PRJNA1121962	N	harvest time (codes; collection dates differ)	SAMN41770060	SRR29340071	CSQ
+PRJNA1121962	N	harvest time (codes; collection dates differ)	SAMN41770061	SRR29340070	CSQ
+PRJNA1241887	N	line x time	SAMN47573759	SRR32867257	HG_0d
+PRJNA1241887	N	line x time	SAMN47573760	SRR32867256	HG_0d
+PRJNA1241887	N	line x time	SAMN47573761	SRR32867245	HG_0d
+PRJNA1241887	N	line x time	SAMN47573762	SRR32867240	HG_1d
+PRJNA1241887	N	line x time	SAMN47573763	SRR32867239	HG_1d
+PRJNA1241887	N	line x time	SAMN47573764	SRR32867238	HG_1d
+PRJNA1241887	N	line x time	SAMN47573765	SRR32867237	HG_4d
+PRJNA1241887	N	line x time	SAMN47573766	SRR32867236	HG_4d
+PRJNA1241887	N	line x time	SAMN47573767	SRR32867235	HG_4d
+PRJNA1241887	N	line x time	SAMN47573768	SRR32867234	HG_7d
+PRJNA1241887	N	line x time	SAMN47573769	SRR32867255	HG_7d
+PRJNA1241887	N	line x time	SAMN47573770	SRR32867254	HG_7d
+PRJNA1241887	N	line x time	SAMN47573771	SRR32867253	TG_0d
+PRJNA1241887	N	line x time	SAMN47573772	SRR32867252	TG_0d
+PRJNA1241887	N	line x time	SAMN47573773	SRR32867251	TG_0d
+PRJNA1241887	N	line x time	SAMN47573774	SRR32867250	TG_1d
+PRJNA1241887	N	line x time	SAMN47573775	SRR32867249	TG_1d
+PRJNA1241887	N	line x time	SAMN47573776	SRR32867248	TG_1d
+PRJNA1241887	N	line x time	SAMN47573777	SRR32867247	TG_4d
+PRJNA1241887	N	line x time	SAMN47573778	SRR32867246	TG_4d
+PRJNA1241887	N	line x time	SAMN47573779	SRR32867244	TG_4d
+PRJNA1241887	N	line x time	SAMN47573780	SRR32867243	TG_7d
+PRJNA1241887	N	line x time	SAMN47573781	SRR32867242	TG_7d
+PRJNA1241887	N	line x time	SAMN47573782	SRR32867241	TG_7d
+PRJNA1262384	N	tissue x treatment	SAMN48453111	SRR33542477	DoLCK
+PRJNA1262384	N	tissue x treatment	SAMN48453112	SRR33542476	DoLCK
+PRJNA1262384	N	tissue x treatment	SAMN48453113	SRR33542465	Do_LCK
+PRJNA1262384	N	tissue x treatment	SAMN48453114	SRR33542460	Do_LL
+PRJNA1262384	N	tissue x treatment	SAMN48453115	SRR33542459	Do_LL
+PRJNA1262384	N	tissue x treatment	SAMN48453116	SRR33542458	Do_LL
+PRJNA1262384	N	tissue x treatment	SAMN48453117	SRR33542457	Do_LABA
+PRJNA1262384	N	tissue x treatment	SAMN48453118	SRR33542456	Do_LABA
+PRJNA1262384	N	tissue x treatment	SAMN48453119	SRR33542455	Do_LABA
+PRJNA1262384	N	tissue x treatment	SAMN48453120	SRR33542454	Do_LL_ABA
+PRJNA1262384	N	tissue x treatment	SAMN48453121	SRR33542475	Do_LL_ABA
+PRJNA1262384	N	tissue x treatment	SAMN48453122	SRR33542474	Do_LL_ABA
+PRJNA1262384	N	tissue x treatment	SAMN48453123	SRR33542473	Do_SCK
+PRJNA1262384	N	tissue x treatment	SAMN48453124	SRR33542472	Do_SCK
+PRJNA1262384	N	tissue x treatment	SAMN48453125	SRR33542471	Do_SCK
+PRJNA1262384	N	tissue x treatment	SAMN48453126	SRR33542470	Do_SL
+PRJNA1262384	N	tissue x treatment	SAMN48453127	SRR33542469	Do_SL
+PRJNA1262384	N	tissue x treatment	SAMN48453128	SRR33542468	Do_SL
+PRJNA1262384	N	tissue x treatment	SAMN48453129	SRR33542467	Do_SABA
+PRJNA1262384	N	tissue x treatment	SAMN48453130	SRR33542466	Do_SABA
+PRJNA1262384	N	tissue x treatment	SAMN48453131	SRR33542464	Do_SABA
+PRJNA1262384	N	tissue x treatment	SAMN48453132	SRR33542463	Do_SL_ABA
+PRJNA1262384	N	tissue x treatment	SAMN48453133	SRR33542462	Do_SL_ABA
+PRJNA1262384	N	tissue x treatment	SAMN48453134	SRR33542461	Do_SL_ABA
+PRJNA1366085	N	fungal disease stage x genotype	SAMN55347339	SRR37295280	disease_stage=Biotrophic and the early of necrotrophic stage | genotype=Susceptible line | phenotype=This Dendrobium line is susceptible to black rot disease | treatment=Control condition
+PRJNA1366085	N	fungal disease stage x genotype	SAMN55347401	SRR37295271	disease_stage=not diseased | genotype=Susceptible line | phenotype=This Dendrobium line is susceptible to black rot disease | treatment=Control condition
+PRJNA1366085	N	fungal disease stage x genotype	SAMN55347404	SRR37295281	disease_stage=not diseased | genotype=Susceptible line | phenotype=This Dendrobium line is susceptible to black rot disease | treatment=Control condition
+PRJNA1366085	N	fungal disease stage x genotype	SAMN55348109	SRR37295270	disease_stage=Biotrophic | genotype=Susceptible line | phenotype=This Dendrobium line is susceptible to black rot disease | treatment=Inoculated condition
+PRJNA1366085	N	fungal disease stage x genotype	SAMN55348110	SRR37295269	disease_stage=Biotrophic | genotype=Resistant line | phenotype=This Dendrobium line is susceptible to black rot disease | treatment=Inoculated condition
+PRJNA1366085	N	fungal disease stage x genotype	SAMN55348111	SRR37295268	disease_stage=Biotrophic | genotype=Susceptible line | phenotype=This Dendrobium line is susceptible to black rot disease | treatment=Inoculated condition
+PRJNA1366085	N	fungal disease stage x genotype	SAMN55348112	SRR37295267	disease_stage=Biotrophic and the early of necrotrophic stage | genotype=Susceptible line | phenotype=This Dendrobium line is susceptible to black rot disease | treatment=Inoculated condition
+PRJNA1366085	N	fungal disease stage x genotype	SAMN55348141	SRR37295266	disease_stage=Biotrophic and initial necrotrophic stages | genotype=Susceptible line | phenotype=This Dendrobium line is susceptible to black rot disease | treatment=Inoculated condition
+PRJNA1366085	N	fungal disease stage x genotype	SAMN55348142	SRR37295265	disease_stage=Biotrophic and initial necrotrophic stages | genotype=Susceptible line | phenotype=This Dendrobium line is susceptible to black rot disease | treatment=Inoculated condition
+PRJNA1366085	N	fungal disease stage x genotype	SAMN55348154	SRR37295264	disease_stage=non-inoculated | genotype=Resistant line | phenotype=This Dendrobium line is resistant to black rot disease | treatment=Control condition (non-inoculated)
+PRJNA1366085	N	fungal disease stage x genotype	SAMN55348179	SRR37295279	disease_stage=non-inoculated | genotype=Resistant line | phenotype=This Dendrobium line is resistant to black rot disease | treatment=Control condition (non-inoculated)
+PRJNA1366085	N	fungal disease stage x genotype	SAMN55373976	SRR37295278	disease_stage=not diseased | genotype=Resistant line | phenotype=This Dendrobium line is resistant to black rot disease | treatment=Control condition (non-inoculated)
+PRJNA1366085	N	fungal disease stage x genotype	SAMN55373977	SRR37295277	disease_stage=Biotrophic | genotype=Resistant line | phenotype=This Dendrobium line is resistant to black rot disease | treatment=Inoculated condition
+PRJNA1366085	N	fungal disease stage x genotype	SAMN55373978	SRR37295276	disease_stage=Biotrophic phase | genotype=Resistant line | phenotype=This Dendrobium line is resistant to black rot disease | treatment=Inoculated condition
+PRJNA1366085	N	fungal disease stage x genotype	SAMN55373979	SRR37295275	disease_stage=Biotrophic phase | genotype=Resistant line | phenotype=This Dendrobium line is resistant to black rot disease | treatment=Inoculated condition
+PRJNA1366085	N	fungal disease stage x genotype	SAMN55373980	SRR37295274	disease_stage=Biotrophic and initial necrotrophic stages | genotype=Resistant line | phenotype=This Dendrobium line is resistant to black rot disease | treatment=Inoculated condition
+PRJNA1366085	N	fungal disease stage x genotype	SAMN55373999	SRR37295273	disease_stage=Biotrophic and initial necrotrophic stages | genotype=Resistant line | phenotype=This Dendrobium line is resistant to black rot disease | treatment=Inoculated condition
+PRJNA1366085	N	fungal disease stage x genotype	SAMN55374000	SRR37295272	disease_stage=Biotrophic and initial necrotrophic stages | genotype=Resistant line | phenotype=This Dendrobium line is resistant to black rot disease | treatment=Inoculated condition
+PRJNA1143090	N	tissue	SAMN42994018	SRR30105868	tissue=Flower (floral remains incl. column)
+PRJNA1143090	N	tissue	SAMN42994027	SRR30105867	tissue=Flower (floral remains incl. column)
+PRJNA1143090	N	tissue	SAMN42994028	SRR30105866	tissue=Flower (Labellum)
+PRJNA1143090	N	tissue	SAMN42994073	SRR30105865	tissue=Flower (Labellum)
+PRJNA1143090	N	tissue	SAMN42994086	SRR30105864	tissue=Flower (Glandular sepal tips))
+PRJNA1143090	N	tissue	SAMN42994087	SRR30105863	tissue=Flower (Glandular sepal tips)
+PRJNA763165	N	treatment x stage	SAMN21426076	SRR15887763	Stage=2-month old | rna-seq number=the first RNA-seq | treating time=3 weeks | treatment=Distilled water
+PRJNA763165	N	treatment x stage	SAMN21426077	SRR15887765	Stage=2-month old | rna-seq number=the first RNA-seq | treating time=3 weeks | treatment=Distilled water
+PRJNA763165	N	treatment x stage	SAMN21426078	SRR15887766	Stage=2-month old | rna-seq number=the first RNA-seq | treating time=3 weeks | treatment=0.1 mg/L NAA
+PRJNA763165	N	treatment x stage	SAMN21426079	SRR15887768	Stage=2-month old | rna-seq number=the first RNA-seq | treating time=3 weeks | treatment=0.1 mg/L NAA
+PRJNA763165	N	treatment x stage	SAMN21426080	SRR15887769	Stage=2-month old | rna-seq number=the first RNA-seq | treating time=3 weeks | treatment=1.0 mg/L 6-BA
+PRJNA763165	N	treatment x stage	SAMN21426081	SRR15887771	Stage=2-month old | rna-seq number=the first RNA-seq | treating time=3 weeks | treatment=1.0 mg/L 6-BA
+PRJNA763165	N	treatment x stage	SAMN21426082	SRR15887772	Stage=2-month old | rna-seq number=the first RNA-seq | treating time=3 weeks | treatment=0.1 mg/L NAA + 1.0 mg/L 6-BA
+PRJNA763165	N	treatment x stage	SAMN21426083	SRR15887774	Stage=2-month old | rna-seq number=the first RNA-seq | treating time=3 weeks | treatment=0.1 mg/L NAA + 1.0 mg/L 6-BA
+PRJNA763165	N	treatment x stage	SAMN21426084	SRR15887775	Stage=9-month old | rna-seq number=the second RNA-seq | treating time=2 weeks | treatment=Distilled water
+PRJNA763165	N	treatment x stage	SAMN21426085	SRR15887777	Stage=9-month old | rna-seq number=the second RNA-seq | treating time=2 weeks | treatment=0.5 mg/L 6-BA
+PRJNA763165	N	treatment x stage	SAMN21426086	SRR15887778	Stage=9-month old | rna-seq number=the second RNA-seq | treating time=2 weeks | treatment=1.0 mg/L 6-BA
+PRJNA763165	N	treatment x stage	SAMN21426087	SRR15887780	Stage=9-month old | rna-seq number=the second RNA-seq | treating time=2 weeks | treatment=2.0 mg/L 6-BA
+PRJNA763165	N	treatment x stage	SAMN21426088	SRR15887781	Stage=9-month old | rna-seq number=the second RNA-seq | treating time=4 weeks | treatment=Distilled water
+PRJNA763165	N	treatment x stage	SAMN21426089	SRR15887783	Stage=9-month old | rna-seq number=the second RNA-seq | treating time=4 weeks | treatment=0.5 mg/L 6-BA
+PRJNA763165	N	treatment x stage	SAMN21426090	SRR15887785	Stage=9-month old | rna-seq number=the second RNA-seq | treating time=4 weeks | treatment=1.0 mg/L 6-BA
+PRJNA763165	N	treatment x stage	SAMN21426091	SRR15887787	Stage=9-month old | rna-seq number=the second RNA-seq | treating time=4 weeks | treatment=2.0 mg/L 6-BA
+PRJNA1218429	N	age	SAMN46521382	SRR32210788	age=1
+PRJNA1218429	N	age	SAMN46521383	SRR32210787	age=1
+PRJNA1218429	N	age	SAMN46521384	SRR32210784	age=1
+PRJNA1218429	N	age	SAMN46521385	SRR32210783	age=3
+PRJNA1218429	N	age	SAMN46521386	SRR32210782	age=3
+PRJNA1218429	N	age	SAMN46521387	SRR32210781	age=3
+PRJNA1218429	N	age	SAMN46521388	SRR32210780	age=5
+PRJNA1218429	N	age	SAMN46521389	SRR32210779	age=5
+PRJNA1218429	N	age	SAMN46521390	SRR32210778	age=5
+PRJNA1218429	N	age	SAMN46521391	SRR32210777	age=7
+PRJNA1218429	N	age	SAMN46521392	SRR32210786	age=7
+PRJNA1218429	N	age	SAMN46521393	SRR32210785	age=7
+PRJNA1483311	N	drought x pretreatment	SAMN61178371	SRR39369379	treatment=control
+PRJNA1483311	N	drought x pretreatment	SAMN61178372	SRR39369378	treatment=control
+PRJNA1483311	N	drought x pretreatment	SAMN61178373	SRR39369377	treatment=control
+PRJNA1483311	N	drought x pretreatment	SAMN61178374	SRR39369376	treatment=drought stress
+PRJNA1483311	N	drought x pretreatment	SAMN61178375	SRR39369375	treatment=drought stress
+PRJNA1483311	N	drought x pretreatment	SAMN61178376	SRR39369374	treatment=drought stress
+PRJNA1483311	N	drought x pretreatment	SAMN61178377	SRR39369373	treatment=graphene oxide pretreatment followed by drought stress (GO+DT)
+PRJNA1483311	N	drought x pretreatment	SAMN61178378	SRR39369372	treatment=graphene oxide pretreatment followed by drought stress (GO+DT)
+PRJNA1483311	N	drought x pretreatment	SAMN61178379	SRR39369371	treatment=graphene oxide pretreatment followed by drought stress (GO+DT)
+PRJNA314400	N	cold	SAMN04534727	SRR3210613	temp=0 oC | treatment=Cold acclimation
+PRJNA314400	N	cold	SAMN04534728	SRR3210621	temp=0 oC | treatment=Cold acclimation
+PRJNA314400	N	cold	SAMN04534729	SRR3210626	temp=0 oC | treatment=Cold acclimation
+PRJNA314400	N	cold	SAMN04534730	SRR3210630	temp=20 oC | treatment=Control (normal growth)
+PRJNA314400	N	cold	SAMN04534731	SRR3210635	temp=20 oC | treatment=Control (normal growth)
+PRJNA314400	N	cold	SAMN04534732	SRR3210636	temp=20 oC | treatment=Control (normal growth)

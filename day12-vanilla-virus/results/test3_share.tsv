@@ -1,0 +1,1497 @@
+bioproject	species	group	run	virus_share	top_virus	called
+PRJNA1236945	Phalaenopsis	cultivar=ES L20 | ecotype=native plant	SRR32731667	0.8448	CymMV	CymMV
+PRJNA974693	Vanilla planifolia	age=Month 6 after pollination | cultivar=AC23 | tissue=Epicarp	SRR24677817	0.8320	CymMV	CymMV,VLV
+PRJNA974693	Vanilla planifolia	age=Month 6 after pollination | cultivar=AC23 | tissue=Epicarp	SRR24677805	0.8253	CymMV	CymMV,VLV
+PRJNA974693	Vanilla planifolia	age=Month 6 after pollination | cultivar=AC23 | tissue=Epicarp	SRR24677816	0.8191	CymMV	CymMV,VLV
+PRJNA974693	Vanilla planifolia	age=Month 7 after pollination | cultivar=AC23 | tissue=Epicarp	SRR24677784	0.8186	CymMV	CymMV,VLV
+PRJNA974693	Vanilla planifolia	age=Month 7 after pollination | cultivar=AC23 | tissue=Epicarp	SRR24677785	0.8172	CymMV	CymMV,VLV
+PRJNA1502433	Phalaenopsis equestris	FZ_40Gy	SRR39841607	0.8107	CymMV	CymMV
+PRJNA974693	Vanilla planifolia	age=Month 8 after pollination | cultivar=AC23 | tissue=Epicarp	SRR24677812	0.8083	CymMV	CymMV,VLV
+PRJNA974693	Vanilla planifolia	age=Month 7 after pollination | cultivar=AC23 | tissue=Epicarp	SRR24677783	0.8056	CymMV	CymMV,VLV
+PRJNA1502433	Phalaenopsis equestris	FZ_40Gy	SRR39841605	0.8022	CymMV	CymMV
+PRJNA1502433	Phalaenopsis equestris	WT	SRR39841608	0.8000	CymMV	CymMV
+PRJNA899374	Phalaenopsis equestris	SP	SRR22284836	0.7985	CymMV	CymMV
+PRJNA1236945	Phalaenopsis	cultivar=ES L20 | ecotype=native plant	SRR32731668	0.7963	CymMV	CymMV
+PRJNA1502433	Phalaenopsis equestris	FZ_40Gy	SRR39841606	0.7931	CymMV	CymMV
+PRJNA1502433	Phalaenopsis equestris	WT	SRR39841609	0.7888	CymMV	CymMV
+PRJNA1502433	Phalaenopsis equestris	WT	SRR39841610	0.7876	CymMV	CymMV
+PRJNA974693	Vanilla planifolia	age=Month 8 after pollination | cultivar=AC85 | tissue=Epicarp	SRR24677792	0.7853	CymMV	CymMV
+PRJNA899374	Phalaenopsis equestris	TPL	SRR22284833	0.7795	CymMV	CymMV
+PRJNA974693	Vanilla planifolia	age=Month 6 after pollination | cultivar=AC85 | tissue=Epicarp	SRR24677804	0.7722	CymMV	CymMV
+PRJNA974693	Vanilla planifolia	age=Month 6 after pollination | cultivar=AC85 | tissue=Epicarp	SRR24677806	0.7703	CymMV	CymMV
+PRJNA974693	Vanilla planifolia	age=Month 8 after pollination | cultivar=AC23 | tissue=Epicarp	SRR24677813	0.7689	CymMV	CymMV,VLV
+PRJNA974693	Vanilla planifolia	age=Month 8 after pollination | cultivar=AC85 | tissue=mesocarp, endocarp, placental and seed	SRR24677788	0.7623	CymMV	CymMV,VLV
+PRJNA974693	Vanilla planifolia	age=Month 8 after pollination | cultivar=AC85 | tissue=mesocarp, endocarp, placental and seed	SRR24677790	0.7530	CymMV	CymMV
+PRJNA899374	Phalaenopsis equestris	SP	SRR22284835	0.7511	CymMV	CymMV
+PRJNA974693	Vanilla planifolia	age=Month 8 after pollination | cultivar=AC23 | tissue=mesocarp, endocarp, placental and seed	SRR24677808	0.7498	CymMV	CymMV,VLV
+PRJNA974693	Vanilla planifolia	age=Month 8 after pollination | cultivar=AC85 | tissue=Epicarp	SRR24677791	0.7481	CymMV	CymMV
+PRJNA974693	Vanilla planifolia	age=Month 8 after pollination | cultivar=AC23 | tissue=mesocarp, endocarp, placental and seed	SRR24677809	0.7221	CymMV	CymMV,VLV
+PRJNA974693	Vanilla planifolia	age=Month 8 after pollination | cultivar=AC85 | tissue=mesocarp, endocarp, placental and seed	SRR24677789	0.7178	CymMV	CymMV
+PRJNA899374	Phalaenopsis equestris	TPL	SRR22284832	0.7127	CymMV	CymMV
+PRJNA974693	Vanilla planifolia	age=Month 8 after pollination | cultivar=AC85 | tissue=Epicarp	SRR24677793	0.6977	CymMV	CymMV
+PRJNA899374	Phalaenopsis equestris	SP	SRR22284837	0.6780	CymMV	CymMV
+PRJNA764569	Papilionanthe	PMJ_root	SRR18095163	0.6687	CymMV	CymMV,EpipDPV2
+PRJNA974693	Vanilla planifolia	age=Month 7 after pollination | cultivar=AC85 | tissue=Epicarp	SRR24677800	0.6680	CymMV	CymMV
+PRJNA974693	Vanilla planifolia	age=Month 6 after pollination | cultivar=AC85 | tissue=Epicarp	SRR24677807	0.6642	CymMV	CymMV
+PRJNA974693	Vanilla planifolia	age=Month 8 after pollination | cultivar=AC23 | tissue=mesocarp, endocarp, placental and seed	SRR24677810	0.6624	CymMV	CymMV,VLV
+PRJNA974693	Vanilla planifolia	age=Month 7 after pollination | cultivar=AC23 | tissue=mesocarp, endocarp, placental and seed	SRR24677782	0.6614	CymMV	CymMV,VLV
+PRJNA974693	Vanilla planifolia	age=Month 6 after pollination | cultivar=AC23 | tissue=mesocarp, endocarp, placental and seed	SRR24677794	0.6490	CymMV	CymMV,VLV
+PRJNA899374	Phalaenopsis equestris	TPL	SRR22284834	0.6483	CymMV	CymMV
+PRJNA974693	Vanilla planifolia	age=Month 8 after pollination | cultivar=AC23 | tissue=Epicarp	SRR24677811	0.6481	CymMV	CymMV
+PRJNA1236945	Phalaenopsis	cultivar=ES L20 | ecotype=native plant	SRR32731686	0.6466	CymMV	CymMV
+PRJNA974693	Vanilla planifolia	age=Month 6 after pollination | cultivar=AC23 | tissue=mesocarp, endocarp, placental and seed	SRR24677787	0.6465	CymMV	CymMV,VLV
+PRJNA974693	Vanilla planifolia	age=Month 7 after pollination | cultivar=AC85 | tissue=Epicarp	SRR24677799	0.6408	CymMV	CymMV
+PRJNA974693	Vanilla planifolia	age=Month 7 after pollination | cultivar=AC23 | tissue=mesocarp, endocarp, placental and seed	SRR24677815	0.6348	CymMV	CymMV,VLV
+PRJNA974693	Vanilla planifolia	age=Month 7 after pollination | cultivar=AC85 | tissue=Epicarp	SRR24677798	0.6341	CymMV	CymMV
+PRJNA974693	Vanilla planifolia	age=Month 7 after pollination | cultivar=AC23 | tissue=mesocarp, endocarp, placental and seed	SRR24677814	0.6112	CymMV	CymMV,VLV
+PRJNA974693	Vanilla planifolia	age=Month 6 after pollination | cultivar=AC23 | tissue=mesocarp, endocarp, placental and seed	SRR24677786	0.6087	CymMV	CymMV,VLV
+PRJNA899374	Phalaenopsis equestris	SL	SRR22284838	0.6053	CymMV	CymMV
+PRJNA1236945	Phalaenopsis	cultivar=ES L20 | ecotype=native plant	SRR32731671	0.6016	CymMV	CymMV
+PRJNA974693	Vanilla planifolia	age=Month 7 after pollination | cultivar=AC85 | tissue=mesocarp, endocarp, placental and seed	SRR24677795	0.5827	CymMV	CymMV
+PRJNA1236945	Phalaenopsis	cultivar=ES L20 | ecotype=native plant	SRR32731676	0.5805	CymMV	CymMV
+PRJNA899374	Phalaenopsis equestris	SL	SRR22284840	0.5788	CymMV	CymMV
+PRJNA1236945	Phalaenopsis	cultivar=ES L20 | ecotype=native plant	SRR32731688	0.5760	CymMV	CymMV
+PRJNA974693	Vanilla planifolia	age=Month 6 after pollination | cultivar=AC85 | tissue=mesocarp, endocarp, placental and seed	SRR24677803	0.5534	CymMV	CymMV
+PRJNA974693	Vanilla planifolia	age=Month 7 after pollination | cultivar=AC85 | tissue=mesocarp, endocarp, placental and seed	SRR24677797	0.5435	CymMV	CymMV
+PRJNA1236945	Phalaenopsis	cultivar=ES L20 | ecotype=native plant	SRR32731665	0.5259	CymMV	CymMV
+PRJNA1236945	Phalaenopsis	cultivar=ES L20 | ecotype=native plant	SRR32731670	0.5253	CymMV	CymMV
+PRJNA899374	Phalaenopsis equestris	SL	SRR22284839	0.5211	CymMV	CymMV
+PRJNA974693	Vanilla planifolia	age=Month 6 after pollination | cultivar=AC85 | tissue=mesocarp, endocarp, placental and seed	SRR24677802	0.5176	CymMV	CymMV
+PRJNA1236945	Phalaenopsis	cultivar=ES L20 | ecotype=native plant	SRR32731687	0.5117	CymMV	CymMV
+PRJNA1236945	Phalaenopsis	cultivar=ES L20 | ecotype=native plant	SRR32731685	0.5007	CymMV	CymMV
+PRJNA1236945	Phalaenopsis	cultivar=ES L20 | ecotype=native plant	SRR32731666	0.4789	CymMV	CymMV
+PRJNA974693	Vanilla planifolia	age=Month 7 after pollination | cultivar=AC85 | tissue=mesocarp, endocarp, placental and seed	SRR24677796	0.4709	CymMV	CymMV
+PRJNA1236945	Phalaenopsis	cultivar=ES L20 | ecotype=native plant	SRR32731669	0.4611	CymMV	CymMV
+PRJNA974693	Vanilla planifolia	age=Month 6 after pollination | cultivar=AC85 | tissue=mesocarp, endocarp, placental and seed	SRR24677801	0.4349	CymMV	CymMV
+PRJNA783677	Phalaenopsis	PhDBB	SRR17039086	0.4193	CymMV	CymMV
+PRJNA764569	Papilionanthe	PMJ_leaf	SRR18095156	0.3210	CymMV	CymMV,EpipDPV2,VaCV1
+PRJNA1275612	Dendrobium hybrid cultivar	Dcps-Se	SRR37463674	0.3136	CymMV	CymMV
+PRJNA764569	Papilionanthe	PMJ_root	SRR18095164	0.3081	CymMV	CymMV,EpipDPV2
+PRJNA1275612	Dendrobium hybrid cultivar	Dcps-Se	SRR37463675	0.3058	CymMV	CymMV
+PRJNA764569	Papilionanthe	PMJ_La	SRR18095158	0.2824	CymMV	CymMV
+PRJNA1275612	Dendrobium hybrid cultivar	Dcps-Ov	SRR37463678	0.2814	CymMV	CymMV
+PRJNA1275612	Dendrobium hybrid cultivar	Dcps-Ov	SRR37463679	0.2693	CymMV	CymMV
+PRJNA1275612	Dendrobium hybrid cultivar	Dcps-Ov	SRR37463677	0.2690	CymMV	CymMV
+PRJNA1275612	Dendrobium hybrid cultivar	Dcps-Se	SRR37463676	0.2517	CymMV	CymMV
+PRJNA764569	Papilionanthe	PMJ_La	SRR18095157	0.2371	CymMV	CymMV
+PRJNA1275612	Dendrobium hybrid cultivar	Dcps-Li	SRR37463668	0.1791	CymMV	CymMV
+PRJNA1275612	Dendrobium hybrid cultivar	Dcps-Li	SRR37463667	0.1753	CymMV	CymMV
+PRJNA1275612	Dendrobium hybrid cultivar	Dcps-Pe	SRR37463673	0.1722	CymMV	CymMV
+PRJNA1275612	Dendrobium hybrid cultivar	Dcps-Li	SRR37463669	0.1677	CymMV	CymMV
+PRJNA1275612	Dendrobium hybrid cultivar	Dcps-Pe	SRR37463670	0.1632	CymMV	CymMV
+PRJNA1275612	Dendrobium hybrid cultivar	Dcps-Pe	SRR37463672	0.1603	CymMV	CymMV
+PRJNA764569	Papilionanthe	PMJ_leaf	SRR18095155	0.1553	CymMV	CymMV,EpipDPV2,VaCV1
+PRJNA1275612	Dendrobium hybrid cultivar	Dcps-pro	SRR37463682	0.1486	CymMV	CymMV
+PRJNA1275612	Dendrobium hybrid cultivar	Dcps-St	SRR37463681	0.1476	CymMV	CymMV
+PRJNA1275612	Dendrobium hybrid cultivar	Dcps-St	SRR37463660	0.1438	CymMV	CymMV
+PRJNA1275612	Dendrobium hybrid cultivar	Dcps-St	SRR37463680	0.1405	CymMV	CymMV
+PRJNA1275612	Dendrobium hybrid cultivar	Dcps-pro	SRR37463683	0.1401	CymMV	CymMV
+PRJNA1275612	Dendrobium hybrid cultivar	Dcps-pro	SRR37463671	0.1360	CymMV	CymMV
+PRJNA783677	Phalaenopsis	PhDBB	SRR17039092	0.1319	CymMV	CymMV
+PRJNA783745	Cymbidium sinense	dev_stage=60 DAP	SRR17041728	0.1213	CymMV	CymMV
+PRJNA764569	Papilionanthe	PMJ_petal_ls	SRR18095152	0.1141	CymMV	CymMV,EpipDPV2
+PRJNA1275612	Dendrobium hybrid cultivar	Dcps-intact	SRR37463665	0.0915	CymMV	CymMV
+PRJNA1275612	Dendrobium hybrid cultivar	Dcps-intact	SRR37463664	0.0887	CymMV	CymMV
+PRJNA764569	Papilionanthe	PMJ_Gy	SRR18095166	0.0886	CymMV	CymMV,EpipDPV2
+PRJNA464197	Phalaenopsis amabilis	white	SRR7125085	0.0860	CymMV	CymMV,ORSV
+PRJNA1275612	Dendrobium hybrid cultivar	Dcps-intact	SRR37463666	0.0827	CymMV	CymMV
+PRJNA783745	Cymbidium sinense	dev_stage=46 DAP	SRR17041735	0.0757	CymMV	CymMV
+PRJNA764569	Papilionanthe	PMJ_petal_ds	SRR18095154	0.0712	CymMV	CymMV,EpipDPV2
+PRJNA1275612	Dendrobium hybrid cultivar	Dcps-An	SRR37463661	0.0712	CymMV	CymMV
+PRJNA764569	Papilionanthe	PMJ_La	SRR18095159	0.0693	CymMV	CymMV,EpipDPV2
+PRJNA1275612	Dendrobium hybrid cultivar	Dcps-An	SRR37463663	0.0648	CymMV	CymMV
+PRJNA1275612	Dendrobium hybrid cultivar	Dcps-An	SRR37463662	0.0635	CymMV	CymMV
+PRJNA764569	Papilionanthe	PMJ_petal_lp	SRR18095153	0.0628	CymMV	CymMV,EpipDPV2
+PRJNA783745	Cymbidium sinense	dev_stage=53 DAP	SRR17041732	0.0486	CymMV	CymMV
+PRJNA1399969	Dactylorhiza majalis	group=in vitro, symbiotic	SRR36725604	0.0447	DfaDLV	DfaDLV
+PRJNA1399969	Dactylorhiza majalis	group=in vitro, symbiotic	SRR36725605	0.0414	DfaDLV	DVA,DfaDLV
+PRJNA464197	Phalaenopsis amabilis	white	SRR7125084	0.0358	CymMV	CymMV
+PRJNA783745	Cymbidium sinense	dev_stage=42 DAP	SRR17041723	0.0342	CymMV	CymMV
+PRJNA764569	Papilionanthe	PMJ_Gy	SRR18095165	0.0325	CymMV	CymMV,EpipDPV2
+PRJNA783745	Cymbidium sinense	dev_stage=46 DAP	SRR17041720	0.0322	CymMV	CymMV
+PRJNA464197	Phalaenopsis amabilis	white	SRR7125083	0.0267	CymMV	CymMV
+PRJNA783745	Cymbidium sinense	dev_stage=60 DAP	SRR17041730	0.0258	CymMV	CymMV
+PRJNA806377	Dendrobium	age=3 | cultivar=Dendrobium nobile | tissue=triennial stem	SRR19994867	0.0250	DaPV2	DaPV1,DaPV2,DendrDPV4
+PRJNA783677	Phalaenopsis	PhIFB	SRR17039080	0.0240	CymMV	CymMV
+PRJNA783745	Cymbidium sinense	dev_stage=46 DAP	SRR17041734	0.0235	CymMV	CymMV
+PRJNA806377	Dendrobium	age=3 | cultivar=Dendrobium nobile | tissue=triennial stem	SRR19994866	0.0233	DaPV2	DaPV1,DaPV2
+PRJNA806377	Dendrobium	age=2 | cultivar=Dendrobium capillipes | tissue=mature leaf	SRR19994861	0.0223	DaPV2	DaPV1,DaPV2
+PRJNA757191	Phalaenopsis	P	SRR15584232	0.0181	CymMV	CymMV
+PRJNA1399969	Dactylorhiza majalis	group=in vitro, symbiotic	SRR36725607	0.0150	DVA	DVA,DfaDLV
+PRJNA783745	Cymbidium sinense	dev_stage=35 DAP	SRR17041724	0.0136	CymMV	CymMV
+PRJNA1016469	Dendrobium catenatum	treatment=0.25% ethanol solution (the solvent) +P1 (Sclerotium delphinii) for 24 h	SRR26056374	0.0135	DendrDPV2	DendrDPV2
+PRJNA1399969	Dactylorhiza majalis	group=in vitro, symbiotic	SRR36725606	0.0135	DfaDLV	DfaDLV
+PRJNA783745	Cymbidium sinense	dev_stage=35 DAP	SRR17041725	0.0127	CymMV	CymMV
+PRJNA816308	Dendrobium officinale	age=24h	SRR18338809	0.0125	DendrDPV2	DendrDPV2
+PRJNA1242420	Dendrobium officinale	Gly	SRR32883235	0.0121	DendrDPV2	DendrDPV2
+PRJNA816308	Dendrobium officinale	age=24h	SRR18338810	0.0119	DendrDPV2	DendrDPV2
+PRJNA1242420	Dendrobium officinale	Gly	SRR32883234	0.0115	DendrDPV2	DendrDPV2
+PRJNA1242420	Dendrobium officinale	Gly	SRR32883236	0.0115	DendrDPV2	DendrDPV2
+PRJNA816308	Dendrobium officinale	age=24h	SRR18338808	0.0108	DendrDPV2	DendrDPV2
+PRJNA783745	Cymbidium sinense	dev_stage=60 DAP	SRR17041729	0.0100	CymMV	CymMV
+PRJNA474994	Cremastra appendiculata	dev_stage=sprouting | tissue=biennial pseudobulb	SRR7275397	0.0097	CaSLV	CaSLV
+PRJNA1399969	Dactylorhiza majalis	group=in vitro, asymbiotic	SRR36725610	0.0091	DfaDLV	DVA,DfaDLV
+PRJNA1399969	Dactylorhiza majalis	group=in vitro, asymbiotic	SRR36725608	0.0086	DfaDLV	DfaDLV
+PRJNA1016469	Dendrobium catenatum	treatment=100 uM MeJA +P1 (Sclerotium delphinii) for 24 h	SRR26056369	0.0083	DendrDPV2	DendrDPV2
+PRJNA806377	Dendrobium	age=1 | cultivar=Dendrobium nobile | tissue=annual stem	SRR19994875	0.0080	DaPV2	DaPV2
+PRJNA806377	Dendrobium	age=1 | cultivar=Dendrobium nobile | tissue=annual stem	SRR19994873	0.0080	DaPV2	DaPV2
+PRJNA783745	Cymbidium sinense	dev_stage=30 DAP	SRR17041727	0.0078	CymMV	CymMV
+PRJNA806377	Dendrobium	age=1 | cultivar=Dendrobium nobile | tissue=annual stem	SRR19994874	0.0078	DaPV2	DaPV2
+PRJNA783677	Phalaenopsis	PhDB	SRR17039083	0.0075	CymMV	CymMV
+PRJNA783745	Cymbidium sinense	dev_stage=53 DAP	SRR17041733	0.0072	CymMV	CymMV
+PRJNA1016469	Dendrobium catenatum	treatment=0.25% ethanol solution (the solvent) +P1 (Sclerotium delphinii) for 24 h	SRR26056373	0.0069	DendrDPV2	DendrDPV2
+PRJNA732289	Dendrobium catenatum	P1+JA	SRR14635786	0.0067	DendrDPV2	DendrDPV2
+PRJNA464197	Phalaenopsis amabilis	red	SRR7125086	0.0066	CymMV	CymMV,ORSV
+PRJNA783745	Cymbidium sinense	dev_stage=42 DAP	SRR17041721	0.0064	CymMV	CymMV
+PRJNA464197	Phalaenopsis amabilis	red	SRR7125088	0.0064	CymMV	CymMV,ORSV
+PRJNA783745	Cymbidium sinense	dev_stage=53 DAP	SRR17041731	0.0061	CymMV	CymMV
+PRJNA1016469	Dendrobium catenatum	treatment=100 uM MeJA +P1 (Sclerotium delphinii) for 24 h	SRR26056370	0.0061	DendrDPV2	DendrDPV2
+PRJNA783745	Cymbidium sinense	dev_stage=35 DAP	SRR17041726	0.0059	CymMV	CymMV
+PRJNA806377	Dendrobium	age=2 | cultivar=Dendrobium nobile | tissue=mature leaf	SRR19994878	0.0059	DaPV2	DaPV2
+PRJNA783745	Cymbidium sinense	dev_stage=30 DAP	SRR17041737	0.0058	CymMV	CymMV
+PRJNA1266617	Dendrobium officinale	RNA-Seq-XL2-12	SRR34829933	0.0056	DendrDPV2	DendrDPV2
+PRJNA431671	Paphiopedilum henryanum	dev_stage=floral bud	SRR6513339	0.0055	PhaBV	PhaBV
+PRJNA975329	Dendrobium nobile	age=Budding stage | cultivar=Dendrobium nobile-White Flower	SRR24694139	0.0054	DaPV1	DaPV1
+PRJNA464197	Phalaenopsis amabilis	red	SRR7125087	0.0053	ORSV	CymMV,ORSV
+PRJNA1016469	Dendrobium catenatum	treatment=100 uM MeJA +P1 (Sclerotium delphinii) for 12 h	SRR26056380	0.0053	DendrDPV2	DendrDPV2
+PRJNA1016469	Dendrobium catenatum	treatment=0.25% ethanol solution (the solvent) +P1 (Sclerotium delphinii) for 24 h	SRR26056372	0.0052	DendrDPV2	DendrDPV2
+PRJNA431671	Paphiopedilum henryanum	dev_stage=floral bud	SRR6513338	0.0049	PhaBV	PaCVL1,PhaBV
+PRJNA1241887	Dendrobium officinale	HG_1d	SRR32867238	0.0045	DendrDPV2	DendrDPV2
+PRJNA1016469	Dendrobium catenatum	treatment=100 uM MeJA +P1 (Sclerotium delphinii) for 24 h	SRR26056371	0.0044	DendrDPV2	DendrDPV2
+PRJNA1241887	Dendrobium officinale	HG_1d	SRR32867240	0.0044	DendrDPV2	DendrDPV2
+PRJNA431671	Paphiopedilum henryanum	dev_stage=floral bud	SRR6513336	0.0043	PhaBV	PhaBV
+PRJNA431671	Paphiopedilum henryanum	dev_stage=mature flower	SRR6513332	0.0042	PhaBV	PaCVL1,PhaBV
+PRJNA1016469	Dendrobium catenatum	treatment=100 uM MeJA +P1 (Sclerotium delphinii) for 3 h	SRR26056389	0.0042	DendrDPV2	DendrDPV2
+PRJNA732289	Dendrobium catenatum	JA	SRR14635791	0.0039	DendrDPV2	DendrDPV2
+PRJNA431671	Paphiopedilum henryanum	dev_stage=floral bud	SRR6513337	0.0038	PhaBV	PhaBV
+PRJNA431671	Paphiopedilum henryanum	dev_stage=floral bud	SRR6513341	0.0038	PhaBV	PhaBV
+PRJNA1241887	Dendrobium officinale	HG_4d	SRR32867235	0.0036	DendrDPV2	DendrDPV2
+PRJNA732289	Dendrobium catenatum	P1+JA	SRR14635794	0.0036	DendrDPV2	DendrDPV2
+PRJNA776418	Dendrobium moniliforme	age=1	SRR16643616	0.0035	DendrDPV2	DendrDPV2
+PRJNA732289	Dendrobium catenatum	P1+JA	SRR14635795	0.0035	DendrDPV2	DendrDPV2
+PRJNA1241887	Dendrobium officinale	HG_1d	SRR32867239	0.0035	DendrDPV2	DendrDPV2
+PRJNA1502789	Dendrobium nobile	CK	SRR39849597	0.0034	DendrDPV2	DendrDPV2
+PRJNA703321	Dendrobium officinale	Wanhu No.5	SRR13753808	0.0033	DendrDPV2	DendrDPV2
+PRJNA1241887	Dendrobium officinale	TG_1d	SRR32867249	0.0032	DendrDPV2	DendrDPV2
+PRJNA431671	Paphiopedilum henryanum	dev_stage=mature flower	SRR6513342	0.0032	PhaBV	PhaBV
+PRJNA703321	Dendrobium officinale	Wanhu No.5	SRR13753809	0.0032	DendrDPV2	DendrDPV2
+PRJNA1241887	Dendrobium officinale	HG_4d	SRR32867236	0.0030	DendrDPV2	DendrDPV2
+PRJNA1241887	Dendrobium officinale	TG_1d	SRR32867248	0.0029	DendrDPV2	DendrDPV2
+PRJNA1535829	Dendrobium officinale	population=Yandang | treatment=-10 degree Celsius cold treatment for 3 h	SRR40873173	0.0028	DendrDPV2	DendrDPV2
+PRJNA1241887	Dendrobium officinale	HG_4d	SRR32867237	0.0028	DendrDPV2	DendrDPV2
+PRJNA1192056	Orchidaceae sp.	tissue=leaf	SRR31551305	0.0027	DendrDPV2	DendrDPV2
+PRJNA952313	Dendrobium officinale	M_45D	SRR24083823	0.0027	DendrDPV2	DendrDPV2
+PRJNA806377	Dendrobium	age=1 | cultivar=Dendrobium nobile | tissue=young leaf	SRR19994880	0.0027	DaPV2	DaPV1,DaPV2,DendrDPV2
+PRJNA1241887	Dendrobium officinale	TG_7d	SRR32867241	0.0026	DendrDPV2	DendrDPV2
+PRJNA1241887	Dendrobium officinale	TG_7d	SRR32867243	0.0025	DendrDPV2	DendrDPV2
+PRJNA732289	Dendrobium catenatum	P1	SRR14635788	0.0025	DendrDPV2	DendrDPV2
+PRJNA1241887	Dendrobium officinale	TG_7d	SRR32867242	0.0024	DendrDPV2	DendrDPV2
+PRJNA343607	Serapias vomeracea	tissue=Asymbiotic, achlorophyllous protocorm stage P2	SRR4270981	0.0024	DVA	DVA
+PRJNA1016469	Dendrobium catenatum	treatment=100 uM MeJA +P1 (Sclerotium delphinii) for 12 h	SRR26056379	0.0024	DendrDPV2	DendrDPV2
+PRJNA715099	Dendrobium officinale	growth_protocol=The leaf samples at 0 h after treatment were harvested, frozen in liquid nitrogen and used for RNA isolation. | tissue=leaf	SRR13986992	0.0024	DendrDPV2	DendrDPV2
+PRJNA732289	Dendrobium catenatum	P1	SRR14635789	0.0023	DendrDPV2	DendrDPV2
+PRJNA851113	Dendrobium officinale	treatment=Salicylic acid	SRR19759119	0.0022	DendrDPV2	DendrDPV2
+PRJNA1016469	Dendrobium catenatum	treatment=0.25% ethanol solution (the solvent) +P1 (Sclerotium delphinii) for 12 h	SRR26056384	0.0022	DendrDPV2	DendrDPV2
+PRJNA314400	Dendrobium officinale	temp=20 oC | treatment=Control (normal growth)	SRR3210636	0.0022	DendrDPV2	DendrDPV2
+PRJNA732289	Dendrobium catenatum	JA	SRR14635790	0.0021	DendrDPV2	DendrDPV2
+PRJNA851113	Dendrobium officinale	treatment=Salicylic acid	SRR19759120	0.0020	DendrDPV2	DendrDPV2
+PRJNA1276718	Dendrobium nobile	dev_stage=Buds of 1-2 leaves	SRR33980771	0.0020	DendrDPV2	DendrDPV2
+PRJNA851113	Dendrobium officinale	treatment=Salicylic acid	SRR19759118	0.0019	DendrDPV2	DendrDPV2
+PRJNA715099	Dendrobium officinale	growth_protocol=The leaf samples at 0 h after treatment were harvested, frozen in liquid nitrogen and used for RNA isolation. | tissue=leaf	SRR13986991	0.0019	DendrDPV2	DendrDPV2
+PRJNA431671	Paphiopedilum henryanum	dev_stage=floral bud	SRR6513334	0.0019	PhaBV	PaCVL1,PhaBV
+PRJNA343607	Serapias vomeracea	tissue=Asymbiotic, achlorophyllous protocorm stage P2	SRR4270982	0.0019	DVAL	DVAL
+PRJNA806377	Dendrobium	age=1 | cultivar=Dendrobium nobile | tissue=young leaf	SRR19994879	0.0019	DaPV2	DaPV2,DendrDPV2
+PRJNA975329	Dendrobium nobile	age=Budding stage | cultivar=Dendrobium nobile-White Flower	SRR24694138	0.0019	DaPV1	DaPV1
+PRJNA1207207	Dendrobium candidum	O_10d_C	SRR31908115	0.0019	DendrDPV2	DendrDPV2
+PRJNA431671	Paphiopedilum henryanum	dev_stage=floral bud	SRR6513335	0.0018	PhaBV	PhaBV
+PRJNA806377	Dendrobium	age=1 | cultivar=Dendrobium nobile | tissue=young leaf	SRR19994881	0.0018	DaPV2	DaPV2,DendrDPV2
+PRJNA1207207	Dendrobium candidum	O_10d_C	SRR31908117	0.0018	DendrDPV2	DendrDPV2
+PRJNA732289	Dendrobium catenatum	P1	SRR14635787	0.0017	DendrDPV2	DendrDPV2
+PRJNA1236945	Phalaenopsis	cultivar=Zishuijing | ecotype=horticultural species	SRR32731684	0.0017	ORSV	CymMV,ORSV
+PRJNA1241887	Dendrobium officinale	HG_7d	SRR32867254	0.0017	DendrDPV2	DendrDPV2
+PRJNA1241887	Dendrobium officinale	HG_7d	SRR32867255	0.0017	DendrDPV2	DendrDPV2
+PRJNA732289	Dendrobium catenatum	JA	SRR14635792	0.0016	DendrDPV2	DendrDPV2
+PRJNA1241887	Dendrobium officinale	HG_7d	SRR32867234	0.0016	DendrDPV2	DendrDPV2
+PRJNA757191	Phalaenopsis	W	SRR15584228	0.0016	CymMV	CymMV
+PRJNA1016469	Dendrobium catenatum	treatment=0.25% ethanol solution (the solvent) +P1 (Sclerotium delphinii) for 12 h	SRR26056383	0.0016	DendrDPV2	DendrDPV2
+PRJNA314400	Dendrobium officinale	temp=20 oC | treatment=Control (normal growth)	SRR3210630	0.0016	DendrDPV2	DendrDPV2
+PRJNA763165	Dendrobium catenatum	Stage=9-month old | rna-seq number=the second RNA-seq | treating time=4 weeks | treatment=1.0 mg/L 6-BA	SRR15887785	0.0015	DendrDPV2	DendrDPV2
+PRJNA1218826	Gymnadenia conopsea	Se0	SRR32217704	0.0015	GBFV1	GBFV1
+PRJNA1207207	Dendrobium candidum	O_15d_C	SRR31908122	0.0015	DendrDPV2	DendrDPV2
+PRJNA864082	Dendrobium chrysotoxum	dev_stage=full-bloom stage | tissue=floral organs in full-bloom stage	SRR20726100	0.0015	DendrDPV2	DendrDPV2
+PRJNA715099	Dendrobium officinale	growth_protocol=The leaf samples at 0 h after treatment were harvested, frozen in liquid nitrogen and used for RNA isolation. | tissue=leaf	SRR13986990	0.0015	DendrDPV2	DendrDPV2
+PRJNA1207207	Dendrobium candidum	O_10d_C	SRR31908116	0.0015	DendrDPV2	DendrDPV2
+PRJNA715099	Dendrobium officinale	growth_protocol=The leaf samples at 4 h after treatment were harvested, frozen in liquid nitrogen and used for RNA isolation. | tissue=leaf	SRR13987002	0.0014	DendrDPV2	DendrDPV2
+PRJNA1535829	Dendrobium officinale	population=Yandang | treatment=-10 degree Celsius cold treatment for 6 h	SRR40873169	0.0014	DendrDPV2	DendrDPV2
+PRJNA1241887	Dendrobium officinale	TG_4d	SRR32867244	0.0014	DendrDPV2	DendrDPV2
+PRJNA1207207	Dendrobium candidum	O_15d_C	SRR31908123	0.0014	DendrDPV2	DendrDPV2
+PRJNA314400	Dendrobium officinale	temp=20 oC | treatment=Control (normal growth)	SRR3210635	0.0014	DendrDPV2	DendrDPV2
+PRJNA1016469	Dendrobium catenatum	treatment=0.25% ethanol solution (the solvent) +P1 (Sclerotium delphinii) for 1 h	SRR26056368	0.0014	DendrDPV2	DendrDPV2
+PRJNA1276718	Dendrobium nobile	dev_stage=Buds of 1-2 leaves	SRR33980770	0.0014	DendrDPV2	DendrDPV2
+PRJNA1535829	Dendrobium officinale	population=Danhong | treatment=control (0 h, before -10 degree Celsius cold treatment)	SRR40873167	0.0014	DendrDPV2	DendrDPV2
+PRJNA1241887	Dendrobium officinale	TG_1d	SRR32867250	0.0014	DendrDPV2	DendrDPV2
+PRJNA715099	Dendrobium officinale	growth_protocol=The leaf samples at 4 h after treatment were harvested, frozen in liquid nitrogen and used for RNA isolation. | tissue=leaf	SRR13987001	0.0014	DendrDPV2	DendrDPV2
+PRJNA715099	Dendrobium officinale	growth_protocol=The leaf samples at 4 h after treatment were harvested, frozen in liquid nitrogen and used for RNA isolation. | tissue=leaf	SRR13987000	0.0014	DendrDPV2	DendrDPV2
+PRJNA1016469	Dendrobium catenatum	treatment=0.25% ethanol solution (the solvent) +P1 (Sclerotium delphinii) for 1 h	SRR26056367	0.0013	DendrDPV2	DendrDPV2
+PRJNA1262384	Dendrobium officinale	Do_SABA	SRR33542467	0.0013	DendrDPV2	DendrDPV2
+PRJNA816308	Dendrobium officinale	age=24h	SRR18338811	0.0013	DendrDPV2	DendrDPV2
+PRJNA864082	Dendrobium chrysotoxum	dev_stage=full-bloom stage | tissue=floral organs in full-bloom stage	SRR20726101	0.0013	DendrDPV2	DendrDPV2
+PRJNA1016469	Dendrobium catenatum	treatment=100 uM MeJA +P1 (Sclerotium delphinii) for 12 h	SRR26056381	0.0013	DendrDPV2	DendrDPV2
+PRJNA343607	Serapias vomeracea	tissue=Mycorrhizal protocorm stage P2	SRR4270984	0.0013	DVAL	DVAL
+PRJNA1207207	Dendrobium candidum	O_15d_C	SRR31908111	0.0013	DendrDPV2	DendrDPV2
+PRJNA1399969	Dactylorhiza majalis	group=field, symbiotic	SRR36725614	0.0013	DfaDLV	DfaDLV
+PRJNA1216970	Dendrobium officinale	age=3 years | tissue=leaf	SRR32178189	0.0013	DendrDPV2	DendrDPV2
+PRJNA1241887	Dendrobium officinale	HG_0d	SRR32867245	0.0012	DendrDPV2	DendrDPV2
+PRJNA1399969	Dactylorhiza majalis	group=field, symbiotic	SRR36725613	0.0012	DfaDLV	DfaDLV
+PRJNA1207207	Dendrobium candidum	O_0d	SRR31908118	0.0012	DendrDPV2	DendrDPV2
+PRJNA715099	Dendrobium officinale	growth_protocol=The leaf samples at 12 h after treatment were harvested, frozen in liquid nitrogen and used for RNA isolation. | tissue=leaf	SRR13986997	0.0012	DendrDPV2	DendrDPV2
+PRJNA1016469	Dendrobium catenatum	treatment=0.25% ethanol solution (the solvent) for 12 h	SRR26056385	0.0012	DendrDPV2	DendrDPV2
+PRJNA816308	Dendrobium officinale	age=24h	SRR18338812	0.0012	DendrDPV2	DendrDPV2
+PRJNA816308	Dendrobium officinale	age=24h	SRR18338800	0.0012	DendrDPV2	DendrDPV2
+PRJNA783745	Cymbidium sinense	dev_stage=42 DAP	SRR17041722	0.0011	CymMV	CymMV
+PRJNA715099	Dendrobium officinale	growth_protocol=The root samples at 12 h after treatment were harvested, frozen in liquid nitrogen and used for RNA isolation. | tissue=root	SRR13986989	0.0011	DendrDPV2	DendrDPV2
+PRJNA1535829	Dendrobium officinale	population=Danhong | treatment=control (0 h, before -10 degree Celsius cold treatment)	SRR40873177	0.0011	DendrDPV2	DendrDPV2
+PRJNA1016469	Dendrobium catenatum	treatment=100 uM MeJA +P1 (Sclerotium delphinii) for 1 h	SRR26056365	0.0011	DendrDPV2	DendrDPV2
+PRJNA952313	Dendrobium officinale	M_45D	SRR24083843	0.0010	DendrDPV2	DendrDPV2
+PRJNA1241887	Dendrobium officinale	TG_4d	SRR32867246	0.0010	DendrDPV2	DendrDPV2
+PRJNA668448	Dendrobium catenatum	age=about 2-3 months after sprouting | dev_stage=about 2-3 months after sprouting	SRR12805747	0.0010	DendrDPV2	DendrDPV2
+PRJNA864082	Dendrobium chrysotoxum	dev_stage=full-bloom stage | tissue=floral organs in full-bloom stage	SRR20726102	0.0010	DendrDPV2	DendrDPV2
+PRJNA864082	Dendrobium chrysotoxum	dev_stage=half-open stage | tissue=floral organs in half-open stage	SRR20726105	0.0010	DendrDPV2	DendrDPV2
+PRJNA1207207	Dendrobium candidum	O_0d	SRR31908125	0.0010	DendrDPV2	DendrDPV2
+PRJNA1416868	Cymbidium ensifolium	X	SRR37051672	0.0009	ORSV	ORSV
+PRJNA1207207	Dendrobium candidum	O_0d	SRR31908124	0.0009	DendrDPV2	DendrDPV2
+PRJNA1016469	Dendrobium catenatum	treatment=0.25% ethanol solution (the solvent) for 24 h	SRR26056377	0.0009	DendrDPV2	DendrDPV2
+PRJNA1266617	Dendrobium officinale	RNA-Seq-XL2-12	SRR34829935	0.0009	DendrDPV2	DendrDPV2
+PRJNA783745	Cymbidium sinense	dev_stage=30 DAP	SRR17041736	0.0009	CymMV	CymMV
+PRJNA1262384	Dendrobium officinale	Do_LL	SRR33542460	0.0009	DendrDPV2	DendrDPV2
+PRJNA1016469	Dendrobium catenatum	treatment=0.25% ethanol solution (the solvent) for 12 h	SRR26056388	0.0009	DendrDPV2	DendrDPV2
+PRJNA1276718	Dendrobium nobile	dev_stage=Buds without long leaves	SRR33980772	0.0009	DendrDPV2	DendrDPV2
+PRJNA1236945	Phalaenopsis	cultivar=Zishuijing | ecotype=horticultural species	SRR32731678	0.0009	CymMV	CymMV
+PRJNA1016469	Dendrobium catenatum	treatment=0.25% ethanol solution (the solvent) +P1 (Sclerotium delphinii) for 3 h	SRR26056393	0.0009	DendrDPV2	DendrDPV2
+PRJNA668448	Dendrobium catenatum	age=about 2-3 months after sprouting | dev_stage=about 2-3 months after sprouting	SRR12805748	0.0009	DendrDPV2	DendrDPV2
+PRJNA975329	Dendrobium nobile	age=Chromogenic period | cultivar=Dendrobium nobile-White Flower	SRR24694136	0.0008	DaPV1	DaPV1
+PRJNA1016469	Dendrobium catenatum	treatment=0.25% ethanol solution (the solvent) +P1 (Sclerotium delphinii) for 3 h	SRR26056394	0.0008	DendrDPV2	DendrDPV2
+PRJNA1241887	Dendrobium officinale	TG_4d	SRR32867247	0.0008	DendrDPV2	DendrDPV2
+PRJNA715099	Dendrobium officinale	growth_protocol=The root samples at 12 h after treatment were harvested, frozen in liquid nitrogen and used for RNA isolation. | tissue=root	SRR13987004	0.0008	DendrDPV2	DendrDPV2
+PRJNA864082	Dendrobium chrysotoxum	dev_stage=half-open stage | tissue=floral organs in half-open stage	SRR20726103	0.0008	DendrDPV2	DendrDPV2
+PRJNA1016469	Dendrobium catenatum	treatment=0.25% ethanol solution (the solvent) for 1 h	SRR26056386	0.0008	DendrDPV2	DendrDPV2
+PRJNA864082	Dendrobium chrysotoxum	dev_stage=half-open stage | tissue=floral organs in half-open stage	SRR20726104	0.0008	DendrDPV2	DendrDPV2
+PRJNA952313	Dendrobium officinale	M_45D	SRR24083844	0.0008	DendrDPV2	DendrDPV2
+PRJNA1016469	Dendrobium catenatum	treatment=100 uM MeJA +P1 (Sclerotium delphinii) for 1 h	SRR26056366	0.0008	DendrDPV2	DendrDPV2
+PRJNA1262384	Dendrobium officinale	Do_LL_ABA	SRR33542474	0.0008	DendrDPV2	DendrDPV2
+PRJNA680456	Dendrobium officinale	tissue=Flower	SRR13124385	0.0008	DendrDPV2	DendrDPV2
+PRJNA816308	Dendrobium officinale	age=4h	SRR18338802	0.0008	DendrDPV2	DendrDPV2
+PRJNA1016469	Dendrobium catenatum	treatment=0.25% ethanol solution (the solvent) for 3 h	SRR26056396	0.0008	DendrDPV2	DendrDPV2
+PRJNA703321	Dendrobium officinale	Wanhu No.5	SRR13753807	0.0008	DendrDPV2	DendrDPV2
+PRJNA1191381	Dendrobium officinale	tissue=flower	SRR31527456	0.0007	DendrDPV2	DendrDPV2
+PRJNA1191381	Dendrobium officinale	tissue=flower	SRR31527459	0.0007	DendrDPV2	DendrDPV2
+PRJNA314400	Dendrobium officinale	temp=0 oC | treatment=Cold acclimation	SRR3210613	0.0007	DendrDPV2	DendrDPV2
+PRJNA1262384	Dendrobium officinale	DoLCK	SRR33542476	0.0007	DendrDPV2	DendrDPV2
+PRJNA816308	Dendrobium officinale	age=4h	SRR18338803	0.0007	DendrDPV2	DendrDPV2
+PRJNA1416868	Cymbidium ensifolium	X	SRR37051684	0.0007	ORSV	ORSV
+PRJNA1553371	Gymnadenia conopsea	wt	SRR41458339	0.0007	GBFV1	GBFV1
+PRJNA1164652	Dendrobium chrysotoxum	treatment=pollinated	SRR33999265	0.0007	DendrDPV2	DendrDPV2
+PRJNA975329	Dendrobium nobile	age=Chromogenic period | cultivar=Dendrobium nobile-Purple Flower	SRR24694130	0.0007	DendrDPV2	DendrDPV2
+PRJNA1416868	Cymbidium ensifolium	X	SRR37051683	0.0007	ORSV	ORSV
+PRJNA1016469	Dendrobium catenatum	treatment=0.25% ethanol solution (the solvent) +P1 (Sclerotium delphinii) for 1 h	SRR26056375	0.0007	DendrDPV2	DendrDPV2
+PRJNA1262384	Dendrobium officinale	Do_LABA	SRR33542457	0.0007	DendrDPV2	DendrDPV2
+PRJNA1216970	Dendrobium officinale	age=3 years | tissue=leaf	SRR32178188	0.0006	DendrDPV2	DendrDPV2
+PRJNA1241887	Dendrobium officinale	HG_0d	SRR32867256	0.0006	DendrDPV2	DendrDPV2
+PRJNA1016469	Dendrobium catenatum	treatment=0.25% ethanol solution (the solvent) +P1 (Sclerotium delphinii) for 12 h	SRR26056382	0.0006	DendrDPV2	DendrDPV2
+PRJNA1164652	Dendrobium chrysotoxum	treatment=pollinated	SRR33999267	0.0006	DendrDPV2	DendrDPV2
+PRJNA1535829	Dendrobium officinale	population=Yandang | treatment=-10 degree Celsius cold treatment for 3 h	SRR40873172	0.0006	DendrDPV2	DendrDPV2
+PRJNA1241887	Dendrobium officinale	HG_0d	SRR32867257	0.0006	DendrDPV2	DendrDPV2
+PRJNA763165	Dendrobium catenatum	Stage=9-month old | rna-seq number=the second RNA-seq | treating time=4 weeks | treatment=0.5 mg/L 6-BA	SRR15887783	0.0006	DendrDPV2	DendrDPV2
+PRJNA1553371	Gymnadenia conopsea	wt	SRR41458338	0.0006	GBFV1	GBFV1
+PRJNA816308	Dendrobium officinale	age=4h	SRR18338801	0.0006	DendrDPV2	DendrDPV2
+PRJNA1553371	Gymnadenia conopsea	lci1	SRR41458337	0.0006	GBFV1	GBFV1
+PRJNA1191381	Dendrobium officinale	tissue=flower	SRR31527455	0.0006	DendrDPV2	DendrDPV2
+PRJNA1236945	Phalaenopsis	cultivar=Zishuijing | ecotype=horticultural species	SRR32731680	0.0006	ORSV	ORSV
+PRJNA806377	Dendrobium	age=1 | cultivar=Dendrobium capillipes | tissue=annual stem	SRR19994893	0.0006	DCaRV1	DCaRV1
+PRJNA1129577	Dendrobium hybrid cultivar	sepal4	SRR29672178	0.0006	CymMV	CymMV
+PRJNA314400	Dendrobium officinale	temp=0 oC | treatment=Cold acclimation	SRR3210626	0.0006	DendrDPV2	DendrDPV2
+PRJNA783677	Phalaenopsis	PhDB	SRR17039084	0.0006	CymMV	CymMV
+PRJNA668448	Dendrobium catenatum	age=about 5-6 months after sprouting | dev_stage=about 5-6 months after sprouting	SRR12805745	0.0006	DendrDPV2	DendrDPV2
+PRJNA1236945	Phalaenopsis	cultivar=Zishuijing | ecotype=horticultural species	SRR32731682	0.0006	CymMV	CymMV
+PRJNA715099	Dendrobium officinale	growth_protocol=The leaf samples at 12 h after treatment were harvested, frozen in liquid nitrogen and used for RNA isolation. | tissue=leaf	SRR13986999	0.0006	DendrDPV2	DendrDPV2
+PRJNA680456	Dendrobium officinale	tissue=Flower	SRR13124381	0.0006	DendrDPV2	DendrDPV2
+PRJNA314400	Dendrobium officinale	temp=0 oC | treatment=Cold acclimation	SRR3210621	0.0006	DendrDPV2	DendrDPV2
+PRJNA806377	Dendrobium	age=1 | cultivar=Dendrobium capillipes | tissue=annual stem	SRR19994860	0.0006	DCaRV1	DCaRV1
+PRJNA1014709	Dendrobium officinale	G	SRR25992880	0.0006	DendrDPV2	DendrDPV2
+PRJNA680456	Dendrobium officinale	tissue=Flower	SRR13124384	0.0006	DendrDPV2	DendrDPV2
+PRJNA1016469	Dendrobium catenatum	treatment=100 uM MeJA +P1 (Sclerotium delphinii) for 3 h	SRR26056391	0.0006	DendrDPV2	DendrDPV2
+PRJNA1016469	Dendrobium catenatum	treatment=100 uM MeJA +P1 (Sclerotium delphinii) for 1 h	SRR26056364	0.0006	DendrDPV2	DendrDPV2
+PRJNA1416868	Cymbidium ensifolium	XL	SRR37051680	0.0006	ORSV	ORSV
+PRJNA806377	Dendrobium	age=1 | cultivar=Dendrobium capillipes | tissue=annual stem	SRR19994892	0.0006	DCaRV1	DCaRV1
+PRJNA1416868	Cymbidium ensifolium	XL	SRR37051681	0.0006	ORSV	ORSV
+PRJNA1399969	Dactylorhiza majalis	group=field, symbiotic	SRR36725615	0.0005	DfaDLV	DVA,DfaDLV
+PRJNA1262384	Dendrobium officinale	Do_LL	SRR33542459	0.0005	DendrDPV2	DendrDPV2
+PRJNA1014709	Dendrobium officinale	G	SRR25992878	0.0005	DendrDPV2	DendrDPV2
+PRJNA1016469	Dendrobium catenatum	treatment=100 uM MeJA +P1 (Sclerotium delphinii) for 3 h	SRR26056390	0.0005	DendrDPV2	DendrDPV2
+PRJNA1014709	Dendrobium officinale	P	SRR25992876	0.0005	DendrDPV2	DendrDPV2
+PRJNA776418	Dendrobium moniliforme	age=2	SRR16643624	0.0005	DendrDPV2	DendrDPV2
+PRJNA1129577	Dendrobium hybrid cultivar	petal4	SRR29672166	0.0005	CymMV	CymMV
+PRJNA449178	Dendrobium moniliforme	tissue=stem	SRR6964411	0.0005	DendrDPV2	DendrDPV2
+PRJNA1192056	Orchidaceae sp.	tissue=root	SRR31551306	0.0005	DendrDPV2	DendrDPV2
+PRJNA1216970	Dendrobium officinale	age=3 years | tissue=leaf	SRR32178187	0.0005	DendrDPV2	DendrDPV2
+PRJNA783677	Phalaenopsis	PhDBB	SRR17039093	0.0005	CymMV	CymMV
+PRJNA1014709	Dendrobium officinale	G	SRR25992879	0.0005	DendrDPV2	DendrDPV2
+PRJNA1016469	Dendrobium catenatum	treatment=0.25% ethanol solution (the solvent) for 1 h	SRR26056398	0.0005	DendrDPV2	DendrDPV2
+PRJNA757191	Phalaenopsis	W	SRR15584227	0.0005	CymMV	CymMV
+PRJNA806377	Dendrobium	age=1 | cultivar=Dendrobium nobile | tissue=Root	SRR19994882	0.0005	DaPV2	DaPV2
+PRJNA1207207	Dendrobium candidum	O_10d_T	SRR31908112	0.0005	DendrDPV2	DendrDPV2
+PRJNA1262384	Dendrobium officinale	Do_LL	SRR33542458	0.0005	DendrDPV2	DendrDPV2
+PRJNA1016469	Dendrobium catenatum	treatment=0.25% ethanol solution (the solvent) +P1 (Sclerotium delphinii) for 3 h	SRR26056392	0.0004	DendrDPV2	DendrDPV2
+PRJNA1143090	Caladenia denticulata	tissue=Flower (Glandular sepal tips))	SRR30105864	0.0004	BYMV	BYMV
+PRJNA1016469	Dendrobium catenatum	treatment=0.25% ethanol solution (the solvent) for 12 h	SRR26056387	0.0004	DendrDPV2	DendrDPV2
+PRJNA474994	Cremastra appendiculata	dev_stage=Germination | tissue=annual pseudobulb	SRR7275405	0.0004	CaSLV	CaSLV
+PRJNA806377	Dendrobium	age=1 | cultivar=Dendrobium nobile | tissue=Root	SRR19994885	0.0004	DaPV2	DaPV2
+PRJNA1191381	Dendrobium officinale	tissue=bud	SRR31527458	0.0004	DendrDPV2	DendrDPV2
+PRJNA737079	Paphiopedilum hirsutissimum	tissue=labellum	SRR14793829	0.0004	PhaBV	PhaBV
+PRJNA1207207	Dendrobium candidum	O_10d_T	SRR31908113	0.0004	DendrDPV2	DendrDPV2
+PRJNA1014709	Dendrobium officinale	P	SRR25992877	0.0004	DendrDPV2	DendrDPV2
+PRJNA1207207	Dendrobium candidum	O_10d_T	SRR31908114	0.0004	DendrDPV2	DendrDPV2
+PRJNA737079	Paphiopedilum hirsutissimum	tissue=labellum	SRR14793826	0.0004	PhaBV	PhaBV
+PRJNA732289	Dendrobium catenatum	CK	SRR14635793	0.0004	DendrDPV2	DendrDPV2
+PRJNA1192056	Orchidaceae sp.	tissue=leaf	SRR31551309	0.0004	DendrDPV2	DendrDPV2
+PRJNA1016469	Dendrobium catenatum	treatment=0.25% ethanol solution (the solvent) for 1 h	SRR26056397	0.0004	DendrDPV2	DendrDPV2
+PRJNA1016469	Dendrobium catenatum	treatment=0.25% ethanol solution (the solvent) for 3 h	SRR26056363	0.0004	DendrDPV2	DendrDPV2
+PRJNA763165	Dendrobium catenatum	Stage=9-month old | rna-seq number=the second RNA-seq | treating time=2 weeks | treatment=1.0 mg/L 6-BA	SRR15887778	0.0004	DendrDPV2	DendrDPV2
+PRJNA737079	Paphiopedilum hirsutissimum	tissue=petals	SRR14793831	0.0004	PhaBV	PhaBV
+PRJNA737079	Paphiopedilum hirsutissimum	tissue=labellum	SRR14793833	0.0004	PhaBV	PhaBV
+PRJNA737079	Paphiopedilum hirsutissimum	tissue=petals	SRR14793832	0.0004	PhaBV	PhaBV
+PRJNA1262384	Dendrobium officinale	DoLCK	SRR33542477	0.0004	DendrDPV2	DendrDPV2
+PRJNA1191381	Dendrobium officinale	tissue=bud	SRR31527460	0.0004	DendrDPV2	DendrDPV2
+PRJNA1191381	Dendrobium officinale	tissue=bud	SRR31527457	0.0004	DendrDPV2	DendrDPV2
+PRJNA737079	Paphiopedilum hirsutissimum	tissue=petals	SRR14793827	0.0004	PhaBV	PhaBV
+PRJNA1236945	Phalaenopsis	cultivar=Zishuijing | ecotype=horticultural species	SRR32731675	0.0004	CymMV	CymMV
+PRJNA1016469	Dendrobium catenatum	treatment=0.25% ethanol solution (the solvent) for 24 h	SRR26056376	0.0004	DendrDPV2	DendrDPV2
+PRJNA763165	Dendrobium catenatum	Stage=2-month old | rna-seq number=the first RNA-seq | treating time=3 weeks | treatment=1.0 mg/L 6-BA	SRR15887771	0.0004	DendrDPV2	DendrDPV2
+PRJNA685926	Oncidium	cultivar=Sharry Baby	SRR13300162	0.0003	CymMV	CymMV
+PRJNA864082	Dendrobium chrysotoxum	dev_stage=budding stage | tissue=floral organs in budding stage	SRR20726106	0.0003	DendrDPV2	DendrDPV2
+PRJNA1236945	Phalaenopsis	cultivar=Zishuijing | ecotype=horticultural species	SRR32731683	0.0003	CymMV	CymMV
+PRJNA737079	Paphiopedilum hirsutissimum	tissue=petals	SRR14793830	0.0003	PhaBV	PhaBV
+PRJNA762946	Cremastra appendiculata	Sym0	SRR15887019	0.0003	CaSLV	CaSLV
+PRJNA1014709	Dendrobium officinale	P	SRR25992875	0.0003	DendrDPV2	DendrDPV2
+PRJNA851113	Dendrobium officinale	treatment=control	SRR19759121	0.0003	DendrDPV2	DendrDPV2
+PRJNA806377	Dendrobium	age=1 | cultivar=Dendrobium nobile | tissue=Root	SRR19994884	0.0003	DaPV2	DaPV2
+PRJNA737079	Paphiopedilum hirsutissimum	tissue=petals	SRR14793828	0.0003	PhaBV	PhaBV
+PRJNA476016	Dendrobium officinale	tissue=leaf	SRR7339997	0.0003	DendrDPV2	DendrDPV2
+PRJNA737079	Paphiopedilum hirsutissimum	tissue=labellum	SRR14793834	0.0003	PhaBV	PhaBV
+PRJNA1502789	Dendrobium nobile	T3	SRR39849592	0.0003	DendrDPV2	DendrDPV2
+PRJNA851113	Dendrobium officinale	treatment=control	SRR19759122	0.0003	DendrDPV2	DendrDPV2
+PRJNA1164652	Dendrobium chrysotoxum	treatment=pollinated	SRR33999266	0.0003	DendrDPV2	DendrDPV2
+PRJNA737079	Paphiopedilum hirsutissimum	tissue=petals	SRR14793823	0.0003	PhaBV	PhaBV
+PRJNA1236945	Phalaenopsis	cultivar=Zishuijing | ecotype=horticultural species	SRR32731681	0.0003	CymMV	CymMV
+PRJNA476016	Dendrobium officinale	tissue=stem	SRR7340001	0.0003	DendrDPV2	DendrDPV2
+PRJNA776680	Dendrobium officinale	age=2	SRR16687870	0.0003	DendrDPV2	DendrDPV2
+PRJNA1164652	Dendrobium chrysotoxum	treatment=not pollinated	SRR33999264	0.0003	DendrDPV2	DendrDPV2
+PRJNA737079	Paphiopedilum hirsutissimum	tissue=labellum	SRR14793824	0.0003	PhaBV	PhaBV
+PRJNA685926	Oncidium	cultivar=jinhui	SRR13300161	0.0003	CymMV	CymMV
+PRJNA1266617	Dendrobium officinale	RNA-Seq-XL2-12	SRR34829934	0.0003	DendrDPV2	DendrDPV2
+PRJNA1366085	Dendrobium catenatum	disease_stage=Biotrophic and initial necrotrophic stages | genotype=Susceptible line | phenotype=This Dendrobium line is susceptible to black rot disease | treatment=Inoculated condition	SRR37295265	0.0003	DendrDPV2	DendrDPV2
+PRJNA1537275	Paphiopedilum micranthum	treatment=nitrate nitrogen	SRR41027831	0.0003	PhaBV	PhaBV
+PRJNA1262384	Dendrobium officinale	Do_LL_ABA	SRR33542454	0.0003	DendrDPV2	DendrDPV2
+PRJNA1262384	Dendrobium officinale	Do_SL	SRR33542470	0.0003	DendrDPV2	DendrDPV2
+PRJNA1502789	Dendrobium nobile	T1	SRR39849593	0.0003	DendrDPV2	DendrDPV2
+PRJNA685926	Oncidium	cultivar=Sharry Baby	SRR13300163	0.0003	CymMV	CymMV
+PRJNA851113	Dendrobium officinale	treatment=control	SRR19759123	0.0003	DendrDPV2	DendrDPV2
+PRJNA668448	Dendrobium catenatum	age=about 8-9 months after sprouting | dev_stage=about 8-9 months after sprouting	SRR12805743	0.0003	DendrDPV2	DendrDPV2
+PRJNA1016469	Dendrobium catenatum	treatment=0.25% ethanol solution (the solvent) for 3 h	SRR26056395	0.0003	DendrDPV2	DendrDPV2
+PRJNA1262384	Dendrobium officinale	Do_LABA	SRR33542456	0.0003	DendrDPV2	DendrDPV2
+PRJNA1016469	Dendrobium catenatum	treatment=0.25% ethanol solution (the solvent) for 24 h	SRR26056378	0.0003	DendrDPV2	DendrDPV2
+PRJNA864082	Dendrobium chrysotoxum	dev_stage=budding stage | tissue=floral organs in budding stage	SRR20726107	0.0003	DendrDPV2	DendrDPV2
+PRJNA816308	Dendrobium officinale	age=4h	SRR18338805	0.0003	DendrDPV2	DendrDPV2
+PRJNA1537275	Paphiopedilum micranthum	treatment=ammonium nitrogen	SRR41027830	0.0003	PhaBV	PhaBV
+PRJNA1366085	Dendrobium catenatum	disease_stage=Biotrophic and initial necrotrophic stages | genotype=Resistant line | phenotype=This Dendrobium line is resistant to black rot disease | treatment=Inoculated condition	SRR37295273	0.0003	DendrDPV2	DendrDPV2
+PRJNA431671	Paphiopedilum henryanum	dev_stage=floral bud	SRR6513343	0.0002	PaCVL1	PaCVL1
+PRJNA1129577	Dendrobium hybrid cultivar	petal1	SRR29672175	0.0002	CymMV	CymMV
+PRJNA952313	Dendrobium officinale	O_7D	SRR24083838	0.0002	DendrDPV2	DendrDPV2
+PRJNA952313	Dendrobium officinale	O_45D	SRR24083830	0.0002	DendrDPV2	DendrDPV2
+PRJNA668448	Dendrobium catenatum	age=about 5-6 months after sprouting | dev_stage=about 5-6 months after sprouting	SRR12805746	0.0002	DendrDPV2	DendrDPV2
+PRJNA1262384	Dendrobium officinale	Do_LL_ABA	SRR33542475	0.0002	DendrDPV2	DendrDPV2
+PRJNA763165	Dendrobium catenatum	Stage=2-month old | rna-seq number=the first RNA-seq | treating time=3 weeks | treatment=1.0 mg/L 6-BA	SRR15887769	0.0002	DendrDPV2	DendrDPV2
+PRJNA1537275	Paphiopedilum micranthum	treatment=nitrate nitrogen	SRR41027833	0.0002	PhaBV	PhaBV
+PRJNA1262384	Dendrobium officinale	Do_SCK	SRR33542472	0.0002	DendrDPV2	DendrDPV2
+PRJNA703321	Dendrobium officinale	Wanhu No.6	SRR13753805	0.0002	DendrDPV2	DendrDPV2
+PRJNA680456	Dendrobium officinale	tissue=Leaf	SRR13124374	0.0002	LMoV	DendrDPV2,LMoV
+PRJNA1276718	Dendrobium nobile	dev_stage=Buds of 1-2 leaves	SRR33980769	0.0002	DendrDPV2	DendrDPV2
+PRJNA763165	Dendrobium catenatum	Stage=2-month old | rna-seq number=the first RNA-seq | treating time=3 weeks | treatment=Distilled water	SRR15887763	0.0002	DendrDPV2	DendrDPV2
+PRJNA816308	Dendrobium officinale	age=4h	SRR18338804	0.0002	DendrDPV2	DendrDPV2
+PRJNA1262384	Dendrobium officinale	Do_LABA	SRR33542455	0.0002	DendrDPV2	DendrDPV2
+PRJNA790719	Cymbidium ensifolium	cultivar=Jinqi	SRR17325716	0.0002	CymMV	CymMV
+PRJNA1537275	Paphiopedilum micranthum	treatment=nitrate nitrogen	SRR41027832	0.0002	PhaBV	PhaBV
+PRJNA1129577	Dendrobium hybrid cultivar	sepal1	SRR29672169	0.0002	CymMV	CymMV
+PRJNA1537275	Paphiopedilum micranthum	treatment=ammonium nitrogen	SRR41027829	0.0002	PhaBV	PhaBV
+PRJNA1366085	Dendrobium catenatum	disease_stage=Biotrophic and the early of necrotrophic stage | genotype=Susceptible line | phenotype=This Dendrobium line is susceptible to black rot disease | treatment=Inoculated condition	SRR37295267	0.0002	DendrDPV2	DendrDPV2
+PRJNA1535829	Dendrobium officinale	population=Danhong | treatment=-10 degree Celsius cold treatment for 6 h	SRR40873162	0.0002	EpipDPV2	EpipDPV2
+PRJNA1039539	Caladenia major	ecotype=purple morph | tissue=Stem	SRR26799548	0.0002	EpipDPV2	EpipDPV2
+PRJNA763165	Dendrobium catenatum	Stage=2-month old | rna-seq number=the first RNA-seq | treating time=3 weeks | treatment=0.1 mg/L NAA + 1.0 mg/L 6-BA	SRR15887772	0.0002	DendrDPV2	DendrDPV2
+PRJNA1192056	Orchidaceae sp.	tissue=leaf	SRR31551310	0.0002	DendrDPV2	DendrDPV2
+PRJNA1537275	Paphiopedilum micranthum	treatment=ammonium nitrogen	SRR41027828	0.0002	PhaBV	PhaBV
+PRJNA476016	Dendrobium officinale	tissue=leaf	SRR7339998	0.0002	DendrDPV2	DendrDPV2
+PRJNA1535829	Dendrobium officinale	population=Danhong | treatment=-10 degree Celsius cold treatment for 3 h	SRR40873165	0.0002	DendrDPV2	DendrDPV2
+PRJNA952313	Dendrobium officinale	M_20D	SRR24083824	0.0002	DendrDPV2	DendrDPV2
+PRJNA390683	Chiloglottis trapeziformis	dev_stage=flower | tissue=Labellum | treatment=UV-B	SRR5690559	0.0002	EpipDPV2	EpipDPV2
+PRJNA1236945	Phalaenopsis	cultivar=Zishuijing | ecotype=horticultural species	SRR32731672	0.0002	CymMV	CymMV
+PRJNA1236945	Phalaenopsis	cultivar=Zishuijing | ecotype=horticultural species	SRR32731673	0.0002	CymMV	CymMV
+PRJNA1039539	Caladenia major	ecotype=White morph | tissue=Stem	SRR26799543	0.0002	EpipDPV2	EpipDPV2
+PRJNA715099	Dendrobium officinale	growth_protocol=The root samples at 12 h after treatment were harvested, frozen in liquid nitrogen and used for RNA isolation. | tissue=root	SRR13987003	0.0002	DendrDPV2	DendrDPV2
+PRJNA952313	Dendrobium officinale	O_45D	SRR24083831	0.0002	DendrDPV2	DendrDPV2
+PRJNA476016	Dendrobium officinale	tissue=stem and leaf	SRR7340002	0.0002	DendrDPV2	DendrDPV2
+PRJNA816308	Dendrobium officinale	age=4h	SRR18338806	0.0002	DendrDPV2	DendrDPV2
+PRJNA1218429	Bletilla striata	age=3	SRR32210781	0.0002	CMV	CMV
+PRJNA1236945	Phalaenopsis	cultivar=Zishuijing | ecotype=horticultural species	SRR32731674	0.0002	CymMV	CymMV
+PRJNA1218429	Bletilla striata	age=3	SRR32210782	0.0002	CMV	CMV
+PRJNA1218429	Bletilla striata	age=3	SRR32210783	0.0002	CMV	CMV
+PRJNA476016	Dendrobium officinale	tissue=leaf	SRR7339999	0.0002	DendrDPV2	DendrDPV2
+PRJNA1216970	Dendrobium officinale	age=3 years | tissue=stem	SRR32178191	0.0002	DendrDPV2	DendrDPV2
+PRJNA703321	Dendrobium officinale	Wanhu No.6	SRR13753804	0.0002	DendrDPV2	DendrDPV2
+PRJNA1366085	Dendrobium catenatum	disease_stage=Biotrophic and initial necrotrophic stages | genotype=Resistant line | phenotype=This Dendrobium line is resistant to black rot disease | treatment=Inoculated condition	SRR37295272	0.0002	DendrDPV2	DendrDPV2
+PRJNA680456	Dendrobium officinale	tissue=Root	SRR13124375	0.0002	LMoV	LMoV
+PRJNA1535829	Dendrobium officinale	population=Danhong | treatment=-10 degree Celsius cold treatment for 6 h	SRR40873163	0.0002	EpipDPV2	EpipDPV2
+PRJNA790719	Cymbidium ensifolium	cultivar=Jinqi	SRR17325715	0.0002	CymMV	CymMV
+PRJNA763165	Dendrobium catenatum	Stage=2-month old | rna-seq number=the first RNA-seq | treating time=3 weeks | treatment=Distilled water	SRR15887765	0.0002	DendrDPV2	DendrDPV2
+PRJNA703321	Dendrobium officinale	Wanhu No.6	SRR13753806	0.0002	DendrDPV2	DendrDPV2
+PRJNA1276718	Dendrobium nobile	dev_stage=Buds without long leaves	SRR33980774	0.0002	DendrDPV2	DendrDPV2
+PRJNA1266615	Dendrobium officinale	dev_stage=vigorous vegetative growth	SRR33697502	0.0001	DendrDPV2	DendrDPV2
+PRJNA685926	Oncidium	cultivar=Jinhui and Oncidium Sharry Baby	SRR13300164	0.0001	CymMV	CymMV
+PRJNA715099	Dendrobium officinale	growth_protocol=The leaf samples at 12 h after treatment were harvested, frozen in liquid nitrogen and used for RNA isolation. | tissue=leaf	SRR13986998	0.0001	DendrDPV2	DendrDPV2
+PRJNA1143090	Caladenia denticulata	tissue=Flower (floral remains incl. column)	SRR30105868	0.0001	BYMV	BYMV
+PRJNA670210	Limodorum abortivum	mycorrhizal=No	SRR12850913	0.0001	LaAEDV1	LaAEDV1
+PRJNA1164652	Dendrobium chrysotoxum	treatment=not pollinated	SRR33999271	0.0001	DendrDPV2	DendrDPV2
+PRJNA1266615	Dendrobium officinale	dev_stage=vigorous vegetative growth	SRR33697503	0.0001	DendrDPV2	DendrDPV2
+PRJNA1039539	Caladenia major	ecotype=purple morph | tissue=Stem	SRR26799538	0.0001	EpipDPV2	EpipDPV2
+PRJNA680456	Dendrobium officinale	tissue=Root	SRR13124376	0.0001	LMoV	LMoV
+PRJNA476016	Dendrobium officinale	tissue=stem	SRR7339996	0.0001	DendrDPV2	DendrDPV2
+PRJNA776680	Dendrobium officinale	age=2	SRR16687871	0.0001	DendrDPV2	DendrDPV2
+PRJNA449178	Dendrobium moniliforme	tissue=leaf	SRR6964407	0.0001	DendrDPV2	DendrDPV2
+PRJNA1266615	Dendrobium officinale	dev_stage=vigorous vegetative growth	SRR33697501	0.0001	DendrDPV2	DendrDPV2
+PRJNA715099	Dendrobium officinale	growth_protocol=The root samples at 0 h after treatment were harvested, frozen in liquid nitrogen and used for RNA isolation. | tissue=root	SRR13987006	0.0001	DendrDPV2	DendrDPV2
+PRJNA1218826	Gymnadenia conopsea	Se30	SRR32217680	0.0001	GraBLV1	GraBLV1
+PRJNA975329	Dendrobium nobile	age=Budding stage | cultivar=Dendrobium nobile-White Flower	SRR24694124	0.0001	DaPV1	DaPV1
+PRJNA1039539	Caladenia major	ecotype=White morph | tissue=Leaf	SRR26799542	0.0001	EpipDPV2	EpipDPV2
+PRJNA1262384	Dendrobium officinale	Do_LCK	SRR33542465	0.0001	DendrDPV2	DendrDPV2
+PRJNA776418	Dendrobium moniliforme	age=4	SRR16643614	0.0001	DendrDPV2	DendrDPV2
+PRJNA390683	Chiloglottis trapeziformis	dev_stage=Very mature bud | tissue=Labellum | treatment=Manually opened+UV-B	SRR5690567	0.0001	EpipDPV2	EpipDPV2
+PRJNA952313	Dendrobium officinale	M_20D	SRR24083825	0.0001	DendrDPV2	DendrDPV2
+PRJNA776680	Dendrobium officinale	age=1	SRR16687873	0.0001	DendrDPV2	DendrDPV2
+PRJNA680456	Dendrobium officinale	tissue=Leaf	SRR13124383	0.0001	DendrDPV2	DendrDPV2
+PRJNA680456	Dendrobium officinale	tissue=Leaf	SRR13124382	0.0001	DendrDPV2	DendrDPV2
+PRJNA771426	Cymbidium ensifolium	P	SRR16349014	0.0001	CyaAEDV1	CyaAEDV1
+PRJNA1366085	Dendrobium catenatum	disease_stage=Biotrophic and initial necrotrophic stages | genotype=Resistant line | phenotype=This Dendrobium line is resistant to black rot disease | treatment=Inoculated condition	SRR37295274	0.0001	DendrDPV2	DendrDPV2
+PRJNA1207207	Dendrobium candidum	O_15d_T	SRR31908120	0.0001	DendrDPV2	DendrDPV2
+PRJNA474994	Cremastra appendiculata	dev_stage=transition | tissue=biennial pseudobulb	SRR7275399	0.0001	CaaTLV	CaaTLV
+PRJNA732289	Dendrobium catenatum	CK	SRR14635797	0.0001	DendrDPV2	DendrDPV2
+PRJNA1218826	Gymnadenia conopsea	Se30	SRR32217679	0.0001	GraBLV1	GraBLV1
+PRJNA732289	Dendrobium catenatum	CK	SRR14635796	0.0000		
+PRJNA343607	Serapias vomeracea	tissue=Mycorrhizal protocorm stage P2	SRR4270985	0.0000		
+PRJNA343607	Serapias vomeracea	tissue=Mycorrhizal protocorm stage P2	SRR4270983	0.0000		
+PRJNA343607	Serapias vomeracea	tissue=Asymbiotic, achlorophyllous protocorm stage P2	SRR4270980	0.0000		
+PRJNA675957	Cymbidium	k18	SRR13069646	0.0000		
+PRJNA675957	Cymbidium	k18	SRR13069645	0.0000		
+PRJNA675957	Cymbidium	k18	SRR13069644	0.0000		
+PRJNA675957	Cymbidium	k24	SRR13069643	0.0000		
+PRJNA675957	Cymbidium	k24	SRR13069642	0.0000		
+PRJNA675957	Cymbidium	k24	SRR13069641	0.0000		
+PRJNA762946	Cremastra appendiculata	Sym0	SRR15887018	0.0000		
+PRJNA762946	Cremastra appendiculata	Sym6	SRR15887016	0.0000		
+PRJNA762946	Cremastra appendiculata	Sym6	SRR15887015	0.0000		
+PRJNA762946	Cremastra appendiculata	Sym6	SRR15887014	0.0000		
+PRJNA762946	Cremastra appendiculata	Sym12	SRR15887013	0.0000		
+PRJNA762946	Cremastra appendiculata	Sym12	SRR15887012	0.0000		
+PRJNA762946	Cremastra appendiculata	Sym12	SRR15887011	0.0000		
+PRJNA762946	Cremastra appendiculata	Sym25	SRR15887010	0.0000		
+PRJNA762946	Cremastra appendiculata	Sym25	SRR15887009	0.0000		
+PRJNA762946	Cremastra appendiculata	Sym25	SRR15887017	0.0000		
+PRJNA975329	Dendrobium nobile	age=Budding stage | cultivar=Dendrobium nobile-Purple Flower	SRR24694141	0.0000		
+PRJNA975329	Dendrobium nobile	age=Budding stage | cultivar=Dendrobium nobile-Purple Flower	SRR24694140	0.0000		
+PRJNA975329	Dendrobium nobile	age=Budding stage | cultivar=Dendrobium nobile-Purple Flower	SRR24694131	0.0000		
+PRJNA975329	Dendrobium nobile	age=Chromogenic period | cultivar=Dendrobium nobile-Purple Flower	SRR24694129	0.0000		
+PRJNA975329	Dendrobium nobile	age=Chromogenic period | cultivar=Dendrobium nobile-Purple Flower	SRR24694128	0.0000		
+PRJNA975329	Dendrobium nobile	age=Opening period | cultivar=Dendrobium nobile-Purple Flower	SRR24694127	0.0000		
+PRJNA975329	Dendrobium nobile	age=Opening period | cultivar=Dendrobium nobile-Purple Flower	SRR24694126	0.0000		
+PRJNA975329	Dendrobium nobile	age=Opening period | cultivar=Dendrobium nobile-Purple Flower	SRR24694125	0.0000		
+PRJNA975329	Dendrobium nobile	age=Chromogenic period | cultivar=Dendrobium nobile-White Flower	SRR24694137	0.0000		
+PRJNA975329	Dendrobium nobile	age=Chromogenic period | cultivar=Dendrobium nobile-White Flower	SRR24694135	0.0000		
+PRJNA975329	Dendrobium nobile	age=Opening period | cultivar=Dendrobium nobile-White Flower	SRR24694134	0.0000		
+PRJNA975329	Dendrobium nobile	age=Opening period | cultivar=Dendrobium nobile-White Flower	SRR24694133	0.0000		
+PRJNA975329	Dendrobium nobile	age=Opening period | cultivar=Dendrobium nobile-White Flower	SRR24694132	0.0000		
+PRJNA1039539	Caladenia major	ecotype=White morph | tissue=Petal	SRR26799550	0.0000		
+PRJNA1039539	Caladenia major	ecotype=White morph | tissue=Petal	SRR26799549	0.0000		
+PRJNA1039539	Caladenia major	ecotype=White morph | tissue=Stem	SRR26799546	0.0000		
+PRJNA1039539	Caladenia major	ecotype=purple morph | tissue=Petal	SRR26799541	0.0000		
+PRJNA1039539	Caladenia major	ecotype=purple morph | tissue=Petal	SRR26799540	0.0000		
+PRJNA1039539	Caladenia major	ecotype=purple morph | tissue=Petal	SRR26799539	0.0000		
+PRJNA1039539	Caladenia major	ecotype=purple morph | tissue=Stem	SRR26799537	0.0000		
+PRJNA1039539	Caladenia major	ecotype=purple morph | tissue=Leaf	SRR26799547	0.0000		
+PRJNA1039539	Caladenia major	ecotype=purple morph | tissue=Leaf	SRR26799545	0.0000		
+PRJNA1039539	Caladenia major	ecotype=purple morph | tissue=Leaf	SRR26799544	0.0000		
+PRJNA684752	Paphiopedilum	dev_stage=callus | tissue=callus	SRR13330707	0.0000		
+PRJNA684752	Paphiopedilum	dev_stage=callus | tissue=callus	SRR13330706	0.0000		
+PRJNA684752	Paphiopedilum	dev_stage=callus | tissue=callus	SRR13330703	0.0000		
+PRJNA684752	Paphiopedilum	dev_stage=PLBs | tissue=PLBs	SRR13330702	0.0000		
+PRJNA684752	Paphiopedilum	dev_stage=PLBs | tissue=PLBs	SRR13330701	0.0000		
+PRJNA684752	Paphiopedilum	dev_stage=PLBs | tissue=PLBs	SRR13330700	0.0000		
+PRJNA684752	Paphiopedilum	dev_stage=Mixture of PLBs and buds | tissue=Mixture of PLBs and buds	SRR13330699	0.0000		
+PRJNA684752	Paphiopedilum	dev_stage=Mixture of PLBs and buds | tissue=Mixture of PLBs and buds	SRR13330698	0.0000		
+PRJNA684752	Paphiopedilum	dev_stage=Mixture of PLBs and buds | tissue=Mixture of PLBs and buds	SRR13330697	0.0000		
+PRJNA684752	Paphiopedilum	dev_stage=cluster buds | tissue=cluster buds	SRR13330696	0.0000		
+PRJNA684752	Paphiopedilum	dev_stage=cluster buds | tissue=cluster buds	SRR13330705	0.0000		
+PRJNA684752	Paphiopedilum	dev_stage=cluster buds | tissue=cluster buds	SRR13330704	0.0000		
+PRJNA668448	Dendrobium catenatum	age=about 8-9 months after sprouting | dev_stage=about 8-9 months after sprouting	SRR12805744	0.0000		
+PRJNA668448	Dendrobium catenatum	age=about 11-12 months after sprouting | dev_stage=about 11-12 months after sprouting	SRR12805742	0.0000		
+PRJNA668448	Dendrobium catenatum	age=about 11-12 months after sprouting | dev_stage=about 11-12 months after sprouting	SRR12805741	0.0000		
+PRJNA790719	Cymbidium ensifolium	cultivar=Xiaotaohong	SRR17325720	0.0000		
+PRJNA790719	Cymbidium ensifolium	cultivar=Xiaotaohong	SRR17325719	0.0000		
+PRJNA790719	Cymbidium ensifolium	cultivar=Xiaotaohong	SRR17325718	0.0000		
+PRJNA790719	Cymbidium ensifolium	cultivar=Jinqi	SRR17325717	0.0000		
+PRJNA474994	Cremastra appendiculata	dev_stage=Germination | tissue=annual pseudobulb	SRR7275406	0.0000		
+PRJNA474994	Cremastra appendiculata	dev_stage=Germination | tissue=annual pseudobulb	SRR7275403	0.0000		
+PRJNA474994	Cremastra appendiculata	dev_stage=dormancy | tissue=biennial pseudobulb	SRR7275404	0.0000		
+PRJNA474994	Cremastra appendiculata	dev_stage=dormancy | tissue=biennial pseudobulb	SRR7275401	0.0000		
+PRJNA474994	Cremastra appendiculata	dev_stage=dormancy | tissue=biennial pseudobulb	SRR7275402	0.0000		
+PRJNA474994	Cremastra appendiculata	dev_stage=transition | tissue=biennial pseudobulb	SRR7275400	0.0000		
+PRJNA474994	Cremastra appendiculata	dev_stage=transition | tissue=biennial pseudobulb	SRR7275407	0.0000		
+PRJNA474994	Cremastra appendiculata	dev_stage=sprouting | tissue=biennial pseudobulb	SRR7275408	0.0000		
+PRJNA474994	Cremastra appendiculata	dev_stage=sprouting | tissue=biennial pseudobulb	SRR7275398	0.0000		
+PRJNA486025	Chiloglottis seminuda	tissue=Calli	SRR7694025	0.0000		
+PRJNA486025	Chiloglottis seminuda	tissue=Calli	SRR7694026	0.0000		
+PRJNA486025	Chiloglottis seminuda	tissue=Calli	SRR7694023	0.0000		
+PRJNA486025	Chiloglottis seminuda	tissue=Glandular sepals	SRR7694024	0.0000		
+PRJNA486025	Chiloglottis seminuda	tissue=Glandular sepals	SRR7694029	0.0000		
+PRJNA486025	Chiloglottis seminuda	tissue=Sepal_petal remains	SRR7694030	0.0000		
+PRJNA486025	Chiloglottis seminuda	tissue=Sepal_petal remains	SRR7694027	0.0000		
+PRJNA486025	Chiloglottis seminuda	tissue=Sepal_petal remains	SRR7694028	0.0000		
+PRJNA1280520	Dendrobium officinale	ZJSY_E	SRR34094879	0.0000		
+PRJNA1280520	Dendrobium officinale	ZJSY_E	SRR34094878	0.0000		
+PRJNA1280520	Dendrobium officinale	ZJSY_E	SRR34094877	0.0000		
+PRJNA1280520	Dendrobium officinale	ZJSY_H	SRR34094876	0.0000		
+PRJNA1280520	Dendrobium officinale	ZJSY_H	SRR34094875	0.0000		
+PRJNA1280520	Dendrobium officinale	ZJSY_H	SRR34094874	0.0000		
+PRJNA1231755	Cypripedium macranthos	0_N2	SRR32573392	0.0000		
+PRJNA1231755	Cypripedium macranthos	0_N2	SRR32573391	0.0000		
+PRJNA1231755	Cypripedium macranthos	0_N2	SRR32573382	0.0000		
+PRJNA1231755	Cypripedium macranthos	0_R3	SRR32573381	0.0000		
+PRJNA1231755	Cypripedium macranthos	0_R3	SRR32573380	0.0000		
+PRJNA1231755	Cypripedium macranthos	0_R3	SRR32573379	0.0000		
+PRJNA1231755	Cypripedium macranthos	2w_N2	SRR32573378	0.0000		
+PRJNA1231755	Cypripedium macranthos	2w_N2	SRR32573377	0.0000		
+PRJNA1231755	Cypripedium macranthos	2w_N2	SRR32573376	0.0000		
+PRJNA1231755	Cypripedium macranthos	2w_R3	SRR32573375	0.0000		
+PRJNA1231755	Cypripedium macranthos	2w_R3	SRR32573390	0.0000		
+PRJNA1231755	Cypripedium macranthos	2w_R3	SRR32573389	0.0000		
+PRJNA1231755	Cypripedium macranthos	1m_N2	SRR32573388	0.0000		
+PRJNA1231755	Cypripedium macranthos	1m_N2	SRR32573387	0.0000		
+PRJNA1231755	Cypripedium macranthos	1m_N2	SRR32573386	0.0000		
+PRJNA1231755	Cypripedium macranthos	1m_R3	SRR32573385	0.0000		
+PRJNA1231755	Cypripedium macranthos	1m_R3	SRR32573384	0.0000		
+PRJNA1231755	Cypripedium macranthos	1m_R3	SRR32573383	0.0000		
+PRJNA864082	Dendrobium chrysotoxum	dev_stage=budding stage | tissue=floral organs in budding stage	SRR20726108	0.0000		
+PRJNA1192056	Orchidaceae sp.	tissue=root	SRR31551308	0.0000		
+PRJNA1192056	Orchidaceae sp.	tissue=root	SRR31551307	0.0000		
+PRJNA1017809	Cymbidium floribundum	NP	SRR26070032	0.0000		
+PRJNA1017809	Cymbidium floribundum	NP	SRR26070031	0.0000		
+PRJNA1017809	Cymbidium floribundum	NP	SRR26070022	0.0000		
+PRJNA1017809	Cymbidium floribundum	P6	SRR26070021	0.0000		
+PRJNA1017809	Cymbidium floribundum	P6	SRR26070020	0.0000		
+PRJNA1017809	Cymbidium floribundum	P6	SRR26070019	0.0000		
+PRJNA1017809	Cymbidium floribundum	P12	SRR26070018	0.0000		
+PRJNA1017809	Cymbidium floribundum	P12	SRR26070017	0.0000		
+PRJNA1017809	Cymbidium floribundum	P12	SRR26070016	0.0000		
+PRJNA1017809	Cymbidium floribundum	P24	SRR26070015	0.0000		
+PRJNA1017809	Cymbidium floribundum	P24	SRR26070030	0.0000		
+PRJNA1017809	Cymbidium floribundum	P24	SRR26070029	0.0000		
+PRJNA1017809	Cymbidium floribundum	P36	SRR26070028	0.0000		
+PRJNA1017809	Cymbidium floribundum	P36	SRR26070027	0.0000		
+PRJNA1017809	Cymbidium floribundum	P36	SRR26070026	0.0000		
+PRJNA1017809	Cymbidium floribundum	P48	SRR26070025	0.0000		
+PRJNA1017809	Cymbidium floribundum	P48	SRR26070024	0.0000		
+PRJNA1017809	Cymbidium floribundum	P48	SRR26070023	0.0000		
+PRJNA551555	Cymbidium tracyanum	TA	SRR9610213	0.0000		
+PRJNA551555	Cymbidium tracyanum	TA	SRR9610220	0.0000		
+PRJNA551555	Cymbidium tracyanum	TA	SRR9610221	0.0000		
+PRJNA551555	Cymbidium tracyanum	TB	SRR9610309	0.0000		
+PRJNA551555	Cymbidium tracyanum	TB	SRR9610311	0.0000		
+PRJNA551555	Cymbidium tracyanum	TB	SRR9610313	0.0000		
+PRJNA551555	Cymbidium tracyanum	TC	SRR9610315	0.0000		
+PRJNA551555	Cymbidium tracyanum	TC	SRR9610316	0.0000		
+PRJNA551555	Cymbidium tracyanum	TC	SRR9610317	0.0000		
+PRJNA783677	Phalaenopsis	PhDB	SRR17039085	0.0000		
+PRJNA783677	Phalaenopsis	PhIFB	SRR17039082	0.0000		
+PRJNA783677	Phalaenopsis	PhIFB	SRR17039081	0.0000		
+PRJNA783677	Phalaenopsis	PhFBD	SRR17039079	0.0000		
+PRJNA783677	Phalaenopsis	PhFBD	SRR17039091	0.0000		
+PRJNA783677	Phalaenopsis	PhFBD	SRR17039090	0.0000		
+PRJNA783677	Phalaenopsis	PhFB	SRR17039089	0.0000		
+PRJNA783677	Phalaenopsis	PhFB	SRR17039088	0.0000		
+PRJNA783677	Phalaenopsis	PhFB	SRR17039087	0.0000		
+PRJNA680456	Dendrobium officinale	tissue=Stem	SRR13124380	0.0000		
+PRJNA680456	Dendrobium officinale	tissue=Stem	SRR13124379	0.0000		
+PRJNA680456	Dendrobium officinale	tissue=Stem	SRR13124378	0.0000		
+PRJNA680456	Dendrobium officinale	tissue=Root	SRR13124377	0.0000		
+PRJNA431671	Paphiopedilum henryanum	dev_stage=floral bud	SRR6513340	0.0000		
+PRJNA431671	Paphiopedilum henryanum	dev_stage=mature flower	SRR6513333	0.0000		
+PRJNA771426	Cymbidium ensifolium	P	SRR16349013	0.0000		
+PRJNA771426	Cymbidium ensifolium	P	SRR16349010	0.0000		
+PRJNA771426	Cymbidium ensifolium	R	SRR16349009	0.0000		
+PRJNA771426	Cymbidium ensifolium	R	SRR16349008	0.0000		
+PRJNA771426	Cymbidium ensifolium	R	SRR16349006	0.0000		
+PRJNA771426	Cymbidium ensifolium	W	SRR16349004	0.0000		
+PRJNA771426	Cymbidium ensifolium	W	SRR16349001	0.0000		
+PRJNA771426	Cymbidium ensifolium	W	SRR16348999	0.0000		
+PRJNA771426	Cymbidium ensifolium	YG	SRR16348996	0.0000		
+PRJNA771426	Cymbidium ensifolium	YG	SRR16349012	0.0000		
+PRJNA771426	Cymbidium ensifolium	YG	SRR16349011	0.0000		
+PRJNA955177	Phalaenopsis amabilis	treatment=Short photoperiod treatment_20d	SRR24153846	0.0000		
+PRJNA955177	Phalaenopsis amabilis	treatment=Short photoperiod treatment_20d	SRR24153847	0.0000		
+PRJNA955177	Phalaenopsis amabilis	treatment=Short photoperiod treatment_20d	SRR24153848	0.0000		
+PRJNA955177	Phalaenopsis amabilis	treatment=Short photoperiod treatment_40d	SRR24153849	0.0000		
+PRJNA955177	Phalaenopsis amabilis	treatment=Short photoperiod treatment_40d	SRR24153850	0.0000		
+PRJNA955177	Phalaenopsis amabilis	treatment=Short photoperiod treatment_40d	SRR24153851	0.0000		
+PRJNA955177	Phalaenopsis amabilis	treatment=Control	SRR24153852	0.0000		
+PRJNA955177	Phalaenopsis amabilis	treatment=Control	SRR24153853	0.0000		
+PRJNA955177	Phalaenopsis amabilis	treatment=Control	SRR24153854	0.0000		
+PRJNA955177	Phalaenopsis amabilis	treatment=Long photoperiod treatment_20d	SRR24153855	0.0000		
+PRJNA955177	Phalaenopsis amabilis	treatment=Long photoperiod treatment_20d	SRR24153856	0.0000		
+PRJNA955177	Phalaenopsis amabilis	treatment=Long photoperiod treatment_20d	SRR24153857	0.0000		
+PRJNA955177	Phalaenopsis amabilis	treatment=Long photoperiod treatment_40d	SRR24153858	0.0000		
+PRJNA955177	Phalaenopsis amabilis	treatment=Long photoperiod treatment_40d	SRR24153859	0.0000		
+PRJNA955177	Phalaenopsis amabilis	treatment=Long photoperiod treatment_40d	SRR24153860	0.0000		
+PRJNA685926	Oncidium	cultivar=jinhui	SRR13300160	0.0000		
+PRJNA685926	Oncidium	cultivar=jinhui	SRR13300159	0.0000		
+PRJNA776418	Dendrobium moniliforme	age=1	SRR16643617	0.0000		
+PRJNA776418	Dendrobium moniliforme	age=1	SRR16643625	0.0000		
+PRJNA776418	Dendrobium moniliforme	age=2	SRR16643623	0.0000		
+PRJNA776418	Dendrobium moniliforme	age=2	SRR16643622	0.0000		
+PRJNA776418	Dendrobium moniliforme	age=3	SRR16643621	0.0000		
+PRJNA776418	Dendrobium moniliforme	age=3	SRR16643620	0.0000		
+PRJNA776418	Dendrobium moniliforme	age=3	SRR16643619	0.0000		
+PRJNA776418	Dendrobium moniliforme	age=4	SRR16643618	0.0000		
+PRJNA776418	Dendrobium moniliforme	age=4	SRR16643615	0.0000		
+PRJNA550294	Paphiopedilum armeniacum	dev_stage=66th day after polliniation	SRR9842184	0.0000		
+PRJNA550294	Paphiopedilum armeniacum	dev_stage=66th day after polliniation	SRR9842185	0.0000		
+PRJNA550294	Paphiopedilum armeniacum	dev_stage=66th day after polliniation	SRR9842182	0.0000		
+PRJNA550294	Paphiopedilum armeniacum	dev_stage=87th day after polliniation	SRR9842183	0.0000		
+PRJNA550294	Paphiopedilum armeniacum	dev_stage=87th day after polliniation	SRR9842180	0.0000		
+PRJNA550294	Paphiopedilum armeniacum	dev_stage=87th day after polliniation	SRR9842181	0.0000		
+PRJNA550294	Paphiopedilum armeniacum	dev_stage=108th day after polliniation	SRR9842178	0.0000		
+PRJNA550294	Paphiopedilum armeniacum	dev_stage=108th day after polliniation	SRR9842179	0.0000		
+PRJNA550294	Paphiopedilum armeniacum	dev_stage=108th day after polliniation	SRR9842186	0.0000		
+PRJNA550294	Paphiopedilum armeniacum	dev_stage=122th day after polliniation	SRR9842187	0.0000		
+PRJNA550294	Paphiopedilum armeniacum	dev_stage=122th day after polliniation	SRR9842191	0.0000		
+PRJNA550294	Paphiopedilum armeniacum	dev_stage=122th day after polliniation	SRR9842192	0.0000		
+PRJNA550294	Paphiopedilum armeniacum	dev_stage=150th day after polliniation	SRR9842189	0.0000		
+PRJNA550294	Paphiopedilum armeniacum	dev_stage=150th day after polliniation	SRR9842190	0.0000		
+PRJNA550294	Paphiopedilum armeniacum	dev_stage=150th day after polliniation	SRR9842188	0.0000		
+PRJNA715099	Dendrobium officinale	growth_protocol=The root samples at 0 h after treatment were harvested, frozen in liquid nitrogen and used for RNA isolation. | tissue=root	SRR13987005	0.0000		
+PRJNA715099	Dendrobium officinale	growth_protocol=The root samples at 0 h after treatment were harvested, frozen in liquid nitrogen and used for RNA isolation. | tissue=root	SRR13986996	0.0000		
+PRJNA715099	Dendrobium officinale	growth_protocol=The root samples at 4 h after treatment were harvested, frozen in liquid nitrogen and used for RNA isolation. | tissue=root	SRR13986995	0.0000		
+PRJNA715099	Dendrobium officinale	growth_protocol=The root samples at 4 h after treatment were harvested, frozen in liquid nitrogen and used for RNA isolation. | tissue=root	SRR13986994	0.0000		
+PRJNA715099	Dendrobium officinale	growth_protocol=The root samples at 4 h after treatment were harvested, frozen in liquid nitrogen and used for RNA isolation. | tissue=root	SRR13986993	0.0000		
+PRJNA670210	Limodorum abortivum	mycorrhizal=No	SRR12850912	0.0000		
+PRJNA670210	Limodorum abortivum	mycorrhizal=No	SRR12850911	0.0000		
+PRJNA670210	Limodorum abortivum	mycorrhizal=Yes	SRR12850910	0.0000		
+PRJNA670210	Limodorum abortivum	mycorrhizal=Yes	SRR12850909	0.0000		
+PRJNA670210	Limodorum abortivum	mycorrhizal=Yes	SRR12850908	0.0000		
+PRJNA737079	Paphiopedilum hirsutissimum	tissue=labellum	SRR14793825	0.0000		
+PRJNA952313	Dendrobium officinale	M_0D	SRR24083846	0.0000		
+PRJNA952313	Dendrobium officinale	M_0D	SRR24083845	0.0000		
+PRJNA952313	Dendrobium officinale	M_0D	SRR24083834	0.0000		
+PRJNA952313	Dendrobium officinale	M_7D	SRR24083829	0.0000		
+PRJNA952313	Dendrobium officinale	M_7D	SRR24083828	0.0000		
+PRJNA952313	Dendrobium officinale	M_7D	SRR24083827	0.0000		
+PRJNA952313	Dendrobium officinale	M_20D	SRR24083826	0.0000		
+PRJNA952313	Dendrobium officinale	O_0D	SRR24083842	0.0000		
+PRJNA952313	Dendrobium officinale	O_0D	SRR24083841	0.0000		
+PRJNA952313	Dendrobium officinale	O_0D	SRR24083840	0.0000		
+PRJNA952313	Dendrobium officinale	O_7D	SRR24083839	0.0000		
+PRJNA952313	Dendrobium officinale	O_7D	SRR24083837	0.0000		
+PRJNA952313	Dendrobium officinale	O_20D	SRR24083836	0.0000		
+PRJNA952313	Dendrobium officinale	O_20D	SRR24083835	0.0000		
+PRJNA952313	Dendrobium officinale	O_20D	SRR24083833	0.0000		
+PRJNA952313	Dendrobium officinale	O_45D	SRR24083832	0.0000		
+PRJNA1269745	Anoectochilus roxburghii	Xiaoyuanye	SRR33835814	0.0000		
+PRJNA1269745	Anoectochilus roxburghii	Xiaoyuanye	SRR33835813	0.0000		
+PRJNA1269745	Anoectochilus roxburghii	Xiaoyuanye	SRR33835802	0.0000		
+PRJNA1269745	Anoectochilus roxburghii	Caixia	SRR33835794	0.0000		
+PRJNA1269745	Anoectochilus roxburghii	Caixia	SRR33835793	0.0000		
+PRJNA1269745	Anoectochilus roxburghii	Caixia	SRR33835792	0.0000		
+PRJNA1269745	Anoectochilus roxburghii	Hongxiadaye	SRR33835791	0.0000		
+PRJNA1269745	Anoectochilus roxburghii	Hongxiadaye	SRR33835790	0.0000		
+PRJNA1269745	Anoectochilus roxburghii	Hongxiadaye	SRR33835789	0.0000		
+PRJNA1269745	Anoectochilus roxburghii	Jianye	SRR33835788	0.0000		
+PRJNA1269745	Anoectochilus roxburghii	Jianye	SRR33835812	0.0000		
+PRJNA1269745	Anoectochilus roxburghii	Jianye	SRR33835811	0.0000		
+PRJNA1269745	Anoectochilus roxburghii	Hongxia	SRR33835810	0.0000		
+PRJNA1269745	Anoectochilus roxburghii	Hongxia	SRR33835809	0.0000		
+PRJNA1269745	Anoectochilus roxburghii	Hongxia	SRR33835808	0.0000		
+PRJNA1269745	Anoectochilus roxburghii	Dayuanye	SRR33835807	0.0000		
+PRJNA1269745	Anoectochilus roxburghii	Dayuanye	SRR33835806	0.0000		
+PRJNA1269745	Anoectochilus roxburghii	Dayuanye	SRR33835805	0.0000		
+PRJNA1269745	Anoectochilus roxburghii	J6gong	SRR33835804	0.0000		
+PRJNA1269745	Anoectochilus roxburghii	J6gong	SRR33835803	0.0000		
+PRJNA1269745	Anoectochilus roxburghii	J6gong	SRR33835801	0.0000		
+PRJNA1269745	Anoectochilus roxburghii	J6mu	SRR33835800	0.0000		
+PRJNA1269745	Anoectochilus roxburghii	J6mu	SRR33835799	0.0000		
+PRJNA1269745	Anoectochilus roxburghii	J6mu	SRR33835798	0.0000		
+PRJNA1269745	Anoectochilus roxburghii	Jinmai	SRR33835797	0.0000		
+PRJNA1269745	Anoectochilus roxburghii	Jinmai	SRR33835796	0.0000		
+PRJNA1269745	Anoectochilus roxburghii	Jinmai	SRR33835795	0.0000		
+PRJNA805043	Dendrobium officinale	dev_stage=stage0	SRR18329185	0.0000		
+PRJNA805043	Dendrobium officinale	dev_stage=stage2	SRR18329184	0.0000		
+PRJNA805043	Dendrobium officinale	dev_stage=stage3	SRR18329181	0.0000		
+PRJNA805043	Dendrobium officinale	dev_stage=stage4	SRR18329180	0.0000		
+PRJNA805043	Dendrobium officinale	dev_stage=stage2	SRR18329179	0.0000		
+PRJNA805043	Dendrobium officinale	dev_stage=stage3	SRR18329178	0.0000		
+PRJNA805043	Dendrobium officinale	dev_stage=stage4	SRR18329177	0.0000		
+PRJNA805043	Dendrobium officinale	dev_stage=stage2	SRR18329176	0.0000		
+PRJNA805043	Dendrobium officinale	dev_stage=stage3	SRR18329175	0.0000		
+PRJNA805043	Dendrobium officinale	dev_stage=stage4	SRR18329174	0.0000		
+PRJNA532798	Oncidium	dev_stage=Periods of young pseudobulb, inflated pseudobulb before inflorescence, flowering and after flowering | tissue=Pseudobulb	SRR8929870	0.0000		
+PRJNA532798	Oncidium	dev_stage=Periods of young pseudobulb, inflated pseudobulb before inflorescence, flowering and after flowering | tissue=Pseudobulb	SRR8929869	0.0000		
+PRJNA532798	Oncidium	dev_stage=Periods of young pseudobulb, inflated pseudobulb before inflorescence, flowering and after flowering | tissue=Pseudobulb	SRR8929872	0.0000		
+PRJNA532798	Oncidium	dev_stage=Periods of young pseudobulb, inflated pseudobulb before inflorescence, flowering and after flowering | tissue=Pseudobulb	SRR8929871	0.0000		
+PRJNA532798	Oncidium	dev_stage=Periods of young pseudobulb, inflated pseudobulb before inflorescence, flowering and after flowering | tissue=Pseudobulb	SRR8929873	0.0000		
+PRJNA532798	Oncidium	dev_stage=Periods of young pseudobulb, inflated pseudobulb before inflorescence, flowering and after flowering | tissue=Pseudobulb	SRR8929874	0.0000		
+PRJNA532798	Oncidium	dev_stage=Periods of young pseudobulb, inflated pseudobulb before inflorescence, flowering and after flowering | tissue=Pseudobulb	SRR8929876	0.0000		
+PRJNA532798	Oncidium	dev_stage=Periods of young pseudobulb, inflated pseudobulb before inflorescence and flowering | tissue=Leaf	SRR8929863	0.0000		
+PRJNA532798	Oncidium	dev_stage=Periods of young pseudobulb, inflated pseudobulb before inflorescence and flowering | tissue=Leaf	SRR8929866	0.0000		
+PRJNA532798	Oncidium	dev_stage=Periods of young pseudobulb, inflated pseudobulb before inflorescence and flowering | tissue=Leaf	SRR8929865	0.0000		
+PRJNA532798	Oncidium	dev_stage=Stages of young pseudobulb, inflated pseudobulb before inflorescence, flowering and after flowering | tissue=Leaf	SRR8929868	0.0000		
+PRJNA532798	Oncidium	dev_stage=Stages of young pseudobulb, inflated pseudobulb before inflorescence and flowering | tissue=Leaf	SRR8929867	0.0000		
+PRJNA532798	Oncidium	dev_stage=Flowering | tissue=Flower	SRR8929886	0.0000		
+PRJNA532798	Oncidium	dev_stage=Flowering | tissue=Flower	SRR8929885	0.0000		
+PRJNA532798	Oncidium	dev_stage=Flowering | tissue=Flower	SRR8929882	0.0000		
+PRJNA532798	Oncidium	dev_stage=Flowering | tissue=Flower	SRR8929881	0.0000		
+PRJNA532798	Oncidium	dev_stage=Flowering | tissue=Flower	SRR8929884	0.0000		
+PRJNA532798	Oncidium	dev_stage=Flowering | tissue=Flower	SRR8929883	0.0000		
+PRJNA532798	Oncidium	dev_stage=Flowering | tissue=Flower	SRR8929878	0.0000		
+PRJNA532798	Oncidium	dev_stage=Flowering | tissue=Flower	SRR8929877	0.0000		
+PRJNA532798	Oncidium	dev_stage=Flowering | tissue=Flower	SRR8929880	0.0000		
+PRJNA532798	Oncidium	dev_stage=Periods of young pseudobulb, inflated pseudobulb before inflorescence, flowering and after flowering | tissue=Pseudobulb	SRR8929875	0.0000		
+PRJNA532798	Oncidium	dev_stage=Flowering | tissue=Flower	SRR8929879	0.0000		
+PRJNA532798	Oncidium	dev_stage=Stages of young pseudobulb, inflated pseudobulb before inflorescence and flowering | tissue=Leaf	SRR8929864	0.0000		
+PRJNA1502789	Dendrobium nobile	CK	SRR39849598	0.0000		
+PRJNA1502789	Dendrobium nobile	CK	SRR39849596	0.0000		
+PRJNA1502789	Dendrobium nobile	T1	SRR39849595	0.0000		
+PRJNA1502789	Dendrobium nobile	T1	SRR39849594	0.0000		
+PRJNA1502789	Dendrobium nobile	T3	SRR39849591	0.0000		
+PRJNA1502789	Dendrobium nobile	T3	SRR39849590	0.0000		
+PRJNA1537275	Paphiopedilum micranthum	treatment=mixed nitrogen	SRR41027836	0.0000		
+PRJNA1537275	Paphiopedilum micranthum	treatment=mixed nitrogen	SRR41027835	0.0000		
+PRJNA1537275	Paphiopedilum micranthum	treatment=mixed nitrogen	SRR41027834	0.0000		
+PRJNA1164652	Dendrobium chrysotoxum	treatment=not pollinated	SRR33999272	0.0000		
+PRJNA1164652	Dendrobium chrysotoxum	treatment=not pollinated	SRR33999268	0.0000		
+PRJNA1164652	Dendrobium chrysotoxum	treatment=not pollinated	SRR33999263	0.0000		
+PRJNA1164652	Dendrobium chrysotoxum	treatment=not pollinated	SRR33999262	0.0000		
+PRJNA1164652	Dendrobium chrysotoxum	treatment=pollinated	SRR33999261	0.0000		
+PRJNA1164652	Dendrobium chrysotoxum	treatment=pollinated	SRR33999270	0.0000		
+PRJNA1164652	Dendrobium chrysotoxum	treatment=pollinated	SRR33999269	0.0000		
+PRJNA880415	Dendrobium hybrid cultivar	tissue=petal	SRR21577892	0.0000		
+PRJNA880415	Dendrobium hybrid cultivar	tissue=petal	SRR21577891	0.0000		
+PRJNA880415	Dendrobium hybrid cultivar	tissue=petal	SRR21577890	0.0000		
+PRJNA880415	Dendrobium hybrid cultivar	tissue=labellum	SRR21577889	0.0000		
+PRJNA880415	Dendrobium hybrid cultivar	tissue=labellum	SRR21577888	0.0000		
+PRJNA880415	Dendrobium hybrid cultivar	tissue=labellum	SRR21577887	0.0000		
+PRJNA880415	Dendrobium hybrid cultivar	tissue=sepal	SRR21577886	0.0000		
+PRJNA880415	Dendrobium hybrid cultivar	tissue=sepal	SRR21577885	0.0000		
+PRJNA880415	Dendrobium hybrid cultivar	tissue=sepal	SRR21577884	0.0000		
+PRJNA943365	Paphiopedilum callosum	A-S1	SRR23814896	0.0000		
+PRJNA943365	Paphiopedilum callosum	A-S1	SRR23814895	0.0000		
+PRJNA943365	Paphiopedilum callosum	A-S1	SRR23814892	0.0000		
+PRJNA943365	Paphiopedilum callosum	A-S2	SRR23814891	0.0000		
+PRJNA943365	Paphiopedilum callosum	A-S2	SRR23814890	0.0000		
+PRJNA943365	Paphiopedilum callosum	A-S2	SRR23814889	0.0000		
+PRJNA943365	Paphiopedilum callosum	S-S1	SRR23814888	0.0000		
+PRJNA943365	Paphiopedilum callosum	S-S1	SRR23814887	0.0000		
+PRJNA943365	Paphiopedilum callosum	S-S1	SRR23814886	0.0000		
+PRJNA943365	Paphiopedilum callosum	S-S2	SRR23814885	0.0000		
+PRJNA943365	Paphiopedilum callosum	S-S2	SRR23814894	0.0000		
+PRJNA943365	Paphiopedilum callosum	S-S2	SRR23814893	0.0000		
+PRJNA1228257	Anoectochilus roxburghii	CK	SRR32769001	0.0000		
+PRJNA1228257	Anoectochilus roxburghii	CK	SRR32769000	0.0000		
+PRJNA1228257	Anoectochilus roxburghii	CK	SRR32768999	0.0000		
+PRJNA1228257	Anoectochilus roxburghii	FO	SRR32768998	0.0000		
+PRJNA1228257	Anoectochilus roxburghii	FO	SRR32768997	0.0000		
+PRJNA1228257	Anoectochilus roxburghii	FO	SRR32768996	0.0000		
+PRJNA1228257	Anoectochilus roxburghii	AMF	SRR32768995	0.0000		
+PRJNA1228257	Anoectochilus roxburghii	AMF	SRR32768994	0.0000		
+PRJNA1228257	Anoectochilus roxburghii	AMF	SRR32768993	0.0000		
+PRJNA1228257	Anoectochilus roxburghii	AMF+FO	SRR32768992	0.0000		
+PRJNA1228257	Anoectochilus roxburghii	AMF+FO	SRR32804355	0.0000		
+PRJNA1228257	Anoectochilus roxburghii	AMF+FO	SRR32804354	0.0000		
+PRJNA776680	Dendrobium officinale	age=1	SRR16687877	0.0000		
+PRJNA776680	Dendrobium officinale	age=1	SRR16687876	0.0000		
+PRJNA776680	Dendrobium officinale	age=2	SRR16687872	0.0000		
+PRJNA776680	Dendrobium officinale	age=3	SRR16687869	0.0000		
+PRJNA776680	Dendrobium officinale	age=3	SRR16687868	0.0000		
+PRJNA776680	Dendrobium officinale	age=3	SRR16687867	0.0000		
+PRJNA776680	Dendrobium officinale	age=4	SRR16687866	0.0000		
+PRJNA776680	Dendrobium officinale	age=4	SRR16687875	0.0000		
+PRJNA776680	Dendrobium officinale	age=4	SRR16687874	0.0000		
+PRJNA554104	Vanilla planifolia	timepoint=10 days | treatment=Fusarium oxysporum f. sp. vanillae infection	SRR9671132	0.0000		
+PRJNA554104	Vanilla planifolia	timepoint=10 days | treatment=Fusarium oxysporum f. sp. vanillae infection	SRR9671131	0.0000		
+PRJNA554104	Vanilla planifolia	timepoint=2 days | treatment=Fusarium oxysporum f. sp. vanillae infection	SRR9671135	0.0000		
+PRJNA554104	Vanilla planifolia	timepoint=2 days | treatment=Fusarium oxysporum f. sp. vanillae infection	SRR9671134	0.0000		
+PRJNA554104	Vanilla planifolia	timepoint=2 days | treatment=Fusarium oxysporum f. sp. vanillae infection	SRR9671133	0.0000		
+PRJNA554104	Vanilla planifolia	timepoint=10 days | treatment=Fusarium oxysporum f. sp. vanillae infection	SRR9671130	0.0000		
+PRJNA554104	Vanilla planifolia	timepoint=2 days | treatment=Control	SRR9671129	0.0000		
+PRJNA554104	Vanilla planifolia	timepoint=2 days | treatment=Control	SRR9671128	0.0000		
+PRJNA554104	Vanilla planifolia	timepoint=2 days | treatment=Control	SRR9671127	0.0000		
+PRJNA554104	Vanilla planifolia	timepoint=10 hr | treatment=Control	SRR9671126	0.0000		
+PRJNA554104	Vanilla planifolia	timepoint=10 hr | treatment=Control	SRR9671125	0.0000		
+PRJNA554104	Vanilla planifolia	timepoint=10 hr | treatment=Control	SRR9671124	0.0000		
+PRJNA668552	Cymbidium goeringii	cultivar=Zhenge	SRR12822957	0.0000		
+PRJNA668552	Cymbidium goeringii	cultivar=Zhenge	SRR12822956	0.0000		
+PRJNA668552	Cymbidium goeringii	cultivar=Zhenge	SRR12822955	0.0000		
+PRJNA668552	Cymbidium goeringii	cultivar=Diehua	SRR12822954	0.0000		
+PRJNA668552	Cymbidium goeringii	cultivar=Diehua	SRR12822953	0.0000		
+PRJNA668552	Cymbidium goeringii	cultivar=Diehua	SRR12822952	0.0000		
+PRJNA841044	Coelogyne chinensis	tissue=Roots	SRR19440832	0.0000		
+PRJNA841044	Coelogyne chinensis	tissue=Roots	SRR19440831	0.0000		
+PRJNA841044	Coelogyne chinensis	tissue=Roots	SRR19440828	0.0000		
+PRJNA841044	Coelogyne chinensis	tissue=Rhizomes	SRR19440827	0.0000		
+PRJNA841044	Coelogyne chinensis	tissue=Rhizomes	SRR19440826	0.0000		
+PRJNA841044	Coelogyne chinensis	tissue=Rhizomes	SRR19440825	0.0000		
+PRJNA841044	Coelogyne chinensis	tissue=Pseudobulbs	SRR19440824	0.0000		
+PRJNA841044	Coelogyne chinensis	tissue=Pseudobulbs	SRR19440823	0.0000		
+PRJNA841044	Coelogyne chinensis	tissue=Pseudobulbs	SRR19440822	0.0000		
+PRJNA841044	Coelogyne chinensis	tissue=Leaves	SRR19440821	0.0000		
+PRJNA841044	Coelogyne chinensis	tissue=Leaves	SRR19440830	0.0000		
+PRJNA841044	Coelogyne chinensis	tissue=Leaves	SRR19440829	0.0000		
+PRJNA1091187	Phalaenopsis	Green	SRR28428261	0.0000		
+PRJNA1091187	Phalaenopsis	Green	SRR28428260	0.0000		
+PRJNA1091187	Phalaenopsis	Green	SRR28428259	0.0000		
+PRJNA1091187	Phalaenopsis	Yellow	SRR28428258	0.0000		
+PRJNA1091187	Phalaenopsis	Yellow	SRR28428257	0.0000		
+PRJNA1091187	Phalaenopsis	Yellow	SRR28428256	0.0000		
+PRJNA1559860	Dendrobium officinale	leaves	SRR41677994	0.0000		
+PRJNA1559860	Dendrobium officinale	leaves	SRR41677993	0.0000		
+PRJNA1559860	Dendrobium officinale	leaves	SRR41677992	0.0000		
+PRJNA1559860	Dendrobium officinale	stems	SRR41677991	0.0000		
+PRJNA1559860	Dendrobium officinale	stems	SRR41677996	0.0000		
+PRJNA1559860	Dendrobium officinale	stems	SRR41677995	0.0000		
+PRJNA1307821	Angraecum sesquipedale	tissue=root | treatment=control	SRR35062188	0.0000		
+PRJNA1307821	Angraecum sesquipedale	tissue=root | treatment=control	SRR35062187	0.0000		
+PRJNA1307821	Angraecum sesquipedale	tissue=root | treatment=control	SRR35062178	0.0000		
+PRJNA1307821	Angraecum sesquipedale	tissue=root | treatment=4℃ 06h treatment	SRR35062177	0.0000		
+PRJNA1307821	Angraecum sesquipedale	tissue=root | treatment=4℃ 06h treatment	SRR35062176	0.0000		
+PRJNA1307821	Angraecum sesquipedale	tissue=root | treatment=4℃ 06h treatment	SRR35062175	0.0000		
+PRJNA1307821	Angraecum sesquipedale	tissue=root | treatment=4℃ 12h treatment	SRR35062174	0.0000		
+PRJNA1307821	Angraecum sesquipedale	tissue=root | treatment=4℃ 12h treatment	SRR35062173	0.0000		
+PRJNA1307821	Angraecum sesquipedale	tissue=root | treatment=4℃ 12h treatment	SRR35062172	0.0000		
+PRJNA1307821	Angraecum sesquipedale	tissue=leaf | treatment=control	SRR35062171	0.0000		
+PRJNA1307821	Angraecum sesquipedale	tissue=leaf | treatment=control	SRR35062186	0.0000		
+PRJNA1307821	Angraecum sesquipedale	tissue=leaf | treatment=control	SRR35062185	0.0000		
+PRJNA1307821	Angraecum sesquipedale	tissue=leaf | treatment=4℃ 06h treatment	SRR35062184	0.0000		
+PRJNA1307821	Angraecum sesquipedale	tissue=leaf | treatment=4℃ 06h treatment	SRR35062183	0.0000		
+PRJNA1307821	Angraecum sesquipedale	tissue=leaf | treatment=4℃ 06h treatment	SRR35062182	0.0000		
+PRJNA1307821	Angraecum sesquipedale	tissue=leaf | treatment=4℃ 12h treatment	SRR35062181	0.0000		
+PRJNA1307821	Angraecum sesquipedale	tissue=leaf | treatment=4℃ 12h treatment	SRR35062180	0.0000		
+PRJNA1307821	Angraecum sesquipedale	tissue=leaf | treatment=4℃ 12h treatment	SRR35062179	0.0000		
+PRJNA1218826	Gymnadenia conopsea	Se0	SRR32217705	0.0000		
+PRJNA1218826	Gymnadenia conopsea	Se0	SRR32217693	0.0000		
+PRJNA1218826	Gymnadenia conopsea	Se3	SRR32217682	0.0000		
+PRJNA1218826	Gymnadenia conopsea	Se3	SRR32217678	0.0000		
+PRJNA1218826	Gymnadenia conopsea	Se3	SRR32217677	0.0000		
+PRJNA1218826	Gymnadenia conopsea	Se6	SRR32217676	0.0000		
+PRJNA1218826	Gymnadenia conopsea	Se6	SRR32217675	0.0000		
+PRJNA1218826	Gymnadenia conopsea	Se6	SRR32217674	0.0000		
+PRJNA1218826	Gymnadenia conopsea	Se9	SRR32217673	0.0000		
+PRJNA1218826	Gymnadenia conopsea	Se9	SRR32217703	0.0000		
+PRJNA1218826	Gymnadenia conopsea	Se9	SRR32217702	0.0000		
+PRJNA1218826	Gymnadenia conopsea	Se12	SRR32217701	0.0000		
+PRJNA1218826	Gymnadenia conopsea	Se12	SRR32217700	0.0000		
+PRJNA1218826	Gymnadenia conopsea	Se12	SRR32217699	0.0000		
+PRJNA1218826	Gymnadenia conopsea	Se15	SRR32217698	0.0000		
+PRJNA1218826	Gymnadenia conopsea	Se15	SRR32217697	0.0000		
+PRJNA1218826	Gymnadenia conopsea	Se15	SRR32217696	0.0000		
+PRJNA1218826	Gymnadenia conopsea	Se18	SRR32217695	0.0000		
+PRJNA1218826	Gymnadenia conopsea	Se18	SRR32217694	0.0000		
+PRJNA1218826	Gymnadenia conopsea	Se18	SRR32217692	0.0000		
+PRJNA1218826	Gymnadenia conopsea	Se21	SRR32217691	0.0000		
+PRJNA1218826	Gymnadenia conopsea	Se21	SRR32217690	0.0000		
+PRJNA1218826	Gymnadenia conopsea	Se21	SRR32217689	0.0000		
+PRJNA1218826	Gymnadenia conopsea	Se24	SRR32217688	0.0000		
+PRJNA1218826	Gymnadenia conopsea	Se24	SRR32217687	0.0000		
+PRJNA1218826	Gymnadenia conopsea	Se24	SRR32217686	0.0000		
+PRJNA1218826	Gymnadenia conopsea	Se27	SRR32217685	0.0000		
+PRJNA1218826	Gymnadenia conopsea	Se27	SRR32217684	0.0000		
+PRJNA1218826	Gymnadenia conopsea	Se27	SRR32217683	0.0000		
+PRJNA1218826	Gymnadenia conopsea	Se30	SRR32217681	0.0000		
+PRJNA1004067	Anoectochilus roxburghii	IS	SRR25948799	0.0000		
+PRJNA1004067	Anoectochilus roxburghii	IS	SRR25948798	0.0000		
+PRJNA1004067	Anoectochilus roxburghii	IS	SRR25948787	0.0000		
+PRJNA1004067	Anoectochilus roxburghii	IS	SRR25948776	0.0000		
+PRJNA1004067	Anoectochilus roxburghii	IS	SRR25948775	0.0000		
+PRJNA1004067	Anoectochilus roxburghii	HS	SRR25948774	0.0000		
+PRJNA1004067	Anoectochilus roxburghii	HS	SRR25948773	0.0000		
+PRJNA1004067	Anoectochilus roxburghii	HS	SRR25948772	0.0000		
+PRJNA1004067	Anoectochilus roxburghii	HS	SRR25948771	0.0000		
+PRJNA1004067	Anoectochilus roxburghii	HS	SRR25948770	0.0000		
+PRJNA1004067	Anoectochilus roxburghii	I	SRR25948797	0.0000		
+PRJNA1004067	Anoectochilus roxburghii	I	SRR25948796	0.0000		
+PRJNA1004067	Anoectochilus roxburghii	I	SRR25948795	0.0000		
+PRJNA1004067	Anoectochilus roxburghii	I	SRR25948794	0.0000		
+PRJNA1004067	Anoectochilus roxburghii	I	SRR25948793	0.0000		
+PRJNA1004067	Anoectochilus roxburghii	H	SRR25948792	0.0000		
+PRJNA1004067	Anoectochilus roxburghii	H	SRR25948791	0.0000		
+PRJNA1004067	Anoectochilus roxburghii	H	SRR25948790	0.0000		
+PRJNA1004067	Anoectochilus roxburghii	H	SRR25948789	0.0000		
+PRJNA1004067	Anoectochilus roxburghii	H	SRR25948788	0.0000		
+PRJNA1004067	Anoectochilus roxburghii	IL	SRR25948786	0.0000		
+PRJNA1004067	Anoectochilus roxburghii	IL	SRR25948785	0.0000		
+PRJNA1004067	Anoectochilus roxburghii	IL	SRR25948784	0.0000		
+PRJNA1004067	Anoectochilus roxburghii	IL	SRR25948783	0.0000		
+PRJNA1004067	Anoectochilus roxburghii	IL	SRR25948782	0.0000		
+PRJNA1004067	Anoectochilus roxburghii	HL	SRR25948781	0.0000		
+PRJNA1004067	Anoectochilus roxburghii	HL	SRR25948780	0.0000		
+PRJNA1004067	Anoectochilus roxburghii	HL	SRR25948779	0.0000		
+PRJNA1004067	Anoectochilus roxburghii	HL	SRR25948778	0.0000		
+PRJNA1004067	Anoectochilus roxburghii	HL	SRR25948777	0.0000		
+PRJNA1454189	Dendrobium chrysotoxum	CK	SRR38123161	0.0000		
+PRJNA1454189	Dendrobium chrysotoxum	CK	SRR38123160	0.0000		
+PRJNA1454189	Dendrobium chrysotoxum	CK	SRR38123157	0.0000		
+PRJNA1454189	Dendrobium chrysotoxum	CK	SRR38123156	0.0000		
+PRJNA1454189	Dendrobium chrysotoxum	CK	SRR38123155	0.0000		
+PRJNA1454189	Dendrobium chrysotoxum	CK	SRR38123154	0.0000		
+PRJNA1454189	Dendrobium chrysotoxum	T3	SRR38123153	0.0000		
+PRJNA1454189	Dendrobium chrysotoxum	T3	SRR38123152	0.0000		
+PRJNA1454189	Dendrobium chrysotoxum	T3	SRR38123151	0.0000		
+PRJNA1454189	Dendrobium chrysotoxum	T3	SRR38123150	0.0000		
+PRJNA1454189	Dendrobium chrysotoxum	T3	SRR38123159	0.0000		
+PRJNA1454189	Dendrobium chrysotoxum	T3	SRR38123158	0.0000		
+PRJNA1266615	Dendrobium officinale	dev_stage=early vegetative	SRR33697511	0.0000		
+PRJNA1266615	Dendrobium officinale	dev_stage=early vegetative	SRR33697510	0.0000		
+PRJNA1266615	Dendrobium officinale	dev_stage=early vegetative	SRR33697504	0.0000		
+PRJNA1266615	Dendrobium officinale	dev_stage=cessation of apical growth	SRR33697500	0.0000		
+PRJNA1266615	Dendrobium officinale	dev_stage=cessation of apical growth	SRR33697499	0.0000		
+PRJNA1266615	Dendrobium officinale	dev_stage=cessation of apical growth	SRR33697498	0.0000		
+PRJNA1266615	Dendrobium officinale	dev_stage=full anthesis	SRR33697497	0.0000		
+PRJNA1266615	Dendrobium officinale	dev_stage=full anthesis	SRR33697509	0.0000		
+PRJNA1266615	Dendrobium officinale	dev_stage=full anthesis	SRR33697508	0.0000		
+PRJNA1266615	Dendrobium officinale	dev_stage=senescence stages	SRR33697507	0.0000		
+PRJNA1266615	Dendrobium officinale	dev_stage=senescence stages	SRR33697506	0.0000		
+PRJNA1266615	Dendrobium officinale	dev_stage=senescence stages	SRR33697505	0.0000		
+PRJNA1126431	Dendrobium catenatum	AB	SRR29497655	0.0000		
+PRJNA1126431	Dendrobium catenatum	AB	SRR29497654	0.0000		
+PRJNA1126431	Dendrobium catenatum	AB	SRR29497653	0.0000		
+PRJNA1126431	Dendrobium catenatum	AR	SRR29497652	0.0000		
+PRJNA1126431	Dendrobium catenatum	AR	SRR29497651	0.0000		
+PRJNA1126431	Dendrobium catenatum	AR	SRR29497650	0.0000		
+PRJNA1126431	Dendrobium catenatum	GC	SRR29497649	0.0000		
+PRJNA1126431	Dendrobium catenatum	GC	SRR29497648	0.0000		
+PRJNA1126431	Dendrobium catenatum	GC	SRR29497647	0.0000		
+PRJNA825667	Gastrodia elata	age=one year lod | ecotype=Gastrodia elata.f.elata | tissue=young tuber	SRR19071505	0.0000		
+PRJNA825667	Gastrodia elata	age=one year lod | ecotype=Gastrodia elata.f.elata | tissue=young tuber	SRR19071504	0.0000		
+PRJNA825667	Gastrodia elata	age=one year lod | ecotype=Gastrodia elata.f.elata | tissue=young tuber	SRR19071501	0.0000		
+PRJNA825667	Gastrodia elata	age=two years old | ecotype=Gastrodia elata.f.elata | tissue=mature tuber	SRR19071500	0.0000		
+PRJNA825667	Gastrodia elata	age=two years old | ecotype=Gastrodia elata.f.elata | tissue=mature tuber	SRR19071499	0.0000		
+PRJNA825667	Gastrodia elata	age=two years old | ecotype=Gastrodia elata.f.elata | tissue=mature tuber	SRR19071498	0.0000		
+PRJNA825667	Gastrodia elata	age=one year lod | ecotype=Gastrodia elata.f.glauca | tissue=young tuber	SRR19071497	0.0000		
+PRJNA825667	Gastrodia elata	age=one year lod | ecotype=Gastrodia elata.f.glauca | tissue=young tuber	SRR19071496	0.0000		
+PRJNA825667	Gastrodia elata	age=one year lod | ecotype=Gastrodia elata.f.glauca | tissue=young tuber	SRR19071495	0.0000		
+PRJNA825667	Gastrodia elata	age=two years old | ecotype=Gastrodia elata.f.glauca | tissue=mature tuber	SRR19071494	0.0000		
+PRJNA825667	Gastrodia elata	age=two years old | ecotype=Gastrodia elata.f.glauca | tissue=mature tuber	SRR19071503	0.0000		
+PRJNA825667	Gastrodia elata	age=two years old | ecotype=Gastrodia elata.f.glauca | tissue=mature tuber	SRR19071502	0.0000		
+PRJNA1172094	Bletilla striata	CK	SRR30965861	0.0000		
+PRJNA1172094	Bletilla striata	CK	SRR30965860	0.0000		
+PRJNA1172094	Bletilla striata	CK	SRR30965859	0.0000		
+PRJNA1172094	Bletilla striata	B4	SRR30965858	0.0000		
+PRJNA1172094	Bletilla striata	B4	SRR30965857	0.0000		
+PRJNA1172094	Bletilla striata	B4	SRR30965856	0.0000		
+PRJNA1417457	Dendrobium officinale	DoCk0	SRR37160352	0.0000		
+PRJNA1417457	Dendrobium officinale	DoCk0	SRR37160351	0.0000		
+PRJNA1417457	Dendrobium officinale	DoCk0	SRR37160340	0.0000		
+PRJNA1417457	Dendrobium officinale	DoCkS1	SRR37160329	0.0000		
+PRJNA1417457	Dendrobium officinale	DoCkS1	SRR37160325	0.0000		
+PRJNA1417457	Dendrobium officinale	DoCkS1	SRR37160324	0.0000		
+PRJNA1417457	Dendrobium officinale	DoCkS2	SRR37160323	0.0000		
+PRJNA1417457	Dendrobium officinale	DoCkS2	SRR37160322	0.0000		
+PRJNA1417457	Dendrobium officinale	DoCkS2	SRR37160321	0.0000		
+PRJNA1417457	Dendrobium officinale	DoCkS3	SRR37160320	0.0000		
+PRJNA1417457	Dendrobium officinale	DoCkS3	SRR37160350	0.0000		
+PRJNA1417457	Dendrobium officinale	DoCkS3	SRR37160349	0.0000		
+PRJNA1417457	Dendrobium officinale	DoCkS4	SRR37160348	0.0000		
+PRJNA1417457	Dendrobium officinale	DoCkS4	SRR37160347	0.0000		
+PRJNA1417457	Dendrobium officinale	DoCkS4	SRR37160346	0.0000		
+PRJNA1417457	Dendrobium officinale	DoCkS5	SRR37160345	0.0000		
+PRJNA1417457	Dendrobium officinale	DoCkS5	SRR37160344	0.0000		
+PRJNA1417457	Dendrobium officinale	DoCkS5	SRR37160343	0.0000		
+PRJNA1417457	Dendrobium officinale	DoTuS1	SRR37160342	0.0000		
+PRJNA1417457	Dendrobium officinale	DoTuS1	SRR37160341	0.0000		
+PRJNA1417457	Dendrobium officinale	DoTuS1	SRR37160339	0.0000		
+PRJNA1417457	Dendrobium officinale	DoTuS2	SRR37160338	0.0000		
+PRJNA1417457	Dendrobium officinale	DoTuS2	SRR37160337	0.0000		
+PRJNA1417457	Dendrobium officinale	DoTuS2	SRR37160336	0.0000		
+PRJNA1417457	Dendrobium officinale	DoTuS3	SRR37160335	0.0000		
+PRJNA1417457	Dendrobium officinale	DoTuS3	SRR37160334	0.0000		
+PRJNA1417457	Dendrobium officinale	DoTuS3	SRR37160333	0.0000		
+PRJNA1417457	Dendrobium officinale	DoTuS4	SRR37160332	0.0000		
+PRJNA1417457	Dendrobium officinale	DoTuS4	SRR37160331	0.0000		
+PRJNA1417457	Dendrobium officinale	DoTuS4	SRR37160330	0.0000		
+PRJNA1417457	Dendrobium officinale	DoTuS5	SRR37160328	0.0000		
+PRJNA1417457	Dendrobium officinale	DoTuS5	SRR37160327	0.0000		
+PRJNA1417457	Dendrobium officinale	DoTuS5	SRR37160326	0.0000		
+PRJNA1242420	Dendrobium officinale	CK	SRR32883239	0.0000		
+PRJNA1242420	Dendrobium officinale	CK	SRR32883238	0.0000		
+PRJNA1242420	Dendrobium officinale	CK	SRR32883237	0.0000		
+PRJNA1553371	Gymnadenia conopsea	wt	SRR41458341	0.0000		
+PRJNA1553371	Gymnadenia conopsea	wt	SRR41458340	0.0000		
+PRJNA1553371	Gymnadenia conopsea	lci1	SRR41458336	0.0000		
+PRJNA1553371	Gymnadenia conopsea	lci1	SRR41458335	0.0000		
+PRJNA1553371	Gymnadenia conopsea	lci1	SRR41458334	0.0000		
+PRJNA746740	Anoectochilus roxburghii	treatment=heat treatment	SRR15145524	0.0000		
+PRJNA746740	Anoectochilus roxburghii	treatment=heat treatment	SRR15145523	0.0000		
+PRJNA746740	Anoectochilus roxburghii	treatment=heat treatment	SRR15145522	0.0000		
+PRJNA746740	Anoectochilus roxburghii	treatment=control	SRR15145521	0.0000		
+PRJNA746740	Anoectochilus roxburghii	treatment=control	SRR15145520	0.0000		
+PRJNA746740	Anoectochilus roxburghii	treatment=control	SRR15145525	0.0000		
+PRJNA594793	Anoectochilus roxburghii	JXL	SRR10723754	0.0000		
+PRJNA594793	Anoectochilus roxburghii	JXL	SRR10723753	0.0000		
+PRJNA594793	Anoectochilus roxburghii	JXL	SRR10723752	0.0000		
+PRJNA594793	Anoectochilus roxburghii	YSTB	SRR10723751	0.0000		
+PRJNA594793	Anoectochilus roxburghii	YSTB	SRR10723750	0.0000		
+PRJNA594793	Anoectochilus roxburghii	YSTB	SRR10723749	0.0000		
+PRJNA1311640	Dendrobium officinale	treatment=2000x light Iintensity	SRR35171368	0.0000		
+PRJNA1311640	Dendrobium officinale	treatment=2000x light Iintensity	SRR35171367	0.0000		
+PRJNA1311640	Dendrobium officinale	treatment=2000x light Iintensity	SRR35171366	0.0000		
+PRJNA1311640	Dendrobium officinale	treatment=11000x light Iintensity	SRR35171365	0.0000		
+PRJNA1311640	Dendrobium officinale	treatment=11000x light Iintensity	SRR35171364	0.0000		
+PRJNA1311640	Dendrobium officinale	treatment=11000x light Iintensity	SRR35171363	0.0000		
+PRJNA1311640	Dendrobium officinale	treatment=20000x light Iintensity	SRR35171362	0.0000		
+PRJNA1311640	Dendrobium officinale	treatment=20000x light Iintensity	SRR35171361	0.0000		
+PRJNA1311640	Dendrobium officinale	treatment=20000x light Iintensity	SRR35171360	0.0000		
+PRJNA757191	Phalaenopsis	P	SRR15584231	0.0000		
+PRJNA757191	Phalaenopsis	P	SRR15584230	0.0000		
+PRJNA757191	Phalaenopsis	W	SRR15584229	0.0000		
+PRJNA1215031	Bletilla striata	LP	SRR32106359	0.0000		
+PRJNA1215031	Bletilla striata	LP	SRR32106358	0.0000		
+PRJNA1215031	Bletilla striata	LP	SRR32106357	0.0000		
+PRJNA1215031	Bletilla striata	MP	SRR32106356	0.0000		
+PRJNA1215031	Bletilla striata	MP	SRR32106355	0.0000		
+PRJNA1215031	Bletilla striata	MP	SRR32106354	0.0000		
+PRJNA1215031	Bletilla striata	HP	SRR32106353	0.0000		
+PRJNA1215031	Bletilla striata	HP	SRR32106352	0.0000		
+PRJNA1215031	Bletilla striata	HP	SRR32106351	0.0000		
+PRJNA1207207	Dendrobium candidum	O_15d_T	SRR31908121	0.0000		
+PRJNA1207207	Dendrobium candidum	O_15d_T	SRR31908119	0.0000		
+PRJNA1210824	Dendrobium officinale	CK	SRR32031876	0.0000		
+PRJNA1210824	Dendrobium officinale	CK	SRR32031875	0.0000		
+PRJNA1210824	Dendrobium officinale	CK	SRR32031874	0.0000		
+PRJNA1210824	Dendrobium officinale	T_12h	SRR32031873	0.0000		
+PRJNA1210824	Dendrobium officinale	T_12h	SRR32031872	0.0000		
+PRJNA1210824	Dendrobium officinale	T_12h	SRR32031871	0.0000		
+PRJNA1210824	Dendrobium officinale	T_24h	SRR32031870	0.0000		
+PRJNA1210824	Dendrobium officinale	T_24h	SRR32031869	0.0000		
+PRJNA1210824	Dendrobium officinale	T_24h	SRR32031868	0.0000		
+PRJNA1416868	Cymbidium ensifolium	CK	SRR37051686	0.0000		
+PRJNA1416868	Cymbidium ensifolium	CK	SRR37051685	0.0000		
+PRJNA1416868	Cymbidium ensifolium	CK	SRR37051679	0.0000		
+PRJNA1416868	Cymbidium ensifolium	B	SRR37051678	0.0000		
+PRJNA1416868	Cymbidium ensifolium	B	SRR37051677	0.0000		
+PRJNA1416868	Cymbidium ensifolium	B	SRR37051676	0.0000		
+PRJNA1416868	Cymbidium ensifolium	BL	SRR37051675	0.0000		
+PRJNA1416868	Cymbidium ensifolium	BL	SRR37051674	0.0000		
+PRJNA1416868	Cymbidium ensifolium	BL	SRR37051673	0.0000		
+PRJNA1416868	Cymbidium ensifolium	XL	SRR37051682	0.0000		
+PRJNA1205347	Dendrobium officinale	heat treated	SRR31865906	0.0000		
+PRJNA1205347	Dendrobium officinale	heat treated	SRR31865905	0.0000		
+PRJNA1205347	Dendrobium officinale	heat treated	SRR31865904	0.0000		
+PRJNA1205347	Dendrobium officinale	Control	SRR31865903	0.0000		
+PRJNA1205347	Dendrobium officinale	Control	SRR31865902	0.0000		
+PRJNA1205347	Dendrobium officinale	Control	SRR31865901	0.0000		
+PRJNA1065130	Cremastra appendiculata	Sym	SRR27869191	0.0000		
+PRJNA1065130	Cremastra appendiculata	Sym	SRR27869190	0.0000		
+PRJNA1065130	Cremastra appendiculata	Sym	SRR27869189	0.0000		
+PRJNA1065130	Cremastra appendiculata	CA	SRR27869188	0.0000		
+PRJNA1065130	Cremastra appendiculata	CA	SRR27869187	0.0000		
+PRJNA1065130	Cremastra appendiculata	CA	SRR27869186	0.0000		
+PRJNA1065130	Cremastra appendiculata	CD	SRR27869185	0.0000		
+PRJNA1065130	Cremastra appendiculata	CD	SRR27869184	0.0000		
+PRJNA1065130	Cremastra appendiculata	CD	SRR27869183	0.0000		
+PRJNA806377	Dendrobium	age=1 | cultivar=Dendrobium capillipes | tissue=Root	SRR19994895	0.0000		
+PRJNA806377	Dendrobium	age=1 | cultivar=Dendrobium capillipes | tissue=Root	SRR19994894	0.0000		
+PRJNA806377	Dendrobium	age=1 | cultivar=Dendrobium capillipes | tissue=Root	SRR19994883	0.0000		
+PRJNA806377	Dendrobium	age=1 | cultivar=Dendrobium capillipes | tissue=young leaf	SRR19994872	0.0000		
+PRJNA806377	Dendrobium	age=1 | cultivar=Dendrobium capillipes | tissue=young leaf	SRR19994865	0.0000		
+PRJNA806377	Dendrobium	age=1 | cultivar=Dendrobium capillipes | tissue=young leaf	SRR19994864	0.0000		
+PRJNA806377	Dendrobium	age=2 | cultivar=Dendrobium capillipes | tissue=mature leaf	SRR19994863	0.0000		
+PRJNA806377	Dendrobium	age=2 | cultivar=Dendrobium capillipes | tissue=mature leaf	SRR19994862	0.0000		
+PRJNA806377	Dendrobium	age=2 | cultivar=Dendrobium capillipes | tissue=biennial stem	SRR19994891	0.0000		
+PRJNA806377	Dendrobium	age=2 | cultivar=Dendrobium capillipes | tissue=biennial stem	SRR19994890	0.0000		
+PRJNA806377	Dendrobium	age=2 | cultivar=Dendrobium capillipes | tissue=biennial stem	SRR19994889	0.0000		
+PRJNA806377	Dendrobium	age=3 | cultivar=Dendrobium capillipes | tissue=triennial stem	SRR19994888	0.0000		
+PRJNA806377	Dendrobium	age=3 | cultivar=Dendrobium capillipes | tissue=triennial stem	SRR19994887	0.0000		
+PRJNA806377	Dendrobium	age=3 | cultivar=Dendrobium capillipes | tissue=triennial stem	SRR19994886	0.0000		
+PRJNA806377	Dendrobium	age=2 | cultivar=Dendrobium nobile | tissue=mature leaf	SRR19994877	0.0000		
+PRJNA806377	Dendrobium	age=2 | cultivar=Dendrobium nobile | tissue=mature leaf	SRR19994876	0.0000		
+PRJNA806377	Dendrobium	age=2 | cultivar=Dendrobium nobile | tissue=biennial stem	SRR19994871	0.0000		
+PRJNA806377	Dendrobium	age=2 | cultivar=Dendrobium nobile | tissue=biennial stem	SRR19994870	0.0000		
+PRJNA806377	Dendrobium	age=2 | cultivar=Dendrobium nobile | tissue=biennial stem	SRR19994869	0.0000		
+PRJNA806377	Dendrobium	age=3 | cultivar=Dendrobium nobile | tissue=triennial stem	SRR19994868	0.0000		
+PRJNA1027883	Gongora sp.	tissue=root	SRR26406499	0.0000		
+PRJNA1027883	Gongora sp.	tissue=epichile	SRR26406498	0.0000		
+PRJNA1027883	Gongora sp.	tissue=hypochile day	SRR26406496	0.0000		
+PRJNA1027883	Gongora sp.	tissue=hypochile night	SRR26406495	0.0000		
+PRJNA1027883	Gongora sp.	tissue=young inflorescence	SRR26406494	0.0000		
+PRJNA1027883	Gongora sp.	tissue=epichile	SRR26406493	0.0000		
+PRJNA1027883	Gongora sp.	tissue=hypochile day	SRR26406492	0.0000		
+PRJNA1027883	Gongora sp.	tissue=epichile	SRR26406491	0.0000		
+PRJNA1027883	Gongora sp.	tissue=hypochile day	SRR26406490	0.0000		
+PRJNA1027883	Gongora sp.	tissue=hypochile night	SRR26406489	0.0000		
+PRJNA1027883	Gongora sp.	tissue=pseudobulb	SRR26406497	0.0000		
+PRJNA1129577	Dendrobium hybrid cultivar	sepal1	SRR29672181	0.0000		
+PRJNA1129577	Dendrobium hybrid cultivar	sepal1	SRR29672180	0.0000		
+PRJNA1129577	Dendrobium hybrid cultivar	sepal2	SRR29672163	0.0000		
+PRJNA1129577	Dendrobium hybrid cultivar	sepal2	SRR29672162	0.0000		
+PRJNA1129577	Dendrobium hybrid cultivar	sepal2	SRR29672161	0.0000		
+PRJNA1129577	Dendrobium hybrid cultivar	sepal3	SRR29672160	0.0000		
+PRJNA1129577	Dendrobium hybrid cultivar	sepal3	SRR29672159	0.0000		
+PRJNA1129577	Dendrobium hybrid cultivar	sepal3	SRR29672158	0.0000		
+PRJNA1129577	Dendrobium hybrid cultivar	sepal4	SRR29672157	0.0000		
+PRJNA1129577	Dendrobium hybrid cultivar	sepal4	SRR29672179	0.0000		
+PRJNA1129577	Dendrobium hybrid cultivar	petal1	SRR29672177	0.0000		
+PRJNA1129577	Dendrobium hybrid cultivar	petal1	SRR29672176	0.0000		
+PRJNA1129577	Dendrobium hybrid cultivar	petal2	SRR29672174	0.0000		
+PRJNA1129577	Dendrobium hybrid cultivar	petal2	SRR29672173	0.0000		
+PRJNA1129577	Dendrobium hybrid cultivar	petal2	SRR29672172	0.0000		
+PRJNA1129577	Dendrobium hybrid cultivar	petal3	SRR29672171	0.0000		
+PRJNA1129577	Dendrobium hybrid cultivar	petal3	SRR29672170	0.0000		
+PRJNA1129577	Dendrobium hybrid cultivar	petal3	SRR29672168	0.0000		
+PRJNA1129577	Dendrobium hybrid cultivar	petal4	SRR29672167	0.0000		
+PRJNA1129577	Dendrobium hybrid cultivar	petal4	SRR29672165	0.0000		
+PRJNA1216970	Dendrobium officinale	age=1 year | tissue=stem	SRR32178196	0.0000		
+PRJNA1216970	Dendrobium officinale	age=1 year | tissue=stem	SRR32178195	0.0000		
+PRJNA1216970	Dendrobium officinale	age=1 year | tissue=stem	SRR32178186	0.0000		
+PRJNA1216970	Dendrobium officinale	age=1 year | tissue=leaf	SRR32178185	0.0000		
+PRJNA1216970	Dendrobium officinale	age=1 year | tissue=leaf	SRR32178184	0.0000		
+PRJNA1216970	Dendrobium officinale	age=1 year | tissue=leaf	SRR32178183	0.0000		
+PRJNA1216970	Dendrobium officinale	age=2 years | tissue=stem	SRR32178182	0.0000		
+PRJNA1216970	Dendrobium officinale	age=2 years | tissue=stem	SRR32178181	0.0000		
+PRJNA1216970	Dendrobium officinale	age=2 years | tissue=stem	SRR32178180	0.0000		
+PRJNA1216970	Dendrobium officinale	age=2 years | tissue=leaf	SRR32178179	0.0000		
+PRJNA1216970	Dendrobium officinale	age=2 years | tissue=leaf	SRR32178194	0.0000		
+PRJNA1216970	Dendrobium officinale	age=2 years | tissue=leaf	SRR32178193	0.0000		
+PRJNA1216970	Dendrobium officinale	age=3 years | tissue=stem	SRR32178192	0.0000		
+PRJNA1216970	Dendrobium officinale	age=3 years | tissue=stem	SRR32178190	0.0000		
+PRJNA680948	Calanthe flava	CK	SRR13150673	0.0000		
+PRJNA680948	Calanthe flava	CK	SRR13150672	0.0000		
+PRJNA680948	Calanthe flava	CK	SRR13150671	0.0000		
+PRJNA680948	Calanthe flava	freezing	SRR13150670	0.0000		
+PRJNA680948	Calanthe flava	freezing	SRR13150669	0.0000		
+PRJNA680948	Calanthe flava	freezing	SRR13150668	0.0000		
+PRJNA680948	Calanthe flava	Assembly	SRR16588121	0.0000		
+PRJNA1103245	Anoectochilus roxburghii	diploid rnaseq 0h biological	SRR28874235	0.0000		
+PRJNA1103245	Anoectochilus roxburghii	diploid rnaseq 0h biological	SRR28874234	0.0000		
+PRJNA1103245	Anoectochilus roxburghii	diploid rnaseq 0h biological	SRR28874223	0.0000		
+PRJNA1103245	Anoectochilus roxburghii	diploid rnaseq 4h biological	SRR28874218	0.0000		
+PRJNA1103245	Anoectochilus roxburghii	diploid rnaseq 4h biological	SRR28874217	0.0000		
+PRJNA1103245	Anoectochilus roxburghii	diploid rnaseq 4h biological	SRR28874216	0.0000		
+PRJNA1103245	Anoectochilus roxburghii	rnaseq 0h biological	SRR28874215	0.0000		
+PRJNA1103245	Anoectochilus roxburghii	rnaseq 0h biological	SRR28874214	0.0000		
+PRJNA1103245	Anoectochilus roxburghii	rnaseq 0h biological	SRR28874213	0.0000		
+PRJNA1103245	Anoectochilus roxburghii	rnaseq 1h biological	SRR28874212	0.0000		
+PRJNA1103245	Anoectochilus roxburghii	rnaseq 1h biological	SRR28874233	0.0000		
+PRJNA1103245	Anoectochilus roxburghii	rnaseq 1h biological	SRR28874232	0.0000		
+PRJNA1103245	Anoectochilus roxburghii	rnaseq 2h biological	SRR28874231	0.0000		
+PRJNA1103245	Anoectochilus roxburghii	rnaseq 2h biological	SRR28874230	0.0000		
+PRJNA1103245	Anoectochilus roxburghii	rnaseq 2h biological	SRR28874229	0.0000		
+PRJNA1103245	Anoectochilus roxburghii	rnaseq 4h biological	SRR28874228	0.0000		
+PRJNA1103245	Anoectochilus roxburghii	rnaseq 4h biological	SRR28874227	0.0000		
+PRJNA1103245	Anoectochilus roxburghii	rnaseq 4h biological	SRR28874226	0.0000		
+PRJNA1103245	Anoectochilus roxburghii	tetraploid rnaseq 0h biological	SRR28874225	0.0000		
+PRJNA1103245	Anoectochilus roxburghii	tetraploid rnaseq 0h biological	SRR28874224	0.0000		
+PRJNA1103245	Anoectochilus roxburghii	tetraploid rnaseq 0h biological	SRR28874222	0.0000		
+PRJNA1103245	Anoectochilus roxburghii	tetraploid rnaseq 4h biological	SRR28874221	0.0000		
+PRJNA1103245	Anoectochilus roxburghii	tetraploid rnaseq 4h biological	SRR28874220	0.0000		
+PRJNA1103245	Anoectochilus roxburghii	tetraploid rnaseq 4h biological	SRR28874219	0.0000		
+PRJNA1535829	Dendrobium officinale	population=Danhong | treatment=control (0 h, before -10 degree Celsius cold treatment)	SRR40873176	0.0000		
+PRJNA1535829	Dendrobium officinale	population=Danhong | treatment=-10 degree Celsius cold treatment for 3 h	SRR40873166	0.0000		
+PRJNA1535829	Dendrobium officinale	population=Danhong | treatment=-10 degree Celsius cold treatment for 3 h	SRR40873164	0.0000		
+PRJNA1535829	Dendrobium officinale	population=Danhong | treatment=-10 degree Celsius cold treatment for 6 h	SRR40873161	0.0000		
+PRJNA1535829	Dendrobium officinale	population=Yandang | treatment=control (0 h, before -10 degree Celsius cold treatment)	SRR40873160	0.0000		
+PRJNA1535829	Dendrobium officinale	population=Yandang | treatment=control (0 h, before -10 degree Celsius cold treatment)	SRR40873175	0.0000		
+PRJNA1535829	Dendrobium officinale	population=Yandang | treatment=control (0 h, before -10 degree Celsius cold treatment)	SRR40873174	0.0000		
+PRJNA1535829	Dendrobium officinale	population=Yandang | treatment=-10 degree Celsius cold treatment for 3 h	SRR40873171	0.0000		
+PRJNA1535829	Dendrobium officinale	population=Yandang | treatment=-10 degree Celsius cold treatment for 6 h	SRR40873170	0.0000		
+PRJNA1535829	Dendrobium officinale	population=Yandang | treatment=-10 degree Celsius cold treatment for 6 h	SRR40873168	0.0000		
+PRJNA1124018	Bletilla striata	dev_stage=Growing period	SRR29507896	0.0000		
+PRJNA1124018	Bletilla striata	dev_stage=Growing period	SRR29507895	0.0000		
+PRJNA1124018	Bletilla striata	dev_stage=Growing period	SRR29507894	0.0000		
+PRJNA1124018	Bletilla striata	dev_stage=Rapid development stage	SRR29507893	0.0000		
+PRJNA1124018	Bletilla striata	dev_stage=Rapid development stage	SRR29507892	0.0000		
+PRJNA1124018	Bletilla striata	dev_stage=Rapid development stage	SRR29507891	0.0000		
+PRJNA1124018	Bletilla striata	dev_stage=Quiescent stage	SRR29507890	0.0000		
+PRJNA1124018	Bletilla striata	dev_stage=Quiescent stage	SRR29507889	0.0000		
+PRJNA1124018	Bletilla striata	dev_stage=Quiescent stage	SRR29507888	0.0000		
+PRJNA955407	Anoectochilus roxburghii	HX_Cd	SRR24186949	0.0000		
+PRJNA955407	Anoectochilus roxburghii	HX_Cd	SRR24186948	0.0000		
+PRJNA955407	Anoectochilus roxburghii	HX_Cd	SRR24186947	0.0000		
+PRJNA955407	Anoectochilus roxburghii	HX_CK	SRR24186946	0.0000		
+PRJNA955407	Anoectochilus roxburghii	HX_CK	SRR24186945	0.0000		
+PRJNA955407	Anoectochilus roxburghii	HX_CK	SRR24186944	0.0000		
+PRJNA1199150	Cymbidium ensifolium	temp=20/15 | treatment=T1	SRR31744669	0.0000		
+PRJNA1199150	Cymbidium ensifolium	temp=20/15 | treatment=T1	SRR31744668	0.0000		
+PRJNA1199150	Cymbidium ensifolium	temp=20/15 | treatment=T1	SRR31744667	0.0000		
+PRJNA1199150	Cymbidium ensifolium	temp=28/23 | treatment=T2	SRR31744666	0.0000		
+PRJNA1199150	Cymbidium ensifolium	temp=28/23 | treatment=T2	SRR31744665	0.0000		
+PRJNA1199150	Cymbidium ensifolium	temp=28/23 | treatment=T2	SRR31744664	0.0000		
+PRJNA1199150	Cymbidium ensifolium	temp=36/31 | treatment=T3	SRR31744663	0.0000		
+PRJNA1199150	Cymbidium ensifolium	temp=36/31 | treatment=T3	SRR31744662	0.0000		
+PRJNA1199150	Cymbidium ensifolium	temp=36/31 | treatment=T3	SRR31744661	0.0000		
+PRJNA1331930	Dendrobium nobile	treatment=Air	SRR35525959	0.0000		
+PRJNA1331930	Dendrobium nobile	treatment=Air	SRR35525958	0.0000		
+PRJNA1331930	Dendrobium nobile	treatment=Air	SRR35525956	0.0000		
+PRJNA1331930	Dendrobium nobile	treatment=Hypoxia	SRR35525955	0.0000		
+PRJNA1331930	Dendrobium nobile	treatment=Hypoxia	SRR35525954	0.0000		
+PRJNA1331930	Dendrobium nobile	treatment=Hypoxia	SRR35525953	0.0000		
+PRJNA1276718	Dendrobium nobile	dev_stage=Buds without long leaves	SRR33980773	0.0000		
+PRJNA1364299	Phalaenopsis aphrodite	Outer_tepal	SRR36024622	0.0000		
+PRJNA1364299	Phalaenopsis aphrodite	Outer_tepal	SRR36024621	0.0000		
+PRJNA1364299	Phalaenopsis aphrodite	Inner_tepal	SRR36024616	0.0000		
+PRJNA1364299	Phalaenopsis aphrodite	Inner_tepal	SRR36024615	0.0000		
+PRJNA1364299	Phalaenopsis aphrodite	Lip_Callus	SRR36024614	0.0000		
+PRJNA1364299	Phalaenopsis aphrodite	Lip_Callus	SRR36024613	0.0000		
+PRJNA1364299	Phalaenopsis aphrodite	Lip_Lateral_lobes	SRR36024612	0.0000		
+PRJNA1364299	Phalaenopsis aphrodite	Lip_Lateral_lobes	SRR36024611	0.0000		
+PRJNA1364299	Phalaenopsis aphrodite	Lip_Central_lobe	SRR36024610	0.0000		
+PRJNA1364299	Phalaenopsis aphrodite	Lip_Central_lobe	SRR36024609	0.0000		
+PRJNA1364299	Phalaenopsis aphrodite	Column	SRR36024620	0.0000		
+PRJNA1364299	Phalaenopsis aphrodite	Column	SRR36024619	0.0000		
+PRJNA1364299	Phalaenopsis aphrodite	Ovary	SRR36024618	0.0000		
+PRJNA1364299	Phalaenopsis aphrodite	Ovary	SRR36024617	0.0000		
+PRJNA1236945	Phalaenopsis	cultivar=Zishuijing | ecotype=horticultural species	SRR32731679	0.0000		
+PRJNA1236945	Phalaenopsis	cultivar=Zishuijing | ecotype=horticultural species	SRR32731677	0.0000		
+PRJNA1399969	Dactylorhiza majalis	group=in vitro, asymbiotic	SRR36725611	0.0000		
+PRJNA1399969	Dactylorhiza majalis	group=in vitro, asymbiotic	SRR36725609	0.0000		
+PRJNA1399969	Dactylorhiza majalis	group=field, symbiotic	SRR36725612	0.0000		
+PRJNA1266617	Dendrobium officinale	RNA-Seq-XL2-0	SRR34829938	0.0000		
+PRJNA1266617	Dendrobium officinale	RNA-Seq-XL2-0	SRR34829937	0.0000		
+PRJNA1266617	Dendrobium officinale	RNA-Seq-XL2-0	SRR34829936	0.0000		
+PRJNA449178	Dendrobium moniliforme	tissue=leaf	SRR6964409	0.0000		
+PRJNA449178	Dendrobium moniliforme	tissue=leaf	SRR6964410	0.0000		
+PRJNA449178	Dendrobium moniliforme	tissue=root	SRR6964408	0.0000		
+PRJNA449178	Dendrobium moniliforme	tissue=root	SRR6964413	0.0000		
+PRJNA449178	Dendrobium moniliforme	tissue=root	SRR6964414	0.0000		
+PRJNA449178	Dendrobium moniliforme	tissue=stem	SRR6964412	0.0000		
+PRJNA449178	Dendrobium moniliforme	tissue=stem	SRR6964405	0.0000		
+PRJNA449178	Dendrobium moniliforme	tissue=stem and leaf	SRR6964406	0.0000		
+PRJNA513345	Dendrobium officinale	treatment=100 uM of MeJA (in ethanol solvent) for 24 h	SRR8405042	0.0000		
+PRJNA513345	Dendrobium officinale	treatment=100 uM of MeJA (in ethanol solvent) for 24 h	SRR8405043	0.0000		
+PRJNA513345	Dendrobium officinale	treatment=100 uM of MeJA (in ethanol solvent) for 24 h	SRR8405041	0.0000		
+PRJNA513345	Dendrobium officinale	treatment=Control	SRR8405040	0.0000		
+PRJNA513345	Dendrobium officinale	treatment=Control	SRR8405039	0.0000		
+PRJNA513345	Dendrobium officinale	treatment=Control	SRR8405038	0.0000		
+PRJNA943073	Bletilla striata	BSNP	SRR23795277	0.0000		
+PRJNA943073	Bletilla striata	BSNP	SRR23795278	0.0000		
+PRJNA943073	Bletilla striata	BSNP	SRR23795279	0.0000		
+PRJNA943073	Bletilla striata	BSNF	SRR23795276	0.0000		
+PRJNA943073	Bletilla striata	BSNF	SRR23795275	0.0000		
+PRJNA943073	Bletilla striata	BSNF	SRR23795274	0.0000		
+PRJNA943073	Bletilla striata	BSMP	SRR23796184	0.0000		
+PRJNA943073	Bletilla striata	BSMP	SRR23796185	0.0000		
+PRJNA943073	Bletilla striata	BSMP	SRR23796186	0.0000		
+PRJNA943073	Bletilla striata	BSMF	SRR23796183	0.0000		
+PRJNA943073	Bletilla striata	BSMF	SRR23796182	0.0000		
+PRJNA943073	Bletilla striata	BSMF	SRR23796181	0.0000		
+PRJNA1330263	Bletilla striata	CK	SRR35502484	0.0000		
+PRJNA1330263	Bletilla striata	CK	SRR35502483	0.0000		
+PRJNA1330263	Bletilla striata	CK	SRR35502482	0.0000		
+PRJNA1330263	Bletilla striata	Cd	SRR35502481	0.0000		
+PRJNA1330263	Bletilla striata	Cd	SRR35502480	0.0000		
+PRJNA1330263	Bletilla striata	Cd	SRR35502479	0.0000		
+PRJNA1330263	Bletilla striata	Cd_M	SRR35502478	0.0000		
+PRJNA1330263	Bletilla striata	Cd_M	SRR35502477	0.0000		
+PRJNA1330263	Bletilla striata	Cd_M	SRR35502476	0.0000		
+PRJNA1474331	Anoectochilus roxburghii	group=OE	SRR38968131	0.0000		
+PRJNA1474331	Anoectochilus roxburghii	group=OE	SRR38968132	0.0000		
+PRJNA1474331	Anoectochilus roxburghii	group=OE	SRR38968133	0.0000		
+PRJNA1474331	Anoectochilus roxburghii	group=OE	SRR38968134	0.0000		
+PRJNA1474331	Anoectochilus roxburghii	group=OE	SRR38968135	0.0000		
+PRJNA1474331	Anoectochilus roxburghii	group=OE	SRR38968136	0.0000		
+PRJNA1474331	Anoectochilus roxburghii	group=EV	SRR38968137	0.0000		
+PRJNA1474331	Anoectochilus roxburghii	group=EV	SRR38968138	0.0000		
+PRJNA1474331	Anoectochilus roxburghii	group=EV	SRR38968139	0.0000		
+PRJNA918555	Paphiopedilum micranthum	dev_stage=bub length 2-2.5cm | tissue=labellums	SRR22982245	0.0000		
+PRJNA918555	Paphiopedilum micranthum	dev_stage=bub length 2-2.5cm | tissue=labellums	SRR22982244	0.0000		
+PRJNA918555	Paphiopedilum micranthum	dev_stage=bub length 2-2.5cm | tissue=labellums	SRR22982240	0.0000		
+PRJNA918555	Paphiopedilum micranthum	dev_stage=bub length 2-2.5cm | tissue=petals	SRR22982239	0.0000		
+PRJNA918555	Paphiopedilum micranthum	dev_stage=bub length 2-2.5cm | tissue=petals	SRR22982238	0.0000		
+PRJNA918555	Paphiopedilum micranthum	dev_stage=bub length 2-2.5cm | tissue=petals	SRR22982237	0.0000		
+PRJNA918555	Paphiopedilum micranthum	dev_stage=full-bloom stage | tissue=labellum	SRR22982236	0.0000		
+PRJNA918555	Paphiopedilum micranthum	dev_stage=full-bloom stage | tissue=labellum	SRR22982235	0.0000		
+PRJNA918555	Paphiopedilum micranthum	dev_stage=full-bloom stage | tissue=labellum	SRR22982234	0.0000		
+PRJNA918555	Paphiopedilum micranthum	dev_stage=full-bloom stage | tissue=petals	SRR22982233	0.0000		
+PRJNA918555	Paphiopedilum micranthum	dev_stage=full-bloom stage | tissue=petals	SRR22982243	0.0000		
+PRJNA918555	Paphiopedilum micranthum	dev_stage=full-bloom stage | tissue=petals	SRR22982242	0.0000		
+PRJNA390683	Chiloglottis trapeziformis	dev_stage=flower | tissue=callus | treatment=Covered	SRR5690576	0.0000		
+PRJNA390683	Chiloglottis trapeziformis	dev_stage=flower | tissue=callus | treatment=Covered	SRR5690578	0.0000		
+PRJNA390683	Chiloglottis trapeziformis	dev_stage=flower | tissue=callus | treatment=Covered	SRR5690577	0.0000		
+PRJNA390683	Chiloglottis trapeziformis	dev_stage=flower | tissue=callus | treatment=	SRR5690575	0.0000		
+PRJNA390683	Chiloglottis trapeziformis	dev_stage=flower | tissue=callus | treatment=UV-B	SRR5690574	0.0000		
+PRJNA390683	Chiloglottis trapeziformis	dev_stage=flower | tissue=callus | treatment=UV-B	SRR5690573	0.0000		
+PRJNA390683	Chiloglottis trapeziformis	dev_stage=Very mature bud | tissue=Callus | treatment=Manually opened+Covered	SRR5690562	0.0000		
+PRJNA390683	Chiloglottis trapeziformis	dev_stage=Very mature bud | tissue=Callus | treatment=Manually opened+Covered	SRR5690561	0.0000		
+PRJNA390683	Chiloglottis trapeziformis	dev_stage=Very mature bud | tissue=callus | treatment=Manually opened+Covered	SRR5690556	0.0000		
+PRJNA390683	Chiloglottis trapeziformis	dev_stage=Very mature bud | tissue=Callus | treatment=Manually opened+UV-B	SRR5690555	0.0000		
+PRJNA390683	Chiloglottis trapeziformis	dev_stage=Very mature bud | tissue=Callus | treatment=Manually opened+UV-B	SRR5690558	0.0000		
+PRJNA390683	Chiloglottis trapeziformis	dev_stage=Very mature bud | tissue=Callus | treatment=Manually opened+UV-B	SRR5690557	0.0000		
+PRJNA390683	Chiloglottis trapeziformis	dev_stage=flower | tissue=Labellum | treatment=Covered	SRR5690572	0.0000		
+PRJNA390683	Chiloglottis trapeziformis	dev_stage=flower | tissue=Labellum | treatment=Covered	SRR5690571	0.0000		
+PRJNA390683	Chiloglottis trapeziformis	dev_stage=flower | tissue=Labellum | treatment=Covered	SRR5690570	0.0000		
+PRJNA390683	Chiloglottis trapeziformis	dev_stage=flower | tissue=Labellum | treatment=UV-B	SRR5690569	0.0000		
+PRJNA390683	Chiloglottis trapeziformis	dev_stage=flower | tissue=Labellum | treatment=UV-B	SRR5690560	0.0000		
+PRJNA390683	Chiloglottis trapeziformis	dev_stage=Very mature bud | tissue=Labellum | treatment=Manually opened+Covered	SRR5690564	0.0000		
+PRJNA390683	Chiloglottis trapeziformis	dev_stage=Very mature bud | tissue=Labellum | treatment=Manually opened+Covered	SRR5690563	0.0000		
+PRJNA390683	Chiloglottis trapeziformis	dev_stage=Very mature bud | tissue=Labellum | treatment=Manually opened+Covered	SRR5690565	0.0000		
+PRJNA390683	Chiloglottis trapeziformis	dev_stage=Very mature bud | tissue=Labellum | treatment=Manually opened+UV-B	SRR5690566	0.0000		
+PRJNA390683	Chiloglottis trapeziformis	dev_stage=Very mature bud | tissue=Labellum | treatment=Manually opened+UV-B	SRR5690568	0.0000		
+PRJNA390683	Chiloglottis trapeziformis	dev_stage=Very young bud | tissue=Callus | treatment=Manually opened+Covered	SRR6917461	0.0000		
+PRJNA390683	Chiloglottis trapeziformis	dev_stage=Very young bud | tissue=Labellum | treatment=Manually opened+Covered	SRR6917460	0.0000		
+PRJNA390683	Chiloglottis trapeziformis	dev_stage=Very young bud | tissue=Callus | treatment=Manually opened+Covered	SRR6917463	0.0000		
+PRJNA390683	Chiloglottis trapeziformis	dev_stage=Very young bud | tissue=Labellum | treatment=Manually opened+Covered	SRR6917462	0.0000		
+PRJNA390683	Chiloglottis trapeziformis	dev_stage=Very young bud | tissue=Callus | treatment=Manually opened+Covered	SRR6917465	0.0000		
+PRJNA390683	Chiloglottis trapeziformis	dev_stage=Very young bud | tissue=Labellum | treatment=Manually opened+Covered	SRR6917464	0.0000		
+PRJNA1506404	Anoectochilus roxburghii	EV	SRR40127273	0.0000		
+PRJNA1506404	Anoectochilus roxburghii	EV	SRR40127272	0.0000		
+PRJNA1506404	Anoectochilus roxburghii	EV	SRR40127271	0.0000		
+PRJNA1506404	Anoectochilus roxburghii	OE-W10	SRR40127270	0.0000		
+PRJNA1506404	Anoectochilus roxburghii	OE-W10	SRR40127269	0.0000		
+PRJNA1506404	Anoectochilus roxburghii	OE-W10	SRR40127268	0.0000		
+PRJNA1042877	Nervilia fordii	tissue=leaf	SRR26934845	0.0000		
+PRJNA1042877	Nervilia fordii	tissue=leaf	SRR26934844	0.0000		
+PRJNA1042877	Nervilia fordii	tissue=leaf	SRR26934843	0.0000		
+PRJNA1042877	Nervilia fordii	tissue=corm	SRR26934842	0.0000		
+PRJNA1042877	Nervilia fordii	tissue=corm	SRR26934841	0.0000		
+PRJNA1042877	Nervilia fordii	tissue=corm	SRR26934840	0.0000		
+PRJNA1042877	Nervilia fordii	tissue=petiole	SRR26934839	0.0000		
+PRJNA1042877	Nervilia fordii	tissue=petiole	SRR26934838	0.0000		
+PRJNA1042877	Nervilia fordii	tissue=petiole	SRR26934837	0.0000		
+PRJNA476016	Dendrobium officinale	tissue=root	SRR7340000	0.0000		
+PRJNA476016	Dendrobium officinale	tissue=root	SRR7339993	0.0000		
+PRJNA476016	Dendrobium officinale	tissue=root	SRR7339994	0.0000		
+PRJNA476016	Dendrobium officinale	tissue=stem	SRR7339995	0.0000		
+PRJNA816308	Dendrobium officinale	age=0h	SRR18338814	0.0000		
+PRJNA816308	Dendrobium officinale	age=0h	SRR18338813	0.0000		
+PRJNA816308	Dendrobium officinale	age=0h	SRR18338807	0.0000		
+PRJNA1432760	Anoectochilus roxburghii	treatment=nitrogen-free	SRR37487394	0.0000		
+PRJNA1432760	Anoectochilus roxburghii	treatment=nitrogen-free	SRR37487393	0.0000		
+PRJNA1432760	Anoectochilus roxburghii	treatment=nitrogen-free	SRR37487392	0.0000		
+PRJNA1432760	Anoectochilus roxburghii	treatment=nitrate nitrogen	SRR37487391	0.0000		
+PRJNA1432760	Anoectochilus roxburghii	treatment=nitrate nitrogen	SRR37487390	0.0000		
+PRJNA1432760	Anoectochilus roxburghii	treatment=nitrate nitrogen	SRR37487389	0.0000		
+PRJNA1432760	Anoectochilus roxburghii	treatment=ammonium nitrogen	SRR37487388	0.0000		
+PRJNA1432760	Anoectochilus roxburghii	treatment=ammonium nitrogen	SRR37487387	0.0000		
+PRJNA1432760	Anoectochilus roxburghii	treatment=ammonium nitrogen	SRR37487386	0.0000		
+PRJNA732250	Bletilla striata	env_medium=MS Medium	SRR14630319	0.0000		
+PRJNA732250	Bletilla striata	env_medium=MS Medium	SRR14630318	0.0000		
+PRJNA732250	Bletilla striata	env_medium=MS Medium	SRR14630307	0.0000		
+PRJNA732250	Bletilla striata	env_medium=MS Medium with 1-G4 elicitor	SRR14630305	0.0000		
+PRJNA732250	Bletilla striata	env_medium=MS Medium with 1-G4 elicitor	SRR14630304	0.0000		
+PRJNA732250	Bletilla striata	env_medium=MS Medium with 1-G4 elicitor	SRR14630303	0.0000		
+PRJNA732250	Bletilla striata	env_medium=MS Medium with 1-G4 elicitor	SRR14630302	0.0000		
+PRJNA732250	Bletilla striata	env_medium=MS Medium with 1-G4 elicitor	SRR14630301	0.0000		
+PRJNA732250	Bletilla striata	env_medium=MS Medium with 1-G4 elicitor	SRR14630300	0.0000		
+PRJNA732250	Bletilla striata	env_medium=MS Medium with 1-G4 elicitor	SRR14630299	0.0000		
+PRJNA732250	Bletilla striata	env_medium=MS Medium with 1-G4 elicitor	SRR14630317	0.0000		
+PRJNA732250	Bletilla striata	env_medium=MS Medium with 1-G4 elicitor	SRR14630316	0.0000		
+PRJNA732250	Bletilla striata	env_medium=MS Medium with MeJA	SRR14630315	0.0000		
+PRJNA732250	Bletilla striata	env_medium=MS Medium with MeJA	SRR14630314	0.0000		
+PRJNA732250	Bletilla striata	env_medium=MS Medium with MeJA	SRR14630313	0.0000		
+PRJNA732250	Bletilla striata	env_medium=MS Medium with MeJA	SRR14630312	0.0000		
+PRJNA732250	Bletilla striata	env_medium=MS Medium with MeJA	SRR14630311	0.0000		
+PRJNA732250	Bletilla striata	env_medium=MS Medium with MeJA	SRR14630310	0.0000		
+PRJNA732250	Bletilla striata	env_medium=MS Medium with MeJA	SRR14630309	0.0000		
+PRJNA732250	Bletilla striata	env_medium=MS Medium with MeJA	SRR14630308	0.0000		
+PRJNA732250	Bletilla striata	env_medium=MS Medium with MeJA	SRR14630306	0.0000		
+PRJNA655709	Eulophia maculata	sample_type=non-myc	SRR12403214	0.0000		
+PRJNA655709	Eulophia maculata	sample_type=myc	SRR12403234	0.0000		
+PRJNA655709	Eulophia maculata	sample_type=myc	SRR12403230	0.0000		
+PRJNA655709	Eulophia maculata	sample_type=myc	SRR12403226	0.0000		
+PRJNA655709	Eulophia maculata	sample_type=non-myc	SRR12403222	0.0000		
+PRJNA655709	Eulophia maculata	sample_type=non-myc	SRR12403218	0.0000		
+PRJNA279934	Dendrobium officinale	Dendrobium officinale_seed germination_stage	SRR1951787	0.0000		
+PRJNA279934	Dendrobium officinale	Dendrobium officinale_asymbiotic germination_stage	SRR1951788	0.0000		
+PRJNA279934	Dendrobium officinale	Dendrobium officinale_asymbiotic germination_stage	SRR1951789	0.0000		
+PRJNA279934	Dendrobium officinale	Dendrobium officinale_asymbiotic germination_stage	SRR1951790	0.0000		
+PRJNA279934	Dendrobium officinale	Dendrobium officinale_symbiotic germination_stage	SRR1951791	0.0000		
+PRJNA279934	Dendrobium officinale	Dendrobium officinale_symbiotic germination_stage	SRR1951792	0.0000		
+PRJNA279934	Dendrobium officinale	Dendrobium officinale_symbiotic germination_stage	SRR1951794	0.0000		
+PRJNA1280953	Anoectochilus roxburghii	dev_stage=3-month old | tissue=Root	SRR34107922	0.0000		
+PRJNA1280953	Anoectochilus roxburghii	dev_stage=3-month old | tissue=Root	SRR34107921	0.0000		
+PRJNA1280953	Anoectochilus roxburghii	dev_stage=3-month old | tissue=Root	SRR34107918	0.0000		
+PRJNA1280953	Anoectochilus roxburghii	dev_stage=3-month old | tissue=Stem	SRR34107917	0.0000		
+PRJNA1280953	Anoectochilus roxburghii	dev_stage=3-month old | tissue=Stem	SRR34107916	0.0000		
+PRJNA1280953	Anoectochilus roxburghii	dev_stage=3-month old | tissue=Stem	SRR34107915	0.0000		
+PRJNA1280953	Anoectochilus roxburghii	dev_stage=3-month old | tissue=leaf	SRR34107914	0.0000		
+PRJNA1280953	Anoectochilus roxburghii	dev_stage=3-month old | tissue=leaf	SRR34107913	0.0000		
+PRJNA1280953	Anoectochilus roxburghii	dev_stage=3-month old | tissue=leaf	SRR34107912	0.0000		
+PRJNA1280953	Anoectochilus roxburghii	dev_stage=Primary shoot | tissue=PLB	SRR34107911	0.0000		
+PRJNA1280953	Anoectochilus roxburghii	dev_stage=Primary shoot | tissue=PLB	SRR34107920	0.0000		
+PRJNA1280953	Anoectochilus roxburghii	dev_stage=Primary shoot | tissue=PLB	SRR34107919	0.0000		
+PRJNA1121962	Bletilla striata	HQ	SRR29340078	0.0000		
+PRJNA1121962	Bletilla striata	HQ	SRR29340077	0.0000		
+PRJNA1121962	Bletilla striata	HQ	SRR29340076	0.0000		
+PRJNA1121962	Bletilla striata	GQ	SRR29340075	0.0000		
+PRJNA1121962	Bletilla striata	GQ	SRR29340074	0.0000		
+PRJNA1121962	Bletilla striata	GQ	SRR29340073	0.0000		
+PRJNA1121962	Bletilla striata	CSQ	SRR29340072	0.0000		
+PRJNA1121962	Bletilla striata	CSQ	SRR29340071	0.0000		
+PRJNA1121962	Bletilla striata	CSQ	SRR29340070	0.0000		
+PRJNA1241887	Dendrobium officinale	TG_0d	SRR32867253	0.0000		
+PRJNA1241887	Dendrobium officinale	TG_0d	SRR32867252	0.0000		
+PRJNA1241887	Dendrobium officinale	TG_0d	SRR32867251	0.0000		
+PRJNA1262384	Dendrobium officinale	Do_SCK	SRR33542473	0.0000		
+PRJNA1262384	Dendrobium officinale	Do_SCK	SRR33542471	0.0000		
+PRJNA1262384	Dendrobium officinale	Do_SL	SRR33542469	0.0000		
+PRJNA1262384	Dendrobium officinale	Do_SL	SRR33542468	0.0000		
+PRJNA1262384	Dendrobium officinale	Do_SABA	SRR33542466	0.0000		
+PRJNA1262384	Dendrobium officinale	Do_SABA	SRR33542464	0.0000		
+PRJNA1262384	Dendrobium officinale	Do_SL_ABA	SRR33542463	0.0000		
+PRJNA1262384	Dendrobium officinale	Do_SL_ABA	SRR33542462	0.0000		
+PRJNA1262384	Dendrobium officinale	Do_SL_ABA	SRR33542461	0.0000		
+PRJNA1366085	Dendrobium catenatum	disease_stage=Biotrophic and the early of necrotrophic stage | genotype=Susceptible line | phenotype=This Dendrobium line is susceptible to black rot disease | treatment=Control condition	SRR37295280	0.0000		
+PRJNA1366085	Dendrobium catenatum	disease_stage=not diseased | genotype=Susceptible line | phenotype=This Dendrobium line is susceptible to black rot disease | treatment=Control condition	SRR37295271	0.0000		
+PRJNA1366085	Dendrobium catenatum	disease_stage=not diseased | genotype=Susceptible line | phenotype=This Dendrobium line is susceptible to black rot disease | treatment=Control condition	SRR37295281	0.0000		
+PRJNA1366085	Dendrobium catenatum	disease_stage=Biotrophic | genotype=Susceptible line | phenotype=This Dendrobium line is susceptible to black rot disease | treatment=Inoculated condition	SRR37295270	0.0000		
+PRJNA1366085	Dendrobium catenatum	disease_stage=Biotrophic | genotype=Resistant line | phenotype=This Dendrobium line is susceptible to black rot disease | treatment=Inoculated condition	SRR37295269	0.0000		
+PRJNA1366085	Dendrobium catenatum	disease_stage=Biotrophic | genotype=Susceptible line | phenotype=This Dendrobium line is susceptible to black rot disease | treatment=Inoculated condition	SRR37295268	0.0000		
+PRJNA1366085	Dendrobium catenatum	disease_stage=Biotrophic and initial necrotrophic stages | genotype=Susceptible line | phenotype=This Dendrobium line is susceptible to black rot disease | treatment=Inoculated condition	SRR37295266	0.0000		
+PRJNA1366085	Dendrobium catenatum	disease_stage=non-inoculated | genotype=Resistant line | phenotype=This Dendrobium line is resistant to black rot disease | treatment=Control condition (non-inoculated)	SRR37295264	0.0000		
+PRJNA1366085	Dendrobium catenatum	disease_stage=non-inoculated | genotype=Resistant line | phenotype=This Dendrobium line is resistant to black rot disease | treatment=Control condition (non-inoculated)	SRR37295279	0.0000		
+PRJNA1366085	Dendrobium catenatum	disease_stage=not diseased | genotype=Resistant line | phenotype=This Dendrobium line is resistant to black rot disease | treatment=Control condition (non-inoculated)	SRR37295278	0.0000		
+PRJNA1366085	Dendrobium catenatum	disease_stage=Biotrophic | genotype=Resistant line | phenotype=This Dendrobium line is resistant to black rot disease | treatment=Inoculated condition	SRR37295277	0.0000		
+PRJNA1366085	Dendrobium catenatum	disease_stage=Biotrophic phase | genotype=Resistant line | phenotype=This Dendrobium line is resistant to black rot disease | treatment=Inoculated condition	SRR37295276	0.0000		
+PRJNA1366085	Dendrobium catenatum	disease_stage=Biotrophic phase | genotype=Resistant line | phenotype=This Dendrobium line is resistant to black rot disease | treatment=Inoculated condition	SRR37295275	0.0000		
+PRJNA1143090	Caladenia denticulata	tissue=Flower (floral remains incl. column)	SRR30105867	0.0000		
+PRJNA1143090	Caladenia denticulata	tissue=Flower (Labellum)	SRR30105866	0.0000		
+PRJNA1143090	Caladenia denticulata	tissue=Flower (Labellum)	SRR30105865	0.0000		
+PRJNA1143090	Caladenia denticulata	tissue=Flower (Glandular sepal tips)	SRR30105863	0.0000		
+PRJNA763165	Dendrobium catenatum	Stage=2-month old | rna-seq number=the first RNA-seq | treating time=3 weeks | treatment=0.1 mg/L NAA	SRR15887766	0.0000		
+PRJNA763165	Dendrobium catenatum	Stage=2-month old | rna-seq number=the first RNA-seq | treating time=3 weeks | treatment=0.1 mg/L NAA	SRR15887768	0.0000		
+PRJNA763165	Dendrobium catenatum	Stage=2-month old | rna-seq number=the first RNA-seq | treating time=3 weeks | treatment=0.1 mg/L NAA + 1.0 mg/L 6-BA	SRR15887774	0.0000		
+PRJNA763165	Dendrobium catenatum	Stage=9-month old | rna-seq number=the second RNA-seq | treating time=2 weeks | treatment=Distilled water	SRR15887775	0.0000		
+PRJNA763165	Dendrobium catenatum	Stage=9-month old | rna-seq number=the second RNA-seq | treating time=2 weeks | treatment=0.5 mg/L 6-BA	SRR15887777	0.0000		
+PRJNA763165	Dendrobium catenatum	Stage=9-month old | rna-seq number=the second RNA-seq | treating time=2 weeks | treatment=2.0 mg/L 6-BA	SRR15887780	0.0000		
+PRJNA763165	Dendrobium catenatum	Stage=9-month old | rna-seq number=the second RNA-seq | treating time=4 weeks | treatment=Distilled water	SRR15887781	0.0000		
+PRJNA763165	Dendrobium catenatum	Stage=9-month old | rna-seq number=the second RNA-seq | treating time=4 weeks | treatment=2.0 mg/L 6-BA	SRR15887787	0.0000		
+PRJNA1218429	Bletilla striata	age=1	SRR32210788	0.0000		
+PRJNA1218429	Bletilla striata	age=1	SRR32210787	0.0000		
+PRJNA1218429	Bletilla striata	age=1	SRR32210784	0.0000		
+PRJNA1218429	Bletilla striata	age=5	SRR32210780	0.0000		
+PRJNA1218429	Bletilla striata	age=5	SRR32210779	0.0000		
+PRJNA1218429	Bletilla striata	age=5	SRR32210778	0.0000		
+PRJNA1218429	Bletilla striata	age=7	SRR32210777	0.0000		
+PRJNA1218429	Bletilla striata	age=7	SRR32210786	0.0000		
+PRJNA1218429	Bletilla striata	age=7	SRR32210785	0.0000		
+PRJNA1483311	Dendrobium chrysotoxum	treatment=control	SRR39369379	0.0000		
+PRJNA1483311	Dendrobium chrysotoxum	treatment=control	SRR39369378	0.0000		
+PRJNA1483311	Dendrobium chrysotoxum	treatment=control	SRR39369377	0.0000		
+PRJNA1483311	Dendrobium chrysotoxum	treatment=drought stress	SRR39369376	0.0000		
+PRJNA1483311	Dendrobium chrysotoxum	treatment=drought stress	SRR39369375	0.0000		
+PRJNA1483311	Dendrobium chrysotoxum	treatment=drought stress	SRR39369374	0.0000		
+PRJNA1483311	Dendrobium chrysotoxum	treatment=graphene oxide pretreatment followed by drought stress (GO+DT)	SRR39369373	0.0000		
+PRJNA1483311	Dendrobium chrysotoxum	treatment=graphene oxide pretreatment followed by drought stress (GO+DT)	SRR39369372	0.0000		
+PRJNA1483311	Dendrobium chrysotoxum	treatment=graphene oxide pretreatment followed by drought stress (GO+DT)	SRR39369371	0.0000		
