@@ -1,7 +1,7 @@
-# Day 19: can AI learn to see through disguises?
+# Day 18: can AI learn to see through disguises?
 
 Part 4 of [day 15](../day15-disguises/): a linear map added to each model's image embedding, trained on the mimics
-(Day 8) and masquerades (Day 17) that fooled it, held to the original on rare-species photos.
+(Day 8) and masquerades (Day 16) that fooled it, held to the original on rare-species photos.
 
 Video: [`../day15-disguises/video/4_fix.mp4`](../day15-disguises/video/4_fix.mp4), 36 s.
 

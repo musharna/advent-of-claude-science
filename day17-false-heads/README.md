@@ -1,4 +1,4 @@
-# Day 18: does a hairstreak's fake head fool AI that finds body parts?
+# Day 17: does a hairstreak's fake head fool AI that finds body parts?
 
 Part 3 of [day 15](../day15-disguises/): hairstreak butterflies grow a fake head on their hindwing tails. SAM 3 was
 asked for "butterfly head" on 4 false-head hairstreak taxa and 4 relatives without one (240 photos); the true head side

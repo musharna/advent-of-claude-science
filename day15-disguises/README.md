@@ -2,8 +2,8 @@
 
 Day 8 found that image models fall for mimics of dangerous animals. This tests three other disguises (looking like an
 object, blending in, a fake head), then trains a small fix and asks what it fixes. Video: `video/3_fieldguide.mp4`.
-Closer looks: masquerade ([day 17](../day17-masquerade/)), false heads ([day 18](../day18-false-heads/)), the fix
-([day 19](../day19-fix/)); their videos and data are in this folder.
+Closer looks: masquerade ([day 16](../day16-masquerade/)), false heads ([day 17](../day17-false-heads/)), the fix
+([day 18](../day18-fix/)); their videos and data are in this folder.
 
 ## Data
 
