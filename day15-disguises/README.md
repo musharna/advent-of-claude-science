@@ -1,8 +1,9 @@
 # Day 15: the other ways animals disguise, and can AI learn to see through them?
 
 Day 8 found that image models fall for mimics of dangerous animals. This tests three other disguises (looking like an
-object, blending in, a fake head), then trains a small fix and asks what it fixes. Videos, posted as one thread:
-`video/1_masquerade.mp4`, `2_falsehead.mp4`, `3_fieldguide.mp4`, `4_fix.mp4`.
+object, blending in, a fake head), then trains a small fix and asks what it fixes. Video: `video/3_fieldguide.mp4`.
+Closer looks: masquerade ([day 17](../day17-masquerade/)), false heads ([day 18](../day18-false-heads/)), the fix
+([day 19](../day19-fix/)); their videos and data are in this folder.
 
 ## Data
 

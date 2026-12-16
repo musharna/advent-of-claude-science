@@ -1,0 +1,16 @@
+# Day 18: does a hairstreak's fake head fool AI that finds body parts?
+
+Part 3 of [day 15](../day15-disguises/): hairstreak butterflies grow a fake head on their hindwing tails. SAM 3 was
+asked for "butterfly head" on 4 false-head hairstreak taxa and 4 relatives without one (240 photos); the true head side
+was marked in two blind passes.
+
+Video: [`../day15-disguises/video/2_falsehead.mp4`](../day15-disguises/video/2_falsehead.mp4), 40 s.
+
+- SAM 3 puts the head at the tail end in 28% of false-head photos and 5% of relatives (CI +6 to +40 points), short of
+  the planned bar (CI low over 10 points).
+- Qwen2.5-VL, unplanned rerun: 40 vs 7% on the 56% of photos whose answer flips with a mirror image.
+- CLIP and BioCLIP 2 can't find butterfly heads (gate fails).
+
+Data, scripts and methods: `../day15-disguises/panel5/` and its [README](../day15-disguises/README.md).
+
+Code and analysis written by Claude (Anthropic) in Claude Code, directed and checked by Jaret Arnold.
