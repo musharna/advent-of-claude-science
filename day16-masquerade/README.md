@@ -1,4 +1,4 @@
-# Day 17: animals that pretend to be objects fool AI that names photos
+# Day 16: animals that pretend to be objects fool AI that names photos
 
 Part 2 of [day 15](../day15-disguises/): a closer look at masquerade, animals that look like twigs, dead leaves and
 bird droppings. CLIP ViT-L/14 and BioCLIP 2 were asked "a photo of <object>" vs "a photo of <animal>", on disguised
