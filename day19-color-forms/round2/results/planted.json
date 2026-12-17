@@ -1,0 +1,542 @@
+{
+ "mode": "planted",
+ "drops": {
+  "dhash": 280,
+  "cultivar": 91,
+  "unreadable_test": 0,
+  "unreadable_train": 1
+ },
+ "n_test_photos": 1332,
+ "test1_named": {
+  "n_species": 4,
+  "effect": 0.02465152488473385,
+  "ci": [
+   -0.0444507063882064,
+   0.08842239357864341
+  ],
+  "verdict": "DOES NOT HOLD",
+  "species": {
+   "Cattleya intermedia": {
+    "classes": [
+     "coerulea",
+     "flammea",
+     "pattern"
+    ],
+    "plants": {
+     "coerulea": 19,
+     "flammea": 6,
+     "pattern": 67
+    },
+    "ba_clip": 0.8846244965647951,
+    "ba_hist": 0.7267235252309879,
+    "guess": 0.125
+   },
+   "Cattleya warneri": {
+    "classes": [
+     "alba",
+     "semialba"
+    ],
+    "plants": {
+     "alba": 5,
+     "semialba": 5
+    },
+    "ba_clip": 1.0,
+    "ba_hist": 1.0,
+    "guess": 0.2
+   },
+   "Paphiopedilum delenatii": {
+    "classes": [
+     "alba",
+     "dark"
+    ],
+    "plants": {
+     "alba": 6,
+     "dark": 8
+    },
+    "ba_clip": 1.0,
+    "ba_hist": 0.9375,
+    "guess": 0.3333333333333333
+   },
+   "Phalaenopsis equestris": {
+    "classes": [
+     "alba",
+     "yellow"
+    ],
+    "plants": {
+     "alba": 13,
+     "yellow": 6
+    },
+    "ba_clip": 0.8782051282051282,
+    "ba_hist": 1.0,
+    "guess": 0.2
+   }
+  }
+ },
+ "test2_typical": {
+  "n_species": 30,
+  "effect": 0.04318229793866107,
+  "ci": [
+   0.023541355818229318,
+   0.06443715017418157
+  ],
+  "verdict": "HOLDS",
+  "species": {
+   "Bifrenaria harrisoniae": {
+    "classes": [
+     "alba",
+     "typical"
+    ],
+    "plants": {
+     "alba": 5,
+     "typical": 12
+    },
+    "ba_clip": 0.9583333333333333,
+    "ba_hist": 1.0,
+    "guess": 0.5
+   },
+   "Cattleya coccinea": {
+    "classes": [
+     "typical",
+     "yellow"
+    ],
+    "plants": {
+     "typical": 17,
+     "yellow": 7
+    },
+    "ba_clip": 0.8277310924369747,
+    "ba_hist": 0.8991596638655461,
+    "guess": 0.5
+   },
+   "Cattleya intermedia": {
+    "classes": [
+     "coerulea",
+     "flammea",
+     "pattern",
+     "typical"
+    ],
+    "plants": {
+     "coerulea": 19,
+     "flammea": 6,
+     "pattern": 67,
+     "typical": 16
+    },
+    "ba_clip": 0.7415933724235964,
+    "ba_hist": 0.654417643923241,
+    "guess": 0.125
+   },
+   "Cattleya jenmanii": {
+    "classes": [
+     "semialba",
+     "typical"
+    ],
+    "plants": {
+     "semialba": 10,
+     "typical": 13
+    },
+    "ba_clip": 1.0,
+    "ba_hist": 1.0,
+    "guess": 0.5
+   },
+   "Cattleya jongheana": {
+    "classes": [
+     "alba",
+     "typical"
+    ],
+    "plants": {
+     "alba": 7,
+     "typical": 18
+    },
+    "ba_clip": 1.0,
+    "ba_hist": 0.9097222222222222,
+    "guess": 0.5
+   },
+   "Cattleya labiata": {
+    "classes": [
+     "rubra",
+     "typical"
+    ],
+    "plants": {
+     "rubra": 12,
+     "typical": 13
+    },
+    "ba_clip": 0.8846153846153846,
+    "ba_hist": 0.7307692307692308,
+    "guess": 0.16666666666666666
+   },
+   "Cattleya tenebrosa": {
+    "classes": [
+     "typical",
+     "yellow"
+    ],
+    "plants": {
+     "typical": 16,
+     "yellow": 6
+    },
+    "ba_clip": 0.8854166666666667,
+    "ba_hist": 0.8541666666666667,
+    "guess": 0.5
+   },
+   "Cattleya warneri": {
+    "classes": [
+     "alba",
+     "semialba",
+     "typical"
+    ],
+    "plants": {
+     "alba": 5,
+     "semialba": 5,
+     "typical": 9
+    },
+    "ba_clip": 0.9629629629629629,
+    "ba_hist": 1.0,
+    "guess": 0.2
+   },
+   "Dendrobium anosmum": {
+    "classes": [
+     "alba",
+     "typical"
+    ],
+    "plants": {
+     "alba": 11,
+     "typical": 14
+    },
+    "ba_clip": 1.0,
+    "ba_hist": 0.8869047619047619,
+    "guess": 0.5
+   },
+   "Dendrobium bracteosum": {
+    "classes": [
+     "alba",
+     "typical"
+    ],
+    "plants": {
+     "alba": 6,
+     "typical": 18
+    },
+    "ba_clip": 0.8819444444444444,
+    "ba_hist": 0.9722222222222222,
+    "guess": 0.5
+   },
+   "Encyclia cordigera": {
+    "classes": [
+     "pink",
+     "typical"
+    ],
+    "plants": {
+     "pink": 11,
+     "typical": 18
+    },
+    "ba_clip": 0.8712121212121212,
+    "ba_hist": 0.6590909090909092,
+    "guess": 0.25
+   },
+   "Encyclia tampensis": {
+    "classes": [
+     "alba",
+     "typical"
+    ],
+    "plants": {
+     "alba": 10,
+     "typical": 19
+    },
+    "ba_clip": 0.9473684210526316,
+    "ba_hist": 0.8301435406698565,
+    "guess": 0.5
+   },
+   "Epidendrum stamfordianum": {
+    "classes": [
+     "alba",
+     "typical"
+    ],
+    "plants": {
+     "alba": 5,
+     "typical": 19
+    },
+    "ba_clip": 1.0,
+    "ba_hist": 0.9473684210526316,
+    "guess": 0.5
+   },
+   "Guarianthe skinneri": {
+    "classes": [
+     "alba",
+     "typical"
+    ],
+    "plants": {
+     "alba": 23,
+     "typical": 18
+    },
+    "ba_clip": 0.9444444444444444,
+    "ba_hist": 0.9444444444444444,
+    "guess": 0.5
+   },
+   "Laelia anceps": {
+    "classes": [
+     "alba",
+     "typical"
+    ],
+    "plants": {
+     "alba": 5,
+     "typical": 16
+    },
+    "ba_clip": 0.7395833333333333,
+    "ba_hist": 0.7083333333333333,
+    "guess": 0.16666666666666666
+   },
+   "Laelia rubescens": {
+    "classes": [
+     "alba",
+     "typical"
+    ],
+    "plants": {
+     "alba": 5,
+     "typical": 8
+    },
+    "ba_clip": 1.0,
+    "ba_hist": 0.9375,
+    "guess": 0.5
+   },
+   "Lycaste virginalis": {
+    "classes": [
+     "alba",
+     "typical"
+    ],
+    "plants": {
+     "alba": 13,
+     "typical": 12
+    },
+    "ba_clip": 1.0,
+    "ba_hist": 0.8782051282051282,
+    "guess": 0.5
+   },
+   "Masdevallia coccinea": {
+    "classes": [
+     "alba",
+     "typical"
+    ],
+    "plants": {
+     "alba": 8,
+     "typical": 11
+    },
+    "ba_clip": 0.9090909090909092,
+    "ba_hist": 0.9090909090909092,
+    "guess": 0.5
+   },
+   "Paphiopedilum delenatii": {
+    "classes": [
+     "alba",
+     "dark",
+     "typical"
+    ],
+    "plants": {
+     "alba": 6,
+     "dark": 8,
+     "typical": 11
+    },
+    "ba_clip": 0.9090909090909092,
+    "ba_hist": 0.9280303030303031,
+    "guess": 0.3333333333333333
+   },
+   "Paphiopedilum haynaldianum": {
+    "classes": [
+     "alba",
+     "typical"
+    ],
+    "plants": {
+     "alba": 5,
+     "typical": 17
+    },
+    "ba_clip": 1.0,
+    "ba_hist": 1.0,
+    "guess": 0.5
+   },
+   "Paphiopedilum philippinense": {
+    "classes": [
+     "alba",
+     "typical"
+    ],
+    "plants": {
+     "alba": 10,
+     "typical": 18
+    },
+    "ba_clip": 1.0,
+    "ba_hist": 0.9444444444444444,
+    "guess": 0.5
+   },
+   "Paphiopedilum venustum": {
+    "classes": [
+     "alba",
+     "typical"
+    ],
+    "plants": {
+     "alba": 28,
+     "typical": 17
+    },
+    "ba_clip": 0.9705882352941176,
+    "ba_hist": 0.89390756302521,
+    "guess": 0.5
+   },
+   "Phalaenopsis cornu-cervi": {
+    "classes": [
+     "typical",
+     "yellow"
+    ],
+    "plants": {
+     "typical": 19,
+     "yellow": 14
+    },
+    "ba_clip": 1.0,
+    "ba_hist": 1.0,
+    "guess": 0.5
+   },
+   "Phalaenopsis equestris": {
+    "classes": [
+     "alba",
+     "typical",
+     "yellow"
+    ],
+    "plants": {
+     "alba": 13,
+     "typical": 18,
+     "yellow": 6
+    },
+    "ba_clip": 0.8632478632478633,
+    "ba_hist": 0.8888888888888888,
+    "guess": 0.2
+   },
+   "Phalaenopsis hieroglyphica": {
+    "classes": [
+     "typical",
+     "yellow"
+    ],
+    "plants": {
+     "typical": 18,
+     "yellow": 5
+    },
+    "ba_clip": 1.0,
+    "ba_hist": 0.9722222222222222,
+    "guess": 0.5
+   },
+   "Phragmipedium besseae": {
+    "classes": [
+     "typical",
+     "yellow"
+    ],
+    "plants": {
+     "typical": 5,
+     "yellow": 6
+    },
+    "ba_clip": 1.0,
+    "ba_hist": 1.0,
+    "guess": 0.5
+   },
+   "Rhynchostylis gigantea": {
+    "classes": [
+     "alba",
+     "typical"
+    ],
+    "plants": {
+     "alba": 21,
+     "typical": 20
+    },
+    "ba_clip": 0.8630434782608696,
+    "ba_hist": 0.7347826086956522,
+    "guess": 0.5
+   },
+   "Stanhopea tigrina": {
+    "classes": [
+     "dark",
+     "typical"
+    ],
+    "plants": {
+     "dark": 12,
+     "typical": 16
+    },
+    "ba_clip": 1.0,
+    "ba_hist": 0.9615384615384616,
+    "guess": 0.5
+   },
+   "Vanda sanderiana": {
+    "classes": [
+     "alba",
+     "typical"
+    ],
+    "plants": {
+     "alba": 8,
+     "typical": 18
+    },
+    "ba_clip": 1.0,
+    "ba_hist": 1.0,
+    "guess": 0.5
+   },
+   "Vanda tricolor": {
+    "classes": [
+     "suave",
+     "typical"
+    ],
+    "plants": {
+     "suave": 12,
+     "typical": 9
+    },
+    "ba_clip": 0.9027777777777777,
+    "ba_hist": 0.7222222222222222,
+    "guess": 0.5
+   }
+  }
+ },
+ "test3_shared": {
+  "classes": [
+   "alba",
+   "coerulea",
+   "concolor",
+   "dark",
+   "flammea",
+   "green",
+   "pattern",
+   "pink",
+   "rubra",
+   "semialba",
+   "suave",
+   "typical",
+   "yellow"
+  ],
+  "guess": 0.07692307692307693,
+  "mean_ba_loso": 0.5738475261902208,
+  "ci": [
+   0.5457160502961788,
+   0.5983795104511285
+  ],
+  "verdict": "SHARED",
+  "species": {
+   "Bifrenaria harrisoniae": 0.45833333333333337,
+   "Cattleya coccinea": 0.6092436974789917,
+   "Cattleya intermedia": 0.26789045842217485,
+   "Cattleya jenmanii": 0.5384615384615384,
+   "Cattleya jongheana": 0.4930555555555556,
+   "Cattleya labiata": 0.23076923076923078,
+   "Cattleya tenebrosa": 0.375,
+   "Cattleya warneri": 0.7037037037037037,
+   "Dendrobium anosmum": 0.5714285714285714,
+   "Dendrobium bracteosum": 0.7013888888888888,
+   "Encyclia cordigera": 0.4444444444444444,
+   "Encyclia tampensis": 0.02631578947368421,
+   "Epidendrum stamfordianum": 0.7061403508771931,
+   "Guarianthe skinneri": 0.5486111111111112,
+   "Laelia anceps": 0.7395833333333333,
+   "Laelia rubescens": 0.5625,
+   "Lycaste virginalis": 0.5897435897435898,
+   "Masdevallia coccinea": 0.8636363636363636,
+   "Paphiopedilum delenatii": 0.393939393939394,
+   "Paphiopedilum haynaldianum": 0.7352941176470589,
+   "Paphiopedilum philippinense": 0.7388888888888889,
+   "Paphiopedilum venustum": 0.058823529411764705,
+   "Phalaenopsis cornu-cervi": 0.868421052631579,
+   "Phalaenopsis equestris": 0.5413105413105412,
+   "Phalaenopsis hieroglyphica": 0.8293650793650793,
+   "Phragmipedium besseae": 0.9,
+   "Rhynchostylis gigantea": 0.7880434782608696,
+   "Stanhopea tigrina": 0.5144230769230769,
+   "Vanda sanderiana": 0.9722222222222222,
+   "Vanda tricolor": 0.4444444444444444
+  }
+ }
+}
