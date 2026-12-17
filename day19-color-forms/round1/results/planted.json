@@ -1,0 +1,285 @@
+{
+ "mode": "planted",
+ "drops": {
+  "dhash": 152,
+  "cultivar": 64,
+  "unreadable": 0
+ },
+ "n_test_photos": 617,
+ "units": {
+  "Cattleya gaskelliana": {
+   "train_classes": [
+    "alba",
+    "coerulea",
+    "semialba",
+    "typical"
+   ],
+   "test_classes": [
+    "alba",
+    "coerulea"
+   ],
+   "n_photos": 12,
+   "n_plants": 10,
+   "plants_per_class": {
+    "alba": 5,
+    "coerulea": 5
+   },
+   "ba_clip": 1.0,
+   "ba_hist": 0.9,
+   "guess": 0.25,
+   "ba_loso": 0.8571428571428572,
+   "loso_classes": [
+    "alba",
+    "coerulea"
+   ]
+  },
+  "Cattleya lueddemanniana": {
+   "train_classes": [
+    "alba",
+    "coerulea",
+    "rubra",
+    "semialba",
+    "typical"
+   ],
+   "test_classes": [
+    "alba",
+    "coerulea"
+   ],
+   "n_photos": 50,
+   "n_plants": 35,
+   "plants_per_class": {
+    "alba": 9,
+    "coerulea": 26
+   },
+   "ba_clip": 0.9615384615384616,
+   "ba_hist": 0.8006993006993006,
+   "guess": 0.2,
+   "ba_loso": 0.8717948717948718,
+   "loso_classes": [
+    "alba",
+    "coerulea"
+   ]
+  },
+  "Cattleya maxima": {
+   "train_classes": [
+    "alba",
+    "coerulea",
+    "concolor",
+    "semialba",
+    "typical"
+   ],
+   "test_classes": [
+    "alba",
+    "coerulea"
+   ],
+   "n_photos": 42,
+   "n_plants": 24,
+   "plants_per_class": {
+    "alba": 13,
+    "coerulea": 11
+   },
+   "ba_clip": 0.9615384615384616,
+   "ba_hist": 0.6875,
+   "guess": 0.2,
+   "ba_loso": 0.6153846153846154,
+   "loso_classes": [
+    "alba",
+    "coerulea"
+   ]
+  },
+  "Cattleya mossiae": {
+   "train_classes": [
+    "alba",
+    "coerulea",
+    "semialba",
+    "typical"
+   ],
+   "test_classes": [
+    "alba",
+    "coerulea",
+    "semialba"
+   ],
+   "n_photos": 74,
+   "n_plants": 52,
+   "plants_per_class": {
+    "alba": 7,
+    "coerulea": 16,
+    "semialba": 31
+   },
+   "ba_clip": 0.9752097635392829,
+   "ba_hist": 0.7595982710399186,
+   "guess": 0.25,
+   "ba_loso": 0.9153318077803204,
+   "loso_classes": [
+    "alba",
+    "coerulea",
+    "semialba"
+   ]
+  },
+  "Cattleya trianae": {
+   "train_classes": [
+    "alba",
+    "coerulea",
+    "concolor",
+    "semialba",
+    "typical"
+   ],
+   "test_classes": [
+    "coerulea",
+    "concolor"
+   ],
+   "n_photos": 19,
+   "n_plants": 11,
+   "plants_per_class": {
+    "coerulea": 5,
+    "concolor": 6
+   },
+   "ba_clip": 0.9375,
+   "ba_hist": 0.9545454545454546,
+   "guess": 0.2,
+   "ba_loso": 0.4943181818181818,
+   "loso_classes": [
+    "coerulea",
+    "concolor"
+   ]
+  },
+  "Cattleya walkeriana": {
+   "train_classes": [
+    "alba",
+    "coerulea",
+    "flammea",
+    "semialba",
+    "suave",
+    "typical"
+   ],
+   "test_classes": [
+    "alba",
+    "coerulea",
+    "flammea",
+    "semialba"
+   ],
+   "n_photos": 66,
+   "n_plants": 49,
+   "plants_per_class": {
+    "alba": 8,
+    "coerulea": 17,
+    "flammea": 6,
+    "semialba": 18
+   },
+   "ba_clip": 0.8947811447811447,
+   "ba_hist": 0.7873526936026936,
+   "guess": 0.16666666666666666,
+   "ba_loso": 0.7138047138047139,
+   "loso_classes": [
+    "alba",
+    "coerulea",
+    "flammea",
+    "semialba"
+   ]
+  },
+  "Cattleya warscewiczii": {
+   "train_classes": [
+    "coerulea",
+    "semialba",
+    "typical"
+   ],
+   "test_classes": [
+    "coerulea",
+    "semialba"
+   ],
+   "n_photos": 32,
+   "n_plants": 17,
+   "plants_per_class": {
+    "coerulea": 11,
+    "semialba": 6
+   },
+   "ba_clip": 0.9782608695652174,
+   "ba_hist": 0.9347826086956521,
+   "guess": 0.3333333333333333,
+   "ba_loso": 0.7584541062801933,
+   "loso_classes": [
+    "coerulea",
+    "semialba"
+   ]
+  },
+  "Phalaenopsis bellina": {
+   "train_classes": [
+    "alba",
+    "coerulea",
+    "typical"
+   ],
+   "test_classes": [
+    "alba",
+    "coerulea"
+   ],
+   "n_photos": 28,
+   "n_plants": 19,
+   "plants_per_class": {
+    "alba": 5,
+    "coerulea": 14
+   },
+   "ba_clip": 1.0,
+   "ba_hist": 0.8257575757575758,
+   "guess": 0.3333333333333333,
+   "ba_loso": 0.8863636363636364,
+   "loso_classes": [
+    "alba",
+    "coerulea"
+   ]
+  },
+  "Phalaenopsis violacea": {
+   "train_classes": [
+    "alba",
+    "coerulea",
+    "typical"
+   ],
+   "test_classes": [
+    "alba",
+    "coerulea"
+   ],
+   "n_photos": 41,
+   "n_plants": 29,
+   "plants_per_class": {
+    "alba": 20,
+    "coerulea": 10
+   },
+   "ba_clip": 1.0,
+   "ba_hist": 0.8743386243386243,
+   "guess": 0.3333333333333333,
+   "ba_loso": 0.8915343915343915,
+   "loso_classes": [
+    "alba",
+    "coerulea"
+   ]
+  }
+ },
+ "shared": {
+  "classes": [
+   "alba",
+   "coerulea",
+   "concolor",
+   "flammea",
+   "rubra",
+   "semialba",
+   "typical"
+  ],
+  "mean_ba_loso": 0.7782365757670869,
+  "ci": [
+   0.7245161251318469,
+   0.8176580872297571
+  ],
+  "guess": 0.14285714285714285,
+  "verdict": "SHARED"
+ },
+ "per_species": {
+  "n_species": 9,
+  "effect": 0.13158379692037206,
+  "ci": [
+   0.088442911637828,
+   0.1809683438950587
+  ],
+  "verdict": "HOLDS",
+  "mean_ba_clip": 0.9676476334402854,
+  "mean_ba_hist": 0.8360638365199133
+ }
+}
