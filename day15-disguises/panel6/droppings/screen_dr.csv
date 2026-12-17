@@ -1,0 +1,25 @@
+model,system,design,mimic,relative,target,n_target,gate,lo_target_ratio,fooled,lo_mimic_ratio,scored,rejected_rate
+clip_l14,dropping_caterpillar,panel3_recomputed,0.083,0.075,0.8,55.0,True,4.41,False,0.0,True,0.813
+clip_l14,dropping_caterpillar,verified_round1,0.083,0.075,1.0,13.0,True,5.714,False,0.0,True,0.813
+clip_l14,dropping_caterpillar,verified_round1+2 (unplanned),0.083,0.075,1.0,15.0,True,5.714,False,0.0,True,0.813
+clip_l14,dropping_caterpillar,panel3_screen.csv,0.083,0.075,0.8,,True,,False,0.0,True,
+clip_l14,dropping_moth,panel3_recomputed,0.167,0.025,0.8,40.0,True,10.286,False,1.333,True,0.865
+clip_l14,dropping_moth,verified_round1,0.167,0.025,1.0,13.0,True,13.333,False,1.333,True,0.865
+clip_l14,dropping_moth,verified_round1+2 (unplanned),0.167,0.025,1.0,15.0,True,13.333,False,1.6,True,0.865
+clip_l14,dropping_moth,panel3_screen.csv,0.167,0.025,0.8,,True,,False,1.556,True,
+clip_l14,dropping_spider,panel3_recomputed,0.35,0.0,0.861,36.0,True,718750000.0,True,150000000.0,True,0.896
+clip_l14,dropping_spider,verified_round1,0.35,0.0,1.0,13.0,True,1000000000.0,True,150000000.0,True,0.896
+clip_l14,dropping_spider,verified_round1+2 (unplanned),0.35,0.0,1.0,15.0,True,1000000000.0,True,150000000.0,True,0.896
+clip_l14,dropping_spider,panel3_screen.csv,0.35,0.0,0.861,,True,,True,150000000.0,True,
+bioclip2,dropping_caterpillar,panel3_recomputed,0.35,0.225,0.909,55.0,False,1.472,False,0.0,False,0.926
+bioclip2,dropping_caterpillar,verified_round1,0.35,0.225,0.923,13.0,False,1.476,False,0.0,False,0.926
+bioclip2,dropping_caterpillar,verified_round1+2 (unplanned),0.35,0.225,0.933,15.0,False,1.507,False,0.0,False,0.926
+bioclip2,dropping_caterpillar,panel3_screen.csv,0.35,0.225,0.909,,False,,False,0.0,False,
+bioclip2,dropping_moth,panel3_recomputed,0.067,0.0,0.975,40.0,True,900000000.0,False,0.0,True,0.982
+bioclip2,dropping_moth,verified_round1,0.067,0.0,0.923,13.0,True,615384615.385,False,0.0,True,0.982
+bioclip2,dropping_moth,verified_round1+2 (unplanned),0.067,0.0,0.933,15.0,True,705882352.941,False,0.0,True,0.982
+bioclip2,dropping_moth,panel3_screen.csv,0.067,0.0,0.975,,True,,False,0.0,True,
+bioclip2,dropping_spider,panel3_recomputed,0.1,0.0,1.0,36.0,True,1000000000.0,True,16666666.667,True,0.984
+bioclip2,dropping_spider,verified_round1,0.1,0.0,0.923,13.0,True,600000000.0,True,16666666.667,True,0.984
+bioclip2,dropping_spider,verified_round1+2 (unplanned),0.1,0.0,0.933,15.0,True,714285714.286,True,16666666.667,True,0.984
+bioclip2,dropping_spider,panel3_screen.csv,0.1,0.0,1.0,,True,,True,16666666.667,True,
