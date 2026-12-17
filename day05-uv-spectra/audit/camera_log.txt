@@ -1,0 +1,6 @@
+held-out r (ridge, 3 channels): CIE_XYZ | Nikon 5100 (NPL) | Sigma SDMerill (NPL)
+savanna         0.242 | 0.250 | 0.235
+FReD            0.204 | 0.206 | 0.227
+Ishii           0.435 | 0.466 | 0.465
+Dorin+Shrestha  0.409 | 0.421 | 0.416
+Dryad           0.514 | 0.525 | 0.525

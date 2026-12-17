@@ -16,4 +16,10 @@ Video: [`../day15-disguises/video/1_masquerade.mp4`](../day15-disguises/video/1_
 Disguised vs relatives; all fooled. Data, scripts, methods and the other 7 masquerades: `../day15-disguises/panel3/`
 and its [README](../day15-disguises/README.md).
 
+## Known issues
+
+- "Fooled" here means the object label beat a broad word for the animal ("insect", "spider"). With the animal's own
+  name also offered ([day 18](../day18-correction/)), CLIP names stick insects 93% of the time (0% "twig") and BioCLIP 2
+  is fooled by none; CLIP still calls inchworms, dead-leaf mantises and bird-dropping spiders the object 12-19% vs 0%.
+
 Code and analysis written by Claude (Anthropic) in Claude Code, directed and checked by Jaret Arnold.

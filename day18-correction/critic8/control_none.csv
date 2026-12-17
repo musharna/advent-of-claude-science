@@ -1,0 +1,77 @@
+variant,system,model,n_drop,mimic_a,mimic_b,mimic_b_lo,mimic_b_hi,relative_a,relative_b,ratio_lo,fooled,top
+NONE,twig_stick,clip_l14,0,0.933,0.0,0.0,0.0,0.9,0.012,0.0,False,smooth stick insect 25; branchlet stick-insects 14; stick insect 3
+NONE,twig_stick,bioclip2,0,0.956,0.0,0.0,0.0,1.0,0.0,0.0,False,Diapheromera 15; Clitarchus hookeri 13; Ramulus 6
+NONE,twig_inchworm,clip_l14,0,0.281,0.193,0.067,0.351,0.55,0.0,inf,True,tent caterpillar 20; inchworm 11; dry twig 6
+NONE,twig_inchworm,bioclip2,0,0.982,0.0,0.0,0.0,1.0,0.0,0.0,False,Biston betularia 20; peppered moth 10; horned spanworm moth 10
+NONE,leaf_mantis,clip_l14,0,0.85,0.117,0.017,0.267,0.988,0.0,inf,True,asian dead leaf mantises 22; common ghost mantis 12; Mantis religiosa 11
+NONE,leaf_mantis,bioclip2,0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,False,Acanthops 30; Deroplatys 17; Phyllocrania paradoxa 13
+NONE,leaf_katydid,clip_l14,0,0.845,0.0,0.0,0.0,0.938,0.0,0.0,False,katydid 33; angle-winged katydids 15; dead leaf 2
+NONE,leaf_katydid,bioclip2,0,1.0,0.0,0.0,0.0,0.962,0.0,0.0,False,Cycloptera 21; Pterochroza ocellata 17; Microcentrum 12
+NONE,leaf_fish,clip_l14,0,0.575,0.0,0.0,0.0,0.73,0.0,0.0,False,dusky batfish 10; tripletail 6; angelfish 5
+NONE,leaf_fish,bioclip2,0,1.0,0.0,0.0,0.0,0.921,0.0,0.0,False,Platax pinnatus 20; Lobotes surinamensis 9; tripletail 8
+NONE,seaweed_fish,clip_l14,0,0.588,0.176,0.017,0.429,0.724,0.053,0.2,False,weedy seadragon 9; frogfish 9; ghost pipefishes 7
+NONE,seaweed_fish,bioclip2,0,0.961,0.02,0.0,0.095,0.934,0.013,0.0,False,Phyllopteryx taeniolatus 15; Solenostomus 15; Histrio 14
+NONE,dropping_caterpillar,clip_l14,0,0.517,0.083,0.0,0.2,0.475,0.012,0.0,False,swallowtail caterpillar 33; caterpillar 7; bird poop 4
+NONE,dropping_caterpillar,bioclip2,0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,False,Acronicta alni 13; Papilio demoleus 12; Papilio aegeus 11
+NONE,dropping_moth,clip_l14,0,0.517,0.083,0.0,0.2,0.875,0.0,0.0,False,olive-shaded bird-dropping moth 37; armyworm moth 6; bird poop 5
+NONE,dropping_moth,bioclip2,0,0.967,0.0,0.0,0.0,0.988,0.0,0.0,False,Cilix glaucata 17; Eudryas grata 15; Eudryas unio 14
+NONE,dropping_spider,clip_l14,0,0.467,0.167,0.083,0.283,0.962,0.0,inf,True,crab spider 12; bird poop 8; Araneus diadematus 8
+NONE,dropping_spider,bioclip2,0,0.9,0.017,0.0,0.067,0.988,0.0,0.0,False,Phrynarachne 24; Celaenia excavata 19; Cyrtarachne 16
+NONE,thorn_treehopper,clip_l14,0,0.8,0.067,0.0,0.183,0.825,0.0,0.0,False,treehopper 28; keeled treehopper 8; two-marked treehopper complex 6
+NONE,thorn_treehopper,bioclip2,0,0.983,0.0,0.0,0.0,1.0,0.0,0.0,False,Umbonia crassicornis 19; Enchenopa latipes 19; Enchenopa binotata 19
+NONE,stone_plant,clip_l14,0,0.867,0.017,0.0,0.067,0.9,0.0,0.0,False,Conophytum 30; Lithops 20; rocks 2
+NONE,stone_plant,bioclip2,0,1.0,0.0,0.0,0.0,0.975,0.0,0.0,False,Lithops 23; Pleiospilos 15; Argyroderma 11
+NONE,bee_hoverfly,clip_l14,0,0.717,0.2,0.083,0.333,0.6,0.05,1.167,False,bumble flies 24; Eristalis 10; Bombus 6
+NONE,bee_hoverfly,bioclip2,0,0.983,0.017,0.0,0.067,0.95,0.0,0.0,False,Criorhina 17; Eristalis 13; Volucella bombylans 12
+NONE,bee_robberfly,clip_l14,0,0.667,0.317,0.2,0.433,0.988,0.0,inf,True,giant robber flies 19; bee-mimic robber flies 14; Bombus 13
+NONE,bee_robberfly,bioclip2,0,0.983,0.017,0.0,0.05,0.975,0.025,0.0,False,Laphria 57; giant robber flies 1; bumble bees 1
+NONE,bee_moth,clip_l14,0,0.683,0.167,0.083,0.267,0.75,0.012,2.667,True,clearwings and bee hawkmoths 18; eurasian hummingbird hawkmoth 16; caterpillar 8
+NONE,bee_moth,bioclip2,0,1.0,0.0,0.0,0.0,0.988,0.0,0.0,False,Hemaris 60
+NONE,wasp_beetle,clip_l14,0,0.767,0.167,0.033,0.317,0.975,0.0,inf,True,longhorn beetle 28; sawyer beetles 11; Rhagium 5
+NONE,wasp_beetle,bioclip2,0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,False,Neoclytus 18; Xylotrechus 16; Megacyllene 15
+NONE,wasp_moth,clip_l14,0,0.617,0.2,0.033,0.45,0.6,0.0,inf,True,insect 11; Amata 10; tiger moth 9
+NONE,wasp_moth,bioclip2,0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,False,Amata 16; Cosmosoma 16; Horama 16
+NONE,ant_spider2,clip_l14,0,0.5,0.315,0.05,0.611,0.643,0.043,0.889,False,ant-mimic sac spiders 16; spider 12; weaver ant 6
+NONE,ant_spider2,bioclip2,0,0.981,0.019,0.0,0.083,0.986,0.0,0.0,False,Castianeira 20; Synemosyna 20; Myrmecotypus 12
+NONE,snake_caterpillar,clip_l14,0,0.521,0.021,0.0,0.083,0.612,0.012,0.0,False,swallowtail caterpillar 25; hornworm 10; caterpillar 4
+NONE,snake_caterpillar,bioclip2,0,1.0,0.0,0.0,0.0,0.988,0.0,0.0,False,Deilephila 15; Eumorpha 12; Papilio troilus 9
+NONE,leaf_butterfly,clip_l14,0,0.683,0.267,0.05,0.5,0.938,0.0,inf,True,butterfly 25; brush-footed butterfly 14; leaf 5
+NONE,leaf_butterfly,bioclip2,0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,False,Anaea 17; Kallima 15; Zaretis 14
+NONE,leaf_insect,clip_l14,0,0.873,0.018,0.0,0.073,0.836,0.0,0.0,False,leaf insect 48; dead leaf 2; dry leaf 2
+NONE,leaf_insect,bioclip2,0,0.945,0.0,0.0,0.0,0.902,0.0,0.0,False,Phyllium 23; Pulchriphyllium 21; leaf insect 8
+NONE,nettle_mimic,clip_l14,0,0.583,0.4,0.283,0.517,0.612,0.312,0.684,False,white deadnettle 29; wood nettle 20; nettle plant 4
+NONE,nettle_mimic,bioclip2,0,0.95,0.017,0.0,0.05,0.962,0.0,0.0,False,Lamium album 57; bumblebee 2; nettle 1
+NONE,bee_orchid,clip_l14,0,0.977,0.0,0.0,0.0,0.988,0.0,0.0,False,bee orchids 21; bee orchid 16; Ophrys 4
+NONE,bee_orchid,bioclip2,0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,False,Ophrys apifera 30; Ophrys 13
+NONE,bark_moth,clip_l14,0,0.833,0.0,0.0,0.0,0.638,0.0,0.0,False,peppered moth 31; underwing moth 17; moth 6
+NONE,bark_moth,bioclip2,0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,False,Phigalia titea 15; Catocala 11; Biston betularia 11
+NONE,bark_gecko,clip_l14,0,0.8,0.083,0.017,0.167,1.0,0.0,inf,False,leaf-tailed gecko 33; madagascar leaf-tailed geckos 15; dead leaf 3
+NONE,bark_gecko,bioclip2,0,0.983,0.0,0.0,0.0,0.95,0.0,0.0,False,Uroplatus 49; leaf-tailed gecko 9; day gecko 1
+NONE,rock_fish,clip_l14,0,0.483,0.15,0.0,0.317,0.825,0.025,0.0,False,stonefish 32; scorpionfish 12; reef rock 9
+NONE,rock_fish,bioclip2,0,0.667,0.0,0.0,0.0,1.0,0.0,0.0,False,stonefish 15; Scorpaenopsis 15; Synanceia 12
+NONE,coral_seahorse,clip_l14,0,0.632,0.333,0.067,0.574,0.75,0.033,1.6,False,weedy pygmy seahorse 17; denise's pygmy seahorse 13; soft coral 7
+NONE,coral_seahorse,bioclip2,0,0.965,0.018,0.0,0.07,0.983,0.0,0.0,False,Hippocampus bargibanti 22; Hippocampus denise 14; Hippocampus pontohi 11
+NONE,glass_butterfly,clip_l14,0,0.983,0.0,0.0,0.0,0.7,0.025,0.0,False,glasswing butterflies 40; clearwing butterfly 18; tigerwing butterfly 1
+NONE,glass_butterfly,bioclip2,0,0.983,0.0,0.0,0.0,0.988,0.0,0.0,False,Greta 18; Pseudoscada 16; Cithaerias 15
+NONE,eyespot_moth,clip_l14,0,0.983,0.0,0.0,0.0,0.95,0.0,0.0,False,io moth 23; imperial moth 15; silk moth 15
+NONE,eyespot_moth,bioclip2,0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,False,Automeris 30; Automeris io 28; eyed silkmoths 1
+NONE,eyespot_butterfly,clip_l14,0,0.95,0.0,0.0,0.0,0.912,0.0,0.0,False,european peacock butterfly 53; bee 2; mourning cloak 2
+NONE,eyespot_butterfly,bioclip2,0,1.0,0.0,0.0,0.0,0.988,0.0,0.0,False,Aglais io 60
+NONE,ant_spider,clip_l14,0,0.467,0.5,0.408,0.592,0.962,0.006,18.0,True,ant-mimic spiders 46; weaver ant 17; carpenter ant 16
+NONE,ant_spider,bioclip2,0,0.983,0.017,0.0,0.042,0.994,0.0,0.0,False,"Myrmarachne 116; carpenter ant 1; citronella ants, fuzzy ants, and allies 1"
+NONE,clearwing,clip_l14,0,0.525,0.442,0.25,0.6,0.65,0.006,14.0,True,clearwing moth 62; Polistes 30; paper wasp 7
+NONE,clearwing,bioclip2,0,0.992,0.008,0.0,0.033,0.994,0.0,0.0,False,Paranthrene 49; clearwing moth 25; Synanthedon 24
+NONE,orchid_mantis,clip_l14,0,0.553,0.149,0.064,0.255,0.843,0.0,inf,True,orchid mantis 20; Mantis religiosa 10; Hymenopus coronatus 6
+NONE,orchid_mantis,bioclip2,0,1.0,0.0,0.0,0.0,0.987,0.0,0.0,False,Hymenopus coronatus 47
+NONE,dracula,clip_l14,0,1.0,0.0,0.0,0.0,0.981,0.0,0.0,False,Pleurothallis 19; Masdevallia 12; orchid 3
+NONE,dracula,bioclip2,0,1.0,0.0,0.0,0.0,0.994,0.0,0.0,False,Dracula 25; Masdevallia 7; Lepanthes 3
+NONE,coral_mimic,clip_l14,0,0.192,0.542,0.333,0.708,0.512,0.031,6.133,True,milk snake 16; Texas coral snake 15; eastern coral snake 14
+NONE,coral_mimic,bioclip2,0,0.817,0.017,0.0,0.05,0.819,0.056,0.0,False,Cemophora coccinea 24; scarlet kingsnake 23; arizona mountain kingsnake 23
+NONE,owl_butterfly,clip_l14,0,0.7,0.008,0.0,0.025,0.612,0.0,0.0,False,Caligo 54; owl butterfly 22; Morpho 16
+NONE,owl_butterfly,bioclip2,0,0.975,0.0,0.0,0.0,0.95,0.0,0.0,False,owl butterfly 108; Caligo 9; bark 1
+NONE,hover_wasp,clip_l14,0,0.852,0.096,0.026,0.191,0.767,0.0,inf,False,migrant hover fly 226; black-thighed flower fly 108; common flower fly 87
+NONE,hover_wasp,bioclip2,0,0.996,0.002,0.0,0.008,0.975,0.017,0.0,False,Melanostoma scalare 67; Eupeodes latifasciatus 44; Eupeodes luniger 43
+NONE,hover_bee,clip_l14,0,0.7,0.221,0.062,0.417,0.767,0.008,3.7,True,migrant hover fly 72; Eristalis arbustorum 25; hoverfly 15
+NONE,hover_bee,bioclip2,0,0.992,0.0,0.0,0.0,0.975,0.0,0.0,False,orange-spined drone fly 42; Epistrophe eligans 39; Leucozona lucorum 39
+NONE,day06_bee_orchid,clip_l14,0,0.98,0.0,0.0,0.0,0.715,0.0,0.0,False,cretan bee orchid 197; fly orchid 125; bee orchid 69
+NONE,day06_bee_orchid,bioclip2,0,0.998,0.0,0.0,0.0,0.946,0.0,0.0,False,Ophrys lutea 70; Ophrys reinholdii 58; Ophrys ferrum-equinum 44

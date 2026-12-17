@@ -1,0 +1,7 @@
+FReD leave-one-family-out xyz_ridge: r = 0.239
+FReD leave-one-family-out spec_ridge: r = 0.538
+FReD 10 family folds xyz_ridge : r = 0.248
+FReD 10 family folds xyz_cubic : r = 0.418
+FReD 10 family folds xyz_hgb   : r = 0.370
+FReD 10 family folds spec_ridge: r = 0.538
+aborting: walltime guard

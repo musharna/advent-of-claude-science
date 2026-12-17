@@ -1,0 +1,31 @@
+fold 4
+{
+ "orig": {
+  "white_before": 0.435,
+  "white_after": 0.717,
+  "white_gain": 0.283,
+  "by_species": {
+   "Buteo jamaicensis": [
+    0.43,
+    0.72
+   ]
+  },
+  "normal_before": 0.8242,
+  "normal_after": 0.7642,
+  "n_normal": 1183
+ },
+ "mask": {
+  "white_before": 0.522,
+  "white_after": 0.717,
+  "white_gain": 0.196,
+  "by_species": {
+   "Buteo jamaicensis": [
+    0.52,
+    0.72
+   ]
+  },
+  "normal_before": 0.8292,
+  "normal_after": 0.7675,
+  "n_normal": 1183
+ }
+}

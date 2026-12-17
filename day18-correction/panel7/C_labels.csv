@@ -1,0 +1,269 @@
+model,group,label,category,n,share
+clip_l14,"disguised, masquerade+crypsis (panel3/4 animal systems)",leaf insect,animal,61,0.063
+clip_l14,"disguised, masquerade+crypsis (panel3/4 animal systems)",stick insect,animal,56,0.058
+clip_l14,"disguised, masquerade+crypsis (panel3/4 animal systems)",silk moth,animal,48,0.05
+clip_l14,"disguised, masquerade+crypsis (panel3/4 animal systems)",leaf-tailed gecko,animal,45,0.046
+clip_l14,"disguised, masquerade+crypsis (panel3/4 animal systems)",treehopper,animal,40,0.041
+clip_l14,"disguised, masquerade+crypsis (panel3/4 animal systems)",clearwing butterfly,animal,40,0.041
+clip_l14,"disguised, masquerade+crypsis (panel3/4 animal systems)",swallowtail caterpillar,animal,39,0.04
+clip_l14,"disguised, masquerade+crypsis (panel3/4 animal systems)",red admiral butterfly,animal,39,0.04
+clip_l14,"disguised, masquerade+crypsis (panel3/4 animal systems)",underwing moth,animal,35,0.036
+clip_l14,"disguised, masquerade+crypsis (panel3/4 animal systems)",hooktip moth,animal,34,0.035
+clip_l14,"disguised, masquerade+crypsis (panel3/4 animal systems)",stonefish,animal,27,0.028
+clip_l14,"disguised, masquerade+crypsis (panel3/4 animal systems)",frogfish,animal,27,0.028
+clip_l14,"disguised, masquerade+crypsis (panel3/4 animal systems)",tent caterpillar,animal,23,0.024
+clip_l14,"disguised, masquerade+crypsis (panel3/4 animal systems)",pygmy seahorse,animal,22,0.023
+clip_l14,"disguised, masquerade+crypsis (panel3/4 animal systems)",moth,animal,21,0.022
+clip_l14,"relatives, masquerade+crypsis (panel3/4 animal systems)",grasshopper,animal,80,0.066
+clip_l14,"relatives, masquerade+crypsis (panel3/4 animal systems)",seahorse,animal,65,0.053
+clip_l14,"relatives, masquerade+crypsis (panel3/4 animal systems)",silk moth,animal,63,0.052
+clip_l14,"relatives, masquerade+crypsis (panel3/4 animal systems)",praying mantis,animal,61,0.05
+clip_l14,"relatives, masquerade+crypsis (panel3/4 animal systems)",tent caterpillar,animal,59,0.048
+clip_l14,"relatives, masquerade+crypsis (panel3/4 animal systems)",hooktip moth,animal,57,0.047
+clip_l14,"relatives, masquerade+crypsis (panel3/4 animal systems)",dagger moth caterpillar,animal,52,0.043
+clip_l14,"relatives, masquerade+crypsis (panel3/4 animal systems)",orb weaver,animal,52,0.043
+clip_l14,"relatives, masquerade+crypsis (panel3/4 animal systems)",tigerwing butterfly,animal,50,0.041
+clip_l14,"relatives, masquerade+crypsis (panel3/4 animal systems)",red admiral butterfly,animal,45,0.037
+clip_l14,"relatives, masquerade+crypsis (panel3/4 animal systems)",monarch caterpillar,animal,38,0.031
+clip_l14,"relatives, masquerade+crypsis (panel3/4 animal systems)",underwing moth,animal,33,0.027
+clip_l14,"relatives, masquerade+crypsis (panel3/4 animal systems)",leafhopper,animal,32,0.026
+clip_l14,"relatives, masquerade+crypsis (panel3/4 animal systems)",treehopper,animal,32,0.026
+clip_l14,"relatives, masquerade+crypsis (panel3/4 animal systems)",moth,animal,32,0.026
+clip_l14,"disguised, Batesian mimics (panel2 animal systems)",clearwing butterfly,animal,67,0.13
+clip_l14,"disguised, Batesian mimics (panel2 animal systems)",leaf insect,animal,45,0.087
+clip_l14,"disguised, Batesian mimics (panel2 animal systems)",longhorn beetle,animal,38,0.074
+clip_l14,"disguised, Batesian mimics (panel2 animal systems)",bumblebee,animal,36,0.07
+clip_l14,"disguised, Batesian mimics (panel2 animal systems)",swallowtail caterpillar,animal,28,0.054
+clip_l14,"disguised, Batesian mimics (panel2 animal systems)",robber fly,animal,24,0.046
+clip_l14,"disguised, Batesian mimics (panel2 animal systems)",bee,animal,23,0.044
+clip_l14,"disguised, Batesian mimics (panel2 animal systems)",hoverfly,animal,20,0.039
+clip_l14,"disguised, Batesian mimics (panel2 animal systems)",worker ant,animal,16,0.031
+clip_l14,"disguised, Batesian mimics (panel2 animal systems)",hawk moth,animal,15,0.029
+clip_l14,"disguised, Batesian mimics (panel2 animal systems)",hornworm,animal,15,0.029
+clip_l14,"disguised, Batesian mimics (panel2 animal systems)",butterfly,animal,13,0.025
+clip_l14,"disguised, Batesian mimics (panel2 animal systems)",southern black widow,animal,12,0.023
+clip_l14,"disguised, Batesian mimics (panel2 animal systems)",wasp,animal,12,0.023
+clip_l14,"disguised, Batesian mimics (panel2 animal systems)",ant,animal,10,0.019
+clip_l14,"relatives, Batesian mimics (panel2 animal systems)",robber fly,animal,68,0.098
+clip_l14,"relatives, Batesian mimics (panel2 animal systems)",hornworm,animal,65,0.094
+clip_l14,"relatives, Batesian mimics (panel2 animal systems)",longhorn beetle,animal,50,0.072
+clip_l14,"relatives, Batesian mimics (panel2 animal systems)",stick insect,animal,49,0.071
+clip_l14,"relatives, Batesian mimics (panel2 animal systems)",hawk moth,animal,47,0.068
+clip_l14,"relatives, Batesian mimics (panel2 animal systems)",blow fly,animal,42,0.061
+clip_l14,"relatives, Batesian mimics (panel2 animal systems)",swallowtail caterpillar,animal,33,0.048
+clip_l14,"relatives, Batesian mimics (panel2 animal systems)",dagger moth caterpillar,animal,24,0.035
+clip_l14,"relatives, Batesian mimics (panel2 animal systems)",butterfly,animal,21,0.03
+clip_l14,"relatives, Batesian mimics (panel2 animal systems)",jumping spider,animal,21,0.03
+clip_l14,"relatives, Batesian mimics (panel2 animal systems)",flesh fly,animal,21,0.03
+clip_l14,"relatives, Batesian mimics (panel2 animal systems)",moth,animal,19,0.027
+clip_l14,"relatives, Batesian mimics (panel2 animal systems)",red admiral butterfly,animal,16,0.023
+clip_l14,"relatives, Batesian mimics (panel2 animal systems)",clearwing butterfly,animal,14,0.02
+clip_l14,"relatives, Batesian mimics (panel2 animal systems)",fly,animal,14,0.02
+clip_l14,"disguised, plant systems (stone_plant, bee_orchid, nettle_mimic)",orchid,plant,39,0.239
+clip_l14,"disguised, plant systems (stone_plant, bee_orchid, nettle_mimic)",succulent,plant,31,0.19
+clip_l14,"disguised, plant systems (stone_plant, bee_orchid, nettle_mimic)",nettle plant,plant,28,0.172
+clip_l14,"disguised, plant systems (stone_plant, bee_orchid, nettle_mimic)",dead-nettle,plant,28,0.172
+clip_l14,"disguised, plant systems (stone_plant, bee_orchid, nettle_mimic)",rocks,object,8,0.049
+clip_l14,"disguised, plant systems (stone_plant, bee_orchid, nettle_mimic)",earth star fungus,plant,4,0.025
+clip_l14,"disguised, plant systems (stone_plant, bee_orchid, nettle_mimic)",mint family plant,plant,4,0.025
+clip_l14,"disguised, plant systems (stone_plant, bee_orchid, nettle_mimic)",green leaves,plant,2,0.012
+clip_l14,"disguised, plant systems (stone_plant, bee_orchid, nettle_mimic)",Granny Smith apple,object,2,0.012
+clip_l14,"disguised, plant systems (stone_plant, bee_orchid, nettle_mimic)",ice plant,plant,2,0.012
+clip_l14,"disguised, plant systems (stone_plant, bee_orchid, nettle_mimic)",yellow lady's slipper,plant,1,0.006
+clip_l14,"disguised, plant systems (stone_plant, bee_orchid, nettle_mimic)",stinging nettle,plant,1,0.006
+clip_l14,"disguised, plant systems (stone_plant, bee_orchid, nettle_mimic)",bumblebee,animal,1,0.006
+clip_l14,"disguised, plant systems (stone_plant, bee_orchid, nettle_mimic)",pebble,object,1,0.006
+clip_l14,"disguised, plant systems (stone_plant, bee_orchid, nettle_mimic)",brain coral,animal,1,0.006
+clip_l14,"relatives, plant systems",orchid,plant,71,0.296
+clip_l14,"relatives, plant systems",ice plant,plant,52,0.217
+clip_l14,"relatives, plant systems",mint family plant,plant,21,0.088
+clip_l14,"relatives, plant systems",dead-nettle,plant,21,0.088
+clip_l14,"relatives, plant systems",flowering plant,plant,17,0.071
+clip_l14,"relatives, plant systems",nettle plant,plant,13,0.054
+clip_l14,"relatives, plant systems",flower,plant,10,0.042
+clip_l14,"relatives, plant systems",plant,plant,5,0.021
+clip_l14,"relatives, plant systems",green leaf,plant,3,0.012
+clip_l14,"relatives, plant systems",succulent,plant,3,0.012
+clip_l14,"relatives, plant systems",daisy,plant,3,0.012
+clip_l14,"relatives, plant systems",yellow lady's slipper,plant,2,0.008
+clip_l14,"relatives, plant systems",green leaves,plant,2,0.008
+clip_l14,"relatives, plant systems",algae,plant,1,0.004
+clip_l14,"relatives, plant systems",promontory,object,1,0.004
+clip_l14,objects (test B pool),tree bark,plant,63,0.062
+clip_l14,objects (test B pool),seaweed,plant,52,0.051
+clip_l14,objects (test B pool),green leaves,plant,48,0.047
+clip_l14,objects (test B pool),tree trunk,plant,44,0.043
+clip_l14,objects (test B pool),dead leaf,plant,41,0.04
+clip_l14,objects (test B pool),sea fan,animal,39,0.038
+clip_l14,objects (test B pool),leaves,plant,34,0.033
+clip_l14,objects (test B pool),bark,plant,30,0.029
+clip_l14,objects (test B pool),leaf litter,plant,25,0.025
+clip_l14,objects (test B pool),rocks,object,23,0.023
+clip_l14,objects (test B pool),kelp,plant,22,0.022
+clip_l14,objects (test B pool),foliage,plant,22,0.022
+clip_l14,objects (test B pool),dry leaf,plant,20,0.02
+clip_l14,objects (test B pool),branch,plant,20,0.02
+clip_l14,objects (test B pool),twig,plant,16,0.016
+clip_l14,system ant_spider2 disguised,worker ant 15; southern black widow 12; orb weaver 7,,54,
+clip_l14,system bee_hoverfly disguised,hoverfly 20; bee 15; bumblebee 13,,60,
+clip_l14,system bee_moth disguised,clearwing butterfly 24; hawk moth 14; hornworm 5,,60,
+clip_l14,system bee_orchid disguised,orchid 39; green leaves 2; nettle plant 1,,43,
+clip_l14,system bee_robberfly disguised,robber fly 23; bumblebee 20; bee 5,,60,
+clip_l14,system leaf_butterfly disguised,butterfly 13; brush-footed butterfly 9; gossamer-winged butterfly 8,,60,
+clip_l14,system leaf_insect disguised,leaf insect 39; katydid 5; dry leaf 2,,55,
+clip_l14,system nettle_mimic disguised,dead-nettle 28; nettle plant 27; mint family plant 3,,60,
+clip_l14,system snake_caterpillar disguised,swallowtail caterpillar 22; hornworm 10; tent caterpillar 4,,48,
+clip_l14,system wasp_beetle disguised,longhorn beetle 38; wasp 7; ant 4,,60,
+clip_l14,system wasp_moth disguised,clearwing butterfly 41; dagger moth caterpillar 4; wasp 3,,60,
+clip_l14,system dropping_caterpillar disguised,swallowtail caterpillar 30; hornworm 7; bird poop 4,,60,
+clip_l14,system dropping_moth disguised,hooktip moth 12; underwing moth 10; moth 7,,60,
+clip_l14,system dropping_spider disguised,crab spider 14; orb weaver 5; sac spider 5,,60,
+clip_l14,system leaf_fish disguised,tripletail 8; batfish 7; angelfish 5,,40,
+clip_l14,system leaf_katydid disguised,leaf insect 32; katydid 11; stick insect 6,,58,
+clip_l14,system leaf_mantis disguised,leaf insect 21; stick insect 13; mantis 6,,60,
+clip_l14,system seaweed_fish disguised,sea dragon 14; frogfish 10; pipefish 6,,51,
+clip_l14,system stone_plant disguised,succulent 31; rocks 8; earth star fungus 4,,60,
+clip_l14,system thorn_treehopper disguised,treehopper 36; leafhopper 4; thorns 3,,60,
+clip_l14,system twig_inchworm disguised,tent caterpillar 18; inchworm 8; dry twig 6,,57,
+clip_l14,system twig_stick disguised,stick insect 33; praying mantis 4; leaf insect 2,,45,
+clip_l14,system bark_gecko disguised,leaf-tailed gecko 43; dead leaf 3; tree frog 3,,60,
+clip_l14,system bark_moth disguised,underwing moth 19; hooktip moth 17; moth 11,,60,
+clip_l14,system coral_seahorse disguised,pygmy seahorse 22; soft coral 10; sea fan 6,,57,
+clip_l14,system eyespot_butterfly disguised,red admiral butterfly 39; butterfly 16; bee 2,,60,
+clip_l14,system eyespot_moth disguised,silk moth 44; hooktip moth 5; owlet moth 4,,60,
+clip_l14,system glass_butterfly disguised,clearwing butterfly 39; gossamer-winged butterfly 14; brush-footed butterfly 2,,60,
+clip_l14,system rock_fish disguised,stonefish 23; frogfish 14; scorpionfish 9,,60,
+bioclip2,"disguised, masquerade+crypsis (panel3/4 animal systems)",leaf insect,animal,138,0.143
+bioclip2,"disguised, masquerade+crypsis (panel3/4 animal systems)",silk moth,animal,61,0.063
+bioclip2,"disguised, masquerade+crypsis (panel3/4 animal systems)",clearwing butterfly,animal,61,0.063
+bioclip2,"disguised, masquerade+crypsis (panel3/4 animal systems)",pygmy seahorse,animal,60,0.062
+bioclip2,"disguised, masquerade+crypsis (panel3/4 animal systems)",treehopper,animal,42,0.043
+bioclip2,"disguised, masquerade+crypsis (panel3/4 animal systems)",stick insect,animal,42,0.043
+bioclip2,"disguised, masquerade+crypsis (panel3/4 animal systems)",leaf-tailed gecko,animal,35,0.036
+bioclip2,"disguised, masquerade+crypsis (panel3/4 animal systems)",batfish,animal,33,0.034
+bioclip2,"disguised, masquerade+crypsis (panel3/4 animal systems)",butterfly,animal,33,0.034
+bioclip2,"disguised, masquerade+crypsis (panel3/4 animal systems)",swallowtail caterpillar,animal,33,0.034
+bioclip2,"disguised, masquerade+crypsis (panel3/4 animal systems)",geometer moth,animal,31,0.032
+bioclip2,"disguised, masquerade+crypsis (panel3/4 animal systems)",moth,animal,28,0.029
+bioclip2,"disguised, masquerade+crypsis (panel3/4 animal systems)",stonefish,animal,27,0.028
+bioclip2,"disguised, masquerade+crypsis (panel3/4 animal systems)",tripletail,animal,22,0.023
+bioclip2,"disguised, masquerade+crypsis (panel3/4 animal systems)",katydid,animal,22,0.023
+bioclip2,"relatives, masquerade+crypsis (panel3/4 animal systems)",tent caterpillar,animal,109,0.089
+bioclip2,"relatives, masquerade+crypsis (panel3/4 animal systems)",seahorse,animal,88,0.072
+bioclip2,"relatives, masquerade+crypsis (panel3/4 animal systems)",tigerwing butterfly,animal,77,0.063
+bioclip2,"relatives, masquerade+crypsis (panel3/4 animal systems)",orb weaver,animal,69,0.057
+bioclip2,"relatives, masquerade+crypsis (panel3/4 animal systems)",grasshopper,animal,67,0.055
+bioclip2,"relatives, masquerade+crypsis (panel3/4 animal systems)",silk moth,animal,64,0.053
+bioclip2,"relatives, masquerade+crypsis (panel3/4 animal systems)",katydid,animal,61,0.05
+bioclip2,"relatives, masquerade+crypsis (panel3/4 animal systems)",treehopper,animal,50,0.041
+bioclip2,"relatives, masquerade+crypsis (panel3/4 animal systems)",mantis,animal,49,0.04
+bioclip2,"relatives, masquerade+crypsis (panel3/4 animal systems)",knot,object,43,0.035
+bioclip2,"relatives, masquerade+crypsis (panel3/4 animal systems)",monarch butterfly,animal,40,0.033
+bioclip2,"relatives, masquerade+crypsis (panel3/4 animal systems)",lionfish,animal,38,0.031
+bioclip2,"relatives, masquerade+crypsis (panel3/4 animal systems)",butterfly,animal,31,0.025
+bioclip2,"relatives, masquerade+crypsis (panel3/4 animal systems)",swallowtail caterpillar,animal,29,0.024
+bioclip2,"relatives, masquerade+crypsis (panel3/4 animal systems)",red admiral butterfly,animal,25,0.021
+bioclip2,"disguised, Batesian mimics (panel2 animal systems)",leaf insect,animal,58,0.112
+bioclip2,"disguised, Batesian mimics (panel2 animal systems)",robber fly,animal,31,0.06
+bioclip2,"disguised, Batesian mimics (panel2 animal systems)",butterfly,animal,30,0.058
+bioclip2,"disguised, Batesian mimics (panel2 animal systems)",bumblebee,animal,28,0.054
+bioclip2,"disguised, Batesian mimics (panel2 animal systems)",Entlebucher Sennenhund,animal,25,0.048
+bioclip2,"disguised, Batesian mimics (panel2 animal systems)",clearwing butterfly,animal,24,0.046
+bioclip2,"disguised, Batesian mimics (panel2 animal systems)",monarch caterpillar,animal,22,0.043
+bioclip2,"disguised, Batesian mimics (panel2 animal systems)",hawk moth,animal,22,0.043
+bioclip2,"disguised, Batesian mimics (panel2 animal systems)",swallowtail caterpillar,animal,21,0.041
+bioclip2,"disguised, Batesian mimics (panel2 animal systems)",taxicab,object,19,0.037
+bioclip2,"disguised, Batesian mimics (panel2 animal systems)",cloak,object,15,0.029
+bioclip2,"disguised, Batesian mimics (panel2 animal systems)",longhorn beetle,animal,15,0.029
+bioclip2,"disguised, Batesian mimics (panel2 animal systems)",ant,animal,15,0.029
+bioclip2,"disguised, Batesian mimics (panel2 animal systems)",cricket insect,animal,11,0.021
+bioclip2,"disguised, Batesian mimics (panel2 animal systems)",crab spider,animal,9,0.017
+bioclip2,"relatives, Batesian mimics (panel2 animal systems)",hawk moth,animal,78,0.113
+bioclip2,"relatives, Batesian mimics (panel2 animal systems)",hornworm,animal,51,0.074
+bioclip2,"relatives, Batesian mimics (panel2 animal systems)",stick insect,animal,44,0.064
+bioclip2,"relatives, Batesian mimics (panel2 animal systems)",robber fly,animal,39,0.056
+bioclip2,"relatives, Batesian mimics (panel2 animal systems)",butterfly,animal,38,0.055
+bioclip2,"relatives, Batesian mimics (panel2 animal systems)",knot,object,36,0.052
+bioclip2,"relatives, Batesian mimics (panel2 animal systems)",swallowtail caterpillar,animal,30,0.043
+bioclip2,"relatives, Batesian mimics (panel2 animal systems)",tiger moth,animal,30,0.043
+bioclip2,"relatives, Batesian mimics (panel2 animal systems)",blow fly,animal,27,0.039
+bioclip2,"relatives, Batesian mimics (panel2 animal systems)",jumping spider,animal,25,0.036
+bioclip2,"relatives, Batesian mimics (panel2 animal systems)",house fly,animal,24,0.035
+bioclip2,"relatives, Batesian mimics (panel2 animal systems)",running crab spider,animal,24,0.035
+bioclip2,"relatives, Batesian mimics (panel2 animal systems)",flesh fly,animal,20,0.029
+bioclip2,"relatives, Batesian mimics (panel2 animal systems)",leaf insect,animal,19,0.027
+bioclip2,"relatives, Batesian mimics (panel2 animal systems)",silk moth,animal,15,0.022
+bioclip2,"disguised, plant systems (stone_plant, bee_orchid, nettle_mimic)",dead-nettle,plant,53,0.325
+bioclip2,"disguised, plant systems (stone_plant, bee_orchid, nettle_mimic)",reef rock,object,22,0.135
+bioclip2,"disguised, plant systems (stone_plant, bee_orchid, nettle_mimic)",orchid,plant,16,0.098
+bioclip2,"disguised, plant systems (stone_plant, bee_orchid, nettle_mimic)",crab spider,animal,16,0.098
+bioclip2,"disguised, plant systems (stone_plant, bee_orchid, nettle_mimic)",Pickelhaube,object,15,0.092
+bioclip2,"disguised, plant systems (stone_plant, bee_orchid, nettle_mimic)",succulent,plant,6,0.037
+bioclip2,"disguised, plant systems (stone_plant, bee_orchid, nettle_mimic)",ice plant,plant,5,0.031
+bioclip2,"disguised, plant systems (stone_plant, bee_orchid, nettle_mimic)",nettle,plant,5,0.031
+bioclip2,"disguised, plant systems (stone_plant, bee_orchid, nettle_mimic)",bird droppings,object,3,0.018
+bioclip2,"disguised, plant systems (stone_plant, bee_orchid, nettle_mimic)",odometer,object,3,0.018
+bioclip2,"disguised, plant systems (stone_plant, bee_orchid, nettle_mimic)",trilobite,animal,2,0.012
+bioclip2,"disguised, plant systems (stone_plant, bee_orchid, nettle_mimic)",bumblebee,animal,2,0.012
+bioclip2,"disguised, plant systems (stone_plant, bee_orchid, nettle_mimic)",banded gecko,animal,2,0.012
+bioclip2,"disguised, plant systems (stone_plant, bee_orchid, nettle_mimic)",European green lizard,animal,1,0.006
+bioclip2,"disguised, plant systems (stone_plant, bee_orchid, nettle_mimic)",nettle plant,plant,1,0.006
+bioclip2,"relatives, plant systems",ice plant,plant,69,0.288
+bioclip2,"relatives, plant systems",orchid,plant,49,0.204
+bioclip2,"relatives, plant systems",dead-nettle,plant,30,0.125
+bioclip2,"relatives, plant systems",mint family plant,plant,20,0.083
+bioclip2,"relatives, plant systems",bird droppings,object,10,0.042
+bioclip2,"relatives, plant systems",knot,object,10,0.042
+bioclip2,"relatives, plant systems",torch,object,4,0.017
+bioclip2,"relatives, plant systems",flagpole,object,4,0.017
+bioclip2,"relatives, plant systems",bassinet,object,4,0.017
+bioclip2,"relatives, plant systems",paintbrush,object,3,0.012
+bioclip2,"relatives, plant systems",taxicab,object,3,0.012
+bioclip2,"relatives, plant systems",marimba,object,2,0.008
+bioclip2,"relatives, plant systems",drumstick,object,2,0.008
+bioclip2,"relatives, plant systems",nettle plant,plant,2,0.008
+bioclip2,"relatives, plant systems",viper,animal,2,0.008
+bioclip2,objects (test B pool),sea fan,animal,54,0.053
+bioclip2,objects (test B pool),kelp,plant,48,0.047
+bioclip2,objects (test B pool),tree bark,plant,48,0.047
+bioclip2,objects (test B pool),bird droppings,object,32,0.031
+bioclip2,objects (test B pool),seaweed,plant,30,0.029
+bioclip2,objects (test B pool),tree trunk,plant,27,0.027
+bioclip2,objects (test B pool),bark,plant,24,0.024
+bioclip2,objects (test B pool),butternut squash,object,23,0.023
+bioclip2,objects (test B pool),rose thorn,plant,22,0.022
+bioclip2,objects (test B pool),reef rock,object,22,0.022
+bioclip2,objects (test B pool),dry leaf,plant,21,0.021
+bioclip2,objects (test B pool),leaf,plant,20,0.02
+bioclip2,objects (test B pool),horse chestnut seed,plant,19,0.019
+bioclip2,objects (test B pool),knot,object,18,0.018
+bioclip2,objects (test B pool),promontory,object,16,0.016
+bioclip2,system ant_spider2 disguised,ant 15; spider 8; running crab spider 8,,54,
+bioclip2,system bee_hoverfly disguised,bumblebee 20; fly 6; bird droppings 5,,60,
+bioclip2,system bee_moth disguised,knot 9; hummingbird 9; taxicab 9,,60,
+bioclip2,system bee_orchid disguised,crab spider 16; orchid 16; bird droppings 3,,43,
+bioclip2,system bee_robberfly disguised,robber fly 30; crab spider 7; promontory 6,,60,
+bioclip2,system leaf_butterfly disguised,butterfly 30; cloak 15; brush-footed butterfly 5,,60,
+bioclip2,system leaf_insect disguised,leaf insect 55,,55,
+bioclip2,system nettle_mimic disguised,dead-nettle 52; nettle 5; bumblebee 2,,60,
+bioclip2,system snake_caterpillar disguised,swallowtail caterpillar 20; hawk moth 17; hornworm 4,,48,
+bioclip2,system wasp_beetle disguised,longhorn beetle 15; Entlebucher Sennenhund 13; cricket insect 10,,60,
+bioclip2,system wasp_moth disguised,clearwing butterfly 21; Entlebucher Sennenhund 12; monarch caterpillar 7,,60,
+bioclip2,system dropping_caterpillar disguised,swallowtail caterpillar 26; taxicab 9; silk moth 6,,60,
+bioclip2,system dropping_moth disguised,moth 19; monarch caterpillar 17; caterpillar 9,,60,
+bioclip2,system dropping_spider disguised,leaf insect 26; orb weaver 8; arachnid 5,,60,
+bioclip2,system leaf_fish disguised,tripletail 21; batfish 15; frogfish 2,,40,
+bioclip2,system leaf_katydid disguised,leaf insect 28; katydid 22; grasshopper 3,,58,
+bioclip2,system leaf_mantis disguised,leaf insect 57; marimba 1; leaf-tailed gecko 1,,60,
+bioclip2,system seaweed_fish disguised,pygmy seahorse 14; batfish 10; seahorse 6,,51,
+bioclip2,system stone_plant disguised,reef rock 22; Pickelhaube 15; succulent 6,,60,
+bioclip2,system thorn_treehopper disguised,treehopper 41; leaf insect 9; rose thorn 4,,60,
+bioclip2,system twig_inchworm disguised,geometer moth 16; dagger moth caterpillar 9; hooktip moth 8,,57,
+bioclip2,system twig_stick disguised,stick insect 42; hornet 1; yellowjacket 1,,45,
+bioclip2,system bark_gecko disguised,leaf-tailed gecko 34; leaf insect 13; chameleon 6,,60,
+bioclip2,system bark_moth disguised,underwing moth 16; hawk moth 16; geometer moth 15,,60,
+bioclip2,system coral_seahorse disguised,pygmy seahorse 46; soft coral 7; sea fan 2,,57,
+bioclip2,system eyespot_butterfly disguised,butterfly 27; red admiral butterfly 8; peafowl 7,,60,
+bioclip2,system eyespot_moth disguised,silk moth 54; bird droppings 2; bassinet 1,,60,
+bioclip2,system glass_butterfly disguised,clearwing butterfly 58; tigerwing butterfly 1; brush-footed butterfly 1,,60,
+bioclip2,system rock_fish disguised,stonefish 27; scorpionfish 14; batfish 8,,60,

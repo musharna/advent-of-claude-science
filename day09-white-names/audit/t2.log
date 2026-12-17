@@ -1,0 +1,119 @@
+{'positive_control': {'gain': 0.0846, 'normal_before': 0.8088, 'normal_after': 0.8113}}
+{
+ "positive_control": {
+  "gain": 0.0846,
+  "normal_before": 0.8088,
+  "normal_after": 0.8113
+ },
+ "other_species_whites": {
+  "Odocoileus virginianus": {
+   "n": 150,
+   "right_before": 114,
+   "right_after": 114,
+   "pulled_to_ref": 0
+  },
+  "Procyon lotor": {
+   "n": 150,
+   "right_before": 90,
+   "right_after": 90,
+   "pulled_to_ref": 0
+  },
+  "Tamias striatus": {
+   "n": 20,
+   "right_before": 10,
+   "right_after": 10,
+   "pulled_to_ref": 0
+  }
+ },
+ "white_species_normals_n_before_after": {
+  "Cygnus olor": [
+   140,
+   128,
+   128
+  ],
+  "Egretta thula": [
+   100,
+   85,
+   85
+  ],
+  "Lepus americanus": [
+   100,
+   0,
+   0
+  ],
+  "Vulpes lagopus": [
+   100,
+   0,
+   0
+  ],
+  "Ardea alba": [
+   140,
+   39,
+   39
+  ]
+ },
+ "project_whites_5sp": {
+  "Sciurus carolinensis": {
+   "n": 695,
+   "before": 0.819,
+   "after": 0.82
+  },
+  "Turdus migratorius": {
+   "n": 150,
+   "before": 0.86,
+   "after": 0.86
+  },
+  "Buteo jamaicensis": {
+   "n": 67,
+   "before": 0.418,
+   "after": 0.567
+  },
+  "Passer domesticus": {
+   "n": 119,
+   "before": 0.597,
+   "after": 0.639
+  },
+  "Corvus brachyrhynchos": {
+   "n": 117,
+   "before": 0.752,
+   "after": 0.769
+  },
+  "pooled_gain": 0.042
+ },
+ "range_mask": {
+  "Sciurus carolinensis": [
+   0.921,
+   0.921,
+   0.937
+  ],
+  "Turdus migratorius": [
+   0.915,
+   0.915,
+   0.915
+  ],
+  "Buteo jamaicensis": [
+   0.435,
+   0.522,
+   0.63
+  ],
+  "Passer domesticus": [
+   0.533,
+   0.578,
+   0.689
+  ],
+  "Corvus brachyrhynchos": [
+   0.633,
+   0.633,
+   0.733
+  ],
+  "pooled_orig_mask_maskref": [
+   0.687,
+   0.714,
+   0.781
+  ],
+  "normals_mask_before_after": [
+   0.8118,
+   0.8143
+  ]
+ }
+}

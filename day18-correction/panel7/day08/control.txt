@@ -1,0 +1,7 @@
+panel bioclip2: 0 of 2473 photo calls differ from published calls.csv
+panel clip_l14: 0 of 2473 photo calls differ from published calls.csv
+panel rates.csv: 0 of 36 rows differ (all 10 columns compared as rounded text)
+panel comparator check (word/truth swapped): 12 of 36 rows differ (must be > 0)
+hoverflies bioclip2: 'bioclip2: rho +0.21 [-0.29, +0.65] over 21 wasp-mimic species' in published test.txt: True; gate line: True; species rates differing: 0 of 38
+hoverflies clip_l14: 'clip_l14: rho +0.63 [+0.21, +0.89] over 21 wasp-mimic species' in published test.txt: True; gate line: True; species rates differing: 0 of 38
+POSITIVE CONTROL PASS

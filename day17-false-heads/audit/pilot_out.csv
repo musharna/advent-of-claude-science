@@ -1,0 +1,2 @@
+file,role,taxon,l1,sam_call_pub,b_score,h_score,n_head,sam_call_cpu,head_w_frac,head_pos
+photos/false_head/mimic/Strymon_melinus/80743927_132364135.jpg,mimic,Strymon melinus,right,left,0.1612807661294937,0.08625085651874542,3,left,0.20507188,0.16230384

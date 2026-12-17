@@ -1,0 +1,55 @@
+fold 0
+{
+ "orig": {
+  "white_before": 0.751,
+  "white_after": 0.806,
+  "white_gain": 0.056,
+  "by_species": {
+   "Corvus brachyrhynchos": [
+    0.63,
+    0.83
+   ],
+   "Passer domesticus": [
+    0.53,
+    0.56
+   ],
+   "Sciurus carolinensis": [
+    0.92,
+    0.86
+   ],
+   "Turdus migratorius": [
+    0.91,
+    0.98
+   ]
+  },
+  "normal_before": 0.8635,
+  "normal_after": 0.7827,
+  "n_normal": 1868
+ },
+ "mask": {
+  "white_before": 0.762,
+  "white_after": 0.806,
+  "white_gain": 0.045,
+  "by_species": {
+   "Corvus brachyrhynchos": [
+    0.63,
+    0.83
+   ],
+   "Passer domesticus": [
+    0.58,
+    0.56
+   ],
+   "Sciurus carolinensis": [
+    0.92,
+    0.86
+   ],
+   "Turdus migratorius": [
+    0.91,
+    0.98
+   ]
+  },
+  "normal_before": 0.8667,
+  "normal_after": 0.7827,
+  "n_normal": 1868
+ }
+}

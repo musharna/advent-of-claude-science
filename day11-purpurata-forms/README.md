@@ -74,6 +74,12 @@ read photos, embeddings and model weights from local paths.
 - Test photos were checked against the Flickr training photos only. OrchidCLIP itself was fine-tuned on
   species-labeled (not form-labeled) open-license photos, including Flickr CC and Smithsonian; the 13
   Smithsonian Gardens test photos were not checked against that pool. AOS and CAOB photos are not open-license.
+- The color histogram covers the whole crop, mostly backdrop and leaves, and calls 40% of *purpurata* albas and 1
+  of 11 *intermedia* albas right. A color model on flower pixels only (RBF SVM) scores .53, .61, .72 and .68, so
+  the gains over color are +.23 (+.12, +.33), +.14 (−.05, +.30), −.04 (−.21, +.15) and +.25 (+.16, +.33):
+  *intermedia* color is not beyond color, and petal pattern is unclear (`audit/`).
+- With that color model as the bar, the planned rule gives unclear for both species, not the confirmed in
+  `RESULTS_confirm.md` (`audit/`).
 
 Photo credits: `media/credits.txt`.
 

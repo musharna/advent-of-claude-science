@@ -59,6 +59,12 @@ A black direction b built the same way tells black from white (0.926), and w tel
 - On these visibly white animals w does not beat a SAM 3 whiteness measure (0.903 vs 0.883, difference
   CI −0.011 to +0.050); in the pilot it did (+0.07 to +0.12).
 - Scripts are as run and read photos and embeddings from local paths.
+- Test whites come from a text search, test normals are random photos. Against normal-looking photos from the same
+  search, w ranks whites higher with pooled AUC 0.856 (0.818 to 0.895; birds 0.81 to 0.94), about 0.05 below
+  0.905 (`audit/`).
+- The melanistic squirrels (0.840) are also flagged photos scored against random ones, and flagged normal-looking
+  photos score above random ones too (0.65), so whether w responds to black coats is untested; white vs black
+  (0.969) is not affected (`audit/`).
 
 Jaret Arnold. Code and analysis written by Claude (Anthropic) in Claude Code, directed and checked by
 Jaret Arnold.

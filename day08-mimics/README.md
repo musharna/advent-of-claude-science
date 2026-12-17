@@ -90,6 +90,11 @@ no real wasp in 78; 4 too small to be sure.
 
 ## Known issues
 
+- CLIP and BioCLIP 2 weighed the imitated thing against a broad word for the mimic. With every animal's name on the
+  list (`../day18-correction/panel8/`), CLIP's four verdicts stand: ant-mimic spiders "ant" 50% vs 0.6%, clearwing
+  moths "wasp" 44 vs 0.6%, coral snake mimics "coral snake" 54 vs 3%, orchid mantises "flower" 15 vs 0%. No BioCLIP 2
+  verdict stands. The hoverfly correlation holds under 2 of 5 prompt wordings, and not with "hoverfly" as the
+  alternative (rho 0.31, CI -0.19 to 0.71; `../day18-correction/panel7/day08/`).
 - Owl butterfly SAM 3 passes on 5 of 120 photos against none of 160; read it as no effect.
 - Some photos show larvae or pupae (several of the first 24 *Caligo*), which cannot look like the
   thing imitated; all photos are scored.

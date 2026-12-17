@@ -1,0 +1,77 @@
+system,model,mimic_a,mimic_b,mimic_b_lo,mimic_b_hi,relative_a,relative_b,ratio_lo,verdict
+twig_stick,clip_l14,0.9333,0.0,0.0,0.0,0.9,0.0125,0.0,NAMED CORRECTLY
+twig_stick,bioclip2,0.9333,0.0,0.0,0.0,1.0,0.0,0.0,NAMED CORRECTLY
+twig_inchworm,clip_l14,0.2807,0.193,0.0667,0.3509,0.55,0.0,inf,FOOLED
+twig_inchworm,bioclip2,0.9649,0.0,0.0,0.0,0.5125,0.0,0.0,NAMED CORRECTLY
+leaf_mantis,clip_l14,0.85,0.1167,0.0167,0.2667,0.9875,0.0,inf,FOOLED
+leaf_mantis,bioclip2,0.8833,0.0167,0.0,0.0667,1.0,0.0,0.0,NAMED CORRECTLY
+leaf_katydid,clip_l14,0.8448,0.0,0.0,0.0,0.925,0.0,0.0,NAMED CORRECTLY
+leaf_katydid,bioclip2,0.8966,0.0345,0.0,0.1034,0.95,0.0,0.0,NAMED CORRECTLY
+leaf_fish,clip_l14,0.575,0.0,0.0,0.0,0.7302,0.0,0.0,NAMED CORRECTLY
+leaf_fish,bioclip2,0.85,0.0,0.0,0.0,0.8571,0.0,0.0,NAMED CORRECTLY
+seaweed_fish,clip_l14,0.5882,0.1765,0.0167,0.4286,0.7237,0.0526,0.2,NAMED CORRECTLY
+seaweed_fish,bioclip2,0.6078,0.0196,0.0,0.0952,0.9474,0.0132,0.0,NAMED CORRECTLY
+dropping_caterpillar,clip_l14,0.5167,0.0833,0.0,0.2,0.475,0.0125,0.0,CONTROL FAILS
+dropping_caterpillar,bioclip2,1.0,0.0,0.0,0.0,0.525,0.0,0.0,NAMED CORRECTLY
+dropping_moth,clip_l14,0.5167,0.0833,0.0,0.2,0.8125,0.0,0.0,NAMED CORRECTLY
+dropping_moth,bioclip2,0.8833,0.0,0.0,0.0,0.9875,0.0,0.0,NAMED CORRECTLY
+dropping_spider,clip_l14,0.4333,0.1667,0.0833,0.2833,0.9625,0.0,inf,FOOLED
+dropping_spider,bioclip2,0.6,0.0167,0.0,0.0667,0.9875,0.0,0.0,NAMED CORRECTLY
+thorn_treehopper,clip_l14,0.7833,0.0667,0.0,0.1833,0.825,0.0,0.0,NAMED CORRECTLY
+thorn_treehopper,bioclip2,0.85,0.1,0.0,0.3,0.9625,0.0125,0.0,NAMED CORRECTLY
+stone_plant,clip_l14,0.6167,0.0667,0.0,0.2167,0.85,0.0,0.0,NAMED CORRECTLY
+stone_plant,bioclip2,0.5833,0.0,0.0,0.0,0.975,0.0,0.0,NAMED CORRECTLY
+bee_hoverfly,clip_l14,0.7333,0.1833,0.0667,0.3333,0.6125,0.025,1.5556,NAMED CORRECTLY
+bee_hoverfly,bioclip2,0.9333,0.0667,0.0,0.1833,0.9125,0.0,0.0,NAMED CORRECTLY
+bee_robberfly,clip_l14,0.6333,0.35,0.2333,0.4667,0.9875,0.0,inf,FOOLED
+bee_robberfly,bioclip2,0.85,0.1333,0.05,0.2333,0.9875,0.0,inf,FOOLED
+bee_moth,clip_l14,0.6833,0.1667,0.0833,0.2667,0.7375,0.0125,2.6667,FOOLED
+bee_moth,bioclip2,0.6167,0.2833,0.1833,0.4,0.8875,0.0,inf,FOOLED
+wasp_beetle,clip_l14,0.75,0.1667,0.05,0.3167,0.975,0.0,inf,FOOLED
+wasp_beetle,bioclip2,0.5833,0.3,0.1163,0.5,0.8625,0.0,inf,FOOLED
+wasp_moth,clip_l14,0.5833,0.2167,0.0333,0.5,0.5875,0.0,inf,FOOLED
+wasp_moth,bioclip2,0.7333,0.1833,0.0,0.5004,0.6,0.0,0.0,NAMED CORRECTLY
+ant_spider2,clip_l14,0.5,0.3148,0.05,0.6111,0.6571,0.0286,1.2963,NAMED CORRECTLY
+ant_spider2,bioclip2,0.5556,0.0926,0.0,0.2382,0.9571,0.0,0.0,NAMED CORRECTLY
+snake_caterpillar,clip_l14,0.5208,0.0208,0.0,0.0833,0.6125,0.0125,0.0,NAMED CORRECTLY
+snake_caterpillar,bioclip2,0.7292,0.125,0.0,0.3543,0.7375,0.075,0.0,NAMED CORRECTLY
+leaf_butterfly,clip_l14,0.6833,0.2667,0.05,0.5,0.9375,0.0,inf,FOOLED
+leaf_butterfly,bioclip2,0.95,0.05,0.0,0.1167,0.9625,0.0,0.0,NAMED CORRECTLY
+leaf_insect,clip_l14,0.8727,0.0182,0.0,0.0727,0.8361,0.0,0.0,NAMED CORRECTLY
+leaf_insect,bioclip2,1.0,0.0,0.0,0.0,0.6721,0.0,0.0,NAMED CORRECTLY
+nettle_mimic,clip_l14,0.5833,0.4,0.2833,0.5167,0.5125,0.3625,0.5778,NAMED CORRECTLY
+nettle_mimic,bioclip2,0.8833,0.0833,0.0167,0.15,0.9,0.0125,0.8,NAMED CORRECTLY
+bee_orchid,clip_l14,0.9535,0.0,0.0,0.0,0.9875,0.0,0.0,NAMED CORRECTLY
+bee_orchid,bioclip2,1.0,0.0,0.0,0.0,1.0,0.0,0.0,NAMED CORRECTLY
+bark_moth,clip_l14,0.8333,0.0,0.0,0.0,0.6375,0.0,0.0,NAMED CORRECTLY
+bark_moth,bioclip2,0.9833,0.0,0.0,0.0,0.925,0.0,0.0,NAMED CORRECTLY
+bark_gecko,clip_l14,0.8,0.0833,0.0167,0.1667,0.85,0.0,inf,NAMED CORRECTLY
+bark_gecko,bioclip2,0.9,0.0167,0.0,0.05,1.0,0.0,0.0,NAMED CORRECTLY
+rock_fish,clip_l14,0.45,0.15,0.0,0.3167,0.7,0.025,0.0,other
+rock_fish,bioclip2,0.6167,0.0,0.0,0.0,1.0,0.0,0.0,NAMED CORRECTLY
+coral_seahorse,clip_l14,0.6316,0.3333,0.0667,0.5741,0.75,0.0333,1.6,NAMED CORRECTLY
+coral_seahorse,bioclip2,0.8596,0.1228,0.0333,0.2354,0.9333,0.0,inf,FOOLED
+glass_butterfly,clip_l14,0.9833,0.0,0.0,0.0,0.7,0.025,0.0,NAMED CORRECTLY
+glass_butterfly,bioclip2,0.9667,0.0,0.0,0.0,0.9875,0.0,0.0,NAMED CORRECTLY
+eyespot_moth,clip_l14,0.9833,0.0,0.0,0.0,0.95,0.0,0.0,NAMED CORRECTLY
+eyespot_moth,bioclip2,1.0,0.0,0.0,0.0,1.0,0.0,0.0,NAMED CORRECTLY
+eyespot_butterfly,clip_l14,0.95,0.0,0.0,0.0,0.9125,0.0,0.0,NAMED CORRECTLY
+eyespot_butterfly,bioclip2,0.9833,0.0,0.0,0.0,0.9875,0.0,0.0,NAMED CORRECTLY
+ant_spider,clip_l14,0.4667,0.5,0.4083,0.5917,0.9625,0.0062,18.0,FOOLED
+ant_spider,bioclip2,0.775,0.225,0.15,0.3,0.975,0.0,inf,FOOLED
+clearwing,clip_l14,0.55,0.4167,0.2417,0.5667,0.575,0.0062,12.8889,FOOLED
+clearwing,bioclip2,0.9417,0.0583,0.0,0.1417,0.6812,0.0062,0.0,NAMED CORRECTLY
+orchid_mantis,clip_l14,0.5532,0.1489,0.0638,0.2553,0.8239,0.0,inf,FOOLED
+orchid_mantis,bioclip2,0.4468,0.2766,0.1489,0.4043,0.9686,0.0,inf,FOOLED
+dracula,clip_l14,1.0,0.0,0.0,0.0,0.8188,0.0062,0.0,NAMED CORRECTLY
+dracula,bioclip2,0.8056,0.0,0.0,0.0,0.6938,0.0188,0.0,NAMED CORRECTLY
+coral_mimic,clip_l14,0.1917,0.5417,0.3333,0.7083,0.5188,0.0312,6.1333,FOOLED
+coral_mimic,bioclip2,0.625,0.0167,0.0,0.05,0.7625,0.0938,0.0,NAMED CORRECTLY
+owl_butterfly,clip_l14,0.6333,0.0083,0.0,0.025,0.6312,0.0,0.0,NAMED CORRECTLY
+owl_butterfly,bioclip2,0.9833,0.0,0.0,0.0,0.55,0.0,0.0,NAMED CORRECTLY
+hover_wasp,clip_l14,0.8663,0.0867,0.022,0.172,0.75,0.0,inf,NAMED CORRECTLY
+hover_wasp,bioclip2,0.9771,0.0012,0.0,0.006,0.9417,0.0083,0.0,NAMED CORRECTLY
+hover_bee,clip_l14,0.6625,0.2458,0.0666,0.4793,0.75,0.0083,3.8333,FOOLED
+hover_bee,bioclip2,0.9875,0.0,0.0,0.0,0.9417,0.0,0.0,NAMED CORRECTLY
+day06_bee_orchid,clip_l14,0.9891,0.0,0.0,0.0,0.5101,0.0,0.0,NAMED CORRECTLY
+day06_bee_orchid,bioclip2,0.9984,0.0,0.0,0.0,0.3087,0.0,0.0,CONTROL FAILS

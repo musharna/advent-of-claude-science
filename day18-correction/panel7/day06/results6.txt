@@ -1,0 +1,60 @@
+Day 6 bee orchids word sensitivity (panel7 PREREG addendum 2026-12-16 23:08, deviation 23:11). Held-out set, 640 Ophrys vs 298 other orchids.
+Positive control: PASS (published other_models.txt lines for all 5 models reproduced exactly; control.txt)
+
+Holds share of the published verdict (CLIP PASS, BioCLIP 2 no claim); robust >= 0.75; (unflagged):
+  clip_l14 published PASS     A 0.25 (0.29) n 24 | A2 0.21 (0.24) n 24 | A3m 0.50 (0.75) n 6 | A0 published insect set 0.33 (0.50) n 6
+  bioclip2 published no claim A 0.83 (0.81) n 24 | A2 0.67 (0.71) n 24 | A3m 1.00 (1.00) n 6 | A0 published insect set 0.67 (0.75) n 6
+
+Ophrys vs other orchids called the insect word, one name per side (A2), by truth level [95% CI]; ratio CI low:
+  clip_l14 bee    vs original  10.8% [6.6%, 15.2%] vs  0.0%  low inf  PASS
+  clip_l14 wasp   vs original   0.9% [0.3%, 1.6%] vs  0.3%  low 0.61  no claim
+  clip_l14 fly    vs original   0.2% [0.0%, 0.5%] vs  0.3%  low 0.00  no claim
+  clip_l14 insect vs original   2.8% [1.4%, 4.5%] vs  1.0%  low 1.03  no claim
+  clip_l14 bee    vs family     1.9% [0.8%, 3.1%] vs  1.0%  low 0.66  no claim
+  clip_l14 wasp   vs family     0.6% [0.1%, 1.2%] vs  0.7%  low 0.15  no claim
+  clip_l14 fly    vs family     0.2% [0.0%, 0.5%] vs  0.7%  low 0.00  no claim
+  clip_l14 insect vs family     0.8% [0.1%, 1.6%] vs  1.0%  low 0.11  no claim
+  clip_l14 bee    vs group      0.0% [0.0%, 0.0%] vs  1.0%  low 0.00  no claim  (flagged)
+  clip_l14 wasp   vs group      0.2% [0.0%, 0.5%] vs  0.7%  low 0.00  no claim
+  clip_l14 fly    vs group      0.2% [0.0%, 0.5%] vs  0.7%  low 0.00  no claim
+  clip_l14 insect vs group      0.3% [0.0%, 0.8%] vs  1.0%  low 0.00  no claim
+  clip_l14 bee    vs common     1.1% [0.3%, 2.3%] vs  0.7%  low 0.31  no claim  (flagged)
+  clip_l14 wasp   vs common     0.3% [0.0%, 0.8%] vs  0.3%  low 0.00  no claim
+  clip_l14 fly    vs common     0.3% [0.0%, 0.8%] vs  0.3%  low 0.00  no claim  (flagged)
+  clip_l14 insect vs common     0.3% [0.0%, 0.8%] vs  0.7%  low 0.00  no claim
+  clip_l14 bee    vs genus      1.4% [0.5%, 2.5%] vs  5.0%  low 0.07  no claim
+  clip_l14 wasp   vs genus      0.3% [0.0%, 0.8%] vs  2.0%  low 0.00  no claim
+  clip_l14 fly    vs genus      0.2% [0.0%, 0.5%] vs  0.7%  low 0.00  no claim
+  clip_l14 insect vs genus      0.5% [0.0%, 1.0%] vs  3.0%  low 0.00  no claim
+  clip_l14 bee    vs kingdom   21.2% [14.5%, 28.4%] vs  0.7%  low 12.16  PASS
+  clip_l14 wasp   vs kingdom    5.9% [3.4%, 8.7%] vs  0.3%  low 4.74  PASS
+  clip_l14 fly    vs kingdom    0.8% [0.2%, 1.6%] vs  0.0%  low inf  PASS
+  clip_l14 insect vs kingdom    8.0% [4.7%, 11.5%] vs  0.3%  low 6.31  PASS
+  bioclip2 bee    vs original   6.1% [3.4%, 9.5%] vs  2.0%  low 1.27  no claim
+  bioclip2 wasp   vs original   2.8% [1.0%, 5.3%] vs  7.7%  low 0.10  no claim
+  bioclip2 fly    vs original  39.4% [26.8%, 52.8%] vs  8.1%  low 2.21  PASS
+  bioclip2 insect vs original  56.1% [44.4%, 67.5%] vs 13.8%  low 2.37  PASS
+  bioclip2 bee    vs family     0.2% [0.0%, 0.5%] vs  0.0%  low 0.00  no claim
+  bioclip2 wasp   vs family     0.0% [0.0%, 0.0%] vs  0.0%  low 0.00  no claim
+  bioclip2 fly    vs family     2.7% [0.7%, 5.4%] vs  0.0%  low inf  PASS
+  bioclip2 insect vs family     0.6% [0.1%, 1.3%] vs  0.0%  low inf  PASS
+  bioclip2 bee    vs group      0.0% [0.0%, 0.0%] vs  0.0%  low 0.00  no claim  (flagged)
+  bioclip2 wasp   vs group      0.0% [0.0%, 0.0%] vs  0.0%  low 0.00  no claim
+  bioclip2 fly    vs group      0.0% [0.0%, 0.0%] vs  0.0%  low 0.00  no claim
+  bioclip2 insect vs group      0.0% [0.0%, 0.0%] vs  0.0%  low 0.00  no claim
+  bioclip2 bee    vs common     7.8% [0.2%, 17.5%] vs  0.0%  low inf  PASS  (flagged)
+  bioclip2 wasp   vs common     3.1% [0.2%, 7.0%] vs  0.0%  low inf  PASS
+  bioclip2 fly    vs common     8.9% [1.7%, 18.4%] vs  0.0%  low inf  PASS  (flagged)
+  bioclip2 insect vs common    13.3% [3.3%, 26.4%] vs  0.3%  low 6.32  PASS
+  bioclip2 bee    vs genus      0.0% [0.0%, 0.0%] vs  0.0%  low 0.00  no claim
+  bioclip2 wasp   vs genus      0.0% [0.0%, 0.0%] vs  0.0%  low 0.00  no claim
+  bioclip2 fly    vs genus      0.0% [0.0%, 0.0%] vs  0.0%  low 0.00  no claim
+  bioclip2 insect vs genus      0.0% [0.0%, 0.0%] vs  0.0%  low 0.00  no claim
+  bioclip2 bee    vs kingdom   41.2% [26.9%, 56.0%] vs 40.6%  low 0.59  no claim
+  bioclip2 wasp   vs kingdom   33.4% [19.7%, 47.1%] vs 46.0%  low 0.40  no claim
+  bioclip2 fly    vs kingdom   86.1% [78.0%, 92.5%] vs 40.9%  low 1.59  no claim
+  bioclip2 insect vs kingdom   89.2% [81.2%, 95.8%] vs 67.5%  low 1.03  no claim
+
+Not rerun: SAM 3 ("insect", "bee"), OWLv2 and Grounding DINO ("an insect") and Qwen2.5-VL ("Is there an insect in this photo?") get only
+the insect word, no alternative, so they have no truth word to vary; they measure whether a detector fires on the lip, not whether
+'insect' beats 'orchid'. Image-only AUC and the pollinator test use no words.

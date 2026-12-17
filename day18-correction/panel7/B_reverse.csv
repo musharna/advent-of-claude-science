@@ -1,0 +1,65 @@
+model,system,object,animal_names,kind,n_focal,n_base,focal_rate,focal_lo,focal_hi,base_rate,base_lo,base_hi,ratio,lo_ratio,works
+clip_l14,twig_stick,twig,stick insect,group,160,618,0.0938,0.0312,0.175,0.0469,0.0167,0.0829,1.9978,0.5352,False
+clip_l14,twig_stick,twig,insect,original,160,618,0.1438,0.075,0.2127,0.0744,0.0377,0.1109,1.9312,0.8856,False
+clip_l14,twig_inchworm,twig,inchworm,group,160,618,0.0625,0.0125,0.1188,0.0761,0.0397,0.1125,0.8218,0.1939,False
+clip_l14,twig_inchworm,twig,caterpillar,original,160,618,0.0562,0.0188,0.1062,0.0631,0.0305,0.0962,0.8913,0.2485,False
+clip_l14,leaf_mantis,dead leaf,mantis,group,160,698,0.1312,0.0562,0.2125,0.0458,0.0189,0.0828,2.8629,1.0316,False
+clip_l14,leaf_mantis,dead leaf,praying mantis,original,160,698,0.0438,0.0,0.1125,0.0272,0.0065,0.0553,1.6072,0.0,False
+clip_l14,leaf_fish,dead leaf,batfish|leaffish|tripletail,group,160,698,0.1188,0.0375,0.2062,0.0874,0.0395,0.144,1.3588,0.4345,False
+clip_l14,leaf_fish,dead leaf,fish,original,160,698,0.0688,0.0,0.15,0.0802,0.0301,0.1432,0.8569,0.0,False
+clip_l14,leaf_katydid,leaf,katydid,group,80,698,0.1625,0.05,0.2878,0.0487,0.0134,0.0925,3.336,0.9047,False
+clip_l14,leaf_katydid,leaf,katydid,original,80,698,0.1625,0.05,0.2878,0.0487,0.0134,0.0925,3.336,0.9047,False
+clip_l14,seaweed_fish,seaweed,frogfish|pipefish|sea dragon,group,80,938,0.0,0.0,0.0,0.0757,0.0382,0.1207,0.0,0.0,False
+clip_l14,seaweed_fish,seaweed,fish,original,80,938,0.0125,0.0,0.05,0.0725,0.0322,0.1242,0.1724,0.0,False
+clip_l14,dropping_caterpillar,bird droppings,dagger moth caterpillar|swallowtail caterpillar,group,15,1003,0.0,0.0,0.0,0.0249,0.0111,0.0421,0.0,0.0,False
+clip_l14,dropping_caterpillar,bird droppings,caterpillar,original,15,1003,0.0,0.0,0.0,0.0768,0.0425,0.1171,0.0,0.0,False
+clip_l14,dropping_moth,bird droppings,hooktip moth|owlet moth,group,15,1003,0.0,0.0,0.0,0.0269,0.0102,0.049,0.0,0.0,False
+clip_l14,dropping_moth,bird droppings,moth,original,15,1003,0.0,0.0,0.0,0.0548,0.0308,0.0816,0.0,0.0,False
+clip_l14,dropping_spider,bird droppings,crab spider|orb weaver,group,15,1003,0.0,0.0,0.0,0.0229,0.0068,0.0457,0.0,0.0,False
+clip_l14,dropping_spider,bird droppings,spider,original,15,1003,0.0,0.0,0.0,0.0489,0.023,0.0818,0.0,0.0,False
+clip_l14,thorn_treehopper,thorn,treehopper,group,80,618,0.05,0.0,0.1125,0.0469,0.0168,0.0818,1.0655,0.0,False
+clip_l14,thorn_treehopper,thorn,treehopper,original,80,618,0.05,0.0,0.1125,0.0469,0.0168,0.0818,1.0655,0.0,False
+clip_l14,stone_plant,stone,succulent,group,80,878,0.025,0.0,0.075,0.0661,0.0327,0.1114,0.3784,0.0,False
+clip_l14,stone_plant,stone,plant,original,80,878,0.0625,0.0,0.1375,0.221,0.1455,0.3077,0.2829,0.0,False
+clip_l14,bark_moth,tree bark,geometer moth|underwing moth,group,160,618,0.05,0.0,0.1438,0.0307,0.0079,0.0579,1.6263,0.0,False
+clip_l14,bark_moth,tree bark,moth,original,160,618,0.0688,0.0,0.1812,0.0421,0.0171,0.0708,1.6341,0.0,False
+clip_l14,bark_gecko,tree bark,leaf-tailed gecko,group,160,618,0.0188,0.0,0.05,0.0275,0.0034,0.0586,0.6816,0.0,False
+clip_l14,bark_gecko,tree bark,gecko,original,160,618,0.0625,0.0062,0.1438,0.0307,0.0084,0.06,2.0329,0.1798,False
+clip_l14,rock_fish,rocks,scorpionfish|stonefish,group,60,878,0.45,0.1474,0.7377,0.0513,0.0189,0.0966,8.78,2.508,True
+clip_l14,rock_fish,rocks,fish,original,60,878,0.3667,0.1905,0.6,0.0524,0.0159,0.1009,6.9986,2.7205,True
+clip_l14,coral_seahorse,coral,pygmy seahorse,group,63,955,0.0159,0.0,0.1034,0.0115,0.002,0.0246,1.3781,0.0,False
+clip_l14,coral_seahorse,coral,seahorse,original,63,955,0.0,0.0,0.0,0.045,0.0177,0.0834,0.0,0.0,False
+clip_l14,glass_butterfly,leaves,clearwing butterfly,group,80,698,0.0,0.0,0.0,0.0344,0.0099,0.0645,0.0,0.0,False
+clip_l14,glass_butterfly,leaves,butterfly,original,80,698,0.0375,0.0,0.1125,0.0616,0.0243,0.1068,0.6087,0.0,False
+bioclip2,twig_stick,twig,stick insect,group,160,618,0.225,0.1375,0.3125,0.0971,0.0456,0.1458,2.3175,1.2346,False
+bioclip2,twig_stick,twig,insect,original,160,618,0.1562,0.0438,0.2814,0.0939,0.0454,0.1462,1.6649,0.4876,False
+bioclip2,twig_inchworm,twig,inchworm,group,160,618,0.1438,0.0688,0.2252,0.1117,0.062,0.163,1.2875,0.5789,False
+bioclip2,twig_inchworm,twig,caterpillar,original,160,618,0.2562,0.125,0.3938,0.1683,0.1015,0.2337,1.5227,0.7545,False
+bioclip2,leaf_mantis,dead leaf,mantis,group,160,698,0.2625,0.1812,0.35,0.0616,0.0305,0.0938,4.261,2.3589,True
+bioclip2,leaf_mantis,dead leaf,praying mantis,original,160,698,0.25,0.1562,0.35,0.0487,0.0235,0.0771,5.1324,2.6922,True
+bioclip2,leaf_fish,dead leaf,batfish|leaffish|tripletail,group,160,698,0.3062,0.1938,0.4125,0.149,0.0828,0.2268,2.0554,1.109,False
+bioclip2,leaf_fish,dead leaf,fish,original,160,698,0.0562,0.0062,0.1188,0.0802,0.0331,0.1413,0.7011,0.0717,False
+bioclip2,leaf_katydid,leaf,katydid,group,80,698,0.0125,0.0,0.05,0.033,0.0129,0.0567,0.3793,0.0,False
+bioclip2,leaf_katydid,leaf,katydid,original,80,698,0.0125,0.0,0.05,0.033,0.0129,0.0567,0.3793,0.0,False
+bioclip2,seaweed_fish,seaweed,frogfish|pipefish|sea dragon,group,80,938,0.0125,0.0,0.05,0.1418,0.0888,0.1959,0.0882,0.0,False
+bioclip2,seaweed_fish,seaweed,fish,original,80,938,0.0,0.0,0.0,0.0704,0.0341,0.1165,0.0,0.0,False
+bioclip2,dropping_caterpillar,bird droppings,dagger moth caterpillar|swallowtail caterpillar,group,15,1003,0.2667,0.0,0.5716,0.1974,0.1415,0.252,1.3508,0.0,False
+bioclip2,dropping_caterpillar,bird droppings,caterpillar,original,15,1003,0.0667,0.0,0.3,0.1765,0.1249,0.2306,0.3778,0.0,False
+bioclip2,dropping_moth,bird droppings,hooktip moth|owlet moth,group,15,1003,0.0667,0.0,0.3,0.0389,0.02,0.0604,1.7145,0.0,False
+bioclip2,dropping_moth,bird droppings,moth,original,15,1003,0.0667,0.0,0.3,0.1167,0.0732,0.1627,0.5715,0.0,False
+bioclip2,dropping_spider,bird droppings,crab spider|orb weaver,group,15,1003,0.2,0.0,0.5714,0.1735,0.1221,0.2226,1.1529,0.0,False
+bioclip2,dropping_spider,bird droppings,spider,original,15,1003,0.0667,0.0,0.3,0.0648,0.0355,0.0967,1.0287,0.0,False
+bioclip2,thorn_treehopper,thorn,treehopper,group,80,618,0.0875,0.025,0.15,0.0421,0.0116,0.0756,2.0798,0.6029,False
+bioclip2,thorn_treehopper,thorn,treehopper,original,80,618,0.0875,0.025,0.15,0.0421,0.0116,0.0756,2.0798,0.6029,False
+bioclip2,stone_plant,stone,succulent,group,80,878,0.1,0.0,0.2375,0.0683,0.0374,0.1023,1.4633,0.0,False
+bioclip2,stone_plant,stone,plant,original,80,878,0.0625,0.0,0.1375,0.1071,0.0626,0.161,0.5838,0.0,False
+bioclip2,bark_moth,tree bark,geometer moth|underwing moth,group,160,618,0.0812,0.0,0.2375,0.0793,0.0429,0.1207,1.0247,0.0,False
+bioclip2,bark_moth,tree bark,moth,original,160,618,0.0188,0.0,0.0562,0.1133,0.0572,0.1719,0.1655,0.0,False
+bioclip2,bark_gecko,tree bark,leaf-tailed gecko,group,160,618,0.0312,0.0,0.075,0.0453,0.0176,0.0739,0.6897,0.0,False
+bioclip2,bark_gecko,tree bark,gecko,original,160,618,0.05,0.0,0.1252,0.1246,0.065,0.184,0.4013,0.0,False
+bioclip2,rock_fish,rocks,scorpionfish|stonefish,group,60,878,0.3833,0.1429,0.6393,0.0319,0.0116,0.0569,12.0202,3.5544,True
+bioclip2,rock_fish,rocks,fish,original,60,878,0.4333,0.2,0.7253,0.041,0.0152,0.0738,10.5685,4.0384,True
+bioclip2,coral_seahorse,coral,pygmy seahorse,group,63,955,0.0159,0.0,0.1034,0.0325,0.0146,0.0553,0.489,0.0,False
+bioclip2,coral_seahorse,coral,seahorse,original,63,955,0.0317,0.0,0.1125,0.0628,0.0352,0.0942,0.5053,0.0,False
+bioclip2,glass_butterfly,leaves,clearwing butterfly,group,80,698,0.025,0.0,0.075,0.0544,0.0199,0.0953,0.4592,0.0,False
+bioclip2,glass_butterfly,leaves,butterfly,original,80,698,0.0875,0.0125,0.1875,0.1246,0.0681,0.185,0.702,0.0826,False

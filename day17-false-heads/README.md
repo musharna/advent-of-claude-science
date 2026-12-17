@@ -13,4 +13,10 @@ Video: [`../day15-disguises/video/2_falsehead.mp4`](../day15-disguises/video/2_f
 
 Data, scripts and methods: `../day15-disguises/panel5/` and its [README](../day15-disguises/README.md).
 
+## Known issues
+
+- Only SAM 3 shows the effect; CLIP and BioCLIP 2 fail their gate and Qwen's planned run is not fooled, so read
+  "AI" as "SAM 3". Whether the fake head or the tails cause it is untested: none of the relatives has tails
+  (`audit/`).
+
 Code and analysis written by Claude (Anthropic) in Claude Code, directed and checked by Jaret Arnold.

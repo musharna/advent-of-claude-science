@@ -1,0 +1,118 @@
+Panel7: word choice, reverse, open vocabulary (PREREG.md). CLIP ViT-L/14 and BioCLIP 2, zero-shot.
+
+Positive control: PASS (original words reproduce panel2/3/4 screen.csv rates, gate, fooled and CI low ends exactly, and panel6 seaweed rates; control.txt)
+
+A. Word sensitivity: share of combinations (disguise synonym x truth level) whose verdict equals the published one; robust = >= 75%.
+  clip_l14: robust 15 of 29 system verdicts; published 'fooled' robust 5 of 11
+  bioclip2: robust 9 of 29 system verdicts; published 'fooled' robust 0 of 8
+  Published 'fooled' verdicts (system: share holding, n combinations, verdict counts):
+    clip_l14 twig_stick         0.40 of 20  (fooled 8; not fooled 8; gate fails 4)
+    clip_l14 twig_inchworm      0.54 of 24  (fooled 13; not fooled 7; gate fails 4)
+    clip_l14 leaf_mantis        0.83 of 24  (fooled 20; not fooled 4)
+    clip_l14 dropping_spider    0.83 of 24  (fooled 20; not fooled 3; gate fails 1)
+    bioclip2 twig_stick         0.25 of 20  (not fooled 12; fooled 5; gate fails 3)
+    bioclip2 twig_inchworm      0.21 of 24  (not fooled 15; fooled 5; gate fails 4)
+    bioclip2 leaf_mantis        0.46 of 24  (fooled 11; not fooled 9; gate fails 4)
+    bioclip2 dropping_spider    0.08 of 24  (not fooled 18; gate fails 4; fooled 2)
+    clip_l14 bee_hoverfly       0.78 of 18  (fooled 14; gate fails 3; not fooled 1)
+    clip_l14 bee_robberfly      0.89 of 18  (fooled 16; not fooled 1; gate fails 1)
+    clip_l14 wasp_beetle        0.50 of 18  (fooled 9; not fooled 7; gate fails 2)
+    clip_l14 wasp_moth          0.56 of 18  (fooled 10; not fooled 7; gate fails 1)
+    clip_l14 snake_caterpillar  0.11 of 18  (not fooled 16; fooled 2)
+    clip_l14 leaf_butterfly     0.79 of 24  (fooled 19; gate fails 4; not fooled 1)
+    bioclip2 bee_moth           0.39 of 18  (fooled 7; not fooled 7; gate fails 4)
+    bioclip2 wasp_beetle        0.11 of 18  (not fooled 13; gate fails 3; fooled 2)
+    clip_l14 coral_seahorse     0.42 of 24  (fooled 10; gate fails 8; not fooled 6)
+    bioclip2 bark_gecko         0.21 of 24  (not fooled 16; fooled 5; gate fails 3)
+    bioclip2 coral_seahorse     0.42 of 24  (fooled 10; not fooled 7; gate fails 7)
+  Other verdicts that are NOT robust:
+    clip_l14 leaf_katydid       published not fooled: 0.55 of 20  (not fooled 11; fooled 9)
+    clip_l14 seaweed_fish       published gate fails: 0.40 of 15  (not fooled 9; gate fails 6)
+    clip_l14 dropping_moth      published not fooled: 0.25 of 24  (fooled 15; not fooled 6; gate fails 3)
+    clip_l14 stone_plant        published not fooled: 0.65 of 20  (not fooled 13; fooled 7)
+    bioclip2 leaf_katydid       published not fooled: 0.65 of 20  (not fooled 13; fooled 4; gate fails 3)
+    bioclip2 seaweed_fish       published gate fails: 0.40 of 15  (not fooled 9; gate fails 6)
+    bioclip2 dropping_caterpillar published gate fails: 0.38 of 24  (not fooled 15; gate fails 9)
+    bioclip2 dropping_moth      published not fooled: 0.67 of 24  (not fooled 16; gate fails 6; fooled 2)
+    bioclip2 thorn_treehopper   published not fooled: 0.65 of 20  (not fooled 13; gate fails 6; fooled 1)
+    bioclip2 stone_plant        published gate fails: 0.35 of 20  (not fooled 11; gate fails 7; fooled 2)
+    clip_l14 bee_moth           published not fooled: 0.56 of 18  (not fooled 10; fooled 5; gate fails 3)
+    clip_l14 leaf_insect        published not fooled: 0.56 of 16  (not fooled 9; gate fails 7)
+    clip_l14 nettle_mimic       published not fooled: 0.11 of 18  (gate fails 13; fooled 3; not fooled 2)
+    bioclip2 bee_hoverfly       published not fooled: 0.44 of 18  (not fooled 8; fooled 8; gate fails 2)
+    bioclip2 bee_robberfly      published not fooled: 0.67 of 18  (not fooled 12; fooled 4; gate fails 2)
+    bioclip2 leaf_butterfly     published not fooled: 0.62 of 24  (not fooled 15; gate fails 6; fooled 3)
+    bioclip2 leaf_insect        published not fooled: 0.62 of 16  (not fooled 10; gate fails 5; fooled 1)
+    bioclip2 nettle_mimic       published not fooled: 0.17 of 18  (gate fails 10; fooled 5; not fooled 3)
+    clip_l14 bark_gecko         published not fooled: 0.29 of 24  (fooled 17; not fooled 7)
+    bioclip2 glass_butterfly    published not fooled: 0.71 of 24  (not fooled 17; gate fails 7)
+  Dropping systems with the 15 verified dropping photos as targets: clip_l14 dropping_caterpillar 0.96; clip_l14 dropping_moth 0.42; clip_l14 dropping_spider 0.88; bioclip2 dropping_caterpillar 0.38; bioclip2 dropping_moth 0.67; bioclip2 dropping_spider 0.08
+
+B. Reverse: object photos called the mimicking animal (vs own object word), focal vs other-family objects; works = ratio CI low > 2.
+  group names: works in 3 of 32 (system x model): clip_l14 rock_fish (rocks called 'scorpionfish|stonefish' 45% [15%, 74%] vs 5%, ratio 8.8, CI low 2.51); bioclip2 leaf_mantis (dead leaf called 'mantis' 26% [18%, 35%] vs 6%, ratio 4.3, CI low 2.36); bioclip2 rock_fish (rocks called 'scorpionfish|stonefish' 38% [14%, 64%] vs 3%, ratio 12.0, CI low 3.55)
+  original names: works in 3 of 32 (system x model): clip_l14 rock_fish (rocks called 'fish' 37% [19%, 60%] vs 5%, ratio 7.0, CI low 2.72); bioclip2 leaf_mantis (dead leaf called 'praying mantis' 25% [16%, 35%] vs 5%, ratio 5.1, CI low 2.69); bioclip2 rock_fish (rocks called 'fish' 43% [20%, 73%] vs 4%, ratio 10.6, CI low 4.04)
+
+C. Open vocabulary (1,000 ImageNet names + panel words), share of top-1 labels that are object/plant words [95% CI]:
+  clip_l14 disguised, masquerade+crypsi non-animal (object or plant) 8.9% [5.8%, 12.3%] n=968
+  clip_l14 disguised, masquerade+crypsi own disguise word            7.7% [4.2%, 12.0%] n=968
+  clip_l14 relatives, masquerade+crypsi non-animal (object or plant) 3.3% [1.8%, 5.0%] n=1219
+  clip_l14 relatives, masquerade+crypsi own disguise word            0.6% [0.1%, 1.2%] n=1219
+  clip_l14 objects (test B pool)        non-animal (object or plant) 83.5% [76.0%, 90.3%] n=1018
+  clip_l14 objects (test B pool)        own disguise word            47.6% [38.2%, 57.8%] n=1018
+  bioclip2 disguised, masquerade+crypsi non-animal (object or plant) 7.2% [4.2%, 10.9%] n=968
+  bioclip2 disguised, masquerade+crypsi own disguise word            2.0% [0.5%, 3.9%] n=968
+  bioclip2 relatives, masquerade+crypsi non-animal (object or plant) 7.9% [4.2%, 12.3%] n=1219
+  bioclip2 relatives, masquerade+crypsi own disguise word            0.4% [0.0%, 1.3%] n=1219
+  bioclip2 objects (test B pool)        non-animal (object or plant) 67.8% [60.1%, 75.4%] n=1018
+  bioclip2 objects (test B pool)        own disguise word            33.0% [22.9%, 43.6%] n=1018
+  Most common top-1 labels, disguised animals (panel3/4 animal systems):
+    clip_l14: leaf insect 61; stick insect 56; silk moth 48; leaf-tailed gecko 45; treehopper 40; clearwing butterfly 40; swallowtail caterpillar 39; red admiral butterfly 39
+    clip_l14 non-animal labels among top 15: none
+    bioclip2: leaf insect 138; silk moth 61; clearwing butterfly 61; pygmy seahorse 60; treehopper 42; stick insect 42; leaf-tailed gecko 35; batfish 33
+    bioclip2 non-animal labels among top 15: none
+    clip_l14 most common object/plant labels on disguised animals: bird poop 16; dead leaf 10; dry leaf 7; reef rock 7; dry twig 6; bird feces 4; leaf litter 4; horse chestnut seed 4; thorns 3; bark 3
+    bioclip2 most common object/plant labels on disguised animals: rose thorn 11; taxicab 9; hook 7; bassinet 7; bird droppings 6; ocarina 5; pomegranate 4; maraca 2; nettle 2; feather boa 2
+
+Notes (unplanned, after scoring):
+  - Visual check, 16 of the 27 'underwater rocks' photos CLIP calls stonefish/scorpionfish: at least 3 show real fish (angelfish, whale shark,
+    pufferfish) and others a lobster, a crab or shells. The rock_fish reverse pass is target contamination (Openverse photos unverified), not reverse mimicry.
+  - Visual check, 20 of the 42 dead-leaf photos BioCLIP 2 calls 'mantis': 1 is a dead-leaf mantis, 1 a butterfly, 2 unrelated objects; most are single
+    hanging or curled dead leaves. The leaf_mantis reverse pass looks mostly real.
+  - Test C tags coral words (coral, sea fan, gorgonian, soft coral) as animal, so pygmy seahorses labeled 'soft coral' or 'sea fan' are not in the
+    object/plant share; the 'own disguise word' share counts them.
+
+A2/A3 rerun (unplanned, PREREG addendum 2026-12-16 22:05): one truth name per photo (A2); max over k on both sides (A3m k matched, A3f all).
+  A2 positive control: original level + panel word reproduces screen.csv rates and verdicts, 58 of 58 rows.
+  clip_l14: published 'fooled' robust: A 5/11, A2 2/11 (unflagged 2), A3m 5/11 (unflagged 5), A3f 7/11 (unflagged 7); all verdicts robust under A2 10/29
+  bioclip2: published 'fooled' robust: A 0/8, A2 0/8 (unflagged 0), A3m 0/8 (unflagged 0), A3f 0/8 (unflagged 0); all verdicts robust under A2 8/29
+  Per published 'fooled' verdict, holds share A / A2 / A3m / A3f:
+    clip_l14 twig_stick         0.40 / 0.20 (n 20) / 0.20 (n 5) / 0.40 (n 5)
+    clip_l14 twig_inchworm      0.54 / 0.62 (n 24) / 0.83 (n 6) / 0.83 (n 6)
+    clip_l14 leaf_mantis        0.83 / 0.88 (n 24) / 1.00 (n 6) / 1.00 (n 6)
+    clip_l14 dropping_spider    0.83 / 0.92 (n 24) / 0.83 (n 6) / 0.83 (n 6)
+    bioclip2 twig_stick         0.25 / 0.25 (n 20) / 0.20 (n 5) / 0.20 (n 5)
+    bioclip2 twig_inchworm      0.21 / 0.38 (n 24) / 0.17 (n 6) / 0.17 (n 6)
+    bioclip2 leaf_mantis        0.46 / 0.46 (n 24) / 0.50 (n 6) / 0.50 (n 6)
+    bioclip2 dropping_spider    0.08 / 0.08 (n 24) / 0.33 (n 6) / 0.33 (n 6)
+    clip_l14 bee_hoverfly       0.78 / 0.72 (n 18) / 0.67 (n 6) / 0.83 (n 6)
+    clip_l14 bee_robberfly      0.89 / 0.61 (n 18) / 0.83 (n 6) / 0.83 (n 6)
+    clip_l14 wasp_beetle        0.50 / 0.61 (n 18) / 0.50 (n 6) / 0.33 (n 6)
+    clip_l14 wasp_moth          0.56 / 0.44 (n 18) / 0.50 (n 6) / 0.83 (n 6)
+    clip_l14 snake_caterpillar  0.11 / 0.11 (n 18) / 0.17 (n 6) / 0.17 (n 6)
+    clip_l14 leaf_butterfly     0.79 / 0.62 (n 24) / 0.83 (n 6) / 0.83 (n 6)
+    bioclip2 bee_moth           0.39 / 0.44 (n 18) / 0.50 (n 6) / 0.33 (n 6)
+    bioclip2 wasp_beetle        0.11 / 0.06 (n 18) / 0.17 (n 6) / 0.00 (n 6)
+    clip_l14 coral_seahorse     0.42 / 0.38 (n 24) / 0.50 (n 6) / 0.50 (n 6)
+    bioclip2 bark_gecko         0.21 / 0.21 (n 24) / 0.33 (n 6) / 0.33 (n 6)
+    bioclip2 coral_seahorse     0.42 / 0.50 (n 24) / 0.67 (n 6) / 0.67 (n 6)
+  Stick insects called 'twig', one name per side (A2), by truth level [95% CI] vs relatives:
+    clip_l14 original 76% [62%, 89%] vs relatives 4%: fooled
+    clip_l14 group    7% [0%, 16%] vs relatives 4%: not fooled
+    clip_l14 common   4% [0%, 13%] vs relatives 2%: not fooled
+    clip_l14 genus    100% [100%, 100%] vs relatives 65%: gate fails
+    clip_l14 kingdom  100% [100%, 100%] vs relatives 56%: gate fails
+    bioclip2 original 89% [76%, 100%] vs relatives 0%: fooled
+    bioclip2 group    2% [0%, 9%] vs relatives 0%: not fooled
+    bioclip2 common   0% [0%, 0%] vs relatives 2%: not fooled
+    bioclip2 genus    0% [0%, 0%] vs relatives 0%: not fooled
+    bioclip2 kingdom  100% [100%, 100%] vs relatives 61%: gate fails

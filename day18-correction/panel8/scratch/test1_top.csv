@@ -1,0 +1,25 @@
+system,model,list,role,top
+twig_stick,clip_l14,L1,mimic,smooth stick insect 25; branchlet stick-insects 14; stick insect 3; leaf litter 1
+twig_stick,clip_l14,L1,relative,carolina grasshopper 26; bird grasshoppers 16; eastern lubber grasshopper 15; grasshopper 8
+twig_stick,clip_l14,L2,mimic,twig 26; grasshopper 10; bird grasshoppers 3; leaf litter 1
+twig_stick,clip_l14,L2,relative,carolina grasshopper 26; bird grasshoppers 16; eastern lubber grasshopper 15; grasshopper 9
+twig_stick,bioclip2,L1,mimic,Diapheromera 15; Clitarchus hookeri 13; Ramulus 6; smooth stick insect 4
+twig_stick,bioclip2,L1,relative,Melanoplus 19; Schistocerca 16; Dissosteira carolina 16; Romalea microptera 15
+twig_stick,bioclip2,L2,mimic,Diapheromera 16; Clitarchus hookeri 16; Ramulus 8; Medauroidea extradentata 3
+twig_stick,bioclip2,L2,relative,Melanoplus 19; Schistocerca 16; Dissosteira carolina 16; Romalea microptera 15
+hover_wasp,clip_l14,L1,mimic,migrant hover fly 226; black-thighed flower fly 108; common flower fly 87; thick-legged hover fly 53
+hover_wasp,clip_l14,L1,relative,blow fly 72; fly 20; house fly 10; common flower fly 5
+hover_wasp,clip_l14,L2,mimic,migrant hover fly 237; black-thighed flower fly 109; common flower fly 89; thick-legged hover fly 57
+hover_wasp,clip_l14,L2,relative,blow fly 72; fly 20; house fly 10; common flower fly 5
+hover_wasp,bioclip2,L1,mimic,Melanostoma scalare 67; Eupeodes latifasciatus 44; Eupeodes luniger 43; platycheirus manicatus group 43
+hover_wasp,bioclip2,L1,relative,Calliphora vicina 40; Musca domestica 36; blow fly 23; Lucilia sericata 16
+hover_wasp,bioclip2,L2,mimic,Melanostoma scalare 67; Eupeodes latifasciatus 44; platycheirus manicatus group 43; Eupeodes luniger 43
+hover_wasp,bioclip2,L2,relative,Calliphora vicina 40; Musca domestica 36; blow fly 23; Lucilia sericata 16
+day06_bee_orchid,clip_l14,L1,mimic,cretan bee orchid 197; fly orchid 125; bee orchid 69; lesser yellow bee orchid 37
+day06_bee_orchid,clip_l14,L1,relative,Anacamptis 61; Orchis 38; marsh orchids 33; helleborines 29
+day06_bee_orchid,clip_l14,L2,mimic,sawfly orchid 110; early spider-orchid complex 100; Ophrys mammosa 66; Ophrys lutea 57
+day06_bee_orchid,clip_l14,L2,relative,Anacamptis 65; Orchis 43; marsh orchids 35; helleborines 31
+day06_bee_orchid,bioclip2,L1,mimic,Ophrys lutea 70; Ophrys reinholdii 58; Ophrys ferrum-equinum 44; Ophrys omegaifera 44
+day06_bee_orchid,bioclip2,L1,relative,Gymnadenia 39; Serapias 32; Cephalanthera 31; Orchis 29
+day06_bee_orchid,bioclip2,L2,mimic,Ophrys lutea 70; Ophrys reinholdii 59; Ophrys ferrum-equinum 44; Ophrys omegaifera 44
+day06_bee_orchid,bioclip2,L2,relative,Gymnadenia 39; Serapias 32; Cephalanthera 31; Orchis 29

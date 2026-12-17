@@ -97,6 +97,16 @@ value within 3 m of the stem minus the median ground: 13.8 m; the photo reads 16
   "up" is taken from where SAM 3 finds sky.
 - LiDAR flights: 2017 (Blacksburg), 2021 (Springfield), 2019 (Portland); photo dates are unknown.
 - Sycamore Gap: the LiDAR is leaf-off and 5 years older than the photo, both of which make it read low.
+- Heights are compressed more than the Deming slope says: with inventory height as an instrument for LiDAR the
+  slope is 0.66, 0.61 and 0.59 (Blacksburg, Springfield, Portland; pooled 0.60, 0.55-0.65), not 0.70-0.73.
+  Binned on the geometric mean of LiDAR and inventory heights, trees under 5 m read 1.28, 1.57 and 1.47 times,
+  not 1.43-1.88 (`audit/`).
+- Twenty reference trees "win" only against guessing their median height. A species lookup (median LiDAR height
+  of other trees of the species) is as close in Blacksburg (23% vs 22%) and closer in Portland (22% vs 27%),
+  though worse in Springfield (47% vs 29%) (`audit/`).
+- The Depth Pro 2 comparison sets its plane height against MoGe-2 top to base. With the plane height for both,
+  Depth Pro 2 ranks better by +0.06 (0.03-0.10), +0.04 (0.00-0.08) and +0.04 (0.02-0.06), so the Springfield CI
+  touches 0; with top to base for both it ranks worse in Blacksburg (-0.25) (`audit/`).
 
 ## Run
 

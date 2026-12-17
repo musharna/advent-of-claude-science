@@ -65,6 +65,10 @@ the working directory.
 - PREREG and RESULTS name scripts without `scripts/`.
 - 60 samples with no close reference were not tested, including 15 *amabilis*.
 - The video's read counts on the genome ring and its read lengths are drawn for visibility, not to scale.
+- Samples are clustered by project: resampling BioProjects gives a 95% CI of 0-17.7%, not 2.8-7.2%. One RAD-seq
+  project (PRJNA1320963, all *aphrodite* group, no mismatches) supplies 173 of the 355; without it the rate is 16
+  of 182 (8.8%, 5.5-13.8%). 287 of the 355 are labeled within the *aphrodite* group, where swaps can't be seen,
+  so a high match rate is partly built in (`audit/`).
 
 Photo, music and font credits: `media/credits.txt`.
 

@@ -1,0 +1,5 @@
+[control] held-out AUC along w 0.9899 (published forms_step2.json 0.9899)
+[control] train-half PCA, albas 847/3185: PC1 AUC 0.991 var 0.257 (README 0.991, 26%); PC1-5 AUC [0.991 0.527 0.561 0.573 0.561]
+[natural prevalence 10%] PC1 AUC median 0.989 (min 0.986), PC1 var 0.175, best-separating PC among 1-5: [10, 0, 0, 0, 0]
+[natural prevalence 3%] PC1 AUC median 0.977 (min 0.972), PC1 var 0.118, best-separating PC among 1-5: [10, 0, 0, 0, 0]
+[natural prevalence 1%] PC1 AUC median 0.964 (min 0.949), PC1 var 0.106, best-separating PC among 1-5: [10, 0, 0, 0, 0]

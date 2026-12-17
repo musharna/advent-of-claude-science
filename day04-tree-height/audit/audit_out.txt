@@ -1,0 +1,39 @@
+== T1 compression ==
+vt   n=166 OLS photo~LiDAR 0.63 (0.56 to 0.69) | IV(inv) 0.66 (0.59 to 0.72) | inv/LiDAR IV(photo) 0.89 (0.85 to 0.93)
+wl   n=132 OLS photo~LiDAR 0.50 (0.37 to 0.60) | IV(inv) 0.61 (0.51 to 0.72) | inv/LiDAR IV(photo) 0.98 (0.87 to 1.16)
+pdx  n=180 OLS photo~LiDAR 0.54 (0.46 to 0.61) | IV(inv) 0.59 (0.51 to 0.66) | inv/LiDAR IV(photo) 1.00 (0.96 to 1.07)
+all  n=478 OLS photo~LiDAR 0.55 (0.50 to 0.60) | IV(inv) 0.60 (0.55 to 0.65) | inv/LiDAR IV(photo) 0.95 (0.91 to 0.99)
+vt bin/ref=lidar_h: <5 1.43 (n51), 5-20 1.07 (n105), >20 0.72 (n10) | bin/ref=height_m: <5 1.25 (n39), 5-20 0.96 (n116), >20 0.72 (n11) | bin/ref=ref2: <5 1.28 (n41), 5-20 1.03 (n115), >20 0.75 (n10)
+wl bin/ref=lidar_h: <5 1.88 (n20), 5-20 1.05 (n101), >20 0.77 (n11) | bin/ref=height_m: <5 1.40 (n10), 5-20 1.08 (n112), >20 0.82 (n10) | bin/ref=ref2: <5 1.57 (n15), 5-20 1.09 (n109), >20 0.85 (n8)
+pdx bin/ref=lidar_h: <5 1.59 (n40), 5-20 0.88 (n101), >20 0.72 (n39) | bin/ref=height_m: <5 1.32 (n39), 5-20 0.91 (n97), >20 0.70 (n44) | bin/ref=ref2: <5 1.47 (n39), 5-20 0.88 (n102), >20 0.70 (n39)
+
+== T2 trivial cues: Spearman rho vs LiDAR, typical error ==
+vt   photo (MoGe-2)                         n=166 rho=0.86 (photo on same trees 0.86) err=25%
+vt   pix_frac only                          n=166 rho=0.11 (photo on same trees 0.86) err=nan%
+vt   camera-to-base dist (MoGe-2)           n=166 rho=0.80 (photo on same trees 0.86) err=nan%
+vt   species LOO median (>=3 conspecifics)  n=143 rho=0.68 (photo on same trees 0.83) err=23%
+vt   partial rho(photo, LiDAR | species) = 0.75; rho(species, photo) = 0.56
+wl   photo (MoGe-2)                         n=132 rho=0.74 (photo on same trees 0.74) err=29%
+wl   pix_frac only                          n=132 rho=0.02 (photo on same trees 0.74) err=nan%
+wl   camera-to-base dist (MoGe-2)           n=132 rho=0.69 (photo on same trees 0.74) err=nan%
+wl   species LOO median (>=3 conspecifics)  n=106 rho=0.18 (photo on same trees 0.73) err=47%
+wl   partial rho(photo, LiDAR | species) = 0.72; rho(species, photo) = 0.26
+pdx  photo (MoGe-2)                         n=180 rho=0.80 (photo on same trees 0.80) err=33%
+pdx  pix_frac only                          n=180 rho=0.25 (photo on same trees 0.80) err=nan%
+pdx  camera-to-base dist (MoGe-2)           n=180 rho=0.72 (photo on same trees 0.80) err=nan%
+pdx  species LOO median (>=3 conspecifics)  n=153 rho=0.66 (photo on same trees 0.84) err=22%
+pdx  partial rho(photo, LiDAR | species) = 0.78; rho(species, photo) = 0.50
+
+== T3 like-for-like: dp2_plane - moge2_plane, dp2 - moge2 (paired bootstrap of trees) ==
+pdx  dp2_plane   - moge2_plane n=180 d_rho +0.042 (0.02 to 0.06)  d_err -0.052 (-0.11 to 0.01)
+pdx  dp2         - moge2       n=180 d_rho +0.029 (0.01 to 0.05)  d_err -0.033 (-0.10 to 0.02)
+pdx  moge2_plane - moge2       n=180 d_rho -0.020 (-0.03 to -0.01)  d_err +0.071 (0.01 to 0.11)
+vt   dp2_plane   - moge2_plane n=165 d_rho +0.061 (0.03 to 0.10)  d_err -0.056 (-0.13 to 0.01)
+vt   dp2         - moge2       n=165 d_rho -0.248 (-0.37 to -0.13)  d_err +0.102 (-0.00 to 0.17)
+vt   moge2_plane - moge2       n=165 d_rho +0.011 (-0.03 to 0.08)  d_err +0.011 (-0.04 to 0.05)
+wl   dp2_plane   - moge2_plane n=132 d_rho +0.036 (-0.00 to 0.08)  d_err -0.046 (-0.11 to 0.02)
+wl   dp2         - moge2       n=132 d_rho +0.014 (-0.05 to 0.08)  d_err -0.058 (-0.12 to 0.01)
+wl   moge2_plane - moge2       n=132 d_rho +0.030 (-0.02 to 0.09)  d_err -0.018 (-0.07 to 0.04)
+vt 143 species 23% photo raw 28% photo 20-ref 22%
+wl 106 species 47% photo raw 25% photo 20-ref 29%
+pdx 153 species 22% photo raw 32% photo 20-ref 27%

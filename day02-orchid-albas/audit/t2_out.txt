@@ -1,0 +1,8 @@
+[control] pigmented species 378, candidates 2632 photos in 328 spp (published log: 378 / 2632 / 328)
+Stage A (random 15/species) in pigmented spp: 5267 masked photos, 288 pigment-free (<=0.05)
+  pigment-free rate, w-pct>=0.75: 0.1824 (209/1146) | w-pct<0.75: 0.0192 (79/4121) | ratio 9.51
+  AUC of w-pct for pigment-free: 0.835
+Stage B (top quarter by w) in pigmented spp: 13134 photos, pigment-free rate 0.1944
+  unsearched bottom 3/4 ~ 47220 photos x rate 0.0192 => ~905 pigment-free photos never screened (vs 2553 screened in top quarter)
+confirmed 118 (matched to candidates 118): w-pct quartiles [0.949, 0.987, 1.0], from Stage A random rows 11, with w-pct<0.75 0
+reviewed R/J: 118 real, 31 junk; AUC of w-pct for real vs junk 0.735; real rate w>=0.75 0.80 (n 147), w<0.75 0.00 (n 2)

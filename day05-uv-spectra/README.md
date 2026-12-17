@@ -66,6 +66,12 @@ Coetzee 103, Dalrymple 70, Shrestha 2016 11).
 - Ohashi is 91% of the new-test spectra.
 - FReD does not define its "calyx" label; the records read as the flower center, not sepals (6 of 164 green).
 - Each spectrum is one measured spot: the figures color a whole flower from it, so they show no pattern.
+- Camera r is from a linear fit of X, Y and Z. A cubic ridge on the same three numbers gives 0.15, 0.37, 0.66,
+  0.46 and 0.62 (rows of the table) and 0.42 within FReD, so the spectrum's edge there is +0.12, not +0.30. The
+  spectrum still beats the best camera model in every set (`audit/`).
+- The filter's 55% and 97% of the gap are against that linear fit. Over the best of linear, cubic and boosted-tree
+  camera models the filter adds a median +0.036 r; on the new sets it closes 15% of the gap between cubic XYZ and
+  the best spectrum model. The 97% has a 95% interval of 37 to 190% (`audit/`).
 
 ## Run
 

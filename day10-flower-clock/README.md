@@ -58,6 +58,11 @@ Run everything from this folder. Python 3.11 with numpy 2.4; R 4.5 with ggplot2;
   removes when people are out, not why they photograph a given flower.
 - *Mirabilis jalapa*, the evening control in A and B, failed as an early-edge control (photos of flowers
   still open from the night before) and was replaced before C's data were read (`PREREG_C.md`).
+- B is mostly composites (Cichorieae) against other families: on C's photos its .61 falls to .33 within composites
+  and .12 within the others (8 species each), a two-group contrast, not an order by hour (`audit/`).
+- Against each species' own neighbors (its places and months) rather than the pooled null, 5 of the 8 early
+  openers have edges 1.2-2.9 h early, not 6 at 0.9-2.6 h; *Convolvulus*, dandelion and *Leontodon* are 0.2-0.7 h
+  early. The 10 am openers are unchanged (`audit/`).
 
 Photo credits: `media/credits.txt`. Related work: Idec et al. 2025, PLOS ONE,
 doi:10.1371/journal.pone.0335856, used iNaturalist times for butterfly daily activity.
