@@ -1,0 +1,21 @@
+model,role,rule,n,rate,lo,hi,best_name_mode
+clip_l14,mimic,old,51,0.647,0.4,0.939,sea dragon
+clip_l14,mimic,new,51,0.157,0.017,0.381,sea dragon
+clip_l14,R1,old,76,0.513,0.35,0.722,seahorse
+clip_l14,R1,new,76,0.092,0.0,0.236,seahorse
+clip_l14,target,old,80,0.988,0.95,1.0,sea dragon
+clip_l14,target,new,80,0.988,0.95,1.0,sea dragon
+clip_l14,R2,old,80,0.225,0.125,0.325,fish
+clip_l14,R2,new,80,0.162,0.075,0.262,fish
+clip_l14,R0,old,80,0.0,0.0,0.0,fish
+clip_l14,R0,new,80,0.0,0.0,0.0,fish
+bioclip2,mimic,old,51,0.941,0.816,1.0,seahorse
+bioclip2,mimic,new,51,0.078,0.0,0.303,seahorse
+bioclip2,R1,old,76,0.697,0.488,0.897,seahorse
+bioclip2,R1,new,76,0.0,0.0,0.0,seahorse
+bioclip2,target,old,80,1.0,1.0,1.0,sea dragon
+bioclip2,target,new,80,0.988,0.95,1.0,sea dragon
+bioclip2,R2,old,80,0.15,0.012,0.338,fish
+bioclip2,R2,new,80,0.15,0.012,0.338,fish
+bioclip2,R0,old,80,0.162,0.0,0.412,fish
+bioclip2,R0,new,80,0.15,0.0,0.4,fish

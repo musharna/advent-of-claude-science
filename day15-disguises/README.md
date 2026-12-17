@@ -27,6 +27,7 @@ by 6, BioCLIP 2 by 2), the fooled ones used to train the fix.
 | `fixed/cross.py` → `cross_<model>.txt`, `cross_calls_<model>.csv` | Fix trained on mimics only tested on masquerade, and the reverse |
 | `fixed/embed_v3.py`, `embed_v4.py` | Rare-species and name embeddings the fix needs (48 MB, not included) |
 | `video/` | Videos and scripts (`stills.py`, `post34_anim.py` are imported helpers); `pick/`, `fh/` photo choices and SAM 3 boxes |
+| `panel6/` | Seaweed rerun with group names (`seaweed/tests_sw.csv`); droppings rerun on verified photos (`droppings/screen_dr.csv`, `labels.csv`) |
 | `fonts/` | Fonts for the videos, OFL |
 
 ## Methods
@@ -80,6 +81,12 @@ Birds also take twig-like caterpillars for twigs: Skelhorn et al., Science 327: 
 - False heads: both label passes were done by Claude subagents, not people. Qwen2.5-VL's planned first-word odds were
   unusable (median 6e-5); `fh_qwen_gen.py` is an unplanned rerun: gate fails over all photos (relatives wrong 26%);
   on the 56% of photos whose answer flips with a mirror image, false heads 40% vs 7% wrong (CI +15 to +54).
+- Seaweed fish: the gate fails because "fish", the relatives' truth word, fits seahorses and pipefish poorly (called
+  "seaweed" 51% CLIP, 70% BioCLIP 2). With each taxon's group name as truth (`panel6/seaweed/`), relatives drop to 9% /
+  0%, the gate passes in both models, and the mimics are not fooled (16% / 8% "seaweed").
+- Bird-dropping targets: only 7 of the 131 Openverse "bird droppings" photos show droppings. On 15 verified photos
+  (`panel6/droppings/`) every verdict is unchanged, but both models call the rejected photos "bird droppings" 81-98% of
+  the time: this gate shows a photo is not the animal, not that the model knows droppings.
 - Where relatives are called 0%, any nonzero disguised rate clears the 2x bar (e.g. BioCLIP 2 geckos, 4 of 60).
   The gecko results rest on one disguised and one relative taxon.
 - Scripts read inputs from absolute paths set at the top of each, and call SAM 3 through a local wrapper (`_sam3.py`,
