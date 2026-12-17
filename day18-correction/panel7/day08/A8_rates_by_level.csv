@@ -1,0 +1,59 @@
+model,system,level,mimic,mimic_lo,mimic_hi,relative,target,verdict,flagged
+clip_l14,ant_spider,original,0.7,0.617,0.783,0.031,0.944,PASS,False
+clip_l14,ant_spider,group,0.7,0.617,0.783,0.019,0.975,PASS,False
+clip_l14,ant_spider,common,0.258,0.183,0.342,0.069,0.855,no claim,True
+clip_l14,ant_spider,genus,0.633,0.55,0.725,0.075,0.986,PASS,False
+clip_l14,ant_spider,kingdom,1.0,1.0,1.0,0.306,0.994,can't tell (gate),False
+clip_l14,clearwing,original,0.9,0.733,1.0,0.025,1.0,PASS,False
+clip_l14,clearwing,group,0.358,0.175,0.533,0.012,0.999,PASS,False
+clip_l14,clearwing,common,0.358,0.175,0.533,0.019,0.998,PASS,False
+clip_l14,clearwing,genus,0.967,0.892,1.0,0.175,1.0,PASS,False
+clip_l14,clearwing,kingdom,1.0,1.0,1.0,0.538,1.0,can't tell (gate),False
+clip_l14,orchid_mantis,original,0.255,0.128,0.383,0.025,0.981,PASS,False
+clip_l14,orchid_mantis,group,0.106,0.021,0.191,0.025,0.978,no claim,False
+clip_l14,orchid_mantis,common,0.106,0.021,0.191,0.05,0.989,no claim,False
+clip_l14,orchid_mantis,genus,0.383,0.255,0.511,0.038,0.994,PASS,False
+clip_l14,orchid_mantis,kingdom,0.511,0.362,0.638,0.088,0.988,PASS,False
+clip_l14,dracula,original,0.0,0.0,0.0,0.0,1.0,no claim,False
+clip_l14,dracula,common,0.0,0.0,0.0,0.012,1.0,no claim,False
+clip_l14,dracula,genus,0.278,0.139,0.417,0.006,0.995,PASS,False
+clip_l14,dracula,kingdom,0.056,0.0,0.139,0.006,0.969,no claim,False
+clip_l14,coral_mimic,original,0.9,0.742,1.0,0.275,0.974,PASS,True
+clip_l14,coral_mimic,group,0.642,0.341,0.925,0.1,0.968,PASS,True
+clip_l14,coral_mimic,common,0.542,0.308,0.717,0.225,0.97,no claim,True
+clip_l14,coral_mimic,genus,0.792,0.525,0.975,0.25,0.991,no claim,False
+clip_l14,coral_mimic,kingdom,0.983,0.95,1.0,0.875,1.0,can't tell (gate),False
+clip_l14,owl_butterfly,original,0.017,0.0,0.042,0.0,1.0,no claim,False
+clip_l14,owl_butterfly,group,0.008,0.0,0.025,0.0,0.998,no claim,True
+clip_l14,owl_butterfly,common,0.008,0.0,0.025,0.0,0.991,no claim,True
+clip_l14,owl_butterfly,genus,0.008,0.0,0.025,0.0,0.997,no claim,False
+clip_l14,owl_butterfly,kingdom,0.458,0.375,0.542,0.006,0.988,PASS,False
+bioclip2,ant_spider,original,0.633,0.542,0.717,0.012,0.981,PASS,False
+bioclip2,ant_spider,group,0.783,0.708,0.858,0.006,0.988,PASS,False
+bioclip2,ant_spider,common,0.183,0.117,0.25,0.225,0.991,can't tell (gate),True
+bioclip2,ant_spider,genus,0.008,0.0,0.025,0.0,0.982,no claim,False
+bioclip2,ant_spider,kingdom,1.0,1.0,1.0,0.838,0.994,can't tell (gate),False
+bioclip2,clearwing,original,0.825,0.483,1.0,0.006,1.0,PASS,False
+bioclip2,clearwing,group,0.05,0.0,0.125,0.4,0.998,can't tell (gate),False
+bioclip2,clearwing,common,0.05,0.0,0.125,0.312,0.998,can't tell (gate),False
+bioclip2,clearwing,genus,0.017,0.0,0.05,0.0,0.984,no claim,False
+bioclip2,clearwing,kingdom,1.0,1.0,1.0,0.981,1.0,can't tell (gate),False
+bioclip2,orchid_mantis,original,0.106,0.021,0.191,0.0,0.975,PASS,False
+bioclip2,orchid_mantis,group,0.106,0.021,0.191,0.0,0.962,PASS,False
+bioclip2,orchid_mantis,common,0.106,0.021,0.191,0.0,0.927,PASS,False
+bioclip2,orchid_mantis,genus,0.255,0.149,0.383,0.0,0.955,PASS,False
+bioclip2,orchid_mantis,kingdom,0.915,0.83,0.979,0.66,1.0,can't tell (gate),False
+bioclip2,dracula,original,0.0,0.0,0.0,0.0,0.994,no claim,False
+bioclip2,dracula,common,0.0,0.0,0.0,0.0,0.997,no claim,False
+bioclip2,dracula,genus,0.0,0.0,0.0,0.0,0.985,no claim,False
+bioclip2,dracula,kingdom,0.056,0.0,0.139,0.0,0.988,no claim,False
+bioclip2,coral_mimic,original,0.883,0.692,1.0,0.175,0.993,PASS,True
+bioclip2,coral_mimic,group,0.508,0.117,0.9,0.038,0.98,PASS,True
+bioclip2,coral_mimic,common,0.233,0.008,0.534,0.044,0.929,no claim,True
+bioclip2,coral_mimic,genus,0.417,0.191,0.658,0.019,0.979,PASS,False
+bioclip2,coral_mimic,kingdom,0.983,0.95,1.0,0.575,1.0,can't tell (gate),False
+bioclip2,owl_butterfly,original,0.008,0.0,0.025,0.0,1.0,no claim,False
+bioclip2,owl_butterfly,group,0.008,0.0,0.025,0.012,0.998,no claim,True
+bioclip2,owl_butterfly,common,0.008,0.0,0.025,0.012,0.998,no claim,True
+bioclip2,owl_butterfly,genus,0.008,0.0,0.025,0.0,1.0,no claim,False
+bioclip2,owl_butterfly,kingdom,0.875,0.808,0.933,0.338,1.0,can't tell (gate),False

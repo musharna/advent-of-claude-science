@@ -1,0 +1,14 @@
+WRONG Boykinii1 vs Boykinii2 silhouette: strict 0.696 angle_free 0.744 moved [24.0]
+  (229 s)
+WRONG Boykinii2 vs Boykinii1 silhouette: strict 0.718 angle_free 0.805 moved [13.0]
+  (203 s)
+WRONG Puberula1 vs Boykinii2 silhouette: strict 0.471 angle_free 0.496 moved [-29.0]
+  (177 s)
+WRONG Boykinii2 vs Puberula1 silhouette: strict 0.372 angle_free 0.491 moved [30.0]
+  (391 s)
+WRONG Boykinii1 vs Spicata1 silhouette: strict 0.523 angle_free 0.559 moved [5.0]
+  (230 s)
+WRONG Glandulosa1 vs Elongata1 silhouette: strict 0.451 angle_free 0.454 moved [-30.0]
+  (272 s)
+HINGE Boykinii2 moved 1.5 cm phi -147 deg: strict 0.800 angle_free 0.865 moved [8.0]
+  (78 s)

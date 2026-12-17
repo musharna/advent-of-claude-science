@@ -1,0 +1,164 @@
+{
+ "original": {
+  "gap": 0.124,
+  "ci": [
+   0.061,
+   0.189
+  ],
+  "normal": {
+   "carolinensis": 0.9,
+   "migratorius": 0.87,
+   "jamaicensis": 0.78,
+   "domesticus": 0.88,
+   "brachyrhynchos": 0.63
+  },
+  "white": {
+   "carolinensis": 0.92,
+   "migratorius": 0.91,
+   "jamaicensis": 0.43,
+   "domesticus": 0.53,
+   "brachyrhynchos": 0.63
+  },
+  "n_labels": 1431
+ },
+ "l48_ge10": {
+  "gap": 0.104,
+  "ci": [
+   0.042,
+   0.167
+  ],
+  "normal": {
+   "carolinensis": 0.9,
+   "migratorius": 0.87,
+   "jamaicensis": 0.81,
+   "domesticus": 0.89,
+   "brachyrhynchos": 0.63
+  },
+  "white": {
+   "carolinensis": 0.92,
+   "migratorius": 0.91,
+   "jamaicensis": 0.52,
+   "domesticus": 0.58,
+   "brachyrhynchos": 0.63
+  },
+  "n_labels": 1269
+ },
+ "l48_ge200": {
+  "gap": 0.091,
+  "ci": [
+   0.031,
+   0.153
+  ],
+  "normal": {
+   "carolinensis": 0.9,
+   "migratorius": 0.87,
+   "jamaicensis": 0.81,
+   "domesticus": 0.89,
+   "brachyrhynchos": 0.7
+  },
+  "white": {
+   "carolinensis": 0.92,
+   "migratorius": 0.91,
+   "jamaicensis": 0.52,
+   "domesticus": 0.69,
+   "brachyrhynchos": 0.67
+  },
+  "n_labels": 976
+ },
+ "genus_original": {
+  "gap": 0.111,
+  "ci": [
+   0.058,
+   0.164
+  ],
+  "normal": {
+   "carolinensis": 0.93,
+   "migratorius": 0.9,
+   "jamaicensis": 0.89,
+   "domesticus": 0.89,
+   "brachyrhynchos": 0.95
+  },
+  "white": {
+   "carolinensis": 0.95,
+   "migratorius": 0.96,
+   "jamaicensis": 0.7,
+   "domesticus": 0.56,
+   "brachyrhynchos": 0.83
+  },
+  "n_labels": 1431
+ },
+ "genus_l48_ge10": {
+  "gap": 0.106,
+  "ci": [
+   0.052,
+   0.161
+  ],
+  "normal": {
+   "carolinensis": 0.93,
+   "migratorius": 0.9,
+   "jamaicensis": 0.88,
+   "domesticus": 0.89,
+   "brachyrhynchos": 0.95
+  },
+  "white": {
+   "carolinensis": 0.95,
+   "migratorius": 0.96,
+   "jamaicensis": 0.67,
+   "domesticus": 0.6,
+   "brachyrhynchos": 0.83
+  },
+  "n_labels": 1269
+ },
+ "called_Buteo jamaicensis": [
+  [
+   "Snowy Owl",
+   6
+  ],
+  [
+   "Gray Hawk",
+   4
+  ],
+  [
+   "Ferruginous Hawk",
+   2
+  ],
+  [
+   "White-tailed Hawk",
+   2
+  ],
+  [
+   "Swallow-tailed Gull",
+   1
+  ],
+  [
+   "Cooper's Hawk",
+   1
+  ]
+ ],
+ "called_Passer domesticus": [
+  [
+   "Island Canary",
+   7
+  ],
+  [
+   "Zebra Finch",
+   2
+  ],
+  [
+   "Yellow-headed Caracara",
+   1
+  ],
+  [
+   "Little Bunting",
+   1
+  ],
+  [
+   "Japanese Quail",
+   1
+  ],
+  [
+   "White Wagtail",
+   1
+  ]
+ ]
+}

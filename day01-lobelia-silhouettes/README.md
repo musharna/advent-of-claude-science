@@ -60,6 +60,20 @@ Python 3.12.3, numpy 2.5.5, opencv 5.1.0, scipy 1.18.1.
   degrees on six plants. `f1_angle_free` removes that difference; `f1_own_angle` includes it.
 - Folds are found on two plants that are straight (`folds_found` above 0 with `on_sheet` = straight).
 - Stems one or two pixels wide break up in the cutout; those plants score low.
+- The background remover alone reproduces 24 of 39, not 25: Siphilitica1 (61 cm, bent) passes at 0.874 without
+  being unfolded, so it is not a true match (`audit/`).
+- Plants count as straight when the background remover alone reproduces them, so it scores 24 of 24 on them; the
+  pipeline's 22 of 24 is lower only because of the false folds on Berlandieri1 and Nuttalli3 (`audit/`).
+- The one bent plant reproduced at the code's own angle is Siphilitica1, the plant the pipeline was developed on,
+  which passes without unfolding: the other bent plants are 0 of 6. At this angle a fold moved 1.5 to 3 cm along
+  the stem scores higher than the found fold in 6 of 8 runs (`audit/`).
+- With the angle left free, 3 of the 5 passes are plants used to develop the pipeline (Siphilitica1, Puberula1,
+  Glandulosa1); the other plants score 2 of 4. The fold positions are real (folds moved 3 cm pass 0 of 5, wrong
+  silhouettes 0 of 6), but the angle comes from the hand silhouette, and whether that angle is arbitrary is
+  untested (`audit/`).
+- The planted-fold controls fail their gate: at the known angle 1 of 3 plants is reproduced (Canbyi1 0.609,
+  Cardinalis2 0.873, gate 0.90) and `results/planted_fold_controls.txt` ends `FAIL`, so "9 of 12 cases" is not a
+  success rate (`audit/`).
 
 ## Run
 

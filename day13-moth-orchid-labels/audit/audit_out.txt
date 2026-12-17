@@ -1,0 +1,63 @@
+PC recompute: 549 samples recomputed, 0 differ from published calls.tsv
+PC rate: 16/355 = 0.045, Wilson 0.028-0.072
+cluster bootstrap by BioProject: 42 clusters, rate 0.045, 95% 0.000-0.177; largest cluster 173 samples (0 mismatch); project-mean rate 0.054
+cluster bootstrap by CenterName: 31 clusters, rate 0.045, 95% 0.000-0.212; largest cluster 173 samples (0 mismatch); project-mean rate 0.041
+without PRJNA1320963 (Yale RAD-seq, all Class A labels): 16/182 = 0.088 Wilson 0.055-0.138
+callable samples whose label is Class A (aphrodite/amabilis/sanderiana swaps invisible): 287/355
+
+label-class allele share in MISMATCH samples (best ref vs best ref of label class):
+  SRR3606734 PRJNA288388 label=equestris called=A: 439 sites, label-allele share 0.007
+  SRR3606742 PRJNA288388 label=equestris called=A: 396 sites, label-allele share 0.005
+  SRR3606718 PRJNA288388 label=equestris called=A: 358 sites, label-allele share 0.005
+  SRR29992034 PRJNA1140195 label=A called=pulcherrima: 27 sites, label-allele share 0.073
+  SRR29992032 PRJNA1140195 label=A called=pulcherrima: 22 sites, label-allele share 0.053
+  SRR29992030 PRJNA1140195 label=A called=pulcherrima: 37 sites, label-allele share 0.068
+  SRR29992029 PRJNA1140195 label=A called=pulcherrima: 23 sites, label-allele share 0.062
+  SRR31313219 PRJNA1185114 label=A called=pulcherrima: 59 sites, label-allele share 0.170
+  SRR31313218 PRJNA1185114 label=A called=pulcherrima: 94 sites, label-allele share 0.167
+  SRR31313217 PRJNA1185114 label=A called=pulcherrima: 93 sites, label-allele share 0.132
+  SRR31313216 PRJNA1185114 label=A called=pulcherrima: 45 sites, label-allele share 0.190
+  SRR31313215 PRJNA1185114 label=A called=pulcherrima: 73 sites, label-allele share 0.130
+  SRR31313214 PRJNA1185114 label=A called=pulcherrima: 40 sites, label-allele share 0.148
+  SRR31313213 PRJNA1185114 label=A called=pulcherrima: 38 sites, label-allele share 0.161
+  SRR31313212 PRJNA1185114 label=A called=pulcherrima: 45 sites, label-allele share 0.132
+  SRR31313211 PRJNA1185114 label=A called=pulcherrima: 55 sites, label-allele share 0.137
+baseline, MATCH samples: share of the runner-up class allele (from results/mixtures.tsv): see report
+
+pulcherrima ref MG459020.1; deliciosa-allele share at pulcherrima-vs-deliciosa sites:
+  SRR1762751   pulcherrima          MATCH         PRJNA271641   best_n=7335  sites=1021 deliciosa share 0.033
+  SRR11028169  pulcherrima          NO_CLOSE_REF  PRJNA604559   best_n=1970  sites= 285 deliciosa share 0.121
+  SRR29992037  aphrodite            NOT_CALLABLE  PRJNA1140195  best_n=127   sites=  18 deliciosa share 0.237
+  SRR29992036  aphrodite            NOT_CALLABLE  PRJNA1140195  best_n=136   sites=  20 deliciosa share 0.291
+  SRR29992035  aphrodite            NOT_CALLABLE  PRJNA1140195  best_n=97    sites=  10 deliciosa share 0.469
+  SRR29992034  aphrodite            MISMATCH      PRJNA1140195  best_n=151   sites=  14 deliciosa share 0.293
+  SRR29992033  aphrodite            NOT_CALLABLE  PRJNA1140195  best_n=92    sites=  10 deliciosa share 0.449
+  SRR29992032  aphrodite            MISMATCH      PRJNA1140195  best_n=187   sites=  21 deliciosa share 0.167
+  SRR29992031  aphrodite            NOT_CALLABLE  PRJNA1140195  best_n=90    sites=  13 deliciosa share 0.333
+  SRR29992030  aphrodite            MISMATCH      PRJNA1140195  best_n=190   sites=  24 deliciosa share 0.192
+  SRR29992029  aphrodite            MISMATCH      PRJNA1140195  best_n=161   sites=  17 deliciosa share 0.210
+  SRR31313219  aphrodite            MISMATCH      PRJNA1185114  best_n=304   sites=  41 deliciosa share 0.320
+  SRR31313218  aphrodite            MISMATCH      PRJNA1185114  best_n=378   sites=  63 deliciosa share 0.306
+  SRR31313217  aphrodite            MISMATCH      PRJNA1185114  best_n=434   sites=  65 deliciosa share 0.250
+  SRR31313216  aphrodite            MISMATCH      PRJNA1185114  best_n=246   sites=  31 deliciosa share 0.362
+  SRR31313215  aphrodite            MISMATCH      PRJNA1185114  best_n=341   sites=  39 deliciosa share 0.299
+  SRR31313214  aphrodite            MISMATCH      PRJNA1185114  best_n=235   sites=  26 deliciosa share 0.328
+  SRR31313213  aphrodite            MISMATCH      PRJNA1185114  best_n=163   sites=  22 deliciosa share 0.345
+  SRR31313212  aphrodite            MISMATCH      PRJNA1185114  best_n=199   sites=  21 deliciosa share 0.275
+  SRR31313211  aphrodite            MISMATCH      PRJNA1185114  best_n=224   sites=  29 deliciosa share 0.293
+  SRR32731684                       UNLABELED     PRJNA1236945  best_n=1973  sites= 259 deliciosa share 0.043
+  SRR32731683                       UNLABELED     PRJNA1236945  best_n=1653  sites= 235 deliciosa share 0.025
+  SRR32731682                       UNLABELED     PRJNA1236945  best_n=1793  sites= 265 deliciosa share 0.060
+  SRR32731681                       UNLABELED     PRJNA1236945  best_n=2026  sites= 282 deliciosa share 0.054
+  SRR32731680                       UNLABELED     PRJNA1236945  best_n=1757  sites= 235 deliciosa share 0.038
+  SRR32731679                       UNLABELED     PRJNA1236945  best_n=2666  sites= 371 deliciosa share 0.034
+  SRR32731678                       UNLABELED     PRJNA1236945  best_n=1357  sites= 192 deliciosa share 0.097
+  SRR32731677                       UNLABELED     PRJNA1236945  best_n=743   sites=  96 deliciosa share 0.118
+  SRR32731675                       UNLABELED     PRJNA1236945  best_n=1020  sites= 151 deliciosa share 0.061
+  SRR32731674                       UNLABELED     PRJNA1236945  best_n=707   sites= 102 deliciosa share 0.102
+  SRR32731673                       UNLABELED     PRJNA1236945  best_n=519   sites=  87 deliciosa share 0.104
+  SRR32731672                       UNLABELED     PRJNA1236945  best_n=559   sites=  90 deliciosa share 0.117
+  SRR33323962  pulcherrima          MATCH         PRJNA1255783  best_n=196   sites=  30 deliciosa share 0.141
+  SRR33323960  pulcherrima          MATCH         PRJNA1255783  best_n=236   sites=  26 deliciosa share 0.438
+  SRR33323958  pulcherrima          NO_CLOSE_REF  PRJNA1255783  best_n=280   sites=  40 deliciosa share 0.138
+  SRR33323957  pulcherrima          MATCH         PRJNA1255783  best_n=225   sites=  35 deliciosa share 0.172

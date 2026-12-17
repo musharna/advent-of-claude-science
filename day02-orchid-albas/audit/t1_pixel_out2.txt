@@ -1,0 +1,17 @@
+[control] held-out AUC along w 0.9899 (published forms_step2.json 0.9899)
+[control] train-half PCA, albas 847/3185: PC1 AUC 0.000 var 0.000 (README 0.991, 26%); PC1-5 AUC [0 0 0 0 0]
+read 0
+read 500
+read 1000
+read 1500
+read 2000
+read 2500
+read 3000
+read 3500
+read 4000
+read 4500
+read 5000
+read 5500
+read 6000
+[pixel] held-out AUC, center-crop pink-pixel share (no mask, no model): 0.8464
+[pixel] held-out AUC, logistic on 192-bin HSV color histogram of center crop: 0.9389

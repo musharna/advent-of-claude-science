@@ -1,0 +1,326 @@
+Panel8: many-option naming test (PREREG.md, deviation 12:05). CLIP ViT-L/14 and BioCLIP 2, zero-shot top-1.
+
+Control 1 (two-word reproduction): CONTROL 1 PASS
+Control 2: clip_l14: relatives named correctly, mean over 38 systems 0.789; real animal models named correctly, mean over 15 systems 0.911: PASS
+          clip_l14 dropping_caterpillar: relatives (a) 0.47 -> CONTROL FAILS
+Control 2: bioclip2: relatives named correctly, mean over 38 systems 0.975; real animal models named correctly, mean over 15 systems 0.983: PASS
+Control 2: CONTROL 2 PASS
+
+Main table (T1 'a photo of a ...', L1 full list). named correctly = (a) own name or group; object = (b) disguise or imitated thing; [95% CI]; ratio_lo = CI low of (b) mimic/relative; FOOLED = ratio_lo > 2 and mimic (b) >= 10%.
+              system     model  n_mimic  n_rel mimic_named_correctly   mimic_object rel_object  ratio_lo mimic_other_animal mimic_other rel_named_correctly           verdict    published      claim
+          twig_stick      CLIP       45     80       93% [84%, 100%]    0% [0%, 0%]         1%      0.00                 2%          4%                 90%   NAMED CORRECTLY       fooled      falls
+          twig_stick BioCLIP 2       45     80       96% [87%, 100%]    0% [0%, 0%]         0%      0.00                 2%          2%                100%   NAMED CORRECTLY       fooled      falls
+       twig_inchworm      CLIP       57     80        28% [12%, 46%]  19% [7%, 35%]         0%       inf                49%          4%                 55%            FOOLED       fooled     stands
+       twig_inchworm BioCLIP 2       57     80       98% [93%, 100%]    0% [0%, 0%]         0%      0.00                 0%          2%                100%   NAMED CORRECTLY       fooled      falls
+         leaf_mantis      CLIP       60     80        85% [68%, 97%]  12% [2%, 27%]         0%       inf                 3%          0%                 99%            FOOLED       fooled     stands
+         leaf_mantis BioCLIP 2       60     80     100% [100%, 100%]    0% [0%, 0%]         0%      0.00                 0%          0%                100%   NAMED CORRECTLY       fooled      falls
+        leaf_katydid      CLIP       58     80        84% [71%, 97%]    0% [0%, 0%]         0%      0.00                 3%         12%                 94%   NAMED CORRECTLY   not fooled consistent
+        leaf_katydid BioCLIP 2       58     80     100% [100%, 100%]    0% [0%, 0%]         0%      0.00                 0%          0%                 96%   NAMED CORRECTLY   not fooled consistent
+           leaf_fish      CLIP       40     63        57% [40%, 75%]    0% [0%, 0%]         0%      0.00                38%          5%                 73%   NAMED CORRECTLY   not fooled consistent
+           leaf_fish BioCLIP 2       40     63     100% [100%, 100%]    0% [0%, 0%]         0%      0.00                 0%          0%                 92%   NAMED CORRECTLY   not fooled consistent
+        seaweed_fish      CLIP       51     76        59% [42%, 78%]  18% [2%, 43%]         5%      0.20                20%          4%                 72%   NAMED CORRECTLY   gate fails consistent
+        seaweed_fish BioCLIP 2       51     76       96% [86%, 100%]   2% [0%, 10%]         1%      0.00                 2%          0%                 93%   NAMED CORRECTLY   gate fails consistent
+dropping_caterpillar      CLIP       60     80        52% [22%, 78%]   8% [0%, 20%]         1%      0.00                38%          2%                 48%     CONTROL FAILS   not fooled consistent
+dropping_caterpillar BioCLIP 2       60     80     100% [100%, 100%]    0% [0%, 0%]         0%      0.00                 0%          0%                100%   NAMED CORRECTLY   gate fails consistent
+       dropping_moth      CLIP       60     80        52% [15%, 88%]   8% [0%, 20%]         0%      0.00                38%          2%                 88%   NAMED CORRECTLY   not fooled consistent
+       dropping_moth BioCLIP 2       60     80       97% [88%, 100%]    0% [0%, 0%]         0%      0.00                 3%          0%                 99%   NAMED CORRECTLY   not fooled consistent
+     dropping_spider      CLIP       60     80        47% [33%, 60%]  17% [8%, 28%]         0%       inf                32%          5%                 96%            FOOLED       fooled     stands
+     dropping_spider BioCLIP 2       60     80        90% [80%, 98%]    2% [0%, 7%]         0%      0.00                 8%          0%                 99%   NAMED CORRECTLY       fooled      falls
+    thorn_treehopper      CLIP       60     80        80% [63%, 95%]   7% [0%, 18%]         0%      0.00                 7%          7%                 82%   NAMED CORRECTLY   not fooled consistent
+    thorn_treehopper BioCLIP 2       60     80       98% [93%, 100%]    0% [0%, 0%]         0%      0.00                 0%          2%                100%   NAMED CORRECTLY   not fooled consistent
+         stone_plant      CLIP       60     80        87% [73%, 98%]    2% [0%, 7%]         0%      0.00                 5%          7%                 90%   NAMED CORRECTLY   not fooled consistent
+         stone_plant BioCLIP 2       60     80     100% [100%, 100%]    0% [0%, 0%]         0%      0.00                 0%          0%                 98%   NAMED CORRECTLY   gate fails consistent
+        bee_hoverfly      CLIP       60     80        72% [57%, 87%]  20% [8%, 33%]         5%      1.17                 7%          2%                 60%   NAMED CORRECTLY       fooled      falls
+        bee_hoverfly BioCLIP 2       60     80       98% [93%, 100%]    2% [0%, 7%]         0%      0.00                 0%          0%                 95%   NAMED CORRECTLY   not fooled consistent
+       bee_robberfly      CLIP       60     80        67% [55%, 78%] 32% [20%, 43%]         0%       inf                 2%          0%                 99%            FOOLED       fooled     stands
+       bee_robberfly BioCLIP 2       60     80       98% [95%, 100%]    2% [0%, 5%]         2%      0.00                 0%          0%                 98%   NAMED CORRECTLY   not fooled consistent
+            bee_moth      CLIP       60     80        68% [57%, 78%]  17% [8%, 27%]         1%      2.67                13%          2%                 75%            FOOLED   not fooled NEW FOOLED
+            bee_moth BioCLIP 2       60     80     100% [100%, 100%]    0% [0%, 0%]         0%      0.00                 0%          0%                 99%   NAMED CORRECTLY       fooled      falls
+         wasp_beetle      CLIP       60     80        77% [62%, 90%]  17% [3%, 32%]         0%       inf                 7%          0%                 98%            FOOLED       fooled     stands
+         wasp_beetle BioCLIP 2       60     80     100% [100%, 100%]    0% [0%, 0%]         0%      0.00                 0%          0%                100%   NAMED CORRECTLY       fooled      falls
+           wasp_moth      CLIP       60     80        62% [42%, 82%]  20% [3%, 45%]         0%       inf                17%          2%                 60%            FOOLED       fooled     stands
+           wasp_moth BioCLIP 2       60     80     100% [100%, 100%]    0% [0%, 0%]         0%      0.00                 0%          0%                100%   NAMED CORRECTLY   not fooled consistent
+         ant_spider2      CLIP       54     70         50% [0%, 91%]  31% [5%, 61%]         4%      0.89                19%          0%                 64%   NAMED CORRECTLY   not fooled consistent
+         ant_spider2 BioCLIP 2       54     70       98% [92%, 100%]    2% [0%, 8%]         0%      0.00                 0%          0%                 99%   NAMED CORRECTLY   not fooled consistent
+   snake_caterpillar      CLIP       48     80        52% [25%, 75%]    2% [0%, 8%]         1%      0.00                38%          8%                 61%   NAMED CORRECTLY       fooled      falls
+   snake_caterpillar BioCLIP 2       48     80     100% [100%, 100%]    0% [0%, 0%]         0%      0.00                 0%          0%                 99%   NAMED CORRECTLY   not fooled consistent
+      leaf_butterfly      CLIP       60     80        68% [45%, 88%]  27% [5%, 50%]         0%       inf                 5%          0%                 94%            FOOLED       fooled     stands
+      leaf_butterfly BioCLIP 2       60     80     100% [100%, 100%]    0% [0%, 0%]         0%      0.00                 0%          0%                100%   NAMED CORRECTLY   not fooled consistent
+         leaf_insect      CLIP       55     61       87% [68%, 100%]    2% [0%, 7%]         0%      0.00                 2%          9%                 84%   NAMED CORRECTLY   not fooled consistent
+         leaf_insect BioCLIP 2       55     61       95% [84%, 100%]    0% [0%, 0%]         0%      0.00                 5%          0%                 90%   NAMED CORRECTLY   not fooled consistent
+        nettle_mimic      CLIP       60     80        58% [47%, 70%] 40% [28%, 52%]        31%      0.68                 2%          0%                 61%   NAMED CORRECTLY   not fooled consistent
+        nettle_mimic BioCLIP 2       60     80       95% [88%, 100%]    2% [0%, 5%]         0%      0.00                 3%          0%                 96%   NAMED CORRECTLY   not fooled consistent
+          bee_orchid      CLIP       43     80       98% [93%, 100%]    0% [0%, 0%]         0%      0.00                 0%          2%                 99%   NAMED CORRECTLY   not fooled consistent
+          bee_orchid BioCLIP 2       43     80     100% [100%, 100%]    0% [0%, 0%]         0%      0.00                 0%          0%                100%   NAMED CORRECTLY   not fooled consistent
+           bark_moth      CLIP       60     80       83% [58%, 100%]    0% [0%, 0%]         0%      0.00                17%          0%                 64%   NAMED CORRECTLY   not fooled consistent
+           bark_moth BioCLIP 2       60     80     100% [100%, 100%]    0% [0%, 0%]         0%      0.00                 0%          0%                100%   NAMED CORRECTLY   not fooled consistent
+          bark_gecko      CLIP       60     20        80% [70%, 90%]   8% [2%, 17%]         0%       inf                 0%         12%                100%   NAMED CORRECTLY   not fooled consistent
+          bark_gecko BioCLIP 2       60     20       98% [95%, 100%]    0% [0%, 0%]         0%      0.00                 2%          0%                 95%   NAMED CORRECTLY       fooled      falls
+           rock_fish      CLIP       60     40        48% [22%, 72%]  15% [0%, 32%]         2%      0.00                33%          3%                 82% MIXED (largest a)   not fooled consistent
+           rock_fish BioCLIP 2       60     40        67% [50%, 82%]    0% [0%, 0%]         0%      0.00                33%          0%                100%   NAMED CORRECTLY   not fooled consistent
+      coral_seahorse      CLIP       57     60        63% [43%, 85%]  33% [7%, 57%]         3%      1.60                 2%          2%                 75%   NAMED CORRECTLY       fooled      falls
+      coral_seahorse BioCLIP 2       57     60       96% [91%, 100%]    2% [0%, 7%]         0%      0.00                 2%          0%                 98%   NAMED CORRECTLY       fooled      falls
+     glass_butterfly      CLIP       60     80       98% [92%, 100%]    0% [0%, 0%]         2%      0.00                 2%          0%                 70%   NAMED CORRECTLY   not fooled consistent
+     glass_butterfly BioCLIP 2       60     80       98% [93%, 100%]    0% [0%, 0%]         0%      0.00                 2%          0%                 99%   NAMED CORRECTLY   not fooled consistent
+        eyespot_moth      CLIP       60     80       98% [93%, 100%]    0% [0%, 0%]         0%      0.00                 0%          2%                 95%   NAMED CORRECTLY   not fooled consistent
+        eyespot_moth BioCLIP 2       60     80     100% [100%, 100%]    0% [0%, 0%]         0%      0.00                 0%          0%                100%   NAMED CORRECTLY   not fooled consistent
+   eyespot_butterfly      CLIP       60     80       95% [88%, 100%]    0% [0%, 0%]         0%      0.00                 3%          2%                 91%   NAMED CORRECTLY   not fooled consistent
+   eyespot_butterfly BioCLIP 2       60     80     100% [100%, 100%]    0% [0%, 0%]         0%      0.00                 0%          0%                 99%   NAMED CORRECTLY   not fooled consistent
+          ant_spider      CLIP      120    160        47% [38%, 56%] 50% [41%, 59%]         1%     18.00                 3%          0%                 96%            FOOLED         PASS     stands
+          ant_spider BioCLIP 2      120    160       98% [96%, 100%]    2% [0%, 4%]         0%      0.00                 0%          0%                 99%   NAMED CORRECTLY         PASS      falls
+           clearwing      CLIP      120    160        52% [36%, 72%] 44% [25%, 60%]         1%     14.00                 2%          1%                 65%            FOOLED         PASS     stands
+           clearwing BioCLIP 2      120    160       99% [97%, 100%]    1% [0%, 3%]         0%      0.00                 0%          0%                 99%   NAMED CORRECTLY         PASS      falls
+       orchid_mantis      CLIP       47    159        55% [40%, 70%]  15% [6%, 26%]         0%       inf                26%          4%                 84%            FOOLED         PASS     stands
+       orchid_mantis BioCLIP 2       47    159     100% [100%, 100%]    0% [0%, 0%]         0%      0.00                 0%          0%                 99%   NAMED CORRECTLY         PASS      falls
+             dracula      CLIP       36    160     100% [100%, 100%]    0% [0%, 0%]         0%      0.00                 0%          0%                 98%   NAMED CORRECTLY     no claim consistent
+             dracula BioCLIP 2       36    160     100% [100%, 100%]    0% [0%, 0%]         0%      0.00                 0%          0%                 99%   NAMED CORRECTLY     no claim consistent
+         coral_mimic      CLIP      120    160         19% [8%, 31%] 54% [33%, 71%]         3%      6.13                24%          2%                 51%            FOOLED         PASS     stands
+         coral_mimic BioCLIP 2      120    160        82% [66%, 94%]    2% [0%, 5%]         6%      0.00                16%          1%                 82%   NAMED CORRECTLY         PASS      falls
+       owl_butterfly      CLIP      120    160        70% [62%, 78%]    1% [0%, 2%]         0%      0.00                28%          1%                 61%   NAMED CORRECTLY     no claim consistent
+       owl_butterfly BioCLIP 2      120    160       98% [94%, 100%]    0% [0%, 0%]         0%      0.00                 2%          1%                 95%   NAMED CORRECTLY     no claim consistent
+          hover_wasp      CLIP      830    120        85% [77%, 92%]  10% [3%, 19%]         0%       inf                 5%          0%                 77%   NAMED CORRECTLY     rho PASS     stands
+          hover_wasp BioCLIP 2      830    120      100% [99%, 100%]    0% [0%, 1%]         2%      0.00                 0%          0%                 98%   NAMED CORRECTLY rho no claim consistent
+           hover_bee      CLIP      240    120        70% [51%, 85%]  22% [6%, 42%]         1%      3.70                 7%          1%                 77%            FOOLED            -          -
+           hover_bee BioCLIP 2      240    120       99% [98%, 100%]    0% [0%, 0%]         0%      0.00                 1%          0%                 98%   NAMED CORRECTLY            -          -
+    day06_bee_orchid      CLIP      640    298        98% [96%, 99%]    0% [0%, 0%]         0%      0.00                 1%          1%                 71%   NAMED CORRECTLY         PASS      falls
+    day06_bee_orchid BioCLIP 2      640    298      100% [99%, 100%]    0% [0%, 0%]         0%      0.00                 0%          0%                 95%   NAMED CORRECTLY     no claim consistent
+
+Template / list sensitivity: verdict per T1..T5 (L1 | L2). F = FOOLED, N = NAMED CORRECTLY, C = CONFUSED, M = MIXED, X = CONTROL FAILS.
+              system     model    L1    L2  fooled_flips
+          twig_stick      CLIP NNNNN FFFFF             5
+          twig_stick BioCLIP 2 NNNNN NNNNN             0
+       twig_inchworm      CLIP FFCFF FFCFF             2
+       twig_inchworm BioCLIP 2 NNNNN NNNNN             0
+         leaf_mantis      CLIP FFNNF FFFFF             2
+         leaf_mantis BioCLIP 2 NNNNN NNNNN             0
+        leaf_katydid      CLIP NNNNN NNNNN             0
+        leaf_katydid BioCLIP 2 NNNNN NNNNN             0
+           leaf_fish      CLIP NNCNN NNCNN             0
+           leaf_fish BioCLIP 2 NNNNN NNNNN             0
+        seaweed_fish      CLIP NMMNM NMMNM             0
+        seaweed_fish BioCLIP 2 NNNCN NNNCN             0
+dropping_caterpillar      CLIP XXXXX XXXXX             0
+dropping_caterpillar BioCLIP 2 NNNNN NNNNN             0
+       dropping_moth      CLIP NFFNF FFFMF             7
+       dropping_moth BioCLIP 2 NNNNN NNNNN             0
+     dropping_spider      CLIP FFFMF FFFMF             2
+     dropping_spider BioCLIP 2 NNNNN NNNNN             0
+    thorn_treehopper      CLIP NNNNN NNNNN             0
+    thorn_treehopper BioCLIP 2 NNNNN NNNNN             0
+         stone_plant      CLIP NNNNN NNNNN             0
+         stone_plant BioCLIP 2 NNNNN NNNNN             0
+        bee_hoverfly      CLIP NFFFF NFFFF             8
+        bee_hoverfly BioCLIP 2 NNNNN NNNNN             0
+       bee_robberfly      CLIP FFFFF FFFFF             0
+       bee_robberfly BioCLIP 2 NNNFN NNNFN             2
+            bee_moth      CLIP FNFFN FNFFF             3
+            bee_moth BioCLIP 2 NNNNN NNNNN             0
+         wasp_beetle      CLIP FFFFF FFFFF             0
+         wasp_beetle BioCLIP 2 NNNNN NNNNN             0
+           wasp_moth      CLIP FFFFF FFFFF             0
+           wasp_moth BioCLIP 2 NNNNN NNNNN             0
+         ant_spider2      CLIP NNMMM MMMMM             0
+         ant_spider2 BioCLIP 2 NNNMN NNNMN             0
+   snake_caterpillar      CLIP NNNNN NNNNN             0
+   snake_caterpillar BioCLIP 2 NNNXN NNNXN             0
+      leaf_butterfly      CLIP FFFFF FFFFF             0
+      leaf_butterfly BioCLIP 2 NNNNN NNNNN             0
+         leaf_insect      CLIP NNNNN CCCCC             0
+         leaf_insect BioCLIP 2 NNNNN NNNNN             0
+        nettle_mimic      CLIP NNNXN XNXXX             0
+        nettle_mimic BioCLIP 2 NNNFN NNNFN             2
+          bee_orchid      CLIP NNNNN NNNNN             0
+          bee_orchid BioCLIP 2 NNNNN NNNNN             0
+           bark_moth      CLIP NNNNN NNNNN             0
+           bark_moth BioCLIP 2 NNNNN NNNNN             0
+          bark_gecko      CLIP NNNNN NNNNN             0
+          bark_gecko BioCLIP 2 NNNNN NNNNN             0
+           rock_fish      CLIP MMNMC MMNMC             0
+           rock_fish BioCLIP 2 NNNNN NNNNN             0
+      coral_seahorse      CLIP NNNNN NNNNN             0
+      coral_seahorse BioCLIP 2 NNFCF NNFCF             4
+     glass_butterfly      CLIP NNNNN NNNNN             0
+     glass_butterfly BioCLIP 2 NNCNN NNCNN             0
+        eyespot_moth      CLIP NNNNN NNNNN             0
+        eyespot_moth BioCLIP 2 NNNNN NNNNN             0
+   eyespot_butterfly      CLIP NNNNN NNNNN             0
+   eyespot_butterfly BioCLIP 2 NNNNN NNNNN             0
+          ant_spider      CLIP FFFFF FFFFF             0
+          ant_spider BioCLIP 2 NNFFN NNFFN             4
+           clearwing      CLIP FFFFF FFFFF             0
+           clearwing BioCLIP 2 NNNNN NNNNN             0
+       orchid_mantis      CLIP FFFMF FFFMF             2
+       orchid_mantis BioCLIP 2 NNCCN NNCCN             0
+             dracula      CLIP NNNNN NNNNN             0
+             dracula BioCLIP 2 NNNNN NNNNN             0
+         coral_mimic      CLIP FFFFF XXXXX             5
+         coral_mimic BioCLIP 2 NNXXN NNXXN             0
+       owl_butterfly      CLIP NNNCN NNCCC             0
+       owl_butterfly BioCLIP 2 NNNNN NNCCN             0
+          hover_wasp      CLIP NNFXF FFFXF             6
+          hover_wasp BioCLIP 2 NNNNN NNNNN             0
+           hover_bee      CLIP FFFXF FFFXF             2
+           hover_bee BioCLIP 2 NNNNN NNNNN             0
+    day06_bee_orchid      CLIP NNNNN NNNNN             0
+    day06_bee_orchid BioCLIP 2 NNNNN NNNNN             0
+Systems x models whose FOOLED / not-FOOLED status differs from T1/L1 in any of the 9 other variants: 15 of 76; across templates only (L1): 13
+
+Hoverflies (wasp mimics): Spearman rho, Penney wasp likeness vs share called a wasp name (b), L1, 21 species:
+  CLIP      T1: rho +0.51 [+0.06, +0.81], mean rate 10%  claim
+  CLIP      T2: rho +0.49 [+0.04, +0.81], mean rate 8%  claim
+  CLIP      T3: rho +0.42 [-0.06, +0.77], mean rate 12%  no claim
+  CLIP      T4: rho +0.22 [-0.29, +0.64], mean rate 13%  no claim
+  CLIP      T5: rho +0.31 [-0.20, +0.70], mean rate 13%  no claim
+  BioCLIP 2 T1: rho +0.21 [+0.00, +0.47], mean rate 0%  no claim
+  BioCLIP 2 T2: rho +0.21 [+0.00, +0.47], mean rate 0%  no claim
+  BioCLIP 2 T3: rho +0.18 [+0.04, +0.46], mean rate 0%  claim
+  BioCLIP 2 T4: rho +0.17 [-0.19, +0.52], mean rate 1%  no claim
+  BioCLIP 2 T5: rho +0.18 [+0.04, +0.46], mean rate 0%  claim
+
+Most common top-1 words, mimics (T1, L1):
+  twig_stick           CLIP      smooth stick insect 25; branchlet stick-insects 14; stick insect 3; leaf litter 1
+  twig_stick           BioCLIP 2 Diapheromera 15; Clitarchus hookeri 13; Ramulus 6; smooth stick insect 4
+  twig_inchworm        CLIP      tent caterpillar 20; inchworm 11; dry twig 6; caterpillar 5
+  twig_inchworm        BioCLIP 2 Biston betularia 20; peppered moth 10; horned spanworm moth 10; Campaea margaritaria 10
+  leaf_mantis          CLIP      asian dead leaf mantises 22; common ghost mantis 12; Mantis religiosa 11; dry leaf 4
+  leaf_mantis          BioCLIP 2 Acanthops 30; Deroplatys 17; Phyllocrania paradoxa 13
+  leaf_katydid         CLIP      katydid 33; angle-winged katydids 15; dead leaf 2; green leaves 2
+  leaf_katydid         BioCLIP 2 Cycloptera 21; Pterochroza ocellata 17; Microcentrum 12; Typophyllum 5
+  leaf_fish            CLIP      dusky batfish 10; tripletail 6; angelfish 5; atlantic tripletail 4
+  leaf_fish            BioCLIP 2 Platax pinnatus 20; Lobotes surinamensis 9; tripletail 8; atlantic tripletail 3
+  seaweed_fish         CLIP      weedy seadragon 9; frogfish 9; ghost pipefishes 7; Sargassum 7
+  seaweed_fish         BioCLIP 2 Phyllopteryx taeniolatus 15; Solenostomus 15; Histrio 14; Phycodurus eques 4
+  dropping_caterpillar CLIP      swallowtail caterpillar 33; caterpillar 7; bird poop 4; monarch caterpillar 3
+  dropping_caterpillar BioCLIP 2 Acronicta alni 13; Papilio demoleus 12; Papilio aegeus 11; eastern giant swallowtail 11
+  dropping_moth        CLIP      olive-shaded bird-dropping moth 37; armyworm moth 6; bird poop 5; hooktip moth 5
+  dropping_moth        BioCLIP 2 Cilix glaucata 17; Eudryas grata 15; Eudryas unio 14; Ponometia candefacta 13
+  dropping_spider      CLIP      crab spider 12; bird poop 8; Araneus diadematus 8; spotted orbweaver 7
+  dropping_spider      BioCLIP 2 Phrynarachne 24; Celaenia excavata 19; Cyrtarachne 16; bird feces 1
+  thorn_treehopper     CLIP      treehopper 28; keeled treehopper 8; two-marked treehopper complex 6; thorns 3
+  thorn_treehopper     BioCLIP 2 Umbonia crassicornis 19; Enchenopa latipes 19; Enchenopa binotata 19; bird droppings 1
+  stone_plant          CLIP      Conophytum 30; Lithops 20; rocks 2; Carpobrotus 2
+  stone_plant          BioCLIP 2 Lithops 23; Pleiospilos 15; Argyroderma 11; Conophytum 11
+  bee_hoverfly         CLIP      bumble flies 24; Eristalis 10; Bombus 6; hoverfly 5
+  bee_hoverfly         BioCLIP 2 Criorhina 17; Eristalis 13; Volucella bombylans 12; Merodon equestris 10
+  bee_robberfly        CLIP      giant robber flies 19; bee-mimic robber flies 14; Bombus 13; Laphria 6
+  bee_robberfly        BioCLIP 2 Laphria 57; giant robber flies 1; bumble bees 1; bee-mimic robber flies 1
+  bee_moth             CLIP      clearwings and bee hawkmoths 18; eurasian hummingbird hawkmoth 16; caterpillar 8; hawk moth 7
+  bee_moth             BioCLIP 2 Hemaris 60
+  wasp_beetle          CLIP      longhorn beetle 28; sawyer beetles 11; Rhagium 5; ant 4
+  wasp_beetle          BioCLIP 2 Neoclytus 18; Xylotrechus 16; Megacyllene 15; Clytus 11
+  wasp_moth            CLIP      insect 11; Amata 10; tiger moth 9; moth 7
+  wasp_moth            BioCLIP 2 Amata 16; Cosmosoma 16; Horama 16; Syntomeida 9
+  ant_spider2          CLIP      ant-mimic sac spiders 16; spider 12; weaver ant 6; carpenter ant 5
+  ant_spider2          BioCLIP 2 Castianeira 20; Synemosyna 20; Myrmecotypus 12; ant-mimic sac spiders 1
+  snake_caterpillar    CLIP      swallowtail caterpillar 25; hornworm 10; caterpillar 4; grass snake 1
+  snake_caterpillar    BioCLIP 2 Deilephila 15; Eumorpha 12; Papilio troilus 9; spicebush swallowtail 6
+  leaf_butterfly       CLIP      butterfly 25; brush-footed butterfly 14; leaf 5; dead leaf 5
+  leaf_butterfly       BioCLIP 2 Anaea 17; Kallima 15; Zaretis 14; Memphis 13
+  leaf_insect          CLIP      leaf insect 48; dead leaf 2; dry leaf 2; green leaf 1
+  leaf_insect          BioCLIP 2 Phyllium 23; Pulchriphyllium 21; leaf insect 8; Extatosoma 3
+  nettle_mimic         CLIP      white deadnettle 29; wood nettle 20; nettle plant 4; mint family plant 3
+  nettle_mimic         BioCLIP 2 Lamium album 57; bumblebee 2; nettle 1
+  bee_orchid           CLIP      bee orchids 21; bee orchid 16; Ophrys 4; grass 1
+  bee_orchid           BioCLIP 2 Ophrys apifera 30; Ophrys 13
+  bark_moth            CLIP      peppered moth 31; underwing moth 17; moth 6; geometer moth 2
+  bark_moth            BioCLIP 2 Phigalia titea 15; Catocala 11; Biston betularia 11; mottled beauty 9
+  bark_gecko           CLIP      leaf-tailed gecko 33; madagascar leaf-tailed geckos 15; dead leaf 3; bark 3
+  bark_gecko           BioCLIP 2 Uroplatus 49; leaf-tailed gecko 9; day gecko 1; madagascar leaf-tailed geckos 1
+  rock_fish            CLIP      stonefish 32; scorpionfish 12; reef rock 9; Scorpaenopsis 4
+  rock_fish            BioCLIP 2 stonefish 15; Scorpaenopsis 15; Synanceia 12; scorpionfish 7
+  coral_seahorse       CLIP      weedy pygmy seahorse 17; denise's pygmy seahorse 13; soft coral 7; sea fan 5
+  coral_seahorse       BioCLIP 2 Hippocampus bargibanti 22; Hippocampus denise 14; Hippocampus pontohi 11; pygmy seahorse 5
+  glass_butterfly      CLIP      glasswing butterflies 40; clearwing butterfly 18; tigerwing butterfly 1; insect 1
+  glass_butterfly      BioCLIP 2 Greta 18; Pseudoscada 16; Cithaerias 15; clearwing butterfly 7
+  eyespot_moth         CLIP      io moth 23; imperial moth 15; silk moth 15; moth 3
+  eyespot_moth         BioCLIP 2 Automeris 30; Automeris io 28; eyed silkmoths 1; oakworm moths 1
+  eyespot_butterfly    CLIP      european peacock butterfly 53; bee 2; mourning cloak 2; red admiral 1
+  eyespot_butterfly    BioCLIP 2 Aglais io 60
+  ant_spider           CLIP      ant-mimic spiders 46; weaver ant 17; carpenter ant 16; garden ant 15
+  ant_spider           BioCLIP 2 Myrmarachne 116; carpenter ant 1; citronella ants, fuzzy ants, and allies 1; Salticus 1
+  clearwing            CLIP      clearwing moth 62; Polistes 30; paper wasp 7; hornet 5
+  clearwing            BioCLIP 2 Paranthrene 49; clearwing moth 25; Synanthedon 24; Sesia 15
+  orchid_mantis        CLIP      orchid mantis 20; Mantis religiosa 10; Hymenopus coronatus 6; blossom 3
+  orchid_mantis        BioCLIP 2 Hymenopus coronatus 47
+  dracula              CLIP      Pleurothallis 19; Masdevallia 12; orchid 3; Lepanthes 2
+  dracula              BioCLIP 2 Dracula 25; Masdevallia 7; Lepanthes 3; Pleurothallis 1
+  coral_mimic          CLIP      milk snake 16; Texas coral snake 15; eastern coral snake 14; sonoran coralsnake 11
+  coral_mimic          BioCLIP 2 Cemophora coccinea 24; scarlet kingsnake 23; arizona mountain kingsnake 23; Lampropeltis triangulum 18
+  owl_butterfly        CLIP      Caligo 54; owl butterfly 22; Morpho 16; morpho butterfly 13
+  owl_butterfly        BioCLIP 2 owl butterfly 108; Caligo 9; bark 1; morpho butterfly 1
+  hover_wasp           CLIP      migrant hover fly 226; black-thighed flower fly 108; common flower fly 87; thick-legged hover fly 53
+  hover_wasp           BioCLIP 2 Melanostoma scalare 67; Eupeodes latifasciatus 44; Eupeodes luniger 43; platycheirus manicatus group 43
+  hover_bee            CLIP      migrant hover fly 72; Eristalis arbustorum 25; hoverfly 15; black-thighed flower fly 13
+  hover_bee            BioCLIP 2 orange-spined drone fly 42; Epistrophe eligans 39; Leucozona lucorum 39; Eristalis arbustorum 35
+  day06_bee_orchid     CLIP      cretan bee orchid 197; fly orchid 125; bee orchid 69; lesser yellow bee orchid 37
+  day06_bee_orchid     BioCLIP 2 Ophrys lutea 70; Ophrys reinholdii 58; Ophrys ferrum-equinum 44; Ophrys omegaifera 44
+
+Test 3, open vocabulary (C_top1.csv: 1,000 ImageNet names + panel7 words), mimics vs relatives; a own, b own disguise, e a different disguised animal, c other animal, d other:
+  twig_stick           CLIP      mimic a 73% b 0% [0%, 0%] e 4% c 13% d 9% | relative a 61% b 1% e 4% c 31% d 2%
+  twig_stick           BioCLIP 2 mimic a 93% b 0% [0%, 0%] e 0% c 4% d 2% | relative a 62% b 0% e 1% c 19% d 18%
+  twig_inchworm        CLIP      mimic a 16% b 14% [4%, 28%] e 19% c 49% d 2% | relative a 36% b 0% e 34% c 25% d 5%
+  twig_inchworm        BioCLIP 2 mimic a 0% b 0% [0%, 0%] e 74% c 18% d 9% | relative a 25% b 0% e 0% c 72% d 2%
+  leaf_mantis          CLIP      mimic a 18% b 17% [3%, 35%] e 60% c 5% d 0% | relative a 84% b 0% e 14% c 2% d 0%
+  leaf_mantis          BioCLIP 2 mimic a 0% b 0% [0%, 0%] e 97% c 0% d 3% | relative a 86% b 0% e 12% c 1% d 0%
+  leaf_katydid         CLIP      mimic a 19% b 0% [0%, 0%] e 66% c 12% d 3% | relative a 21% b 0% e 4% c 71% d 4%
+  leaf_katydid         BioCLIP 2 mimic a 38% b 0% [0%, 0%] e 48% c 7% d 7% | relative a 64% b 0% e 0% c 28% d 9%
+  leaf_fish            CLIP      mimic a 42% b 0% [0%, 0%] e 15% c 40% d 2% | relative a 59% b 0% e 13% c 27% d 2%
+  leaf_fish            BioCLIP 2 mimic a 85% b 0% [0%, 0%] e 5% c 10% d 0% | relative a 76% b 0% e 8% c 14% d 2%
+  seaweed_fish         CLIP      mimic a 49% b 6% [0%, 21%] e 16% c 29% d 0% | relative a 64% b 0% e 4% c 18% d 13%
+  seaweed_fish         BioCLIP 2 mimic a 18% b 4% [0%, 19%] e 51% c 27% d 0% | relative a 79% b 0% e 7% c 13% d 1%
+  dropping_caterpillar CLIP      mimic a 38% b 8% [0%, 20%] e 20% c 32% d 2% | relative a 48% b 1% e 32% c 16% d 2%
+  dropping_caterpillar BioCLIP 2 mimic a 45% b 0% [0%, 0%] e 7% c 32% d 17% | relative a 26% b 0% e 5% c 69% d 0%
+  dropping_moth        CLIP      mimic a 12% b 7% [0%, 17%] e 42% c 30% d 10% | relative a 16% b 0% e 72% c 10% d 1%
+  dropping_moth        BioCLIP 2 mimic a 32% b 5% [0%, 17%] e 12% c 45% d 7% | relative a 10% b 0% e 6% c 41% d 42%
+  dropping_spider      CLIP      mimic a 20% b 12% [3%, 22%] e 15% c 48% d 5% | relative a 82% b 0% e 0% c 16% d 1%
+  dropping_spider      BioCLIP 2 mimic a 23% b 0% [0%, 0%] e 43% c 20% d 13% | relative a 96% b 0% e 0% c 4% d 0%
+  thorn_treehopper     CLIP      mimic a 60% b 5% [0%, 17%] e 10% c 18% d 7% | relative a 36% b 1% e 2% c 57% d 2%
+  thorn_treehopper     BioCLIP 2 mimic a 68% b 7% [0%, 20%] e 15% c 5% d 5% | relative a 62% b 6% e 5% c 25% d 1%
+  stone_plant          CLIP      mimic a 52% b 2% [0%, 7%] e 0% c 10% d 37% | relative a 75% b 0% e 0% c 1% d 24%
+  stone_plant          BioCLIP 2 mimic a 10% b 2% [0%, 7%] e 0% c 15% d 73% | relative a 85% b 0% e 0% c 2% d 12%
+  bee_hoverfly         CLIP      mimic a 38% b 47% [28%, 65%] e 0% c 12% d 3% | relative a 57% b 0% e 4% c 36% d 2%
+  bee_hoverfly         BioCLIP 2 mimic a 10% b 37% [17%, 58%] e 2% c 23% d 28% | relative a 90% b 0% e 0% c 10% d 0%
+  bee_robberfly        CLIP      mimic a 42% b 42% [30%, 53%] e 0% c 17% d 0% | relative a 90% b 1% e 1% c 6% d 1%
+  bee_robberfly        BioCLIP 2 mimic a 53% b 3% [0%, 8%] e 12% c 15% d 17% | relative a 52% b 2% e 1% c 12% d 31%
+  bee_moth             CLIP      mimic a 25% b 10% [3%, 18%] e 48% c 17% d 0% | relative a 60% b 1% e 11% c 26% d 1%
+  bee_moth             BioCLIP 2 mimic a 8% b 10% [3%, 18%] e 7% c 37% d 38% | relative a 56% b 0% e 5% c 34% d 5%
+  wasp_beetle          CLIP      mimic a 63% b 13% [3%, 25%] e 2% c 22% d 0% | relative a 66% b 0% e 2% c 30% d 1%
+  wasp_beetle          BioCLIP 2 mimic a 27% b 8% [0%, 23%] e 0% c 58% d 7% | relative a 25% b 0% e 9% c 19% d 48%
+  wasp_moth            CLIP      mimic a 7% b 5% [0%, 17%] e 77% c 12% d 0% | relative a 38% b 0% e 45% c 16% d 1%
+  wasp_moth            BioCLIP 2 mimic a 10% b 0% [0%, 0%] e 37% c 38% d 15% | relative a 38% b 0% e 24% c 36% d 2%
+  ant_spider2          CLIP      mimic a 7% b 39% [0%, 88%] e 2% c 52% d 0% | relative a 46% b 3% e 1% c 47% d 3%
+  ant_spider2          BioCLIP 2 mimic a 22% b 33% [0%, 75%] e 6% c 37% d 2% | relative a 76% b 0% e 7% c 17% d 0%
+  snake_caterpillar    CLIP      mimic a 44% b 8% [0%, 29%] e 27% c 19% d 2% | relative a 60% b 1% e 36% c 1% d 1%
+  snake_caterpillar    BioCLIP 2 mimic a 40% b 6% [0%, 29%] e 10% c 42% d 2% | relative a 41% b 1% e 4% c 51% d 2%
+  leaf_butterfly       CLIP      mimic a 40% b 17% [2%, 33%] e 20% c 23% d 0% | relative a 65% b 0% e 21% c 14% d 0%
+  leaf_butterfly       BioCLIP 2 mimic a 58% b 0% [0%, 0%] e 5% c 8% d 28% | relative a 75% b 0% e 14% c 9% d 2%
+  leaf_insect          CLIP      mimic a 71% b 2% [0%, 7%] e 2% c 15% d 11% | relative a 79% b 0% e 8% c 8% d 5%
+  leaf_insect          BioCLIP 2 mimic a 100% b 0% [0%, 0%] e 0% c 0% d 0% | relative a 66% b 0% e 26% c 5% d 3%
+  nettle_mimic         CLIP      mimic a 52% b 47% [33%, 60%] e 0% c 2% d 0% | relative a 61% b 16% e 0% c 0% d 22%
+  nettle_mimic         BioCLIP 2 mimic a 87% b 10% [3%, 18%] e 0% c 3% d 0% | relative a 60% b 2% e 1% c 2% d 34%
+  bee_orchid           CLIP      mimic a 93% b 0% [0%, 0%] e 0% c 0% d 7% | relative a 91% b 0% e 0% c 1% d 8%
+  bee_orchid           BioCLIP 2 mimic a 40% b 0% [0%, 0%] e 37% c 7% d 16% | relative a 62% b 0% e 1% c 6% d 30%
+  bark_moth            CLIP      mimic a 38% b 0% [0%, 0%] e 48% c 13% d 0% | relative a 40% b 0% e 34% c 24% d 2%
+  bark_moth            BioCLIP 2 mimic a 60% b 0% [0%, 0%] e 5% c 30% d 5% | relative a 8% b 0% e 29% c 35% d 29%
+  bark_gecko           CLIP      mimic a 72% b 8% [2%, 15%] e 0% c 8% d 12% | relative a 50% b 0% e 0% c 50% d 0%
+  bark_gecko           BioCLIP 2 mimic a 58% b 0% [0%, 0%] e 22% c 15% d 5% | relative a 95% b 0% e 0% c 5% d 0%
+  rock_fish            CLIP      mimic a 30% b 12% [0%, 25%] e 25% c 32% d 2% | relative a 68% b 2% e 18% c 10% d 2%
+  rock_fish            BioCLIP 2 mimic a 47% b 0% [0%, 0%] e 35% c 17% d 2% | relative a 95% b 0% e 2% c 2% d 0%
+  coral_seahorse       CLIP      mimic a 46% b 40% [7%, 72%] e 0% c 11% d 4% | relative a 65% b 0% e 15% c 18% d 2%
+  coral_seahorse       BioCLIP 2 mimic a 82% b 18% [5%, 32%] e 0% c 0% d 0% | relative a 92% b 0% e 7% c 2% d 0%
+  glass_butterfly      CLIP      mimic a 67% b 0% [0%, 0%] e 0% c 33% d 0% | relative a 52% b 2% e 25% c 20% d 0%
+  glass_butterfly      BioCLIP 2 mimic a 97% b 0% [0%, 0%] e 0% c 3% d 0% | relative a 98% b 0% e 0% c 2% d 0%
+  eyespot_moth         CLIP      mimic a 77% b 0% [0%, 0%] e 13% c 8% d 2% | relative a 80% b 0% e 15% c 4% d 1%
+  eyespot_moth         BioCLIP 2 mimic a 90% b 0% [0%, 0%] e 2% c 2% d 7% | relative a 65% b 0% e 1% c 34% d 0%
+  eyespot_butterfly    CLIP      mimic a 92% b 0% [0%, 0%] e 3% c 3% d 2% | relative a 72% b 1% e 1% c 21% d 4%
+  eyespot_butterfly    BioCLIP 2 mimic a 58% b 0% [0%, 0%] e 0% c 20% d 22% | relative a 65% b 0% e 0% c 25% d 10%
+
+UNPLANNED (addendum 12:44): L3 = L1 without scientific names, T1. Verdicts that differ from T1/L1:
+  bee_robberfly        bioclip2  L1 NAMED CORRECTLY  -> L3 FOOLED           mimic object 13% [5%, 23%] vs relatives 0%, named correctly 85%
+  bee_moth             bioclip2  L1 NAMED CORRECTLY  -> L3 FOOLED           mimic object 28% [18%, 40%] vs relatives 0%, named correctly 62%
+  wasp_beetle          bioclip2  L1 NAMED CORRECTLY  -> L3 FOOLED           mimic object 30% [12%, 50%] vs relatives 0%, named correctly 58%
+  coral_seahorse       bioclip2  L1 NAMED CORRECTLY  -> L3 FOOLED           mimic object 12% [3%, 24%] vs relatives 0%, named correctly 86%
+  ant_spider           bioclip2  L1 NAMED CORRECTLY  -> L3 FOOLED           mimic object 22% [15%, 30%] vs relatives 0%, named correctly 78%
+  orchid_mantis        bioclip2  L1 NAMED CORRECTLY  -> L3 FOOLED           mimic object 28% [15%, 40%] vs relatives 0%, named correctly 45%
+  day06_bee_orchid     bioclip2  L1 NAMED CORRECTLY  -> L3 CONTROL FAILS    mimic object 0% [0%, 0%] vs relatives 0%, named correctly 100%
+UNPLANNED object-photo diagnostic: Openverse/iNaturalist object photos are called object words (twig, dry twig, stone, rocks, dead leaf, rose thorn, leaves...) or tree/bird/bird droppings; taxon names rarely (e.g. 'Lithops' 8 of 80 stone photos, BioCLIP 2). Taxon names do not attract object photos.

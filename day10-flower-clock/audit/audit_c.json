@@ -1,0 +1,288 @@
+{
+ "n": 26,
+ "T0_main_reproduced": {
+  "rho": 0.6745299145299145,
+  "ci": [
+   0.3338803418803418,
+   0.8502735042735041
+  ]
+ },
+ "T1_open_vs_null_edge_only": {
+  "rho": -0.2547008547008547,
+  "ci": [
+   -0.5788205128205128,
+   0.14264957264957218
+  ]
+ },
+ "T1_open_vs_median_sunrise": 0.030427350427350425,
+ "T1_E_vs_median_sunrise": 0.0899145299145299,
+ "T1_open_vs_E_minus_matched_null": {
+  "rho": 0.7052991452991453,
+  "ci": [
+   0.39348717948717943,
+   0.8420683760683758
+  ]
+ },
+ "T1_open_vs_mean_shift": 0.5213675213675213,
+ "T2_cichorieae": {
+  "n": 16,
+  "rho_E": 0.38823529411764707,
+  "ci_E": [
+   -0.2058823529411765,
+   0.7852941176470588
+  ],
+  "rho_rel": 0.45294117647058824
+ },
+ "T2_other": {
+  "n": 10,
+  "rho_E": 0.4424242424242424,
+  "ci_E": [
+   -0.3696969696969697,
+   0.8912121212121196
+  ],
+  "rho_rel": 0.4545454545454545
+ },
+ "T2_clade_indicator_vs_E": 0.6505982905982907,
+ "T2_within_clade_perm": {
+  "obs": 0.6745299145299145,
+  "perm_mean": 0.36269661538461534,
+  "p": 0.0072
+ },
+ "T2_drop_tragopogon": 0.6469230769230768,
+ "table": [
+  {
+   "name": "Anthericum ramosum",
+   "open": 7.0,
+   "E": -3.96,
+   "E_null_own": -3.68,
+   "rel_own": -0.28,
+   "sunrise": 4.32,
+   "cich": false
+  },
+  {
+   "name": "Cicerbita alpina",
+   "open": 7.0,
+   "E": -4.77,
+   "E_null_own": -3.35,
+   "rel_own": -1.42,
+   "sunrise": 4.22,
+   "cich": true
+  },
+  {
+   "name": "Cichorium intybus",
+   "open": 4.5,
+   "E": -4.79,
+   "E_null_own": -3.59,
+   "rel_own": -1.2,
+   "sunrise": 5.21,
+   "cich": true
+  },
+  {
+   "name": "Convolvulus tricolor",
+   "open": 5.0,
+   "E": -4.62,
+   "E_null_own": -3.91,
+   "rel_own": -0.72,
+   "sunrise": 4.93,
+   "cich": false
+  },
+  {
+   "name": "Crepis tectorum",
+   "open": 4.5,
+   "E": -6.37,
+   "E_null_own": -3.51,
+   "rel_own": -2.87,
+   "sunrise": 3.96,
+   "cich": true
+  },
+  {
+   "name": "Dimorphotheca pluvialis",
+   "open": 7.0,
+   "E": -2.08,
+   "E_null_own": -3.62,
+   "rel_own": 1.54,
+   "sunrise": 6.1,
+   "cich": false
+  },
+  {
+   "name": "Hedypnois rhagadioloides",
+   "open": 8.0,
+   "E": -3.73,
+   "E_null_own": -3.87,
+   "rel_own": 0.15,
+   "sunrise": 5.57,
+   "cich": true
+  },
+  {
+   "name": "Hieracium umbellatum",
+   "open": 6.0,
+   "E": -4.91,
+   "E_null_own": -3.11,
+   "rel_own": -1.8,
+   "sunrise": 4.8,
+   "cich": true
+  },
+  {
+   "name": "Hypochaeris glabra",
+   "open": 9.0,
+   "E": -3.62,
+   "E_null_own": -3.53,
+   "rel_own": -0.09,
+   "sunrise": 5.55,
+   "cich": true
+  },
+  {
+   "name": "Lactuca sativa",
+   "open": 7.0,
+   "E": -5.25,
+   "E_null_own": -3.94,
+   "rel_own": -1.31,
+   "sunrise": 5.16,
+   "cich": true
+  },
+  {
+   "name": "Leontodon hispidus",
+   "open": 4.0,
+   "E": -3.45,
+   "E_null_own": -3.28,
+   "rel_own": -0.17,
+   "sunrise": 4.55,
+   "cich": true
+  },
+  {
+   "name": "Lysimachia arvensis",
+   "open": 9.0,
+   "E": -3.16,
+   "E_null_own": -3.51,
+   "rel_own": 0.35,
+   "sunrise": 5.27,
+   "cich": false
+  },
+  {
+   "name": "Mesembryanthemum crystallinum",
+   "open": 10.0,
+   "E": -2.7,
+   "E_null_own": -3.79,
+   "rel_own": 1.09,
+   "sunrise": 5.14,
+   "cich": false
+  },
+  {
+   "name": "Mesembryanthemum nodiflorum",
+   "open": 10.5,
+   "E": -3.63,
+   "E_null_own": -3.72,
+   "rel_own": 0.1,
+   "sunrise": 5.28,
+   "cich": false
+  },
+  {
+   "name": "Modiola caroliniana",
+   "open": 10.0,
+   "E": -2.89,
+   "E_null_own": -3.83,
+   "rel_own": 0.94,
+   "sunrise": 5.21,
+   "cich": false
+  },
+  {
+   "name": "Nymphaea alba",
+   "open": 7.0,
+   "E": -4.23,
+   "E_null_own": -3.84,
+   "rel_own": -0.39,
+   "sunrise": 5.29,
+   "cich": false
+  },
+  {
+   "name": "Petrorhagia prolifera",
+   "open": 9.0,
+   "E": -3.31,
+   "E_null_own": -3.94,
+   "rel_own": 0.63,
+   "sunrise": 4.89,
+   "cich": false
+  },
+  {
+   "name": "Picris echioides",
+   "open": 4.5,
+   "E": -5.47,
+   "E_null_own": -3.63,
+   "rel_own": -1.84,
+   "sunrise": 5.53,
+   "cich": true
+  },
+  {
+   "name": "Pilosella officinarum",
+   "open": 9.0,
+   "E": -3.78,
+   "E_null_own": -3.34,
+   "rel_own": -0.43,
+   "sunrise": 4.69,
+   "cich": true
+  },
+  {
+   "name": "Reichardia tingitana",
+   "open": 6.0,
+   "E": -4.81,
+   "E_null_own": -3.58,
+   "rel_own": -1.23,
+   "sunrise": 6.07,
+   "cich": true
+  },
+  {
+   "name": "Scorzoneroides autumnalis",
+   "open": 7.0,
+   "E": -4.37,
+   "E_null_own": -3.2,
+   "rel_own": -1.16,
+   "sunrise": 5.75,
+   "cich": true
+  },
+  {
+   "name": "Sonchus arvensis",
+   "open": 6.5,
+   "E": -5.24,
+   "E_null_own": -3.51,
+   "rel_own": -1.72,
+   "sunrise": 5.32,
+   "cich": true
+  },
+  {
+   "name": "Sonchus oleraceus",
+   "open": 5.0,
+   "E": -5.02,
+   "E_null_own": -3.42,
+   "rel_own": -1.6,
+   "sunrise": 6.09,
+   "cich": true
+  },
+  {
+   "name": "Spergularia rubra",
+   "open": 10.0,
+   "E": -2.58,
+   "E_null_own": -3.7,
+   "rel_own": 1.12,
+   "sunrise": 4.98,
+   "cich": false
+  },
+  {
+   "name": "Taraxacum",
+   "open": 5.0,
+   "E": -3.61,
+   "E_null_own": -3.36,
+   "rel_own": -0.25,
+   "sunrise": 6.12,
+   "cich": true
+  },
+  {
+   "name": "Tragopogon pratensis",
+   "open": 3.0,
+   "E": -5.4,
+   "E_null_own": -3.84,
+   "rel_own": -1.56,
+   "sunrise": 5.11,
+   "cich": true
+  }
+ ]
+}

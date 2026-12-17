@@ -48,6 +48,13 @@ Python 3.12.3, numpy 2.5.5, torch 2.10.0. Narration: ElevenLabs (elevenlabs.io),
 - `confirmed_forms.csv` is not a count of all albas: species with fewer than 60 photos, unpigmented
   species, and albas outside the top quarter were not searched.
 - 44 of the 118 photos are not from iNaturalist (`source`); `inat_link` is empty for 41 of them.
+- "Never told about color" holds only for the orchid fine-tune: BioCLIP 2, the base of orchid-clip-v8, starts
+  from a CLIP model trained on LAION web captions, which name colors, and replays LAION pairs in training (`audit/`).
+- PC1's 26% of variance comes from oversampling albas (847 of 3,185); with albas at 1 to 3% of photos it holds
+  11 to 12% and still separates them (AUC 0.96 to 0.98) (`audit/`).
+- About 63 of the 118 forms are white or near-white; about 26 are yellow or orange, 16 green, and 13 still look
+  pale pink or lilac (one is *C. acaule* itself). Read the list as forms low in pink-purple pigment, of any color,
+  called by one reviewer (`audit/`).
 
 Photos in `figures/`: iNaturalist, CC BY or CC0, photographers named on each image. Code and analysis
 written by Claude (Anthropic) in Claude Code, directed and checked by Jaret Arnold.

@@ -1,0 +1,17 @@
+MISMATCH SRR3932145	label=lituiflorum	called=aphyllum	reads_with_both=134	favor_label=0	favor_called=117	tie=17	unique_top={'aphyllum': 29, 'planibulbe': 1, 'guangxiense': 1}
+MISMATCH SRR31614518	label=chrysotoxum	called=nobile	reads_with_both=16	favor_label=0	favor_called=16	tie=0	unique_top={}
+MISMATCH SRR32941076	label=gratiosissimum	called=polyanthum	reads_with_both=24	favor_label=0	favor_called=24	tie=0	unique_top={'polyanthum': 8, 'cf.': 4}
+MISMATCH SRR32941110	label=stuposum	called=christyanum	reads_with_both=64	favor_label=0	favor_called=59	tie=5	unique_top={}
+MISMATCH SRR32941095	label=moschatum	called=fimbriatum	reads_with_both=101	favor_label=0	favor_called=96	tie=5	unique_top={'fimbriatum': 32}
+MISMATCH SRR39445555	label=devonianum	called=officinale	reads_with_both=28	favor_label=0	favor_called=28	tie=0	unique_top={'officinale': 2}
+CONTROL SRR32941101	label=aphyllum	called=lituiflorum	reads_with_both=100	favor_label=68	favor_called=0	tie=32	unique_top={'aphyllum': 20, 'trankimianum': 1, 'aff.': 1, 'anosmum': 1}
+CONTROL SRR32941096	label=brymerianum	called=nobile	reads_with_both=48	favor_label=48	favor_called=0	tie=0	unique_top={'brymerianum': 42, 'densiflorum': 1}
+CONTROL SRR32941099	label=chrysotoxum	called=nobile	reads_with_both=23	favor_label=23	favor_called=0	tie=0	unique_top={'virgineum': 1, 'chrysotoxum': 1}
+CONTROL SRR32941109	label=polyanthum	called=gratiosissimum	reads_with_both=49	favor_label=49	favor_called=0	tie=0	unique_top={'polyanthum': 4, 'anosmum': 1}
+CONTROL SRR32941113	label=christyanum	called=stuposum	reads_with_both=19	favor_label=17	favor_called=0	tie=2	unique_top={}
+CONTROL SRR32941094	label=fimbriatum	called=moschatum	reads_with_both=68	favor_label=61	favor_called=0	tie=7	unique_top={'fimbriatum': 7, 'virgineum': 1, 'sulcatum': 1}
+CONTROL SRR32941089	label=devonianum	called=officinale	reads_with_both=65	favor_label=15	favor_called=3	tie=47	unique_top={'devonianum': 11, 'erosum': 2, 'paathii': 1}
+CONTROL SRR3932142	label=nobile	called=chrysotoxum	reads_with_both=13	favor_label=13	favor_called=0	tie=0	unique_top={'officinale': 1}
+CONTROL SRR13389955	label=officinale	called=devonianum	reads_with_both=41	favor_label=40	favor_called=0	tie=1	unique_top={'officinale': 9}
+CONTROL SRR36843455	label=lituiflorum	called=aphyllum	reads_with_both=18	favor_label=18	favor_called=0	tie=0	unique_top={'lituiflorum': 4, 'transparens': 2}
+CONTROL SRR3932129	label=stuposum	called=christyanum	reads_with_both=52	favor_label=48	favor_called=0	tie=4	unique_top={'stuposum': 15}

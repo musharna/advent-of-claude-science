@@ -1,0 +1,305 @@
+system,model,list,role,top
+twig_stick,clip_l14,L1,mimic,smooth stick insect 25; branchlet stick-insects 14; stick insect 3; leaf litter 1
+twig_stick,clip_l14,L1,relative,carolina grasshopper 26; bird grasshoppers 16; eastern lubber grasshopper 15; grasshopper 8
+twig_stick,clip_l14,L2,mimic,twig 26; grasshopper 10; bird grasshoppers 3; leaf litter 1
+twig_stick,clip_l14,L2,relative,carolina grasshopper 26; bird grasshoppers 16; eastern lubber grasshopper 15; grasshopper 9
+twig_stick,bioclip2,L1,mimic,Diapheromera 15; Clitarchus hookeri 13; Ramulus 6; smooth stick insect 4
+twig_stick,bioclip2,L1,relative,Melanoplus 19; Schistocerca 16; Dissosteira carolina 16; Romalea microptera 15
+twig_stick,bioclip2,L2,mimic,Diapheromera 16; Clitarchus hookeri 16; Ramulus 8; Medauroidea extradentata 3
+twig_stick,bioclip2,L2,relative,Melanoplus 19; Schistocerca 16; Dissosteira carolina 16; Romalea microptera 15
+twig_inchworm,clip_l14,L1,mimic,tent caterpillar 20; inchworm 11; dry twig 6; caterpillar 5
+twig_inchworm,clip_l14,L1,relative,tent caterpillar 50; monarch caterpillar 19; caterpillar 5; webworm 2
+twig_inchworm,clip_l14,L2,mimic,tent caterpillar 20; inchworm 11; dry twig 6; caterpillar 5
+twig_inchworm,clip_l14,L2,relative,tent caterpillar 50; monarch caterpillar 19; caterpillar 5; webworm 2
+twig_inchworm,bioclip2,L1,mimic,Biston betularia 20; peppered moth 10; horned spanworm moth 10; Campaea margaritaria 10
+twig_inchworm,bioclip2,L1,relative,Danaus plexippus 20; Hyphantria cunea 20; Lymantria dispar 20; eastern tent caterpillar moth 15
+twig_inchworm,bioclip2,L2,mimic,Biston betularia 20; peppered moth 10; horned spanworm moth 10; Campaea margaritaria 10
+twig_inchworm,bioclip2,L2,relative,Danaus plexippus 20; Hyphantria cunea 20; Lymantria dispar 20; eastern tent caterpillar moth 15
+leaf_mantis,clip_l14,L1,mimic,asian dead leaf mantises 22; common ghost mantis 12; Mantis religiosa 11; dry leaf 4
+leaf_mantis,clip_l14,L1,relative,Mantis religiosa 48; praying mantis 12; common ghost mantis 7; giant asian mantises 4
+leaf_mantis,clip_l14,L2,mimic,common ghost mantis 24; Mantis religiosa 13; dry leaf 7; dead leaf 6
+leaf_mantis,clip_l14,L2,relative,Mantis religiosa 48; praying mantis 12; common ghost mantis 8; giant asian mantises 4
+leaf_mantis,bioclip2,L1,mimic,Acanthops 30; Deroplatys 17; Phyllocrania paradoxa 13
+leaf_mantis,bioclip2,L1,relative,Hierodula 21; Mantis religiosa 17; Stagmomantis carolina 17; chinese mantis 14
+leaf_mantis,bioclip2,L2,mimic,Acanthops 30; Deroplatys 17; Phyllocrania paradoxa 13
+leaf_mantis,bioclip2,L2,relative,Hierodula 21; Mantis religiosa 17; Stagmomantis carolina 17; chinese mantis 14
+leaf_katydid,clip_l14,L1,mimic,katydid 33; angle-winged katydids 15; dead leaf 2; green leaves 2
+leaf_katydid,clip_l14,L1,relative,katydid 46; angle-winged katydids 15; lesser meadow katydids 9; insect 4
+leaf_katydid,clip_l14,L2,mimic,katydid 33; angle-winged katydids 15; dead leaf 2; green leaves 2
+leaf_katydid,clip_l14,L2,relative,katydid 46; angle-winged katydids 15; lesser meadow katydids 9; insect 4
+leaf_katydid,bioclip2,L1,mimic,Cycloptera 21; Pterochroza ocellata 17; Microcentrum 12; Typophyllum 5
+leaf_katydid,bioclip2,L1,relative,Atlanticus 20; Orchelimum 19; Neoconocephalus 18; Conocephalus 15
+leaf_katydid,bioclip2,L2,mimic,Cycloptera 21; Pterochroza ocellata 17; Microcentrum 12; Typophyllum 5
+leaf_katydid,bioclip2,L2,relative,Atlanticus 20; Orchelimum 19; Neoconocephalus 18; Conocephalus 15
+leaf_fish,clip_l14,L1,mimic,dusky batfish 10; tripletail 6; angelfish 5; atlantic tripletail 4
+leaf_fish,clip_l14,L1,relative,bluegill 17; yellow perch 17; spadefish 8; batfish 4
+leaf_fish,clip_l14,L2,mimic,dusky batfish 10; tripletail 6; angelfish 5; atlantic tripletail 4
+leaf_fish,clip_l14,L2,relative,bluegill 17; yellow perch 17; spadefish 8; batfish 4
+leaf_fish,bioclip2,L1,mimic,Platax pinnatus 20; Lobotes surinamensis 9; tripletail 8; atlantic tripletail 3
+leaf_fish,bioclip2,L1,relative,Lepomis macrochirus 18; Chaetodipterus faber 17; Perca flavescens 13; yellow perch 7
+leaf_fish,bioclip2,L2,mimic,Platax pinnatus 20; Lobotes surinamensis 9; tripletail 8; atlantic tripletail 3
+leaf_fish,bioclip2,L2,relative,Lepomis macrochirus 18; Chaetodipterus faber 17; Perca flavescens 13; yellow perch 7
+seaweed_fish,clip_l14,L1,mimic,weedy seadragon 9; frogfish 9; ghost pipefishes 7; Sargassum 7
+seaweed_fish,clip_l14,L1,relative,bigbelly seahorse 15; pipefish 14; seahorse 11; frogfish 9
+seaweed_fish,clip_l14,L2,mimic,weedy seadragon 9; frogfish 9; ghost pipefishes 7; Sargassum 7
+seaweed_fish,clip_l14,L2,relative,bigbelly seahorse 15; pipefish 14; seahorse 11; frogfish 9
+seaweed_fish,bioclip2,L1,mimic,Phyllopteryx taeniolatus 15; Solenostomus 15; Histrio 14; Phycodurus eques 4
+seaweed_fish,bioclip2,L1,relative,Hippocampus abdominalis 20; Antennarius commerson 19; Syngnathus 10; pipefish 9
+seaweed_fish,bioclip2,L2,mimic,Phyllopteryx taeniolatus 15; Solenostomus 15; Histrio 14; Phycodurus eques 4
+seaweed_fish,bioclip2,L2,relative,Hippocampus abdominalis 20; Antennarius commerson 19; Syngnathus 10; pipefish 9
+dropping_caterpillar,clip_l14,L1,mimic,swallowtail caterpillar 33; caterpillar 7; bird poop 4; monarch caterpillar 3
+dropping_caterpillar,clip_l14,L1,relative,tent caterpillar 26; dagger moth caterpillar 24; monarch caterpillar 20; webworm 2
+dropping_caterpillar,clip_l14,L2,mimic,swallowtail caterpillar 33; caterpillar 7; bird poop 4; monarch caterpillar 3
+dropping_caterpillar,clip_l14,L2,relative,tent caterpillar 26; dagger moth caterpillar 24; monarch caterpillar 20; webworm 2
+dropping_caterpillar,bioclip2,L1,mimic,Acronicta alni 13; Papilio demoleus 12; Papilio aegeus 11; eastern giant swallowtail 11
+dropping_caterpillar,bioclip2,L1,relative,Danaus plexippus 20; Hyphantria cunea 20; Lymantria dispar 20; Malacosoma americana 13
+dropping_caterpillar,bioclip2,L2,mimic,Acronicta alni 13; Papilio demoleus 12; Papilio aegeus 11; eastern giant swallowtail 11
+dropping_caterpillar,bioclip2,L2,relative,Danaus plexippus 20; Hyphantria cunea 20; Lymantria dispar 20; Malacosoma americana 13
+dropping_moth,clip_l14,L1,mimic,olive-shaded bird-dropping moth 37; armyworm moth 6; bird poop 5; hooktip moth 5
+dropping_moth,clip_l14,L1,relative,olive-shaded bird-dropping moth 39; Agrotis ipsilon 19; large yellow underwing 7; hooktip moth 4
+dropping_moth,clip_l14,L2,mimic,hooktip moth 13; ipsilon dart moth 12; bird poop 11; armyworm moth 8
+dropping_moth,clip_l14,L2,relative,Agrotis ipsilon 29; large yellow underwing 13; hooktip moth 11; moth 10
+dropping_moth,bioclip2,L1,mimic,Cilix glaucata 17; Eudryas grata 15; Eudryas unio 14; Ponometia candefacta 13
+dropping_moth,bioclip2,L1,relative,large yellow underwing 29; Agrotis ipsilon 21; Xestia c-nigrum 18; Noctua pronuba 6
+dropping_moth,bioclip2,L2,mimic,Cilix glaucata 17; Eudryas grata 15; Eudryas unio 14; Ponometia candefacta 13
+dropping_moth,bioclip2,L2,relative,large yellow underwing 29; Agrotis ipsilon 21; Xestia c-nigrum 18; Noctua pronuba 6
+dropping_spider,clip_l14,L1,mimic,crab spider 12; bird poop 8; Araneus diadematus 8; spotted orbweaver 7
+dropping_spider,clip_l14,L1,relative,Araneus diadematus 32; cross orbweaver 18; orb weaver 13; spotted orbweaver 5
+dropping_spider,clip_l14,L2,mimic,crab spider 14; Araneus diadematus 10; bird poop 8; spotted orbweaver 7
+dropping_spider,clip_l14,L2,relative,Araneus diadematus 34; cross orbweaver 19; orb weaver 13; Araneus trifolium 6
+dropping_spider,bioclip2,L1,mimic,Phrynarachne 24; Celaenia excavata 19; Cyrtarachne 16; bird feces 1
+dropping_spider,bioclip2,L1,relative,Larinioides 20; Araneus diadematus 18; Araneus trifolium 18; spotted orbweaver 12
+dropping_spider,bioclip2,L2,mimic,Phrynarachne 24; Celaenia excavata 19; Cyrtarachne 16; bird feces 1
+dropping_spider,bioclip2,L2,relative,Larinioides 20; Araneus diadematus 18; Araneus trifolium 18; spotted orbweaver 12
+thorn_treehopper,clip_l14,L1,mimic,treehopper 28; keeled treehopper 8; two-marked treehopper complex 6; thorns 3
+thorn_treehopper,clip_l14,L1,relative,keeled treehopper 34; treehopper 24; ants 4; two-marked treehopper complex 3
+thorn_treehopper,clip_l14,L2,mimic,treehopper 28; keeled treehopper 8; two-marked treehopper complex 7; thorns 3
+thorn_treehopper,clip_l14,L2,relative,keeled treehopper 34; treehopper 25; two-marked treehopper complex 4; ants 4
+thorn_treehopper,bioclip2,L1,mimic,Umbonia crassicornis 19; Enchenopa latipes 19; Enchenopa binotata 19; bird droppings 1
+thorn_treehopper,bioclip2,L1,relative,Stictocephala 19; Ophiderma 19; Publilia concava 16; Entylia carinata 10
+thorn_treehopper,bioclip2,L2,mimic,Enchenopa latipes 20; Enchenopa binotata 19; Umbonia crassicornis 19; bird droppings 1
+thorn_treehopper,bioclip2,L2,relative,Stictocephala 19; Ophiderma 19; Publilia concava 16; Entylia carinata 10
+stone_plant,clip_l14,L1,mimic,Conophytum 30; Lithops 20; rocks 2; Carpobrotus 2
+stone_plant,clip_l14,L1,relative,Carpobrotus 23; crystalline ice plant 21; Delosperma 9; ice plant 7
+stone_plant,clip_l14,L2,mimic,Conophytum 30; Lithops 20; rocks 2; Carpobrotus 2
+stone_plant,clip_l14,L2,relative,Carpobrotus 23; crystalline ice plant 21; Delosperma 9; ice plant 7
+stone_plant,bioclip2,L1,mimic,Lithops 23; Pleiospilos 15; Argyroderma 11; Conophytum 11
+stone_plant,bioclip2,L1,relative,Lampranthus 21; Carpobrotus 20; Mesembryanthemum crystallinum 19; Delosperma 15
+stone_plant,bioclip2,L2,mimic,Lithops 23; Pleiospilos 15; Argyroderma 11; Conophytum 11
+stone_plant,bioclip2,L2,relative,Lampranthus 21; Carpobrotus 20; Mesembryanthemum crystallinum 19; Delosperma 15
+bee_hoverfly,clip_l14,L1,mimic,bumble flies 24; Eristalis 10; Bombus 6; hoverfly 5
+bee_hoverfly,clip_l14,L1,relative,blow fly 22; flesh fly 17; fly 12; bluebottle flies 10
+bee_hoverfly,clip_l14,L2,mimic,bumble flies 24; Eristalis 10; Bombus 6; hoverfly 5
+bee_hoverfly,clip_l14,L2,relative,blow fly 22; flesh fly 17; fly 12; bluebottle flies 10
+bee_hoverfly,bioclip2,L1,mimic,Criorhina 17; Eristalis 13; Volucella bombylans 12; Merodon equestris 10
+bee_hoverfly,bioclip2,L1,relative,Sarcophaga 19; Calliphora 19; Musca 18; blow fly 14
+bee_hoverfly,bioclip2,L2,mimic,Criorhina 17; Eristalis 13; Volucella bombylans 12; Merodon equestris 10
+bee_hoverfly,bioclip2,L2,relative,Sarcophaga 19; Calliphora 19; Musca 18; blow fly 14
+bee_robberfly,clip_l14,L1,mimic,giant robber flies 19; bee-mimic robber flies 14; Bombus 13; Laphria 6
+bee_robberfly,clip_l14,L1,relative,giant robber flies 51; robber fly 19; bee-mimic robber flies 4; fly 2
+bee_robberfly,clip_l14,L2,mimic,giant robber flies 28; Bombus 14; Laphria 7; bumblebee 3
+bee_robberfly,clip_l14,L2,relative,giant robber flies 52; robber fly 21; fly 2; Laphria 2
+bee_robberfly,bioclip2,L1,mimic,Laphria 57; giant robber flies 1; bumble bees 1; bee-mimic robber flies 1
+bee_robberfly,bioclip2,L1,relative,Promachus 19; Diogmites 18; Efferia 18; Machimus 16
+bee_robberfly,bioclip2,L2,mimic,Laphria 57; giant robber flies 2; bumble bees 1
+bee_robberfly,bioclip2,L2,relative,Promachus 20; Efferia 18; Diogmites 18; Machimus 16
+bee_moth,clip_l14,L1,mimic,clearwings and bee hawkmoths 18; eurasian hummingbird hawkmoth 16; caterpillar 8; hawk moth 7
+bee_moth,clip_l14,L1,relative,hawk moth 37; caterpillar 18; eurasian hummingbird hawkmoth 17; clearwings and bee hawkmoths 2
+bee_moth,clip_l14,L2,mimic,eurasian hummingbird hawkmoth 30; hawk moth 10; caterpillar 8; large carpenter bees 3
+bee_moth,clip_l14,L2,relative,hawk moth 38; caterpillar 18; eurasian hummingbird hawkmoth 17; moth 3
+bee_moth,bioclip2,L1,mimic,Hemaris 60
+bee_moth,bioclip2,L1,relative,Sphinx 25; Macroglossum stellatarum 20; Hyles 16; Manduca 14
+bee_moth,bioclip2,L2,mimic,Hemaris 60
+bee_moth,bioclip2,L2,relative,Sphinx 25; Macroglossum stellatarum 20; Hyles 16; Manduca 14
+wasp_beetle,clip_l14,L1,mimic,longhorn beetle 28; sawyer beetles 11; Rhagium 5; ant 4
+wasp_beetle,clip_l14,L1,relative,longhorn beetle 43; sawyer beetles 26; beetle 9; caterpillar 1
+wasp_beetle,clip_l14,L2,mimic,longhorn beetle 28; sawyer beetles 11; Rhagium 5; ant 4
+wasp_beetle,clip_l14,L2,relative,longhorn beetle 43; sawyer beetles 26; beetle 9; caterpillar 1
+wasp_beetle,bioclip2,L1,mimic,Neoclytus 18; Xylotrechus 16; Megacyllene 15; Clytus 11
+wasp_beetle,bioclip2,L1,relative,Rhagium 20; Anoplophora 20; Prionus 20; Monochamus 19
+wasp_beetle,bioclip2,L2,mimic,Neoclytus 18; Xylotrechus 16; Megacyllene 15; Clytus 11
+wasp_beetle,bioclip2,L2,relative,Rhagium 20; Anoplophora 20; Prionus 20; Monochamus 19
+wasp_moth,clip_l14,L1,mimic,insect 11; Amata 10; tiger moth 9; moth 7
+wasp_moth,clip_l14,L1,relative,caterpillar 25; moth 19; tiger moth 16; ermine moths 8
+wasp_moth,clip_l14,L2,mimic,insect 11; Amata 10; tiger moth 9; moth 7
+wasp_moth,clip_l14,L2,relative,caterpillar 25; moth 19; tiger moth 16; ermine moths 8
+wasp_moth,bioclip2,L1,mimic,Amata 16; Cosmosoma 16; Horama 16; Syntomeida 9
+wasp_moth,bioclip2,L1,relative,Spilosoma 21; Arctia 20; Hypercompe 20; Estigmene 19
+wasp_moth,bioclip2,L2,mimic,Amata 16; Cosmosoma 16; Horama 16; Syntomeida 9
+wasp_moth,bioclip2,L2,relative,Spilosoma 21; Arctia 20; Hypercompe 20; Estigmene 19
+ant_spider2,clip_l14,L1,mimic,ant-mimic sac spiders 16; spider 12; weaver ant 6; carpenter ant 5
+ant_spider2,clip_l14,L1,relative,jumping spider 23; sac spider 12; slender crab spiders 9; spider 6
+ant_spider2,clip_l14,L2,mimic,weaver ant 14; spider 13; arachnid 5; sac spider 5
+ant_spider2,clip_l14,L2,relative,jumping spider 23; sac spider 15; slender crab spiders 9; spider 6
+ant_spider2,bioclip2,L1,mimic,Castianeira 20; Synemosyna 20; Myrmecotypus 12; ant-mimic sac spiders 1
+ant_spider2,bioclip2,L1,relative,Tibellus 20; Pelegrina 18; Hentzia 18; Trachelas 4
+ant_spider2,bioclip2,L2,mimic,Castianeira 20; Synemosyna 20; Myrmecotypus 12; Camponotus 1
+ant_spider2,bioclip2,L2,relative,Tibellus 20; Pelegrina 18; Hentzia 18; Trachelas 7
+snake_caterpillar,clip_l14,L1,mimic,swallowtail caterpillar 25; hornworm 10; caterpillar 4; grass snake 1
+snake_caterpillar,clip_l14,L1,relative,hornworm 49; swallowtail caterpillar 29; flower 1; grass snake 1
+snake_caterpillar,clip_l14,L2,mimic,swallowtail caterpillar 25; hornworm 10; caterpillar 4; grass snake 1
+snake_caterpillar,clip_l14,L2,relative,hornworm 49; swallowtail caterpillar 29; flower 1; grass snake 1
+snake_caterpillar,bioclip2,L1,mimic,Deilephila 15; Eumorpha 12; Papilio troilus 9; spicebush swallowtail 6
+snake_caterpillar,bioclip2,L1,relative,Manduca 25; Hyles 22; Sphinx 12; hornworm 12
+snake_caterpillar,bioclip2,L2,mimic,Deilephila 15; Eumorpha 12; Papilio troilus 9; spicebush swallowtail 6
+snake_caterpillar,bioclip2,L2,relative,Manduca 25; Hyles 22; Sphinx 12; hornworm 12
+leaf_butterfly,clip_l14,L1,mimic,butterfly 25; brush-footed butterfly 14; leaf 5; dead leaf 5
+leaf_butterfly,clip_l14,L1,relative,butterfly 33; Heliconius 19; brush-footed butterfly 19; longwings and heliconians 4
+leaf_butterfly,clip_l14,L2,mimic,butterfly 25; brush-footed butterfly 14; leaf 5; dead leaf 5
+leaf_butterfly,clip_l14,L2,relative,butterfly 33; Heliconius 19; brush-footed butterfly 19; longwings and heliconians 4
+leaf_butterfly,bioclip2,L1,mimic,Anaea 17; Kallima 15; Zaretis 14; Memphis 13
+leaf_butterfly,bioclip2,L1,relative,Junonia 20; Limenitis 19; Vanessa 19; Heliconius 18
+leaf_butterfly,bioclip2,L2,mimic,Anaea 17; Kallima 15; Zaretis 14; Memphis 13
+leaf_butterfly,bioclip2,L2,relative,Junonia 20; Limenitis 19; Vanessa 19; Heliconius 18
+leaf_insect,clip_l14,L1,mimic,leaf insect 48; dead leaf 2; dry leaf 2; green leaf 1
+leaf_insect,clip_l14,L1,relative,stick insect 51; leaf insect 5; dead leaf 2; green leaves 1
+leaf_insect,clip_l14,L2,mimic,stick insect 22; Phyllium 12; green leaf 4; dead leaf 4
+leaf_insect,clip_l14,L2,relative,stick insect 53; dead leaf 2; dry leaf 2; green leaves 1
+leaf_insect,bioclip2,L1,mimic,Phyllium 23; Pulchriphyllium 21; leaf insect 8; Extatosoma 3
+leaf_insect,bioclip2,L1,relative,Diapheromera 22; Extatosoma 14; Carausius 13; stick insect 6
+leaf_insect,bioclip2,L2,mimic,Phyllium 25; Pulchriphyllium 25; Extatosoma 5
+leaf_insect,bioclip2,L2,relative,Diapheromera 22; Extatosoma 14; Carausius 13; stick insect 6
+nettle_mimic,clip_l14,L1,mimic,white deadnettle 29; wood nettle 20; nettle plant 4; mint family plant 3
+nettle_mimic,clip_l14,L1,relative,wood nettle 16; mint family plant 13; Salvia 11; white deadnettle 7
+nettle_mimic,clip_l14,L2,mimic,white deadnettle 30; wood nettle 22; nettle plant 6; green leaves 1
+nettle_mimic,clip_l14,L2,relative,wood nettle 20; Salvia 15; white deadnettle 8; Stachys 8
+nettle_mimic,bioclip2,L1,mimic,Lamium album 57; bumblebee 2; nettle 1
+nettle_mimic,bioclip2,L1,relative,Glechoma 20; Mentha 18; Salvia 16; Stachys 15
+nettle_mimic,bioclip2,L2,mimic,Lamium album 57; bumblebee 2; nettle 1
+nettle_mimic,bioclip2,L2,relative,Glechoma 20; Mentha 18; Salvia 17; Stachys 16
+bee_orchid,clip_l14,L1,mimic,bee orchids 21; bee orchid 16; Ophrys 4; grass 1
+bee_orchid,clip_l14,L1,relative,Orchis 24; Anacamptis 19; marsh orchids 12; bee orchids 8
+bee_orchid,clip_l14,L2,mimic,Ophrys 29; marsh orchids 7; Anacamptis 3; grass 1
+bee_orchid,clip_l14,L2,relative,Orchis 25; Anacamptis 20; marsh orchids 12; Ophrys 9
+bee_orchid,bioclip2,L1,mimic,Ophrys apifera 30; Ophrys 13
+bee_orchid,bioclip2,L1,relative,Serapias 21; Anacamptis 20; Orchis 19; Dactylorhiza 17
+bee_orchid,bioclip2,L2,mimic,Ophrys apifera 30; Ophrys 13
+bee_orchid,bioclip2,L2,relative,Serapias 21; Anacamptis 20; Orchis 19; Dactylorhiza 17
+bark_moth,clip_l14,L1,mimic,peppered moth 31; underwing moth 17; moth 6; geometer moth 2
+bark_moth,clip_l14,L1,relative,scarlet tiger 22; half-wing moth 20; giant leopard moth 11; tiger moth 6
+bark_moth,clip_l14,L2,mimic,peppered moth 31; underwing moth 17; moth 6; geometer moth 2
+bark_moth,clip_l14,L2,relative,scarlet tiger 22; half-wing moth 20; giant leopard moth 11; tiger moth 6
+bark_moth,bioclip2,L1,mimic,Phigalia titea 15; Catocala 11; Biston betularia 11; mottled beauty 9
+bark_moth,bioclip2,L1,relative,Utetheisa ornatrix 20; Callimorpha dominula 20; Arctia caja 20; giant leopard moth 16
+bark_moth,bioclip2,L2,mimic,Phigalia titea 15; Catocala 11; Biston betularia 11; mottled beauty 9
+bark_moth,bioclip2,L2,relative,Utetheisa ornatrix 20; Callimorpha dominula 20; Arctia caja 20; giant leopard moth 16
+bark_gecko,clip_l14,L1,mimic,leaf-tailed gecko 33; madagascar leaf-tailed geckos 15; dead leaf 3; bark 3
+bark_gecko,clip_l14,L1,relative,Phelsuma 17; lizard 1; gecko 1; day gecko 1
+bark_gecko,clip_l14,L2,mimic,leaf-tailed gecko 33; madagascar leaf-tailed geckos 15; dead leaf 3; bark 3
+bark_gecko,clip_l14,L2,relative,Phelsuma 17; lizard 1; gecko 1; day gecko 1
+bark_gecko,bioclip2,L1,mimic,Uroplatus 49; leaf-tailed gecko 9; day gecko 1; madagascar leaf-tailed geckos 1
+bark_gecko,bioclip2,L1,relative,Phelsuma 14; day gecko 5; Uroplatus 1
+bark_gecko,bioclip2,L2,mimic,Uroplatus 49; leaf-tailed gecko 9; day gecko 1; madagascar leaf-tailed geckos 1
+bark_gecko,bioclip2,L2,relative,Phelsuma 14; day gecko 5; Uroplatus 1
+rock_fish,clip_l14,L1,mimic,stonefish 32; scorpionfish 12; reef rock 9; Scorpaenopsis 4
+rock_fish,clip_l14,L1,relative,Pterois 30; lionfish 2; scorpionfishes 2; zebra lionfishes 1
+rock_fish,clip_l14,L2,mimic,stonefish 32; scorpionfish 12; reef rock 9; Scorpaenopsis 4
+rock_fish,clip_l14,L2,relative,Pterois 30; lionfish 2; scorpionfishes 2; zebra lionfishes 1
+rock_fish,bioclip2,L1,mimic,stonefish 15; Scorpaenopsis 15; Synanceia 12; scorpionfish 7
+rock_fish,bioclip2,L1,relative,lionfish 24; Dendrochirus 12; Pterois 2; zebra lionfishes 2
+rock_fish,bioclip2,L2,mimic,stonefish 15; Scorpaenopsis 15; Synanceia 12; scorpionfish 7
+rock_fish,bioclip2,L2,relative,lionfish 24; Dendrochirus 12; Pterois 2; zebra lionfishes 2
+coral_seahorse,clip_l14,L1,mimic,weedy pygmy seahorse 17; denise's pygmy seahorse 13; soft coral 7; sea fan 5
+coral_seahorse,clip_l14,L1,relative,common seahorse 20; seahorse 15; longsnout seahorse 9; denise's pygmy seahorse 6
+coral_seahorse,clip_l14,L2,mimic,weedy pygmy seahorse 17; denise's pygmy seahorse 13; soft coral 7; sea fan 5
+coral_seahorse,clip_l14,L2,relative,common seahorse 20; seahorse 15; longsnout seahorse 9; denise's pygmy seahorse 6
+coral_seahorse,bioclip2,L1,mimic,Hippocampus bargibanti 22; Hippocampus denise 14; Hippocampus pontohi 11; pygmy seahorse 5
+coral_seahorse,bioclip2,L1,relative,Hippocampus kuda 19; Hippocampus reidi 12; Hippocampus erectus 11; northern seahorse 7
+coral_seahorse,bioclip2,L2,mimic,Hippocampus bargibanti 22; Hippocampus denise 14; Hippocampus pontohi 11; pygmy seahorse 5
+coral_seahorse,bioclip2,L2,relative,Hippocampus kuda 19; Hippocampus reidi 12; Hippocampus erectus 11; northern seahorse 7
+glass_butterfly,clip_l14,L1,mimic,glasswing butterflies 40; clearwing butterfly 18; tigerwing butterfly 1; insect 1
+glass_butterfly,clip_l14,L1,relative,tigerwing butterfly 48; clearwing butterfly 21; butterfly 8; green leaves 2
+glass_butterfly,clip_l14,L2,mimic,glasswing butterflies 40; clearwing butterfly 18; tigerwing butterfly 1; insect 1
+glass_butterfly,clip_l14,L2,relative,tigerwing butterfly 48; clearwing butterfly 21; butterfly 8; green leaves 2
+glass_butterfly,bioclip2,L1,mimic,Greta 18; Pseudoscada 16; Cithaerias 15; clearwing butterfly 7
+glass_butterfly,bioclip2,L1,relative,Mechanitis 42; tigerwing butterfly 16; Tithorea 14; Melinaea 4
+glass_butterfly,bioclip2,L2,mimic,Greta 18; Pseudoscada 16; Cithaerias 15; clearwing butterfly 7
+glass_butterfly,bioclip2,L2,relative,Mechanitis 42; tigerwing butterfly 16; Tithorea 14; Melinaea 4
+eyespot_moth,clip_l14,L1,mimic,io moth 23; imperial moth 15; silk moth 15; moth 3
+eyespot_moth,clip_l14,L1,relative,imperial moth 24; rosy maple moth 19; silk moth 16; regal moth 10
+eyespot_moth,clip_l14,L2,mimic,io moth 23; imperial moth 15; silk moth 15; moth 3
+eyespot_moth,clip_l14,L2,relative,imperial moth 24; rosy maple moth 19; silk moth 16; regal moth 10
+eyespot_moth,bioclip2,L1,mimic,Automeris 30; Automeris io 28; eyed silkmoths 1; oakworm moths 1
+eyespot_moth,bioclip2,L1,relative,Citheronia regalis 20; imperial moth 20; Anisota 15; rosy maple moth 11
+eyespot_moth,bioclip2,L2,mimic,Automeris 30; Automeris io 28; eyed silkmoths 1; oakworm moths 1
+eyespot_moth,bioclip2,L2,relative,Citheronia regalis 20; imperial moth 20; Anisota 15; rosy maple moth 11
+eyespot_butterfly,clip_l14,L1,mimic,european peacock butterfly 53; bee 2; mourning cloak 2; red admiral 1
+eyespot_butterfly,clip_l14,L1,relative,mourning cloak 18; red admiral 16; Polygonia c-album 15; small tortoiseshell 14
+eyespot_butterfly,clip_l14,L2,mimic,european peacock butterfly 53; bee 2; mourning cloak 2; red admiral 1
+eyespot_butterfly,clip_l14,L2,relative,mourning cloak 18; red admiral 16; Polygonia c-album 15; small tortoiseshell 14
+eyespot_butterfly,bioclip2,L1,mimic,Aglais io 60
+eyespot_butterfly,bioclip2,L1,relative,Nymphalis antiopa 20; Aglais urticae 19; Polygonia c-album 18; red admiral 16
+eyespot_butterfly,bioclip2,L2,mimic,Aglais io 60
+eyespot_butterfly,bioclip2,L2,relative,Nymphalis antiopa 20; Aglais urticae 19; Polygonia c-album 18; red admiral 16
+ant_spider,clip_l14,L1,mimic,ant-mimic spiders 46; weaver ant 17; carpenter ant 16; garden ant 15
+ant_spider,clip_l14,L1,relative,Phidippus 52; jumping spider 42; Salticus 39; zebra jumping spiders 13
+ant_spider,clip_l14,L2,mimic,weaver ant 38; carpenter ant 20; garden ant 17; jumping spider 9
+ant_spider,clip_l14,L2,relative,Phidippus 52; jumping spider 42; Salticus 40; zebra jumping spiders 14
+ant_spider,bioclip2,L1,mimic,"Myrmarachne 116; carpenter ant 1; citronella ants, fuzzy ants, and allies 1; Salticus 1"
+ant_spider,bioclip2,L1,relative,Plexippus 43; Phidippus 38; Salticus 37; Evarcha 37
+ant_spider,bioclip2,L2,mimic,"Myrmarachne 117; carpenter ant 1; citronella ants, fuzzy ants, and allies 1; Salticus 1"
+ant_spider,bioclip2,L2,relative,Plexippus 43; Phidippus 38; Salticus 37; Evarcha 37
+clearwing,clip_l14,L1,mimic,clearwing moth 62; Polistes 30; paper wasp 7; hornet 5
+clearwing,clip_l14,L1,relative,snout moth 27; burnet moth 22; mint moths 21; moth 19
+clearwing,clip_l14,L2,mimic,clearwing moth 62; Polistes 30; paper wasp 7; hornet 5
+clearwing,clip_l14,L2,relative,snout moth 27; burnet moth 22; mint moths 21; moth 19
+clearwing,bioclip2,L1,mimic,Paranthrene 49; clearwing moth 25; Synanthedon 24; Sesia 15
+clearwing,bioclip2,L1,relative,Zygaena 40; Ematurga 39; Autographa 39; Pyrausta 38
+clearwing,bioclip2,L2,mimic,Paranthrene 49; clearwing moth 25; Synanthedon 24; Sesia 15
+clearwing,bioclip2,L2,relative,Zygaena 40; Ematurga 39; Autographa 39; Pyrausta 38
+orchid_mantis,clip_l14,L1,mimic,orchid mantis 20; Mantis religiosa 10; Hymenopus coronatus 6; blossom 3
+orchid_mantis,clip_l14,L1,relative,Mantis religiosa 125; mantis 5; snail 2; bird 2
+orchid_mantis,clip_l14,L2,mimic,orchid mantis 20; Mantis religiosa 10; Hymenopus coronatus 6; blossom 3
+orchid_mantis,clip_l14,L2,relative,Mantis religiosa 125; mantis 5; snail 2; bird 2
+orchid_mantis,bioclip2,L1,mimic,Hymenopus coronatus 47
+orchid_mantis,bioclip2,L1,relative,Stagmomantis carolina 37; Mantis religiosa 33; Hierodula patellifera 28; chinese mantis 24
+orchid_mantis,bioclip2,L2,mimic,Hymenopus coronatus 47
+orchid_mantis,bioclip2,L2,relative,Stagmomantis carolina 37; Mantis religiosa 33; Hierodula patellifera 28; chinese mantis 24
+dracula,clip_l14,L1,mimic,Pleurothallis 19; Masdevallia 12; orchid 3; Lepanthes 2
+dracula,clip_l14,L1,relative,Pleurothallis 115; Masdevallia 26; leach orchids 11; orchid 3
+dracula,clip_l14,L2,mimic,Pleurothallis 19; Masdevallia 12; orchid 3; Lepanthes 2
+dracula,clip_l14,L2,relative,Pleurothallis 115; Masdevallia 26; leach orchids 11; orchid 3
+dracula,bioclip2,L1,mimic,Dracula 25; Masdevallia 7; Lepanthes 3; Pleurothallis 1
+dracula,bioclip2,L1,relative,Pleurothallis 53; Lepanthes 45; Masdevallia 40; Stelis 19
+dracula,bioclip2,L2,mimic,Dracula 25; Masdevallia 7; Lepanthes 3; Pleurothallis 1
+dracula,bioclip2,L2,relative,Pleurothallis 53; Lepanthes 45; Masdevallia 40; Stelis 19
+coral_mimic,clip_l14,L1,mimic,milk snake 16; Texas coral snake 15; eastern coral snake 14; sonoran coralsnake 11
+coral_mimic,clip_l14,L1,relative,kingsnake 41; garter snake 24; water snake 18; Thamnophis 9
+coral_mimic,clip_l14,L2,mimic,eastern coral snake 18; scarlet kingsnake 16; Texas coral snake 16; sonoran coralsnake 15
+coral_mimic,clip_l14,L2,relative,kingsnake 48; watersnakes 21; Thamnophis 17; garter snakes 14
+coral_mimic,bioclip2,L1,mimic,Cemophora coccinea 24; scarlet kingsnake 23; arizona mountain kingsnake 23; Lampropeltis triangulum 18
+coral_mimic,bioclip2,L1,relative,Pantherophis 21; Nerodia 21; water snake 20; Thamnophis 18
+coral_mimic,bioclip2,L2,mimic,Cemophora coccinea 26; scarlet kingsnake 23; arizona mountain kingsnake 23; Lampropeltis triangulum 18
+coral_mimic,bioclip2,L2,relative,Nerodia 39; Thamnophis 31; Pantherophis 24; Lampropeltis getula 15
+owl_butterfly,clip_l14,L1,mimic,Caligo 54; owl butterfly 22; Morpho 16; morpho butterfly 13
+owl_butterfly,clip_l14,L1,relative,butterfly 41; morpho butterfly 37; Heliconius 23; caterpillar 14
+owl_butterfly,clip_l14,L2,mimic,Caligo 62; Morpho 19; morpho butterfly 17; butterfly 13
+owl_butterfly,clip_l14,L2,relative,butterfly 42; morpho butterfly 38; Heliconius 23; caterpillar 14
+owl_butterfly,bioclip2,L1,mimic,owl butterfly 108; Caligo 9; bark 1; morpho butterfly 1
+owl_butterfly,bioclip2,L1,relative,Siproeta 40; Opsiphanes 37; Morpho 31; Heliconius 20
+owl_butterfly,bioclip2,L2,mimic,Caligo 115; Opsiphanes 3; bark 1; morpho butterfly 1
+owl_butterfly,bioclip2,L2,relative,Siproeta 40; Opsiphanes 39; Morpho 33; Heliconius 20
+hover_wasp,clip_l14,L1,mimic,migrant hover fly 226; black-thighed flower fly 108; common flower fly 87; thick-legged hover fly 53
+hover_wasp,clip_l14,L1,relative,blow fly 72; fly 20; house fly 10; common flower fly 5
+hover_wasp,clip_l14,L2,mimic,migrant hover fly 237; black-thighed flower fly 109; common flower fly 89; thick-legged hover fly 57
+hover_wasp,clip_l14,L2,relative,blow fly 72; fly 20; house fly 10; common flower fly 5
+hover_wasp,bioclip2,L1,mimic,Melanostoma scalare 67; Eupeodes latifasciatus 44; Eupeodes luniger 43; platycheirus manicatus group 43
+hover_wasp,bioclip2,L1,relative,Calliphora vicina 40; Musca domestica 36; blow fly 23; Lucilia sericata 16
+hover_wasp,bioclip2,L2,mimic,Melanostoma scalare 67; Eupeodes latifasciatus 44; platycheirus manicatus group 43; Eupeodes luniger 43
+hover_wasp,bioclip2,L2,relative,Calliphora vicina 40; Musca domestica 36; blow fly 23; Lucilia sericata 16
+hover_bee,clip_l14,L1,mimic,migrant hover fly 72; Eristalis arbustorum 25; hoverfly 15; black-thighed flower fly 13
+hover_bee,clip_l14,L1,relative,blow fly 72; fly 20; house fly 10; common flower fly 5
+hover_bee,clip_l14,L2,mimic,migrant hover fly 72; Eristalis arbustorum 25; hoverfly 15; black-thighed flower fly 13
+hover_bee,clip_l14,L2,relative,blow fly 72; fly 20; house fly 10; common flower fly 5
+hover_bee,bioclip2,L1,mimic,orange-spined drone fly 42; Epistrophe eligans 39; Leucozona lucorum 39; Eristalis arbustorum 35
+hover_bee,bioclip2,L1,relative,Calliphora vicina 40; Musca domestica 36; blow fly 23; Lucilia sericata 16
+hover_bee,bioclip2,L2,mimic,orange-spined drone fly 42; Epistrophe eligans 39; Leucozona lucorum 39; Eristalis arbustorum 35
+hover_bee,bioclip2,L2,relative,Calliphora vicina 40; Musca domestica 36; blow fly 23; Lucilia sericata 16
+day06_bee_orchid,clip_l14,L1,mimic,cretan bee orchid 197; fly orchid 125; bee orchid 69; lesser yellow bee orchid 37
+day06_bee_orchid,clip_l14,L1,relative,Anacamptis 61; Orchis 38; marsh orchids 33; helleborines 29
+day06_bee_orchid,clip_l14,L2,mimic,sawfly orchid 110; early spider-orchid complex 100; Ophrys mammosa 66; Ophrys lutea 57
+day06_bee_orchid,clip_l14,L2,relative,Anacamptis 65; Orchis 43; marsh orchids 35; helleborines 31
+day06_bee_orchid,bioclip2,L1,mimic,Ophrys lutea 70; Ophrys reinholdii 58; Ophrys ferrum-equinum 44; Ophrys omegaifera 44
+day06_bee_orchid,bioclip2,L1,relative,Gymnadenia 39; Serapias 32; Cephalanthera 31; Orchis 29
+day06_bee_orchid,bioclip2,L2,mimic,Ophrys lutea 70; Ophrys reinholdii 59; Ophrys ferrum-equinum 44; Ophrys omegaifera 44
+day06_bee_orchid,bioclip2,L2,relative,Gymnadenia 39; Serapias 32; Cephalanthera 31; Orchis 29

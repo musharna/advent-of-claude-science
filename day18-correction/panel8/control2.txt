@@ -1,0 +1,4 @@
+clip_l14: relatives named correctly, mean over 38 systems 0.789; real animal models named correctly, mean over 15 systems 0.911: PASS
+  clip_l14 dropping_caterpillar: relatives (a) 0.47 -> CONTROL FAILS
+bioclip2: relatives named correctly, mean over 38 systems 0.975; real animal models named correctly, mean over 15 systems 0.983: PASS
+CONTROL 2 PASS

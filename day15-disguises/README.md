@@ -2,8 +2,8 @@
 
 Day 8 found that image models fall for mimics of dangerous animals. This tests three other disguises (looking like an
 object, blending in, a fake head), then trains a small fix and asks what it fixes. Video: `video/3_fieldguide.mp4`.
-Closer looks: masquerade ([day 16](../day16-masquerade/)), false heads ([day 17](../day17-false-heads/)), the fix
-([day 18](../day18-fix/)); their videos and data are in this folder.
+Closer looks: masquerade ([day 16](../day16-masquerade/)), false heads ([day 17](../day17-false-heads/)), a correction
+([day 18](../day18-correction/)); their videos and data are in this folder.
 
 ## Data
 
@@ -78,6 +78,11 @@ Birds also take twig-like caterpillars for twigs: Skelhorn et al., Science 327: 
 
 ## Known issues
 
+- Naming: the object label competed only with a broad word for the animal ("insect"). With every animal's name on the
+  list (`../day18-correction/panel8/`), CLIP still calls inchworms, dead-leaf mantises and bird-dropping spiders the
+  object (12-19% vs 0%) but names stick insects 93% of the time (0% "twig"), and no BioCLIP 2 verdict stands. Of the
+  `panel2/` mimics, CLIP still falls for robber flies, wasp beetles, wasp moths, leaf butterflies and hawk moths, not
+  drone flies or snake caterpillars. The fix was trained and scored on the two-label question only.
 - False heads: both label passes were done by Claude subagents, not people. Qwen2.5-VL's planned first-word odds were
   unusable (median 6e-5); `fh_qwen_gen.py` is an unplanned rerun: gate fails over all photos (relatives wrong 26%);
   on the 56% of photos whose answer flips with a mirror image, false heads 40% vs 7% wrong (CI +15 to +54).

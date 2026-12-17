@@ -61,6 +61,15 @@ Details: `RESULTS_D.md` (normal vs white), `RESULTS_I.md` (general fix), `RESULT
   "the pilot" = `../day07-white-coats/data/`; PREREG Q's "Day 8 (orchids)" is unposted orchid work.
 - The same-species reference needs white photos of each species; 30-63 were used here.
 - `video/src/` reads fonts and photos from local paths.
+- The label set includes Hawaii-only and cage birds (Hawaiian Hawk and Laysan Finch have no records in the
+  contiguous US). Limited to species with 10 or more such records, the pooled white-normal gap is .104 (.042 to
+  .167), not .124; white hawks are named right .52 of the time, and their wrong names become Snowy Owl and other
+  hawks (`audit/`).
+- The general fix's +.101 rests on those labels: over that limited label set it gains +.075, under the +.10 bar,
+  mostly from hawk and crow (+.20 each), with a similar cost to normal photos (.852 → .777) (`audit/`).
+- Wrong answers on white photos: the CI (−2.5 to 10.0) reaches the +10 lean-white bar, so read "unclear on
+  average" (the verdict in `RESULTS_P.md`), not "not on average"; the tail of wrong answers leans white (+17, 7 to
+  27) (`audit/`).
 
 Jaret Arnold. Code and analysis written by Claude (Anthropic) in Claude Code, directed and checked by
 Jaret Arnold.

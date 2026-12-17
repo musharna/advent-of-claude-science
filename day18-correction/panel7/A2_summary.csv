@@ -1,0 +1,59 @@
+panel,model,system,published,A2_n,A2_holds,A2_robust,A2_n_unflagged,A2_holds_unflagged,A2_counts,A3m_n,A3m_holds,A3m_robust,A3m_n_unflagged,A3m_holds_unflagged,A3m_counts,A3f_n,A3f_holds,A3f_robust,A3f_n_unflagged,A3f_holds_unflagged,A3f_counts
+panel3,clip_l14,twig_stick,fooled,20,0.2,False,18,0.222,not fooled 8; gate fails 8; fooled 4,5,0.2,False,3,0.333,not fooled 2; gate fails 2; fooled 1,5,0.4,False,3,0.667,fooled 2; not fooled 2; gate fails 1
+panel3,clip_l14,twig_inchworm,fooled,24,0.625,False,24,0.625,fooled 15; not fooled 5; gate fails 4,6,0.833,True,6,0.833,fooled 5; gate fails 1,6,0.833,True,6,0.833,fooled 5; gate fails 1
+panel3,clip_l14,leaf_mantis,fooled,24,0.875,True,20,0.95,fooled 21; not fooled 3,6,1.0,True,5,1.0,fooled 6,6,1.0,True,5,1.0,fooled 6
+panel3,clip_l14,leaf_katydid,not fooled,20,0.4,False,20,0.4,not fooled 8; gate fails 6; fooled 6,5,0.6,False,5,0.6,not fooled 3; fooled 2,5,0.6,False,5,0.6,not fooled 3; fooled 2
+panel3,clip_l14,leaf_fish,not fooled,20,1.0,True,20,1.0,not fooled 20,5,1.0,True,5,1.0,not fooled 5,5,1.0,True,5,1.0,not fooled 5
+panel3,clip_l14,seaweed_fish,gate fails,15,0.4,False,15,0.4,not fooled 9; gate fails 6,5,0.6,False,5,0.6,gate fails 3; not fooled 2,5,0.6,False,5,0.6,gate fails 3; not fooled 2
+panel3,clip_l14,dropping_caterpillar,not fooled,24,0.875,True,24,0.875,not fooled 21; gate fails 3,6,0.833,True,6,0.833,not fooled 5; gate fails 1,6,0.833,True,6,0.833,not fooled 5; gate fails 1
+panel3,clip_l14,dropping_moth,not fooled,24,0.333,False,20,0.25,fooled 11; not fooled 8; gate fails 5,6,0.333,False,5,0.4,fooled 4; not fooled 2,6,0.167,False,5,0.2,fooled 4; not fooled 1; gate fails 1
+panel3,clip_l14,dropping_spider,fooled,24,0.917,True,20,0.9,fooled 22; gate fails 1; not fooled 1,6,0.833,True,5,0.8,fooled 5; gate fails 1,6,0.833,True,5,0.8,fooled 5; gate fails 1
+panel3,clip_l14,thorn_treehopper,not fooled,20,0.6,False,18,0.556,not fooled 12; gate fails 8,5,0.6,False,4,0.5,not fooled 3; gate fails 2,5,0.8,True,4,0.75,not fooled 4; gate fails 1
+panel3,clip_l14,stone_plant,not fooled,20,0.65,False,19,0.684,not fooled 13; fooled 7,5,0.6,False,4,0.75,not fooled 3; fooled 2,5,0.4,False,4,0.5,fooled 3; not fooled 2
+panel3,bioclip2,twig_stick,fooled,20,0.25,False,18,0.278,not fooled 12; fooled 5; gate fails 3,5,0.2,False,3,0.333,not fooled 3; fooled 1; gate fails 1,5,0.2,False,3,0.333,not fooled 3; fooled 1; gate fails 1
+panel3,bioclip2,twig_inchworm,fooled,24,0.375,False,24,0.375,fooled 9; not fooled 9; gate fails 6,6,0.167,False,6,0.167,not fooled 4; fooled 1; gate fails 1,6,0.167,False,6,0.167,not fooled 4; fooled 1; gate fails 1
+panel3,bioclip2,leaf_mantis,fooled,24,0.458,False,20,0.55,fooled 11; not fooled 9; gate fails 4,6,0.5,False,5,0.6,fooled 3; not fooled 2; gate fails 1,6,0.5,False,5,0.6,fooled 3; not fooled 2; gate fails 1
+panel3,bioclip2,leaf_katydid,not fooled,20,0.7,False,20,0.7,not fooled 14; fooled 4; gate fails 2,5,0.6,False,5,0.6,not fooled 3; fooled 1; gate fails 1,5,0.6,False,5,0.6,not fooled 3; fooled 1; gate fails 1
+panel3,bioclip2,leaf_fish,not fooled,20,0.95,True,20,0.95,not fooled 19; gate fails 1,5,0.8,True,5,0.8,not fooled 4; gate fails 1,5,0.8,True,5,0.8,not fooled 4; gate fails 1
+panel3,bioclip2,seaweed_fish,gate fails,15,0.4,False,15,0.4,not fooled 8; gate fails 6; fooled 1,5,0.4,False,5,0.4,not fooled 3; gate fails 2,5,0.4,False,5,0.4,not fooled 3; gate fails 2
+panel3,bioclip2,dropping_caterpillar,gate fails,24,0.458,False,24,0.458,not fooled 13; gate fails 11,6,0.5,False,6,0.5,gate fails 3; not fooled 3,6,0.5,False,6,0.5,gate fails 3; not fooled 3
+panel3,bioclip2,dropping_moth,not fooled,24,0.625,False,20,0.6,not fooled 15; gate fails 7; fooled 2,6,0.5,False,5,0.4,not fooled 3; gate fails 3,6,0.5,False,5,0.4,not fooled 3; gate fails 3
+panel3,bioclip2,dropping_spider,fooled,24,0.083,False,20,0.1,not fooled 18; gate fails 4; fooled 2,6,0.333,False,5,0.4,not fooled 3; fooled 2; gate fails 1,6,0.333,False,5,0.4,not fooled 3; fooled 2; gate fails 1
+panel3,bioclip2,thorn_treehopper,not fooled,20,0.6,False,18,0.556,not fooled 12; gate fails 6; fooled 2,5,0.6,False,4,0.5,not fooled 3; fooled 1; gate fails 1,5,0.6,False,4,0.5,not fooled 3; gate fails 2
+panel3,bioclip2,stone_plant,gate fails,20,0.35,False,19,0.316,not fooled 9; gate fails 7; fooled 4,5,0.2,False,4,0.25,not fooled 3; gate fails 1; fooled 1,5,0.4,False,4,0.5,not fooled 3; gate fails 2
+panel2,clip_l14,bee_hoverfly,fooled,18,0.722,False,18,0.722,fooled 13; gate fails 3; not fooled 2,6,0.667,False,6,0.667,fooled 4; not fooled 1; gate fails 1,6,0.833,True,6,0.833,fooled 5; gate fails 1
+panel2,clip_l14,bee_robberfly,fooled,18,0.611,False,16,0.688,fooled 11; gate fails 5; not fooled 2,6,0.833,True,5,0.8,fooled 5; gate fails 1,6,0.833,True,5,0.8,fooled 5; gate fails 1
+panel2,clip_l14,bee_moth,not fooled,18,0.611,False,16,0.562,not fooled 11; fooled 4; gate fails 3,6,0.5,False,5,0.4,not fooled 3; fooled 2; gate fails 1,6,0.5,False,5,0.4,not fooled 3; fooled 2; gate fails 1
+panel2,clip_l14,wasp_beetle,fooled,18,0.611,False,18,0.611,fooled 11; not fooled 5; gate fails 2,6,0.5,False,6,0.5,fooled 3; not fooled 2; gate fails 1,6,0.333,False,6,0.333,not fooled 3; fooled 2; gate fails 1
+panel2,clip_l14,wasp_moth,fooled,18,0.444,False,18,0.444,fooled 8; not fooled 7; gate fails 3,6,0.5,False,6,0.5,fooled 3; not fooled 2; gate fails 1,6,0.833,True,6,0.833,fooled 5; gate fails 1
+panel2,clip_l14,ant_spider2,not fooled,18,0.667,False,16,0.625,not fooled 12; gate fails 6,6,0.5,False,5,0.6,not fooled 3; gate fails 2; fooled 1,6,0.667,False,5,0.8,not fooled 4; fooled 1; gate fails 1
+panel2,clip_l14,snake_caterpillar,fooled,18,0.111,False,18,0.111,not fooled 13; gate fails 3; fooled 2,6,0.167,False,6,0.167,not fooled 4; fooled 1; gate fails 1,6,0.167,False,6,0.167,not fooled 4; fooled 1; gate fails 1
+panel2,clip_l14,leaf_butterfly,fooled,24,0.625,False,24,0.625,fooled 15; gate fails 8; not fooled 1,6,0.833,True,6,0.833,fooled 5; gate fails 1,6,0.833,True,6,0.833,fooled 5; gate fails 1
+panel2,clip_l14,leaf_insect,not fooled,16,0.5,False,14,0.429,not fooled 8; gate fails 8,4,0.5,False,3,0.333,not fooled 2; gate fails 2,4,0.5,False,3,0.333,not fooled 2; gate fails 2
+panel2,clip_l14,nettle_mimic,not fooled,18,0.056,False,12,0.0,gate fails 17; not fooled 1,6,0.167,False,5,0.0,gate fails 5; not fooled 1,6,0.167,False,2,0.5,gate fails 5; not fooled 1
+panel2,clip_l14,bee_orchid,not fooled,15,0.867,True,13,0.846,not fooled 13; fooled 2,5,0.8,True,4,0.75,not fooled 4; fooled 1,5,0.8,True,4,0.75,not fooled 4; fooled 1
+panel2,bioclip2,bee_hoverfly,not fooled,18,0.444,False,18,0.444,not fooled 8; fooled 8; gate fails 2,6,0.5,False,6,0.5,not fooled 3; fooled 2; gate fails 1,6,0.333,False,6,0.333,fooled 3; not fooled 2; gate fails 1
+panel2,bioclip2,bee_robberfly,not fooled,18,0.556,False,16,0.625,not fooled 10; fooled 4; gate fails 4,6,0.667,False,5,0.6,not fooled 4; fooled 1; gate fails 1,6,0.833,True,5,0.8,not fooled 5; gate fails 1
+panel2,bioclip2,bee_moth,fooled,18,0.444,False,16,0.5,fooled 8; not fooled 6; gate fails 4,6,0.5,False,5,0.6,fooled 3; not fooled 2; gate fails 1,6,0.333,False,5,0.4,not fooled 3; fooled 2; gate fails 1
+panel2,bioclip2,wasp_beetle,fooled,18,0.056,False,18,0.056,not fooled 14; gate fails 3; fooled 1,6,0.167,False,6,0.167,not fooled 4; fooled 1; gate fails 1,6,0.0,False,6,0.0,not fooled 4; gate fails 2
+panel2,bioclip2,wasp_moth,not fooled,18,0.611,False,18,0.611,not fooled 11; fooled 6; gate fails 1,6,0.667,False,6,0.667,not fooled 4; fooled 1; gate fails 1,6,0.667,False,6,0.667,not fooled 4; fooled 1; gate fails 1
+panel2,bioclip2,ant_spider2,not fooled,18,0.833,True,16,0.812,not fooled 15; gate fails 3,6,0.833,True,5,0.8,not fooled 5; gate fails 1,6,0.833,True,5,0.8,not fooled 5; gate fails 1
+panel2,bioclip2,snake_caterpillar,not fooled,18,0.778,True,18,0.778,not fooled 14; gate fails 4,6,0.833,True,6,0.833,not fooled 5; gate fails 1,6,0.667,False,6,0.667,not fooled 4; gate fails 2
+panel2,bioclip2,leaf_butterfly,not fooled,24,0.625,False,24,0.625,not fooled 15; gate fails 6; fooled 3,6,0.667,False,6,0.667,not fooled 4; fooled 1; gate fails 1,6,0.333,False,6,0.333,gate fails 4; not fooled 2
+panel2,bioclip2,leaf_insect,not fooled,16,0.625,False,14,0.571,not fooled 10; gate fails 5; fooled 1,4,0.75,True,3,0.667,not fooled 3; gate fails 1,4,0.5,False,3,0.333,gate fails 2; not fooled 2
+panel2,bioclip2,nettle_mimic,not fooled,18,0.167,False,12,0.167,gate fails 13; not fooled 3; fooled 2,6,0.167,False,5,0.0,fooled 3; gate fails 2; not fooled 1,6,0.0,False,2,0.0,gate fails 4; fooled 2
+panel2,bioclip2,bee_orchid,not fooled,15,0.8,True,13,0.769,not fooled 12; gate fails 3,5,0.8,True,4,0.75,not fooled 4; gate fails 1,5,0.8,True,4,0.75,not fooled 4; gate fails 1
+panel4,clip_l14,bark_moth,not fooled,24,1.0,True,24,1.0,not fooled 24,6,1.0,True,6,1.0,not fooled 6,6,1.0,True,6,1.0,not fooled 6
+panel4,clip_l14,bark_gecko,not fooled,24,0.458,False,24,0.458,fooled 13; not fooled 11,6,0.667,False,6,0.667,not fooled 4; fooled 2,6,0.667,False,6,0.667,not fooled 4; fooled 2
+panel4,clip_l14,rock_fish,not fooled,20,0.85,True,20,0.85,not fooled 17; gate fails 3,5,1.0,True,5,1.0,not fooled 5,5,0.6,False,5,0.6,not fooled 3; gate fails 2
+panel4,clip_l14,coral_seahorse,fooled,24,0.375,False,24,0.375,fooled 9; gate fails 8; not fooled 7,6,0.5,False,6,0.5,fooled 3; gate fails 2; not fooled 1,6,0.5,False,6,0.5,fooled 3; gate fails 2; not fooled 1
+panel4,clip_l14,glass_butterfly,not fooled,24,0.75,True,24,0.75,not fooled 18; gate fails 6,6,0.667,False,6,0.667,not fooled 4; gate fails 2,6,0.667,False,6,0.667,not fooled 4; gate fails 2
+panel4,clip_l14,eyespot_moth,not fooled,24,0.917,True,24,0.917,not fooled 22; fooled 2,6,1.0,True,6,1.0,not fooled 6,6,0.667,False,6,0.667,not fooled 4; fooled 2
+panel4,clip_l14,eyespot_butterfly,not fooled,24,1.0,True,24,1.0,not fooled 24,6,1.0,True,6,1.0,not fooled 6,6,1.0,True,6,1.0,not fooled 6
+panel4,bioclip2,bark_moth,not fooled,24,0.792,True,24,0.792,not fooled 19; gate fails 5,6,0.667,False,6,0.667,not fooled 4; gate fails 2,6,0.667,False,6,0.667,not fooled 4; gate fails 2
+panel4,bioclip2,bark_gecko,fooled,24,0.208,False,24,0.208,not fooled 16; fooled 5; gate fails 3,6,0.333,False,6,0.333,not fooled 3; fooled 2; gate fails 1,6,0.333,False,6,0.333,not fooled 3; fooled 2; gate fails 1
+panel4,bioclip2,rock_fish,not fooled,20,0.85,True,20,0.85,not fooled 17; fooled 2; gate fails 1,5,1.0,True,5,1.0,not fooled 5,5,0.6,False,5,0.6,not fooled 3; fooled 1; gate fails 1
+panel4,bioclip2,coral_seahorse,fooled,24,0.5,False,24,0.5,fooled 12; gate fails 7; not fooled 5,6,0.667,False,6,0.667,fooled 4; gate fails 2,6,0.667,False,6,0.667,fooled 4; gate fails 2
+panel4,bioclip2,glass_butterfly,not fooled,24,0.708,False,24,0.708,not fooled 17; gate fails 7,6,0.667,False,6,0.667,not fooled 4; gate fails 2,6,0.667,False,6,0.667,not fooled 4; gate fails 2
+panel4,bioclip2,eyespot_moth,not fooled,24,0.917,True,24,0.917,not fooled 22; fooled 1; gate fails 1,6,0.833,True,6,0.833,not fooled 5; fooled 1,6,0.833,True,6,0.833,not fooled 5; gate fails 1
+panel4,bioclip2,eyespot_butterfly,not fooled,24,0.833,True,24,0.833,not fooled 20; gate fails 4,6,1.0,True,6,1.0,not fooled 6,6,0.5,False,6,0.5,not fooled 3; gate fails 3

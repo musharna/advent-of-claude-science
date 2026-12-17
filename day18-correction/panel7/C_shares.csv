@@ -1,0 +1,57 @@
+model,group,measure,n,share,lo,hi
+clip_l14,"disguised, masquerade+crypsis (panel3/4 animal systems)",non-animal (object or plant),968,0.089,0.058,0.123
+clip_l14,"disguised, masquerade+crypsis (panel3/4 animal systems)",object (inanimate),968,0.037,0.019,0.059
+clip_l14,"disguised, masquerade+crypsis (panel3/4 animal systems)",plant,968,0.052,0.026,0.08
+clip_l14,"disguised, masquerade+crypsis (panel3/4 animal systems)",own disguise word,968,0.077,0.042,0.12
+clip_l14,"relatives, masquerade+crypsis (panel3/4 animal systems)",non-animal (object or plant),1219,0.033,0.018,0.05
+clip_l14,"relatives, masquerade+crypsis (panel3/4 animal systems)",object (inanimate),1219,0.02,0.008,0.035
+clip_l14,"relatives, masquerade+crypsis (panel3/4 animal systems)",plant,1219,0.013,0.005,0.023
+clip_l14,"relatives, masquerade+crypsis (panel3/4 animal systems)",own disguise word,1219,0.006,0.001,0.012
+clip_l14,"disguised, Batesian mimics (panel2 animal systems)",non-animal (object or plant),517,0.039,0.007,0.082
+clip_l14,"disguised, Batesian mimics (panel2 animal systems)",object (inanimate),517,0.004,0.0,0.013
+clip_l14,"disguised, Batesian mimics (panel2 animal systems)",plant,517,0.035,0.006,0.076
+clip_l14,"disguised, Batesian mimics (panel2 animal systems)",own disguise word,517,0.197,0.103,0.3
+clip_l14,"relatives, Batesian mimics (panel2 animal systems)",non-animal (object or plant),691,0.017,0.007,0.031
+clip_l14,"relatives, Batesian mimics (panel2 animal systems)",object (inanimate),691,0.01,0.001,0.021
+clip_l14,"relatives, Batesian mimics (panel2 animal systems)",plant,691,0.007,0.0,0.017
+clip_l14,"relatives, Batesian mimics (panel2 animal systems)",own disguise word,691,0.006,0.0,0.015
+clip_l14,"disguised, plant systems (stone_plant, bee_orchid, nettle_mimic)",non-animal (object or plant),163,0.957,0.886,0.994
+clip_l14,"disguised, plant systems (stone_plant, bee_orchid, nettle_mimic)",object (inanimate),163,0.08,0.0,0.264
+clip_l14,"disguised, plant systems (stone_plant, bee_orchid, nettle_mimic)",plant,163,0.877,0.646,0.987
+clip_l14,"disguised, plant systems (stone_plant, bee_orchid, nettle_mimic)",own disguise word,163,0.178,0.0,0.362
+clip_l14,"relatives, plant systems",non-animal (object or plant),240,0.992,0.971,1.0
+clip_l14,"relatives, plant systems",object (inanimate),240,0.033,0.0,0.075
+clip_l14,"relatives, plant systems",plant,240,0.958,0.917,0.992
+clip_l14,"relatives, plant systems",own disguise word,240,0.054,0.004,0.125
+clip_l14,objects (test B pool),non-animal (object or plant),1018,0.835,0.76,0.903
+clip_l14,objects (test B pool),object (inanimate),1018,0.274,0.192,0.363
+clip_l14,objects (test B pool),plant,1018,0.561,0.461,0.663
+clip_l14,objects (test B pool),own disguise word,1018,0.476,0.382,0.578
+bioclip2,"disguised, masquerade+crypsis (panel3/4 animal systems)",non-animal (object or plant),968,0.072,0.042,0.109
+bioclip2,"disguised, masquerade+crypsis (panel3/4 animal systems)",object (inanimate),968,0.054,0.028,0.083
+bioclip2,"disguised, masquerade+crypsis (panel3/4 animal systems)",plant,968,0.019,0.006,0.035
+bioclip2,"disguised, masquerade+crypsis (panel3/4 animal systems)",own disguise word,968,0.02,0.005,0.039
+bioclip2,"relatives, masquerade+crypsis (panel3/4 animal systems)",non-animal (object or plant),1219,0.079,0.042,0.123
+bioclip2,"relatives, masquerade+crypsis (panel3/4 animal systems)",object (inanimate),1219,0.072,0.036,0.117
+bioclip2,"relatives, masquerade+crypsis (panel3/4 animal systems)",plant,1219,0.007,0.001,0.016
+bioclip2,"relatives, masquerade+crypsis (panel3/4 animal systems)",own disguise word,1219,0.004,0.0,0.013
+bioclip2,"disguised, Batesian mimics (panel2 animal systems)",non-animal (object or plant),517,0.159,0.079,0.24
+bioclip2,"disguised, Batesian mimics (panel2 animal systems)",object (inanimate),517,0.149,0.072,0.225
+bioclip2,"disguised, Batesian mimics (panel2 animal systems)",plant,517,0.01,0.0,0.024
+bioclip2,"disguised, Batesian mimics (panel2 animal systems)",own disguise word,517,0.103,0.039,0.185
+bioclip2,"relatives, Batesian mimics (panel2 animal systems)",non-animal (object or plant),691,0.109,0.046,0.18
+bioclip2,"relatives, Batesian mimics (panel2 animal systems)",object (inanimate),691,0.107,0.045,0.178
+bioclip2,"relatives, Batesian mimics (panel2 animal systems)",plant,691,0.001,0.0,0.007
+bioclip2,"relatives, Batesian mimics (panel2 animal systems)",own disguise word,691,0.003,0.0,0.01
+bioclip2,"disguised, plant systems (stone_plant, bee_orchid, nettle_mimic)",non-animal (object or plant),163,0.816,0.562,0.986
+bioclip2,"disguised, plant systems (stone_plant, bee_orchid, nettle_mimic)",object (inanimate),163,0.282,0.082,0.705
+bioclip2,"disguised, plant systems (stone_plant, bee_orchid, nettle_mimic)",plant,163,0.534,0.133,0.813
+bioclip2,"disguised, plant systems (stone_plant, bee_orchid, nettle_mimic)",own disguise word,163,0.043,0.0,0.092
+bioclip2,"relatives, plant systems",non-animal (object or plant),240,0.954,0.908,0.992
+bioclip2,"relatives, plant systems",object (inanimate),240,0.221,0.117,0.35
+bioclip2,"relatives, plant systems",plant,240,0.733,0.583,0.862
+bioclip2,"relatives, plant systems",own disguise word,240,0.008,0.0,0.029
+bioclip2,objects (test B pool),non-animal (object or plant),1018,0.678,0.601,0.754
+bioclip2,objects (test B pool),object (inanimate),1018,0.328,0.266,0.396
+bioclip2,objects (test B pool),plant,1018,0.35,0.259,0.443
+bioclip2,objects (test B pool),own disguise word,1018,0.33,0.229,0.436

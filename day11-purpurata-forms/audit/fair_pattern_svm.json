@@ -1,0 +1,276 @@
+{
+ "petal": {
+  "orchidclip": {
+   "ba": 0.747,
+   "ci": [
+    0.63,
+    0.838
+   ],
+   "aos": 0.896,
+   "caob_si": 0.605,
+   "per_class": {
+    "flammea": 0.73,
+    "striata": 0.62,
+    "venosa": 0.89
+   },
+   "conf_alba": {}
+  },
+  "hist_global": {
+   "ba": 0.597,
+   "ci": [
+    0.434,
+    0.724
+   ],
+   "aos": 0.634,
+   "caob_si": 0.522,
+   "per_class": {
+    "flammea": 0.62,
+    "striata": 0.62,
+    "venosa": 0.56
+   },
+   "conf_alba": {}
+  },
+  "fg_hist": {
+   "ba": 0.551,
+   "ci": [
+    0.417,
+    0.677
+   ],
+   "aos": 0.608,
+   "caob_si": 0.51,
+   "per_class": {
+    "flammea": 0.68,
+    "striata": 0.52,
+    "venosa": 0.44
+   },
+   "conf_alba": {},
+   "C": 0.001
+  },
+  "fg_hist_hgb": {
+   "ba": 0.611,
+   "ci": [
+    0.48,
+    0.74
+   ],
+   "aos": 0.502,
+   "caob_si": 0.597,
+   "per_class": {
+    "flammea": 0.65,
+    "striata": 0.74,
+    "venosa": 0.44
+   },
+   "conf_alba": {}
+  },
+  "orchidclip_svm": {
+   "ba": 0.617,
+   "ci": [
+    0.485,
+    0.746
+   ],
+   "aos": 0.844,
+   "caob_si": 0.494,
+   "per_class": {
+    "flammea": 0.7,
+    "striata": 0.6,
+    "venosa": 0.56
+   },
+   "conf_alba": {}
+  },
+  "delta_orchidclip_vs_hgb": [
+   0.136,
+   -0.049,
+   0.301
+  ],
+  "delta_orchidclip_vs_fg": [
+   0.196,
+   0.014,
+   0.372
+  ]
+ },
+ "ipattern": {
+  "orchidclip": {
+   "ba": 0.922,
+   "ci": [
+    0.869,
+    0.968
+   ],
+   "aos": 0.925,
+   "caob_si": 0.895,
+   "per_class": {
+    "aquinii": 0.96,
+    "orlata": 0.89
+   },
+   "conf_alba": {}
+  },
+  "hist_global": {
+   "ba": 0.484,
+   "ci": [
+    0.362,
+    0.588
+   ],
+   "aos": 0.481,
+   "caob_si": 0.438,
+   "per_class": {
+    "aquinii": 0.56,
+    "orlata": 0.41
+   },
+   "conf_alba": {}
+  },
+  "fg_hist": {
+   "ba": 0.559,
+   "ci": [
+    0.458,
+    0.647
+   ],
+   "aos": 0.591,
+   "caob_si": 0.376,
+   "per_class": {
+    "aquinii": 0.62,
+    "orlata": 0.49
+   },
+   "conf_alba": {},
+   "C": 0.01
+  },
+  "fg_hist_hgb": {
+   "ba": 0.676,
+   "ci": [
+    0.592,
+    0.756
+   ],
+   "aos": 0.685,
+   "caob_si": 0.624,
+   "per_class": {
+    "aquinii": 0.83,
+    "orlata": 0.52
+   },
+   "conf_alba": {}
+  },
+  "orchidclip_svm": {
+   "ba": 0.922,
+   "ci": [
+    0.864,
+    0.965
+   ],
+   "aos": 0.925,
+   "caob_si": 0.895,
+   "per_class": {
+    "aquinii": 0.96,
+    "orlata": 0.89
+   },
+   "conf_alba": {}
+  },
+  "delta_orchidclip_vs_hgb": [
+   0.246,
+   0.16,
+   0.331
+  ],
+  "delta_orchidclip_vs_fg": [
+   0.363,
+   0.263,
+   0.477
+  ]
+ },
+ "icolor": {
+  "orchidclip": {
+   "ba": 0.688,
+   "ci": [
+    0.456,
+    0.886
+   ],
+   "aos": 0.809,
+   "caob_si": 0.625,
+   "per_class": {
+    "alba": 0.73,
+    "coerulea": 0.65
+   },
+   "conf_alba": {
+    "suave": 3,
+    "alba": 8
+   }
+  },
+  "hist_global": {
+   "ba": 0.248,
+   "ci": [
+    0.122,
+    0.394
+   ],
+   "aos": 0.277,
+   "caob_si": 0.167,
+   "per_class": {
+    "alba": 0.09,
+    "coerulea": 0.41
+   },
+   "conf_alba": {
+    "amethystina": 3,
+    "suave": 5,
+    "coerulea": 2,
+    "alba": 1
+   }
+  },
+  "fg_hist": {
+   "ba": 0.316,
+   "ci": [
+    0.214,
+    0.457
+   ],
+   "aos": 0.336,
+   "caob_si": 0.333,
+   "per_class": {
+    "alba": 0.09,
+    "coerulea": 0.54
+   },
+   "conf_alba": {
+    "suave": 8,
+    "alba": 1,
+    "amethystina": 2
+   },
+   "C": 0.01
+  },
+  "fg_hist_hgb": {
+   "ba": 0.724,
+   "ci": [
+    0.618,
+    0.902
+   ],
+   "aos": 0.754,
+   "caob_si": 0.75,
+   "per_class": {
+    "alba": 0.64,
+    "coerulea": 0.81
+   },
+   "conf_alba": {
+    "alba": 7,
+    "coerulea": 2,
+    "suave": 1,
+    "amethystina": 1
+   }
+  },
+  "orchidclip_svm": {
+   "ba": 0.796,
+   "ci": [
+    0.578,
+    0.971
+   ],
+   "aos": 0.926,
+   "caob_si": 0.625,
+   "per_class": {
+    "alba": 0.73,
+    "coerulea": 0.86
+   },
+   "conf_alba": {
+    "suave": 3,
+    "alba": 8
+   }
+  },
+  "delta_orchidclip_vs_hgb": [
+   -0.036,
+   -0.214,
+   0.149
+  ],
+  "delta_orchidclip_vs_fg": [
+   0.372,
+   0.148,
+   0.596
+  ]
+ }
+}

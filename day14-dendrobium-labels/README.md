@@ -65,6 +65,13 @@ the working directory.
 - The BLAST database holds the panel genomes, so the gene check is not independent of the call;
   `scripts/confirm.py` and RESULTS.md call it "independent".
 - PREREG and RESULTS name scripts without `scripts/`.
+- The 0.9–2.0% CI treats samples as independent; resampling BioProjects gives 0.4–2.8%. Nuclear ITS reads agree
+  with the chloroplast call in 8 of 8 WGS mismatches; the 15 RNA-seq mismatches have no nuclear check (`audit/`).
+- *officinale* 2 of 926 leaves out 18 PRJNA1366085 runs set aside as no close reference: their chloroplasts sit
+  0.054–0.075 from all 29 *officinale* records (matches: about 0.005). Counted, the rate is at least 20 of 944
+  (2.1%, 1.4–3.2%) (`audit/`).
+- The gene check's 20 of 24 depends on the panel genomes in the BLAST database. Without them, the top-bitscore
+  rule confirms 4 of 24, and an identity rule 15 of 24 but only 4 of 7 known-good controls (`audit/`).
 
 Photo, music and font credits: `media/credits.txt`.
 

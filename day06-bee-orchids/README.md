@@ -83,6 +83,10 @@ BioCLIP 2 0.77 (0.65-0.87), crops 0.74 (0.56-0.86). Pollinator test: p 0.0004 (B
 
 ## Known issues
 
+- The CLIP and BioCLIP 2 naming test sets "bee", "wasp" and "fly" against "flower". Against "orchid" or the photo's
+  own genus, CLIP calls 1-2% of bee orchids an insect, no more than other orchids; with a full list of names it names
+  98% as orchids and 0% as insects (`../day18-correction/panel7/day06/`, `panel8/`). The embedding AUC and the
+  detector results do not weigh one word against another and are unaffected.
 - No upper CI bound for CLIP and OWLv2: some resamples have no other-orchid hits.
 - *Andrena*- and *Eucera*-pollinated species fall mostly in different *Ophrys* clades, so the
   pollinator test does not separate pollinator from relatedness.

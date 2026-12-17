@@ -1,0 +1,32 @@
+panel2 clip_l14: max |text emb CPU - stored| = 2.16e-07 over 22 prompts
+panel2 bioclip2: max |text emb CPU - stored| = 6.26e-07 over 22 prompts
+panel2 mimic: 0 of 22 rows differ
+panel2 relative: 0 of 22 rows differ
+panel2 target: 0 of 22 rows differ
+panel2 gate: 0 of 22 rows differ
+panel2 fooled: 0 of 22 rows differ
+panel2 lo_mimic_ratio: 0 of 22 rows differ
+panel2 comparator check (word/truth swapped): 22 of 22 mimic rates differ (must be > 0)
+panel3 clip_l14: max |text emb CPU - stored| = 3.58e-07 over 22 prompts
+panel3 bioclip2: max |text emb CPU - stored| = 6.26e-07 over 22 prompts
+panel3 mimic: 0 of 22 rows differ
+panel3 relative: 0 of 22 rows differ
+panel3 target: 0 of 22 rows differ
+panel3 gate: 0 of 22 rows differ
+panel3 fooled: 0 of 22 rows differ
+panel3 lo_mimic_ratio: 0 of 22 rows differ
+panel3 comparator check (word/truth swapped): 22 of 22 mimic rates differ (must be > 0)
+panel4 clip_l14: max |text emb CPU - stored| = 2.98e-07 over 14 prompts
+panel4 bioclip2: max |text emb CPU - stored| = 4.73e-07 over 14 prompts
+panel4 mimic: 0 of 14 rows differ
+panel4 relative: 0 of 14 rows differ
+panel4 target: 0 of 14 rows differ
+panel4 gate: 0 of 14 rows differ
+panel4 fooled: 0 of 14 rows differ
+panel4 lo_mimic_ratio: 0 of 14 rows differ
+panel4 comparator check (word/truth swapped): 14 of 14 mimic rates differ (must be > 0)
+panel6 seaweed clip_l14 old: 0 of 5 role rates differ ({'R0': 0.0, 'R1': 0.513, 'R2': 0.225, 'mimic': 0.647, 'target': 0.988})
+panel6 seaweed clip_l14 new: 0 of 5 role rates differ ({'R0': 0.0, 'R1': 0.092, 'R2': 0.162, 'mimic': 0.157, 'target': 0.988})
+panel6 seaweed bioclip2 old: 0 of 5 role rates differ ({'R0': 0.162, 'R1': 0.697, 'R2': 0.15, 'mimic': 0.941, 'target': 1.0})
+panel6 seaweed bioclip2 new: 0 of 5 role rates differ ({'R0': 0.15, 'R1': 0.0, 'R2': 0.15, 'mimic': 0.078, 'target': 0.988})
+POSITIVE CONTROL PASS

@@ -1,0 +1,215 @@
+{
+ "lipcolor": {
+  "orchidclip": {
+   "ba": 0.757,
+   "ci": [
+    0.67,
+    0.832
+   ],
+   "aos": 0.805,
+   "caob_si": 0.699,
+   "per_class": {
+    "alba": 0.93,
+    "carnea": 0.97,
+    "roxo": 0.53,
+    "rubra": 0.53,
+    "russelliana": 0.88,
+    "sanguinea": 0.53,
+    "semialba": 0.69,
+    "slate": 1.0
+   },
+   "conf_alba": {
+    "alba": 14,
+    "tipo": 1
+   },
+   "ba_easy5": 0.894,
+   "ba_hard3": 0.529,
+   "hard_call_in_hard_set": 0.9
+  },
+  "hist_global": {
+   "ba": 0.379,
+   "ci": [
+    0.309,
+    0.464
+   ],
+   "aos": 0.321,
+   "caob_si": 0.56,
+   "per_class": {
+    "alba": 0.4,
+    "carnea": 0.74,
+    "roxo": 0.07,
+    "rubra": 0.42,
+    "russelliana": 0.12,
+    "sanguinea": 0.53,
+    "semialba": 0.15,
+    "slate": 0.59
+   },
+   "conf_alba": {
+    "russelliana": 5,
+    "alba": 6,
+    "carnea": 2,
+    "semialba": 1,
+    "vinicolor": 1
+   },
+   "ba_easy5": 0.403,
+   "ba_hard3": 0.338,
+   "hard_call_in_hard_set": 0.657
+  },
+  "fg_hist": {
+   "ba": 0.457,
+   "ci": [
+    0.371,
+    0.542
+   ],
+   "aos": 0.457,
+   "caob_si": 0.563,
+   "per_class": {
+    "alba": 0.4,
+    "carnea": 0.79,
+    "roxo": 0.07,
+    "rubra": 0.42,
+    "russelliana": 0.38,
+    "sanguinea": 0.67,
+    "semialba": 0.23,
+    "slate": 0.7
+   },
+   "conf_alba": {
+    "alba": 6,
+    "suave": 4,
+    "carnea": 2,
+    "roxo": 1,
+    "semialba": 1,
+    "russelliana": 1
+   },
+   "C": 0.01,
+   "ba_easy5": 0.5,
+   "ba_hard3": 0.385,
+   "hard_call_in_hard_set": 0.771
+  },
+  "fg_hist_hgb": {
+   "ba": 0.531,
+   "ci": [
+    0.448,
+    0.618
+   ],
+   "aos": 0.57,
+   "caob_si": 0.583,
+   "per_class": {
+    "alba": 0.53,
+    "carnea": 0.92,
+    "roxo": 0.2,
+    "rubra": 0.32,
+    "russelliana": 0.5,
+    "sanguinea": 0.69,
+    "semialba": 0.23,
+    "slate": 0.85
+   },
+   "conf_alba": {
+    "alba": 8,
+    "suave": 4,
+    "carnea": 1,
+    "tipo": 1,
+    "russelliana": 1
+   },
+   "ba_easy5": 0.607,
+   "ba_hard3": 0.403,
+   "hard_call_in_hard_set": 0.786
+  },
+  "delta_orchidclip_vs_hgb": [
+   0.226,
+   0.118,
+   0.325
+  ],
+  "delta_orchidclip_vs_fg": [
+   0.3,
+   0.196,
+   0.409
+  ]
+ },
+ "icolor": {
+  "orchidclip": {
+   "ba": 0.688,
+   "ci": [
+    0.456,
+    0.886
+   ],
+   "aos": 0.809,
+   "caob_si": 0.625,
+   "per_class": {
+    "alba": 0.73,
+    "coerulea": 0.65
+   },
+   "conf_alba": {
+    "suave": 3,
+    "alba": 8
+   }
+  },
+  "hist_global": {
+   "ba": 0.248,
+   "ci": [
+    0.122,
+    0.394
+   ],
+   "aos": 0.277,
+   "caob_si": 0.167,
+   "per_class": {
+    "alba": 0.09,
+    "coerulea": 0.41
+   },
+   "conf_alba": {
+    "amethystina": 3,
+    "suave": 5,
+    "coerulea": 2,
+    "alba": 1
+   }
+  },
+  "fg_hist": {
+   "ba": 0.316,
+   "ci": [
+    0.214,
+    0.457
+   ],
+   "aos": 0.336,
+   "caob_si": 0.333,
+   "per_class": {
+    "alba": 0.09,
+    "coerulea": 0.54
+   },
+   "conf_alba": {
+    "suave": 8,
+    "alba": 1,
+    "amethystina": 2
+   },
+   "C": 0.01
+  },
+  "fg_hist_hgb": {
+   "ba": 0.724,
+   "ci": [
+    0.618,
+    0.902
+   ],
+   "aos": 0.754,
+   "caob_si": 0.75,
+   "per_class": {
+    "alba": 0.64,
+    "coerulea": 0.81
+   },
+   "conf_alba": {
+    "alba": 7,
+    "coerulea": 2,
+    "suave": 1,
+    "amethystina": 1
+   }
+  },
+  "delta_orchidclip_vs_hgb": [
+   -0.036,
+   -0.214,
+   0.149
+  ],
+  "delta_orchidclip_vs_fg": [
+   0.372,
+   0.148,
+   0.596
+  ]
+ }
+}

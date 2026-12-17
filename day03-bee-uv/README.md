@@ -83,6 +83,9 @@ flowers (r 0.78, 0.73). Per flower: `figures/model_vs_brightness.png`.
 - `*_added` in `results/checks/round2_scores.csv` and `round3_scores.csv` ("added-pattern r" in
   `round3_summary.txt`) overstates what a prediction not built on brightness adds beyond it (pure
   noise scores about 0.4); use `results/checks/partial_r.csv`.
+- "Does not" is the answer for this U-Net trained on 45 pairs, not for models in general: the gap to brightness
+  narrows with more training photos, and a model trained on more pairs, tested on a matching UV band, is untested
+  (`audit/`).
 
 ## Run
 

@@ -1,0 +1,11 @@
+model,level,mimic,mimic_lo,mimic_hi,relative,target,verdict,flagged
+clip_l14,original,0.756,0.622,0.889,0.038,0.85,fooled,False
+clip_l14,group,0.067,0.0,0.156,0.038,0.925,not fooled,False
+clip_l14,common,0.044,0.0,0.133,0.025,0.925,not fooled,False
+clip_l14,genus,1.0,1.0,1.0,0.65,0.898,gate fails,False
+clip_l14,kingdom,1.0,1.0,1.0,0.562,0.85,gate fails,False
+bioclip2,original,0.889,0.756,1.0,0.0,0.85,fooled,False
+bioclip2,group,0.022,0.0,0.089,0.0,0.812,not fooled,False
+bioclip2,common,0.0,0.0,0.0,0.025,0.867,not fooled,False
+bioclip2,genus,0.0,0.0,0.0,0.0,0.866,not fooled,False
+bioclip2,kingdom,1.0,1.0,1.0,0.612,0.775,gate fails,False
