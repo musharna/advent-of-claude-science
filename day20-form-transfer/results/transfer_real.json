@@ -1,0 +1,1447 @@
+{
+ "mode": "real",
+ "n_test": 12916,
+ "units": [
+  [
+   "Cattleya aclandiae",
+   "alba"
+  ],
+  [
+   "Cattleya aclandiae",
+   "coerulea"
+  ],
+  [
+   "Cattleya amethystoglossa",
+   "alba"
+  ],
+  [
+   "Cattleya amethystoglossa",
+   "coerulea"
+  ],
+  [
+   "Cattleya amethystoglossa",
+   "flammea"
+  ],
+  [
+   "Cattleya amethystoglossa",
+   "semialba"
+  ],
+  [
+   "Cattleya anceps",
+   "alba"
+  ],
+  [
+   "Cattleya anceps",
+   "coerulea"
+  ],
+  [
+   "Cattleya anceps",
+   "semialba"
+  ],
+  [
+   "Cattleya anceps",
+   "striata"
+  ],
+  [
+   "Cattleya bicolor",
+   "alba"
+  ],
+  [
+   "Cattleya bicolor",
+   "coerulea"
+  ],
+  [
+   "Cattleya bicolor",
+   "semialba"
+  ],
+  [
+   "Cattleya crispa",
+   "alba"
+  ],
+  [
+   "Cattleya crispa",
+   "carnea"
+  ],
+  [
+   "Cattleya crispa",
+   "striata"
+  ],
+  [
+   "Cattleya crispa",
+   "vinicolor"
+  ],
+  [
+   "Cattleya forbesii",
+   "alba"
+  ],
+  [
+   "Cattleya gaskelliana",
+   "alba"
+  ],
+  [
+   "Cattleya gaskelliana",
+   "coerulea"
+  ],
+  [
+   "Cattleya gaskelliana",
+   "semialba"
+  ],
+  [
+   "Cattleya guttata",
+   "alba"
+  ],
+  [
+   "Cattleya guttata",
+   "coerulea"
+  ],
+  [
+   "Cattleya guttata",
+   "semialba"
+  ],
+  [
+   "Cattleya harrisoniana",
+   "alba"
+  ],
+  [
+   "Cattleya harrisoniana",
+   "coerulea"
+  ],
+  [
+   "Cattleya jenmanii",
+   "alba"
+  ],
+  [
+   "Cattleya jenmanii",
+   "coerulea"
+  ],
+  [
+   "Cattleya jenmanii",
+   "rubra"
+  ],
+  [
+   "Cattleya jenmanii",
+   "semialba"
+  ],
+  [
+   "Cattleya jongheana",
+   "alba"
+  ],
+  [
+   "Cattleya labiata",
+   "alba"
+  ],
+  [
+   "Cattleya labiata",
+   "coerulea"
+  ],
+  [
+   "Cattleya labiata",
+   "rubra"
+  ],
+  [
+   "Cattleya labiata",
+   "semialba"
+  ],
+  [
+   "Cattleya labiata",
+   "suave"
+  ],
+  [
+   "Cattleya leopoldii",
+   "alba"
+  ],
+  [
+   "Cattleya leopoldii",
+   "coerulea"
+  ],
+  [
+   "Cattleya leopoldii",
+   "flammea"
+  ],
+  [
+   "Cattleya leopoldii",
+   "semialba"
+  ],
+  [
+   "Cattleya leopoldii",
+   "suave"
+  ],
+  [
+   "Cattleya lobata",
+   "alba"
+  ],
+  [
+   "Cattleya lobata",
+   "coerulea"
+  ],
+  [
+   "Cattleya lobata",
+   "semialba"
+  ],
+  [
+   "Cattleya loddigesii",
+   "alba"
+  ],
+  [
+   "Cattleya loddigesii",
+   "coerulea"
+  ],
+  [
+   "Cattleya loddigesii",
+   "striata"
+  ],
+  [
+   "Cattleya lueddemanniana",
+   "alba"
+  ],
+  [
+   "Cattleya lueddemanniana",
+   "coerulea"
+  ],
+  [
+   "Cattleya lueddemanniana",
+   "flammea"
+  ],
+  [
+   "Cattleya lueddemanniana",
+   "rubra"
+  ],
+  [
+   "Cattleya lueddemanniana",
+   "semialba"
+  ],
+  [
+   "Cattleya maxima",
+   "alba"
+  ],
+  [
+   "Cattleya maxima",
+   "coerulea"
+  ],
+  [
+   "Cattleya maxima",
+   "rubra"
+  ],
+  [
+   "Cattleya maxima",
+   "semialba"
+  ],
+  [
+   "Cattleya maxima",
+   "striata"
+  ],
+  [
+   "Cattleya mendelii",
+   "alba"
+  ],
+  [
+   "Cattleya mendelii",
+   "coerulea"
+  ],
+  [
+   "Cattleya mendelii",
+   "semialba"
+  ],
+  [
+   "Cattleya mossiae",
+   "alba"
+  ],
+  [
+   "Cattleya mossiae",
+   "coerulea"
+  ],
+  [
+   "Cattleya mossiae",
+   "semialba"
+  ],
+  [
+   "Cattleya mossiae",
+   "suave"
+  ],
+  [
+   "Cattleya nobilior",
+   "alba"
+  ],
+  [
+   "Cattleya nobilior",
+   "coerulea"
+  ],
+  [
+   "Cattleya nobilior",
+   "rubra"
+  ],
+  [
+   "Cattleya nobilior",
+   "semialba"
+  ],
+  [
+   "Cattleya percivaliana",
+   "alba"
+  ],
+  [
+   "Cattleya percivaliana",
+   "coerulea"
+  ],
+  [
+   "Cattleya percivaliana",
+   "rubra"
+  ],
+  [
+   "Cattleya percivaliana",
+   "semialba"
+  ],
+  [
+   "Cattleya perrinii",
+   "alba"
+  ],
+  [
+   "Cattleya perrinii",
+   "coerulea"
+  ],
+  [
+   "Cattleya perrinii",
+   "semialba"
+  ],
+  [
+   "Cattleya quadricolor",
+   "alba"
+  ],
+  [
+   "Cattleya quadricolor",
+   "coerulea"
+  ],
+  [
+   "Cattleya quadricolor",
+   "semialba"
+  ],
+  [
+   "Cattleya schilleriana",
+   "alba"
+  ],
+  [
+   "Cattleya schilleriana",
+   "coerulea"
+  ],
+  [
+   "Cattleya schilleriana",
+   "rubra"
+  ],
+  [
+   "Cattleya schroederae",
+   "alba"
+  ],
+  [
+   "Cattleya schroederae",
+   "semialba"
+  ],
+  [
+   "Cattleya sincorana",
+   "alba"
+  ],
+  [
+   "Cattleya sincorana",
+   "coerulea"
+  ],
+  [
+   "Cattleya sincorana",
+   "suave"
+  ],
+  [
+   "Cattleya tenebrosa",
+   "alba"
+  ],
+  [
+   "Cattleya tenebrosa",
+   "rubra"
+  ],
+  [
+   "Cattleya tenebrosa",
+   "vinicolor"
+  ],
+  [
+   "Cattleya trianae",
+   "alba"
+  ],
+  [
+   "Cattleya trianae",
+   "coerulea"
+  ],
+  [
+   "Cattleya trianae",
+   "flammea"
+  ],
+  [
+   "Cattleya trianae",
+   "rubra"
+  ],
+  [
+   "Cattleya trianae",
+   "semialba"
+  ],
+  [
+   "Cattleya trianae",
+   "suave"
+  ],
+  [
+   "Cattleya violacea",
+   "alba"
+  ],
+  [
+   "Cattleya violacea",
+   "coerulea"
+  ],
+  [
+   "Cattleya violacea",
+   "flammea"
+  ],
+  [
+   "Cattleya violacea",
+   "rubra"
+  ],
+  [
+   "Cattleya violacea",
+   "semialba"
+  ],
+  [
+   "Cattleya walkeriana",
+   "alba"
+  ],
+  [
+   "Cattleya walkeriana",
+   "coerulea"
+  ],
+  [
+   "Cattleya walkeriana",
+   "flammea"
+  ],
+  [
+   "Cattleya walkeriana",
+   "rubra"
+  ],
+  [
+   "Cattleya walkeriana",
+   "semialba"
+  ],
+  [
+   "Cattleya walkeriana",
+   "striata"
+  ],
+  [
+   "Cattleya walkeriana",
+   "suave"
+  ],
+  [
+   "Cattleya walkeriana",
+   "vinicolor"
+  ],
+  [
+   "Cattleya warneri",
+   "alba"
+  ],
+  [
+   "Cattleya warneri",
+   "coerulea"
+  ],
+  [
+   "Cattleya warneri",
+   "flammea"
+  ],
+  [
+   "Cattleya warneri",
+   "semialba"
+  ],
+  [
+   "Cattleya warscewiczii",
+   "alba"
+  ],
+  [
+   "Cattleya warscewiczii",
+   "coerulea"
+  ],
+  [
+   "Cattleya warscewiczii",
+   "semialba"
+  ],
+  [
+   "Phalaenopsis bellina",
+   "alba"
+  ],
+  [
+   "Phalaenopsis bellina",
+   "coerulea"
+  ],
+  [
+   "Phalaenopsis equestris",
+   "alba"
+  ],
+  [
+   "Phalaenopsis equestris",
+   "coerulea"
+  ],
+  [
+   "Phalaenopsis pulcherrima",
+   "alba"
+  ],
+  [
+   "Phalaenopsis pulcherrima",
+   "coerulea"
+  ],
+  [
+   "Phalaenopsis violacea",
+   "alba"
+  ],
+  [
+   "Phalaenopsis violacea",
+   "coerulea"
+  ]
+ ],
+ "forms": {
+  "coerulea": {
+   "species": [
+    "Cattleya aclandiae",
+    "Cattleya amethystoglossa",
+    "Cattleya anceps",
+    "Cattleya bicolor",
+    "Cattleya gaskelliana",
+    "Cattleya guttata",
+    "Cattleya harrisoniana",
+    "Cattleya jenmanii",
+    "Cattleya labiata",
+    "Cattleya leopoldii",
+    "Cattleya lobata",
+    "Cattleya loddigesii",
+    "Cattleya lueddemanniana",
+    "Cattleya maxima",
+    "Cattleya mendelii",
+    "Cattleya mossiae",
+    "Cattleya nobilior",
+    "Cattleya percivaliana",
+    "Cattleya perrinii",
+    "Cattleya quadricolor",
+    "Cattleya schilleriana",
+    "Cattleya sincorana",
+    "Cattleya trianae",
+    "Cattleya violacea",
+    "Cattleya walkeriana",
+    "Cattleya warneri",
+    "Cattleya warscewiczii",
+    "Phalaenopsis bellina",
+    "Phalaenopsis equestris",
+    "Phalaenopsis pulcherrima",
+    "Phalaenopsis violacea"
+   ],
+   "n_units": 31,
+   "orchidclip": {
+    "A": 0.8547015131629577,
+    "per_species": {
+     "Cattleya aclandiae": 0.6757142857142857,
+     "Cattleya amethystoglossa": 0.9364814814814815,
+     "Cattleya anceps": 0.8622972972972973,
+     "Cattleya bicolor": 0.9588461538461538,
+     "Cattleya gaskelliana": 0.8880729166666667,
+     "Cattleya guttata": 0.8170909090909091,
+     "Cattleya harrisoniana": 0.7344444444444445,
+     "Cattleya jenmanii": 0.9280701754385965,
+     "Cattleya labiata": 0.9172522522522523,
+     "Cattleya leopoldii": 0.8445833333333334,
+     "Cattleya lobata": 0.8475,
+     "Cattleya loddigesii": 0.8091666666666667,
+     "Cattleya lueddemanniana": 0.7268862275449102,
+     "Cattleya maxima": 0.7534883720930232,
+     "Cattleya mendelii": 0.8541666666666666,
+     "Cattleya mossiae": 0.8284671532846716,
+     "Cattleya nobilior": 0.7701724137931034,
+     "Cattleya percivaliana": 0.8972033898305085,
+     "Cattleya perrinii": 0.9805555555555555,
+     "Cattleya quadricolor": 0.94125,
+     "Cattleya schilleriana": 0.9380120481927711,
+     "Cattleya sincorana": 0.9121126760563381,
+     "Cattleya trianae": 0.692020202020202,
+     "Cattleya violacea": 0.8695454545454545,
+     "Cattleya walkeriana": 0.9079761904761905,
+     "Cattleya warneri": 0.9180724773508279,
+     "Cattleya warscewiczii": 0.6717567567567567,
+     "Phalaenopsis bellina": 0.9457246376811594,
+     "Phalaenopsis equestris": 0.8655555555555555,
+     "Phalaenopsis pulcherrima": 0.911984618671224,
+     "Phalaenopsis violacea": 0.8912765957446809
+    },
+    "ci": [
+     0.836408233308809,
+     0.873453939189925
+    ],
+    "perm_q95": 0.8089468655720611,
+    "perm_mean": 0.676832904316069
+   },
+   "hist_global": {
+    "A": 0.6833195849802143,
+    "per_species": {
+     "Cattleya aclandiae": 0.5785714285714286,
+     "Cattleya amethystoglossa": 0.6794444444444444,
+     "Cattleya anceps": 0.7029279279279279,
+     "Cattleya bicolor": 0.7240384615384615,
+     "Cattleya gaskelliana": 0.7070833333333333,
+     "Cattleya guttata": 0.5858181818181818,
+     "Cattleya harrisoniana": 0.6269444444444444,
+     "Cattleya jenmanii": 0.6263157894736842,
+     "Cattleya labiata": 0.742072072072072,
+     "Cattleya leopoldii": 0.7283333333333334,
+     "Cattleya lobata": 0.5321590909090909,
+     "Cattleya loddigesii": 0.6183333333333333,
+     "Cattleya lueddemanniana": 0.7528143712574851,
+     "Cattleya maxima": 0.7369186046511628,
+     "Cattleya mendelii": 0.7824675324675324,
+     "Cattleya mossiae": 0.6962408759124088,
+     "Cattleya nobilior": 0.6260344827586207,
+     "Cattleya percivaliana": 0.7641525423728813,
+     "Cattleya perrinii": 0.7479166666666667,
+     "Cattleya quadricolor": 0.4,
+     "Cattleya schilleriana": 0.7346987951807229,
+     "Cattleya sincorana": 0.6776056338028169,
+     "Cattleya trianae": 0.7039898989898989,
+     "Cattleya violacea": 0.8613636363636363,
+     "Cattleya walkeriana": 0.7411190476190476,
+     "Cattleya warneri": 0.7572633552014996,
+     "Cattleya warscewiczii": 0.7498648648648648,
+     "Phalaenopsis bellina": 0.6531884057971015,
+     "Phalaenopsis equestris": 0.6988888888888889,
+     "Phalaenopsis pulcherrima": 0.5874813074129459,
+     "Phalaenopsis violacea": 0.6588563829787234
+    },
+    "ci": [
+     0.6566098594106446,
+     0.7002406912941058
+    ],
+    "perm_q95": 0.6629221955050146,
+    "perm_mean": 0.5820024023378787
+   },
+   "bioclip2": {
+    "A": 0.8851629588950617,
+    "per_species": {
+     "Cattleya aclandiae": 0.8292857142857143,
+     "Cattleya amethystoglossa": 0.9074074074074074,
+     "Cattleya anceps": 0.8862612612612613,
+     "Cattleya bicolor": 0.9665384615384616,
+     "Cattleya gaskelliana": 0.9103645833333334,
+     "Cattleya guttata": 0.8189090909090909,
+     "Cattleya harrisoniana": 0.8983333333333333,
+     "Cattleya jenmanii": 0.9245614035087719,
+     "Cattleya labiata": 0.9117567567567567,
+     "Cattleya leopoldii": 0.91375,
+     "Cattleya lobata": 0.7376136363636364,
+     "Cattleya loddigesii": 0.89875,
+     "Cattleya lueddemanniana": 0.8170359281437126,
+     "Cattleya maxima": 0.9187790697674418,
+     "Cattleya mendelii": 0.8706709956709957,
+     "Cattleya mossiae": 0.8787956204379562,
+     "Cattleya nobilior": 0.7810344827586206,
+     "Cattleya percivaliana": 0.9211016949152543,
+     "Cattleya perrinii": 0.9590277777777778,
+     "Cattleya quadricolor": 0.931875,
+     "Cattleya schilleriana": 0.964578313253012,
+     "Cattleya sincorana": 0.910774647887324,
+     "Cattleya trianae": 0.7940909090909091,
+     "Cattleya violacea": 0.9313636363636364,
+     "Cattleya walkeriana": 0.9003809523809524,
+     "Cattleya warneri": 0.9104967197750703,
+     "Cattleya warscewiczii": 0.7247297297297297,
+     "Phalaenopsis bellina": 0.9210869565217391,
+     "Phalaenopsis equestris": 0.935,
+     "Phalaenopsis pulcherrima": 0.8765221106601153,
+     "Phalaenopsis violacea": 0.8891755319148936
+    },
+    "ci": [
+     0.86767244896483,
+     0.8988020256969125
+    ]
+   },
+   "generic_shift_A": 0.6313672410182557,
+   "delta_vs_hist": 0.17138192818274345,
+   "delta_ci": [
+    0.1509524788255769,
+    0.20231578235690426
+   ],
+   "verdict": "TRANSFERS",
+   "beyond_color": true
+  },
+  "semialba": {
+   "species": [
+    "Cattleya amethystoglossa",
+    "Cattleya anceps",
+    "Cattleya bicolor",
+    "Cattleya gaskelliana",
+    "Cattleya guttata",
+    "Cattleya jenmanii",
+    "Cattleya labiata",
+    "Cattleya leopoldii",
+    "Cattleya lobata",
+    "Cattleya lueddemanniana",
+    "Cattleya maxima",
+    "Cattleya mendelii",
+    "Cattleya mossiae",
+    "Cattleya nobilior",
+    "Cattleya percivaliana",
+    "Cattleya perrinii",
+    "Cattleya quadricolor",
+    "Cattleya schroederae",
+    "Cattleya trianae",
+    "Cattleya violacea",
+    "Cattleya walkeriana",
+    "Cattleya warneri",
+    "Cattleya warscewiczii"
+   ],
+   "n_units": 23,
+   "orchidclip": {
+    "A": 0.7969306543241467,
+    "per_species": {
+     "Cattleya amethystoglossa": 0.883125,
+     "Cattleya anceps": 0.46794520547945206,
+     "Cattleya bicolor": 0.6839285714285714,
+     "Cattleya gaskelliana": 0.82734375,
+     "Cattleya guttata": 0.378125,
+     "Cattleya jenmanii": 0.8842105263157894,
+     "Cattleya labiata": 0.8667415730337079,
+     "Cattleya leopoldii": 0.8838636363636364,
+     "Cattleya lobata": 0.97125,
+     "Cattleya lueddemanniana": 0.8354787234042553,
+     "Cattleya maxima": 0.9011931818181819,
+     "Cattleya mendelii": 0.8191558441558442,
+     "Cattleya mossiae": 0.9267307692307692,
+     "Cattleya nobilior": 0.935952380952381,
+     "Cattleya percivaliana": 0.7305825242718447,
+     "Cattleya perrinii": 0.7159090909090909,
+     "Cattleya quadricolor": 0.45382978723404255,
+     "Cattleya schroederae": 0.882,
+     "Cattleya trianae": 0.8658018867924528,
+     "Cattleya violacea": 0.9307843137254902,
+     "Cattleya walkeriana": 0.87171875,
+     "Cattleya warneri": 0.8243379826157267,
+     "Cattleya warscewiczii": 0.7893965517241379
+    },
+    "ci": [
+     0.761741795376176,
+     0.8244596424343766
+    ],
+    "perm_q95": 0.8107442338810446,
+    "perm_mean": 0.5824742505815531
+   },
+   "hist_global": {
+    "A": 0.693086019343566,
+    "per_species": {
+     "Cattleya amethystoglossa": 0.57125,
+     "Cattleya anceps": 0.6383561643835617,
+     "Cattleya bicolor": 0.39357142857142857,
+     "Cattleya gaskelliana": 0.7390625,
+     "Cattleya guttata": 0.40875,
+     "Cattleya jenmanii": 0.7917894736842105,
+     "Cattleya labiata": 0.7866011235955056,
+     "Cattleya leopoldii": 0.3961363636363636,
+     "Cattleya lobata": 0.6825,
+     "Cattleya lueddemanniana": 0.8204255319148936,
+     "Cattleya maxima": 0.7527272727272727,
+     "Cattleya mendelii": 0.6665584415584416,
+     "Cattleya mossiae": 0.8225769230769231,
+     "Cattleya nobilior": 0.700952380952381,
+     "Cattleya percivaliana": 0.8389805825242719,
+     "Cattleya perrinii": 0.8358585858585859,
+     "Cattleya quadricolor": 0.5957446808510638,
+     "Cattleya schroederae": 0.616,
+     "Cattleya trianae": 0.7582547169811321,
+     "Cattleya violacea": 0.7359803921568627,
+     "Cattleya walkeriana": 0.7860267857142857,
+     "Cattleya warneri": 0.7956337174044875,
+     "Cattleya warscewiczii": 0.8072413793103448
+    },
+    "ci": [
+     0.6734635393284261,
+     0.7265440275997479
+    ],
+    "perm_q95": 0.7380033194005277,
+    "perm_mean": 0.6314516977411042
+   },
+   "bioclip2": {
+    "A": 0.8275015687872643,
+    "per_species": {
+     "Cattleya amethystoglossa": 0.84625,
+     "Cattleya anceps": 0.6695205479452054,
+     "Cattleya bicolor": 0.7703571428571429,
+     "Cattleya gaskelliana": 0.875625,
+     "Cattleya guttata": 0.355625,
+     "Cattleya jenmanii": 0.9278947368421052,
+     "Cattleya labiata": 0.8906460674157304,
+     "Cattleya leopoldii": 0.8522727272727273,
+     "Cattleya lobata": 0.9870833333333333,
+     "Cattleya lueddemanniana": 0.8804255319148936,
+     "Cattleya maxima": 0.9238068181818182,
+     "Cattleya mendelii": 0.8262987012987013,
+     "Cattleya mossiae": 0.9375384615384615,
+     "Cattleya nobilior": 0.9623809523809523,
+     "Cattleya percivaliana": 0.7902912621359224,
+     "Cattleya perrinii": 0.8118686868686869,
+     "Cattleya quadricolor": 0.4327659574468085,
+     "Cattleya schroederae": 0.898,
+     "Cattleya trianae": 0.8696698113207547,
+     "Cattleya violacea": 0.9218627450980392,
+     "Cattleya walkeriana": 0.9249107142857143,
+     "Cattleya warneri": 0.8624418839700829,
+     "Cattleya warscewiczii": 0.815
+    },
+    "ci": [
+     0.8070711043725761,
+     0.8466814386058767
+    ]
+   },
+   "generic_shift_A": 0.8312061007951457,
+   "delta_vs_hist": 0.10384463498058072,
+   "delta_ci": [
+    0.04877251566095417,
+    0.13561861747695733
+   ],
+   "verdict": "UNCLEAR",
+   "beyond_color": true
+  },
+  "alba": {
+   "species": [
+    "Cattleya aclandiae",
+    "Cattleya amethystoglossa",
+    "Cattleya anceps",
+    "Cattleya bicolor",
+    "Cattleya crispa",
+    "Cattleya forbesii",
+    "Cattleya gaskelliana",
+    "Cattleya guttata",
+    "Cattleya harrisoniana",
+    "Cattleya jenmanii",
+    "Cattleya jongheana",
+    "Cattleya labiata",
+    "Cattleya leopoldii",
+    "Cattleya lobata",
+    "Cattleya loddigesii",
+    "Cattleya lueddemanniana",
+    "Cattleya maxima",
+    "Cattleya mendelii",
+    "Cattleya mossiae",
+    "Cattleya nobilior",
+    "Cattleya percivaliana",
+    "Cattleya perrinii",
+    "Cattleya quadricolor",
+    "Cattleya schilleriana",
+    "Cattleya schroederae",
+    "Cattleya sincorana",
+    "Cattleya tenebrosa",
+    "Cattleya trianae",
+    "Cattleya violacea",
+    "Cattleya walkeriana",
+    "Cattleya warneri",
+    "Cattleya warscewiczii",
+    "Phalaenopsis bellina",
+    "Phalaenopsis equestris",
+    "Phalaenopsis pulcherrima",
+    "Phalaenopsis violacea"
+   ],
+   "n_units": 36,
+   "orchidclip": {
+    "A": 0.9583553361323222,
+    "per_species": {
+     "Cattleya aclandiae": 0.9936666666666667,
+     "Cattleya amethystoglossa": 0.8192857142857143,
+     "Cattleya anceps": 0.978103448275862,
+     "Cattleya bicolor": 0.9746666666666667,
+     "Cattleya crispa": 0.9974025974025974,
+     "Cattleya forbesii": 0.82125,
+     "Cattleya gaskelliana": 0.9694505494505494,
+     "Cattleya guttata": 0.9665625,
+     "Cattleya harrisoniana": 0.9082,
+     "Cattleya jenmanii": 0.9935855263157894,
+     "Cattleya jongheana": 0.9256153846153846,
+     "Cattleya labiata": 0.9867326732673267,
+     "Cattleya leopoldii": 0.9737301587301588,
+     "Cattleya lobata": 0.9429901960784314,
+     "Cattleya loddigesii": 0.91636,
+     "Cattleya lueddemanniana": 0.999375,
+     "Cattleya maxima": 0.988525641025641,
+     "Cattleya mendelii": 0.9907296650717703,
+     "Cattleya mossiae": 0.964954128440367,
+     "Cattleya nobilior": 0.9420833333333334,
+     "Cattleya percivaliana": 0.97924,
+     "Cattleya perrinii": 0.9826388888888888,
+     "Cattleya quadricolor": 0.959,
+     "Cattleya schilleriana": 0.936,
+     "Cattleya schroederae": 0.9177272727272727,
+     "Cattleya sincorana": 1.0,
+     "Cattleya tenebrosa": 1.0,
+     "Cattleya trianae": 0.9782178217821782,
+     "Cattleya violacea": 0.9617857142857142,
+     "Cattleya walkeriana": 0.9359504132231405,
+     "Cattleya warneri": 0.9537839737582006,
+     "Cattleya warscewiczii": 0.99375,
+     "Phalaenopsis bellina": 0.9931111111111111,
+     "Phalaenopsis equestris": 0.9612626262626263,
+     "Phalaenopsis pulcherrima": 0.9104892117069002,
+     "Phalaenopsis violacea": 0.9845652173913043
+    },
+    "ci": [
+     0.9405219915381847,
+     0.9664566654551823
+    ],
+    "perm_q95": 0.9445632520654059,
+    "perm_mean": 0.7874954064415849
+   },
+   "hist_global": {
+    "A": 0.7498693798802761,
+    "per_species": {
+     "Cattleya aclandiae": 0.6786666666666666,
+     "Cattleya amethystoglossa": 0.8567857142857143,
+     "Cattleya anceps": 0.7567241379310344,
+     "Cattleya bicolor": 0.6473333333333333,
+     "Cattleya crispa": 0.7982683982683982,
+     "Cattleya forbesii": 0.676625,
+     "Cattleya gaskelliana": 0.7718131868131868,
+     "Cattleya guttata": 0.8734375,
+     "Cattleya harrisoniana": 0.6932,
+     "Cattleya jenmanii": 0.8402960526315789,
+     "Cattleya jongheana": 0.681923076923077,
+     "Cattleya labiata": 0.818019801980198,
+     "Cattleya leopoldii": 0.7873809523809524,
+     "Cattleya lobata": 0.7633823529411765,
+     "Cattleya loddigesii": 0.70872,
+     "Cattleya lueddemanniana": 0.8427083333333333,
+     "Cattleya maxima": 0.7480769230769231,
+     "Cattleya mendelii": 0.8163875598086124,
+     "Cattleya mossiae": 0.8125688073394496,
+     "Cattleya nobilior": 0.7345833333333334,
+     "Cattleya percivaliana": 0.81736,
+     "Cattleya perrinii": 0.8541666666666666,
+     "Cattleya quadricolor": 0.5626666666666666,
+     "Cattleya schilleriana": 0.649,
+     "Cattleya schroederae": 0.7063636363636364,
+     "Cattleya sincorana": 0.785,
+     "Cattleya tenebrosa": 0.812,
+     "Cattleya trianae": 0.8132178217821782,
+     "Cattleya violacea": 0.8267857142857142,
+     "Cattleya walkeriana": 0.7688842975206611,
+     "Cattleya warneri": 0.7418580131208997,
+     "Cattleya warscewiczii": 0.79125,
+     "Phalaenopsis bellina": 0.6268888888888889,
+     "Phalaenopsis equestris": 0.6837373737373738,
+     "Phalaenopsis pulcherrima": 0.575304422132023,
+     "Phalaenopsis violacea": 0.6739130434782609
+    },
+    "ci": [
+     0.7281510342454757,
+     0.76887316408084
+    ],
+    "perm_q95": 0.7251917273913694,
+    "perm_mean": 0.618387594357927
+   },
+   "bioclip2": {
+    "A": 0.9726550623009805,
+    "per_species": {
+     "Cattleya aclandiae": 0.995,
+     "Cattleya amethystoglossa": 0.9121428571428571,
+     "Cattleya anceps": 0.9872988505747127,
+     "Cattleya bicolor": 0.962,
+     "Cattleya crispa": 0.9930735930735931,
+     "Cattleya forbesii": 0.8215,
+     "Cattleya gaskelliana": 0.9811538461538462,
+     "Cattleya guttata": 0.9934375,
+     "Cattleya harrisoniana": 0.9864,
+     "Cattleya jenmanii": 0.9940789473684211,
+     "Cattleya jongheana": 0.9730769230769231,
+     "Cattleya labiata": 0.9962871287128713,
+     "Cattleya leopoldii": 0.9820634920634921,
+     "Cattleya lobata": 0.9565196078431373,
+     "Cattleya loddigesii": 0.97772,
+     "Cattleya lueddemanniana": 0.9992361111111111,
+     "Cattleya maxima": 0.9946153846153846,
+     "Cattleya mendelii": 0.9853468899521531,
+     "Cattleya mossiae": 0.9772935779816514,
+     "Cattleya nobilior": 0.99,
+     "Cattleya percivaliana": 0.98012,
+     "Cattleya perrinii": 0.9870580808080808,
+     "Cattleya quadricolor": 0.9676666666666667,
+     "Cattleya schilleriana": 0.9895,
+     "Cattleya schroederae": 0.9195454545454546,
+     "Cattleya sincorana": 1.0,
+     "Cattleya tenebrosa": 0.998,
+     "Cattleya trianae": 0.9771782178217822,
+     "Cattleya violacea": 0.9855357142857143,
+     "Cattleya walkeriana": 0.9504132231404959,
+     "Cattleya warneri": 0.9681349578256795,
+     "Cattleya warscewiczii": 0.9859375,
+     "Phalaenopsis bellina": 0.9765555555555555,
+     "Phalaenopsis equestris": 0.9735858585858586,
+     "Phalaenopsis pulcherrima": 0.9198889126255073,
+     "Phalaenopsis violacea": 0.9782173913043478
+    },
+    "ci": [
+     0.9638249412545754,
+     0.9774395536838693
+    ]
+   },
+   "generic_shift_A": 0.7250353609112827,
+   "delta_vs_hist": 0.20848595625204602,
+   "delta_ci": [
+    0.18358846889987032,
+    0.22945435259621821
+   ],
+   "verdict": "TRANSFERS",
+   "beyond_color": true
+  },
+  "rubra": {
+   "species": [
+    "Cattleya jenmanii",
+    "Cattleya labiata",
+    "Cattleya lueddemanniana",
+    "Cattleya maxima",
+    "Cattleya nobilior",
+    "Cattleya percivaliana",
+    "Cattleya schilleriana",
+    "Cattleya tenebrosa",
+    "Cattleya trianae",
+    "Cattleya violacea",
+    "Cattleya walkeriana"
+   ],
+   "n_units": 11,
+   "orchidclip": {
+    "A": 0.8089549903206112,
+    "per_species": {
+     "Cattleya jenmanii": 0.7714681440443213,
+     "Cattleya labiata": 0.8447101449275363,
+     "Cattleya lueddemanniana": 0.769,
+     "Cattleya maxima": 0.699,
+     "Cattleya nobilior": 0.741,
+     "Cattleya percivaliana": 0.94625,
+     "Cattleya schilleriana": 0.7066666666666667,
+     "Cattleya tenebrosa": 0.831,
+     "Cattleya trianae": 0.928695652173913,
+     "Cattleya violacea": 0.8232142857142857,
+     "Cattleya walkeriana": 0.8375
+    },
+    "ci": [
+     0.7600427630542667,
+     0.8463010057171486
+    ],
+    "perm_q95": 0.6641885105512421,
+    "perm_mean": 0.48445646313452173
+   },
+   "hist_global": {
+    "A": 0.7059039677369348,
+    "per_species": {
+     "Cattleya jenmanii": 0.778393351800554,
+     "Cattleya labiata": 0.722536231884058,
+     "Cattleya lueddemanniana": 0.730375,
+     "Cattleya maxima": 0.665,
+     "Cattleya nobilior": 0.816,
+     "Cattleya percivaliana": 0.8075,
+     "Cattleya schilleriana": 0.5861111111111111,
+     "Cattleya tenebrosa": 0.496,
+     "Cattleya trianae": 0.8569565217391304,
+     "Cattleya violacea": 0.5535714285714286,
+     "Cattleya walkeriana": 0.7525
+    },
+    "ci": [
+     0.6443019756686057,
+     0.7549579225766052
+    ],
+    "perm_q95": 0.6680885274710552,
+    "perm_mean": 0.5504814176310102
+   },
+   "bioclip2": {
+    "A": 0.7768068258830106,
+    "per_species": {
+     "Cattleya jenmanii": 0.8016620498614958,
+     "Cattleya labiata": 0.8140579710144927,
+     "Cattleya lueddemanniana": 0.726875,
+     "Cattleya maxima": 0.673,
+     "Cattleya nobilior": 0.828,
+     "Cattleya percivaliana": 0.96375,
+     "Cattleya schilleriana": 0.5972222222222222,
+     "Cattleya tenebrosa": 0.713,
+     "Cattleya trianae": 0.8571739130434782,
+     "Cattleya violacea": 0.7560714285714286,
+     "Cattleya walkeriana": 0.8140625
+    },
+    "ci": [
+     0.7210281499579065,
+     0.8141605778756307
+    ]
+   },
+   "generic_shift_A": 0.503974058332069,
+   "delta_vs_hist": 0.10305102258367649,
+   "delta_ci": [
+    0.051161006016982445,
+    0.1612302159886638
+   ],
+   "verdict": "TRANSFERS",
+   "beyond_color": true
+  },
+  "carnea": {
+   "species": [
+    "Cattleya crispa"
+   ],
+   "n_units": 1,
+   "orchidclip": {
+    "A": 0.9212121212121213,
+    "per_species": {
+     "Cattleya crispa": 0.9212121212121213
+    }
+   },
+   "hist_global": {
+    "A": 0.7287878787878788,
+    "per_species": {
+     "Cattleya crispa": 0.7287878787878788
+    }
+   },
+   "bioclip2": {
+    "A": 0.9590909090909091,
+    "per_species": {
+     "Cattleya crispa": 0.9590909090909091
+    }
+   },
+   "generic_shift_A": 0.3560606060606061
+  },
+  "vinicolor": {
+   "species": [
+    "Cattleya crispa",
+    "Cattleya tenebrosa",
+    "Cattleya walkeriana"
+   ],
+   "n_units": 3,
+   "orchidclip": {
+    "A": 0.5068097643097643,
+    "per_species": {
+     "Cattleya crispa": 0.5040404040404041,
+     "Cattleya tenebrosa": 0.49916666666666665,
+     "Cattleya walkeriana": 0.5172222222222222
+    },
+    "ci": [
+     0.4463399783881895,
+     0.5859336841951066
+    ],
+    "perm_q95": 0.6437870370370369,
+    "perm_mean": 0.4947262626262626
+   },
+   "hist_global": {
+    "A": 0.5053535353535353,
+    "per_species": {
+     "Cattleya crispa": 0.30606060606060603,
+     "Cattleya tenebrosa": 0.5641666666666667,
+     "Cattleya walkeriana": 0.6458333333333334
+    },
+    "ci": [
+     0.38770886037771707,
+     0.6298919118214052
+    ],
+    "perm_q95": 0.5670938552188551,
+    "perm_mean": 0.4716007154882154
+   },
+   "bioclip2": {
+    "A": 0.44909090909090904,
+    "per_species": {
+     "Cattleya crispa": 0.5272727272727272,
+     "Cattleya tenebrosa": 0.4216666666666667,
+     "Cattleya walkeriana": 0.3983333333333333
+    },
+    "ci": [
+     0.37604110478133,
+     0.5518768273782916
+    ]
+   },
+   "generic_shift_A": 0.5638888888888889,
+   "delta_vs_hist": 0.0014562289562289887,
+   "delta_ci": [
+    -0.1418554781623972,
+    0.15141966081818742
+   ],
+   "verdict": "DOES NOT TRANSFER",
+   "beyond_color": false
+  },
+  "suave": {
+   "species": [
+    "Cattleya labiata",
+    "Cattleya leopoldii",
+    "Cattleya mossiae",
+    "Cattleya sincorana",
+    "Cattleya trianae",
+    "Cattleya walkeriana"
+   ],
+   "n_units": 6,
+   "orchidclip": {
+    "A": 0.5959235347985348,
+    "per_species": {
+     "Cattleya labiata": 0.88375,
+     "Cattleya leopoldii": 0.803,
+     "Cattleya mossiae": 0.2680769230769231,
+     "Cattleya sincorana": 0.4091666666666667,
+     "Cattleya trianae": 0.86,
+     "Cattleya walkeriana": 0.35154761904761905
+    },
+    "ci": [
+     0.5065140956527239,
+     0.6416313825367905
+    ],
+    "perm_q95": 0.777292506105006,
+    "perm_mean": 0.5670222992979244
+   },
+   "hist_global": {
+    "A": 0.5910119047619048,
+    "per_species": {
+     "Cattleya labiata": 0.66875,
+     "Cattleya leopoldii": 0.685,
+     "Cattleya mossiae": 0.75,
+     "Cattleya sincorana": 0.48625,
+     "Cattleya trianae": 0.2891666666666667,
+     "Cattleya walkeriana": 0.6669047619047619
+    },
+    "ci": [
+     0.5005757468499115,
+     0.6766545130416131
+    ],
+    "perm_q95": 0.6532004998473748,
+    "perm_mean": 0.5354957077991452
+   },
+   "bioclip2": {
+    "A": 0.7274323107448107,
+    "per_species": {
+     "Cattleya labiata": 0.919375,
+     "Cattleya leopoldii": 0.702,
+     "Cattleya mossiae": 0.7192307692307692,
+     "Cattleya sincorana": 0.70125,
+     "Cattleya trianae": 0.8133333333333334,
+     "Cattleya walkeriana": 0.5094047619047619
+    },
+    "ci": [
+     0.6254565761411713,
+     0.7875726954242172
+    ]
+   },
+   "generic_shift_A": 0.6896612484737484,
+   "delta_vs_hist": 0.004911630036629977,
+   "delta_ci": [
+    -0.10464320155271684,
+    0.0927590206018248
+   ],
+   "verdict": "UNCLEAR",
+   "beyond_color": false
+  },
+  "flammea": {
+   "species": [
+    "Cattleya amethystoglossa",
+    "Cattleya leopoldii",
+    "Cattleya lueddemanniana",
+    "Cattleya trianae",
+    "Cattleya violacea",
+    "Cattleya walkeriana",
+    "Cattleya warneri"
+   ],
+   "n_units": 7,
+   "orchidclip": {
+    "A": 0.601228841213352,
+    "per_species": {
+     "Cattleya amethystoglossa": 0.7061111111111111,
+     "Cattleya leopoldii": 0.8233333333333334,
+     "Cattleya lueddemanniana": 0.44769230769230767,
+     "Cattleya trianae": 0.5835714285714285,
+     "Cattleya violacea": 0.38310344827586207,
+     "Cattleya walkeriana": 0.6039655172413793,
+     "Cattleya warneri": 0.6608247422680412
+    },
+    "ci": [
+     0.5480100053348765,
+     0.7007774308147711
+    ],
+    "perm_q95": 0.6499666352936756,
+    "perm_mean": 0.6191519558652487
+   },
+   "hist_global": {
+    "A": 0.60536048710824,
+    "per_species": {
+     "Cattleya amethystoglossa": 0.7938888888888889,
+     "Cattleya leopoldii": 0.7827777777777778,
+     "Cattleya lueddemanniana": 0.5953846153846154,
+     "Cattleya trianae": 0.5485714285714286,
+     "Cattleya violacea": 0.35017241379310343,
+     "Cattleya walkeriana": 0.551264367816092,
+     "Cattleya warneri": 0.6154639175257732
+    },
+    "ci": [
+     0.5531230846588013,
+     0.6888736609909971
+    ],
+    "perm_q95": 0.6224575924219669,
+    "perm_mean": 0.579573557913599
+   },
+   "bioclip2": {
+    "A": 0.5603077464407514,
+    "per_species": {
+     "Cattleya amethystoglossa": 0.6288888888888889,
+     "Cattleya leopoldii": 0.7044444444444444,
+     "Cattleya lueddemanniana": 0.42153846153846153,
+     "Cattleya trianae": 0.5578571428571428,
+     "Cattleya violacea": 0.3103448275862069,
+     "Cattleya walkeriana": 0.5990804597701149,
+     "Cattleya warneri": 0.7
+    },
+    "ci": [
+     0.5097546383510839,
+     0.6761794724894241
+    ]
+   },
+   "generic_shift_A": 0.7069944953561834,
+   "delta_vs_hist": -0.004131645894888014,
+   "delta_ci": [
+    -0.06301294363706139,
+    0.09460416968212894
+   ],
+   "verdict": "UNCLEAR",
+   "beyond_color": false
+  },
+  "striata": {
+   "species": [
+    "Cattleya anceps",
+    "Cattleya crispa",
+    "Cattleya loddigesii",
+    "Cattleya maxima",
+    "Cattleya walkeriana"
+   ],
+   "n_units": 5,
+   "orchidclip": {
+    "A": 0.6007287878787879,
+    "per_species": {
+     "Cattleya anceps": 0.791,
+     "Cattleya crispa": 0.7175757575757575,
+     "Cattleya loddigesii": 0.5368181818181819,
+     "Cattleya maxima": 0.59125,
+     "Cattleya walkeriana": 0.367
+    },
+    "ci": [
+     0.508567862194745,
+     0.7284424833743998
+    ],
+    "perm_q95": 0.5412476515151514,
+    "perm_mean": 0.5182555
+   },
+   "hist_global": {
+    "A": 0.5253689393939394,
+    "per_species": {
+     "Cattleya anceps": 0.674,
+     "Cattleya crispa": 0.5878787878787879,
+     "Cattleya loddigesii": 0.7040909090909091,
+     "Cattleya maxima": 0.376875,
+     "Cattleya walkeriana": 0.284
+    },
+    "ci": [
+     0.43774733291293366,
+     0.6235789391111182
+    ],
+    "perm_q95": 0.5146342424242424,
+    "perm_mean": 0.4806517272727273
+   },
+   "bioclip2": {
+    "A": 0.5317310606060606,
+    "per_species": {
+     "Cattleya anceps": 0.713,
+     "Cattleya crispa": 0.6593939393939394,
+     "Cattleya loddigesii": 0.7486363636363637,
+     "Cattleya maxima": 0.210625,
+     "Cattleya walkeriana": 0.327
+    },
+    "ci": [
+     0.4596329468727319,
+     0.6821613835019649
+    ]
+   },
+   "generic_shift_A": 0.704880303030303,
+   "delta_vs_hist": 0.07535984848484856,
+   "delta_ci": [
+    -0.00016141878513346451,
+    0.1831633214133136
+   ],
+   "verdict": "TRANSFERS",
+   "beyond_color": false
+  }
+ },
+ "verdict": "SIGNAL",
+ "nearest_form": {
+  "coerulea": {
+   "vinicolor": 186,
+   "suave": 224,
+   "coerulea": 1042,
+   "alba": 168,
+   "semialba": 245,
+   "flammea": 12,
+   "striata": 45,
+   "rubra": 6
+  },
+  "alba": {
+   "alba": 1697,
+   "semialba": 35,
+   "vinicolor": 145,
+   "suave": 34,
+   "flammea": 5,
+   "coerulea": 10,
+   "rubra": 2
+  },
+  "semialba": {
+   "semialba": 1006,
+   "coerulea": 61,
+   "vinicolor": 140,
+   "alba": 143,
+   "suave": 56,
+   "striata": 5,
+   "flammea": 2,
+   "rubra": 8
+  },
+  "flammea": {
+   "flammea": 16,
+   "vinicolor": 26,
+   "semialba": 52,
+   "rubra": 47,
+   "coerulea": 8,
+   "alba": 2,
+   "suave": 2,
+   "striata": 6
+  },
+  "striata": {
+   "rubra": 3,
+   "striata": 6,
+   "suave": 5,
+   "coerulea": 2,
+   "alba": 2,
+   "semialba": 12,
+   "vinicolor": 3,
+   "flammea": 1
+  },
+  "vinicolor": {
+   "vinicolor": 7,
+   "striata": 3,
+   "coerulea": 4,
+   "semialba": 6,
+   "rubra": 7,
+   "flammea": 1,
+   "suave": 7,
+   "alba": 1
+  },
+  "rubra": {
+   "rubra": 189,
+   "coerulea": 6,
+   "suave": 8,
+   "vinicolor": 26,
+   "alba": 17,
+   "semialba": 15,
+   "flammea": 29,
+   "striata": 6
+  },
+  "suave": {
+   "suave": 10,
+   "semialba": 42,
+   "coerulea": 13,
+   "alba": 12,
+   "vinicolor": 7,
+   "striata": 1,
+   "rubra": 1
+  }
+ },
+ "nearest_form_ba": 0.4193664808351333
+}

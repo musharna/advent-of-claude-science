@@ -1,0 +1,657 @@
+{
+ "1_fair_color": {
+  "alba": {
+   "orchidclip": 0.958,
+   "hist_global": 0.75,
+   "fg_raw": 0.896,
+   "fg_sqrt": 0.934,
+   "fg_scal": 0.906,
+   "delta_hist_global": [
+    0.208,
+    0.185,
+    0.229
+   ],
+   "delta_fg_raw": [
+    0.062,
+    0.039,
+    0.077
+   ],
+   "delta_fg_sqrt": [
+    0.024,
+    0.006,
+    0.036
+   ],
+   "delta_fg_scal": [
+    0.052,
+    0.031,
+    0.065
+   ]
+  },
+  "coerulea": {
+   "orchidclip": 0.855,
+   "hist_global": 0.683,
+   "fg_raw": 0.773,
+   "fg_sqrt": 0.806,
+   "fg_scal": 0.793,
+   "delta_hist_global": [
+    0.172,
+    0.151,
+    0.201
+   ],
+   "delta_fg_raw": [
+    0.082,
+    0.061,
+    0.107
+   ],
+   "delta_fg_sqrt": [
+    0.049,
+    0.03,
+    0.074
+   ],
+   "delta_fg_scal": [
+    0.062,
+    0.042,
+    0.087
+   ]
+  },
+  "rubra": {
+   "orchidclip": 0.809,
+   "hist_global": 0.706,
+   "fg_raw": 0.742,
+   "fg_sqrt": 0.736,
+   "fg_scal": 0.784,
+   "delta_hist_global": [
+    0.103,
+    0.052,
+    0.162
+   ],
+   "delta_fg_raw": [
+    0.067,
+    0.021,
+    0.128
+   ],
+   "delta_fg_sqrt": [
+    0.073,
+    0.03,
+    0.133
+   ],
+   "delta_fg_scal": [
+    0.025,
+    -0.014,
+    0.062
+   ]
+  },
+  "striata": {
+   "orchidclip": 0.601,
+   "hist_global": 0.525,
+   "fg_raw": 0.482,
+   "fg_sqrt": 0.535,
+   "fg_scal": 0.388,
+   "delta_hist_global": [
+    0.076,
+    0.001,
+    0.181
+   ],
+   "delta_fg_raw": [
+    0.119,
+    0.035,
+    0.234
+   ],
+   "delta_fg_sqrt": [
+    0.066,
+    -0.018,
+    0.168
+   ],
+   "delta_fg_scal": [
+    0.213,
+    0.095,
+    0.277
+   ]
+  },
+  "semialba": {
+   "orchidclip": 0.797,
+   "hist_global": 0.693,
+   "fg_raw": 0.753,
+   "fg_sqrt": 0.81,
+   "fg_scal": 0.787,
+   "delta_hist_global": [
+    0.104,
+    0.049,
+    0.136
+   ],
+   "delta_fg_raw": [
+    0.044,
+    -0.004,
+    0.079
+   ],
+   "delta_fg_sqrt": [
+    -0.013,
+    -0.061,
+    0.023
+   ],
+   "delta_fg_scal": [
+    0.01,
+    -0.026,
+    0.048
+   ]
+  },
+  "flammea": {
+   "orchidclip": 0.601,
+   "hist_global": 0.605,
+   "fg_raw": 0.592,
+   "fg_sqrt": 0.571,
+   "fg_scal": 0.507,
+   "delta_hist_global": [
+    -0.004,
+    -0.062,
+    0.098
+   ],
+   "delta_fg_raw": [
+    0.009,
+    -0.056,
+    0.077
+   ],
+   "delta_fg_sqrt": [
+    0.03,
+    -0.032,
+    0.089
+   ],
+   "delta_fg_scal": [
+    0.094,
+    0.036,
+    0.134
+   ]
+  },
+  "suave": {
+   "orchidclip": 0.596,
+   "hist_global": 0.591,
+   "fg_raw": 0.658,
+   "fg_sqrt": 0.731,
+   "fg_scal": 0.854,
+   "delta_hist_global": [
+    0.005,
+    -0.105,
+    0.09
+   ],
+   "delta_fg_raw": [
+    -0.062,
+    -0.23,
+    0.008
+   ],
+   "delta_fg_sqrt": [
+    -0.135,
+    -0.266,
+    -0.092
+   ],
+   "delta_fg_scal": [
+    -0.258,
+    -0.376,
+    -0.211
+   ]
+  },
+  "vinicolor": {
+   "orchidclip": 0.507,
+   "hist_global": 0.505,
+   "fg_raw": 0.477,
+   "fg_sqrt": 0.507,
+   "fg_scal": 0.521,
+   "delta_hist_global": [
+    0.002,
+    -0.137,
+    0.149
+   ],
+   "delta_fg_raw": [
+    0.03,
+    -0.1,
+    0.164
+   ],
+   "delta_fg_sqrt": [
+    0.0,
+    -0.124,
+    0.12
+   ],
+   "delta_fg_scal": [
+    -0.014,
+    -0.079,
+    0.085
+   ]
+  }
+ },
+ "2_owner": {
+  "test_photos_from_training_owners": 8009,
+  "n_test": 12916,
+  "by_form": {
+   "alba": [
+    1295,
+    1928
+   ],
+   "coerulea": [
+    1371,
+    1928
+   ],
+   "rubra": [
+    239,
+    296
+   ],
+   "striata": [
+    26,
+    34
+   ],
+   "semialba": [
+    986,
+    1421
+   ],
+   "flammea": [
+    111,
+    159
+   ],
+   "suave": [
+    81,
+    86
+   ],
+   "vinicolor": [
+    34,
+    36
+   ],
+   "plain": [
+    3634,
+    6671
+   ],
+   "tipo": [
+    224,
+    349
+   ]
+  },
+  "training_rows_from_test_owners": 2158,
+  "n_train": 2379,
+  "alba_drop_shared_test": {
+   "A_orchidclip": 0.946,
+   "A_fg_raw": 0.885,
+   "A_hist_global": 0.754,
+   "n_units": 21,
+   "n_pos": 590,
+   "perm_mean": 0.772,
+   "perm_q95": 0.94
+  },
+  "alba_relearn_without_test_owners": {
+   "A": 0.95,
+   "perm_mean": 0.602,
+   "perm_q95": 0.923,
+   "A_fg_raw": 0.836,
+   "n_train_class": 19
+  },
+  "alba_within_owner": {
+   "orchidclip": {
+    "pairwise_auc": 0.97,
+    "n_owner_units": 411,
+    "owner_unit_mean": 0.958
+   },
+   "fg_raw": {
+    "pairwise_auc": 0.923,
+    "n_owner_units": 411,
+    "owner_unit_mean": 0.894
+   },
+   "shuffled_mean": 0.863,
+   "shuffled_q95": 0.961
+  },
+  "coerulea_drop_shared_test": {
+   "A_orchidclip": 0.847,
+   "A_fg_raw": 0.76,
+   "A_hist_global": 0.671,
+   "n_units": 22,
+   "n_pos": 539,
+   "perm_mean": 0.674,
+   "perm_q95": 0.806
+  },
+  "coerulea_relearn_without_test_owners": {
+   "A": 0.829,
+   "perm_mean": 0.55,
+   "perm_q95": 0.714,
+   "A_fg_raw": 0.574,
+   "n_train_class": 16
+  },
+  "coerulea_within_owner": {
+   "orchidclip": {
+    "pairwise_auc": 0.862,
+    "n_owner_units": 362,
+    "owner_unit_mean": 0.856
+   },
+   "fg_raw": {
+    "pairwise_auc": 0.795,
+    "n_owner_units": 362,
+    "owner_unit_mean": 0.769
+   },
+   "shuffled_mean": 0.692,
+   "shuffled_q95": 0.841
+  },
+  "rubra_drop_shared_test": {
+   "A_orchidclip": 0.789,
+   "A_fg_raw": 0.62,
+   "A_hist_global": 0.687,
+   "n_units": 3,
+   "n_pos": 40,
+   "perm_mean": 0.528,
+   "perm_q95": 0.717
+  },
+  "rubra_relearn_without_test_owners": {
+   "A": 0.665,
+   "perm_mean": 0.479,
+   "perm_q95": 0.613,
+   "A_fg_raw": 0.671,
+   "n_train_class": 3
+  },
+  "rubra_within_owner": {
+   "orchidclip": {
+    "pairwise_auc": 0.783,
+    "n_owner_units": 74,
+    "owner_unit_mean": 0.824
+   },
+   "fg_raw": {
+    "pairwise_auc": 0.733,
+    "n_owner_units": 74,
+    "owner_unit_mean": 0.714
+   },
+   "shuffled_mean": 0.451,
+   "shuffled_q95": 0.588
+  },
+  "striata_drop_shared_test": {},
+  "striata_relearn_without_test_owners": {
+   "A": 0.538,
+   "perm_mean": 0.505,
+   "perm_q95": 0.582,
+   "A_fg_raw": 0.516,
+   "n_train_class": 19
+  },
+  "striata_within_owner": {
+   "orchidclip": {
+    "pairwise_auc": 0.667,
+    "n_owner_units": 9,
+    "owner_unit_mean": 0.498
+   },
+   "fg_raw": {
+    "pairwise_auc": 0.296,
+    "n_owner_units": 9,
+    "owner_unit_mean": 0.364
+   },
+   "shuffled_mean": 0.552,
+   "shuffled_q95": 0.58
+  },
+  "semialba_drop_shared_test": {
+   "A_orchidclip": 0.735,
+   "A_fg_raw": 0.722,
+   "A_hist_global": 0.755,
+   "n_units": 14,
+   "n_pos": 423,
+   "perm_mean": 0.595,
+   "perm_q95": 0.817
+  },
+  "semialba_relearn_without_test_owners": {
+   "A": 0.751,
+   "perm_mean": 0.573,
+   "perm_q95": 0.803,
+   "A_fg_raw": 0.39,
+   "n_train_class": 26
+  },
+  "semialba_within_owner": {
+   "orchidclip": {
+    "pairwise_auc": 0.827,
+    "n_owner_units": 264,
+    "owner_unit_mean": 0.816
+   },
+   "fg_raw": {
+    "pairwise_auc": 0.828,
+    "n_owner_units": 264,
+    "owner_unit_mean": 0.824
+   },
+   "shuffled_mean": 0.545,
+   "shuffled_q95": 0.852
+  }
+ },
+ "3_specificity": {
+  "cross_form_A": {
+   "alba": {
+    "alba": 0.958,
+    "coerulea": 0.666,
+    "rubra": 0.096,
+    "striata": 0.052,
+    "semialba": 0.263,
+    "flammea": 0.073,
+    "suave": 0.906,
+    "vinicolor": 0.615,
+    "GEN_any_lipcolor_named": 0.952,
+    "GEN_shift_published": 0.725,
+    "GEN_shuffle_mean_dir": 0.954,
+    "cos(w_f, shuffle_mean)": 0.527,
+    "w_f_residual_on_shuffle_mean": 0.908
+   },
+   "coerulea": {
+    "alba": 0.602,
+    "coerulea": 0.855,
+    "rubra": 0.205,
+    "striata": 0.501,
+    "semialba": 0.507,
+    "flammea": 0.237,
+    "suave": 0.615,
+    "vinicolor": 0.547,
+    "GEN_any_lipcolor_named": 0.704,
+    "GEN_shift_published": 0.631,
+    "GEN_shuffle_mean_dir": 0.772,
+    "cos(w_f, shuffle_mean)": 0.238,
+    "w_f_residual_on_shuffle_mean": 0.826
+   },
+   "rubra": {
+    "alba": 0.488,
+    "coerulea": 0.357,
+    "rubra": 0.809,
+    "striata": 0.575,
+    "semialba": 0.573,
+    "flammea": 0.785,
+    "suave": 0.42,
+    "vinicolor": 0.497,
+    "GEN_any_lipcolor_named": 0.295,
+    "GEN_shift_published": 0.504,
+    "GEN_shuffle_mean_dir": 0.466,
+    "cos(w_f, shuffle_mean)": -0.259,
+    "w_f_residual_on_shuffle_mean": 0.802
+   },
+   "striata": {
+    "alba": 0.269,
+    "coerulea": 0.463,
+    "rubra": 0.445,
+    "striata": 0.601,
+    "semialba": 0.572,
+    "flammea": 0.476,
+    "suave": 0.373,
+    "vinicolor": 0.54,
+    "GEN_any_lipcolor_named": 0.481,
+    "GEN_shift_published": 0.705,
+    "GEN_shuffle_mean_dir": 0.517,
+    "cos(w_f, shuffle_mean)": 0.919,
+    "w_f_residual_on_shuffle_mean": 0.696
+   },
+   "semialba": {
+    "alba": 0.356,
+    "coerulea": 0.49,
+    "rubra": 0.134,
+    "striata": 0.288,
+    "semialba": 0.797,
+    "flammea": 0.155,
+    "suave": 0.347,
+    "vinicolor": 0.713,
+    "GEN_any_lipcolor_named": 0.788,
+    "GEN_shift_published": 0.831,
+    "GEN_shuffle_mean_dir": 0.7,
+    "cos(w_f, shuffle_mean)": -0.149,
+    "w_f_residual_on_shuffle_mean": 0.813
+   }
+  },
+  "form_vs_other_forms": {
+   "alba": {
+    "orchidclip": 0.971,
+    "fg_raw": 0.747,
+    "fg_sqrt": 0.841,
+    "hist_global": 0.625,
+    "n_units": 34,
+    "perm_mean": 0.761,
+    "perm_q95": 0.951,
+    "A_gen_any_named": 0.96,
+    "ci_orchidclip": [
+     0.95,
+     0.981
+    ],
+    "delta_fg_raw_ci": [
+     0.186,
+     0.248
+    ]
+   },
+   "alba_excl_semialba": {
+    "orchidclip": 0.971,
+    "fg_raw": 0.81,
+    "fg_sqrt": 0.877,
+    "hist_global": 0.659,
+    "n_units": 33,
+    "perm_mean": 0.764,
+    "perm_q95": 0.961,
+    "A_gen_any_named": 0.976,
+    "ci_orchidclip": [
+     0.948,
+     0.98
+    ],
+    "delta_fg_raw_ci": [
+     0.123,
+     0.182
+    ]
+   },
+   "coerulea": {
+    "orchidclip": 0.829,
+    "fg_raw": 0.402,
+    "fg_sqrt": 0.543,
+    "hist_global": 0.452,
+    "n_units": 31,
+    "perm_mean": 0.351,
+    "perm_q95": 0.611,
+    "A_gen_any_named": 0.221,
+    "ci_orchidclip": [
+     0.806,
+     0.857
+    ],
+    "delta_fg_raw_ci": [
+     0.393,
+     0.469
+    ]
+   },
+   "rubra": {
+    "orchidclip": 0.99,
+    "fg_raw": 0.928,
+    "fg_sqrt": 0.941,
+    "hist_global": 0.892,
+    "n_units": 11,
+    "perm_mean": 0.377,
+    "perm_q95": 0.743,
+    "A_gen_any_named": 0.06,
+    "ci_orchidclip": [
+     0.984,
+     0.996
+    ],
+    "delta_fg_raw_ci": [
+     0.035,
+     0.11
+    ]
+   },
+   "striata": {
+    "orchidclip": 0.803,
+    "fg_raw": 0.713,
+    "fg_sqrt": 0.758,
+    "hist_global": 0.638,
+    "n_units": 5,
+    "perm_mean": 0.804,
+    "perm_q95": 0.812,
+    "A_gen_any_named": 0.191,
+    "ci_orchidclip": [
+     0.748,
+     0.904
+    ],
+    "delta_fg_raw_ci": [
+     0.029,
+     0.194
+    ]
+   },
+   "semialba": {
+    "orchidclip": 0.855,
+    "fg_raw": 0.588,
+    "fg_sqrt": 0.671,
+    "hist_global": 0.563,
+    "n_units": 23,
+    "perm_mean": 0.42,
+    "perm_q95": 0.72,
+    "A_gen_any_named": 0.395,
+    "ci_orchidclip": [
+     0.815,
+     0.881
+    ],
+    "delta_fg_raw_ci": [
+     0.217,
+     0.312
+    ]
+   },
+   "semialba_excl_alba": {
+    "orchidclip": 0.769,
+    "fg_raw": 0.697,
+    "fg_sqrt": 0.788,
+    "hist_global": 0.655,
+    "n_units": 22,
+    "perm_mean": 0.493,
+    "perm_q95": 0.791,
+    "A_gen_any_named": 0.678,
+    "ci_orchidclip": [
+     0.72,
+     0.796
+    ],
+    "delta_fg_raw_ci": [
+     0.014,
+     0.119
+    ]
+   }
+  }
+ },
+ "5_extras": {
+  "alba_perm_p": {
+   "A": 0.958,
+   "p": 0.0249,
+   "q95": 0.949
+  },
+  "coerulea_perm_p": {
+   "A": 0.855,
+   "p": 0.0149,
+   "q95": 0.804
+  },
+  "rubra_perm_p": {
+   "A": 0.809,
+   "p": 0.005,
+   "q95": 0.67
+  },
+  "striata_perm_p": {
+   "A": 0.601,
+   "p": 0.005,
+   "q95": 0.543
+  },
+  "alba_cattleya_only": {
+   "orchidclip": 0.958,
+   "fg_raw": 0.903,
+   "n_units": 32
+  },
+  "coerulea_cattleya_only": {
+   "orchidclip": 0.847,
+   "fg_raw": 0.789,
+   "n_units": 27
+  },
+  "test_train_neardup_cos>0.95": 6,
+  "test_train_neardup_cos>0.98": 0,
+  "neardup_by_form_0.95": {
+   "tipo": 1,
+   "alba": 2,
+   "plain": 3
+  },
+  "within_species_form_vs_plain_neardup_pairs_cos>0.97": 11
+ }
+}

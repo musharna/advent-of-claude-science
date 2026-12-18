@@ -1,0 +1,126 @@
+{
+ "a_axis_centred": {
+  "alba": {
+   "A": 0.954,
+   "perm_mean": 0.35,
+   "perm_q95": 0.71,
+   "published_A": 0.958,
+   "published_perm_mean": 0.787,
+   "published_q95": 0.945
+  },
+  "coerulea": {
+   "A": 0.833,
+   "perm_mean": 0.487,
+   "perm_q95": 0.687,
+   "published_A": 0.855,
+   "published_perm_mean": 0.677,
+   "published_q95": 0.809
+  },
+  "rubra": {
+   "A": 0.804,
+   "perm_mean": 0.586,
+   "perm_q95": 0.733,
+   "published_A": 0.809,
+   "published_perm_mean": 0.484,
+   "published_q95": 0.664
+  },
+  "striata": {
+   "A": 0.666,
+   "perm_mean": 0.478,
+   "perm_q95": 0.647,
+   "published_A": 0.601,
+   "published_perm_mean": 0.518,
+   "published_q95": 0.541
+  },
+  "semialba": {
+   "A": 0.753,
+   "perm_mean": 0.362,
+   "perm_q95": 0.622,
+   "published_A": 0.797,
+   "published_perm_mean": 0.582,
+   "published_q95": 0.811
+  },
+  "flammea": {
+   "A": 0.571,
+   "perm_mean": 0.525,
+   "perm_q95": 0.672,
+   "published_A": 0.601,
+   "published_perm_mean": 0.619,
+   "published_q95": 0.65
+  },
+  "suave": {
+   "A": 0.579,
+   "perm_mean": 0.479,
+   "perm_q95": 0.697,
+   "published_A": 0.596,
+   "published_perm_mean": 0.567,
+   "published_q95": 0.777
+  },
+  "vinicolor": {
+   "A": 0.51,
+   "perm_mean": 0.499,
+   "perm_q95": 0.641,
+   "published_A": 0.507,
+   "published_perm_mean": 0.495,
+   "published_q95": 0.644
+  }
+ },
+ "b_generic_vs_color_on_plain": {
+  "hue_cos_s": -0.233,
+  "hue_sin_s": 0.523,
+  "mean_S": -0.431,
+  "mean_V": -0.086,
+  "white_frac": 0.431,
+  "blueviolet_frac": -0.241,
+  "darkred_frac": -0.484,
+  "redmag_frac": -0.478
+ },
+ "b_train_counts": {
+  "lipcolor": {
+   "alba": 135,
+   "carnea": 492,
+   "roxo": 127,
+   "roxobispo": 62,
+   "rubra": 77,
+   "russelliana": 87,
+   "sanguinea": 184,
+   "semialba": 135,
+   "slate": 326,
+   "suave": 21,
+   "tipo": 141,
+   "vinicolor": 52
+  },
+  "petal": {
+   "flammea": 253,
+   "striata": 291,
+   "venosa": 88
+  }
+ },
+ "c_vs_other_forms_scalars": {
+  "alba": {
+   "orchidclip": 0.971,
+   "color_scalars": 0.797,
+   "n_units": 34
+  },
+  "coerulea": {
+   "orchidclip": 0.829,
+   "color_scalars": 0.511,
+   "n_units": 31
+  },
+  "rubra": {
+   "orchidclip": 0.99,
+   "color_scalars": 0.959,
+   "n_units": 11
+  },
+  "semialba": {
+   "orchidclip": 0.855,
+   "color_scalars": 0.563,
+   "n_units": 23
+  },
+  "striata": {
+   "orchidclip": 0.803,
+   "color_scalars": 0.75,
+   "n_units": 5
+  }
+ }
+}
