@@ -1,0 +1,18 @@
+(1) excluding test photos from purpurata-training owners; units re-thresholded (>=5 pos, >=2 owners, >=10 neg)
+  coerulea: units 22  A 0.847  perm mean 0.676 q95 0.806   (shipped A 0.855 q95 0.809)
+  semialba: units 14  A 0.735  perm mean 0.590 q95 0.817   (shipped A 0.797 q95 0.811)
+  alba: units 21  A 0.946  perm mean 0.770 q95 0.938   (shipped A 0.958 q95 0.945)
+  rubra: units 3  A 0.789  perm mean 0.531 q95 0.716   (shipped A 0.809 q95 0.664)
+  vinicolor: units 0 (<3, untestable)
+  suave: units 0 (<3, untestable)
+  flammea: units 2 (<3, untestable)
+  striata: units 0 (<3, untestable)
+(2) joint owner bootstrap (owner drawn once per unit for both sides), 1000 reps, full data
+  alba: joint CI 0.935-0.967  shipped CI 0.941-0.966
+  coerulea: joint CI 0.835-0.874  shipped CI 0.836-0.873
+  rubra: joint CI 0.755-0.851  shipped CI 0.760-0.846
+  striata: joint CI 0.492-0.762  shipped CI 0.509-0.728
+  semialba: joint CI 0.761-0.827  shipped CI 0.762-0.824
+  flammea: joint CI 0.534-0.706  shipped CI 0.548-0.701
+  suave: joint CI 0.461-0.679  shipped CI 0.507-0.642
+  vinicolor: joint CI 0.431-0.604  shipped CI 0.446-0.586

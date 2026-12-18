@@ -1,0 +1,29 @@
+labels rows 32209 Counter({'plain': 22672, 'form': 9537})
+harvest lines 53543
+flickr id overlap 0 dup ids in test 0
+dhash dtype uint8 uint8
+test-vs-U2b dhash min hamming: ==0 0 <=4 128 <=8 1942
+test-vs-U2b cos max: >0.99 0 >0.97 1 max 0.9761908
+   near-dup 0.9762 5219083119 Cattleya gaskelliana tipo | 5219038817 purpurata tipo  owners 26128697@N07 26128697@N07
+   near-dup 0.9564 38716627285 Cattleya lobata plain | 9070297319 purpurata  venosa owners 65086147@N00 10214212@N05
+   near-dup 0.9533 9294824430 Cattleya warscewiczii plain | 51196762352 purpurata roxo  owners 98756635@N04 163659133@N06
+   near-dup 0.9519 9272433998 Phalaenopsis violacea alba | 52198724349 purpurata alba  owners 71674715@N00 44931404@N04
+   near-dup 0.9518 51293793115 Phalaenopsis pulcherrima plain | 55444702719 purpurata  flammea owners 44931404@N04 95453157@N02
+   near-dup 0.95 4483150912 Cattleya lobata alba | 35850660745 purpurata alba  owners 48512066@N02 99966079@N08
+   near-dup 0.9492 15739642368 Cattleya lobata plain | 35850660745 purpurata alba  owners 26128697@N07 99966079@N08
+   near-dup 0.9492 5806289495 Cattleya loddigesii coerulea | 45039513602 intermedia alba  owners 26128697@N07 26128697@N07
+within-test pairs cos>0.99: 125
+   {'same_sp:same_form': 122, 'same_sp:pos-neg': 3}
+within-test identical dhash groups 81 photos 171
+units failing thresholds []
+max per owner per (sp,class) 10
+negatives per species max 200 min 144
+species 36 Phal [np.str_('Phalaenopsis bellina'), np.str_('Phalaenopsis equestris'), np.str_('Phalaenopsis pulcherrima'), np.str_('Phalaenopsis violacea')]
+tipo count 349 Counter({np.str_('Cattleya walkeriana'): 55, np.str_('Cattleya nobilior'): 23, np.str_('Cattleya labiata'): 20, np.str_('Cattleya lobata'): 20, np.str_('Cattleya percivaliana'): 20, np.str_('Cattleya guttata'): 16, np.str_('Cattleya harrisoniana'): 16, np.str_('Cattleya lueddemanniana'): 15, np.str_('Cattleya trianae'): 15, np.str_('Cattleya loddigesii'): 14, np.str_('Cattleya warneri'): 13, np.str_('Cattleya schilleriana'): 12, np.str_('Cattleya violacea'): 12, np.str_('Cattleya leopoldii'): 9, np.str_('Cattleya warscewiczii'): 9, np.str_('Cattleya bicolor'): 8, np.str_('Cattleya quadricolor'): 8, np.str_('Cattleya amethystoglossa'): 7, np.str_('Cattleya gaskelliana'): 7, np.str_('Cattleya mossiae'): 7, np.str_('Cattleya sincorana'): 7, np.str_('Cattleya jongheana'): 6, np.str_('Cattleya aclandiae'): 5, np.str_('Cattleya jenmanii'): 5, np.str_('Cattleya mendelii'): 5, np.str_('Cattleya perrinii'): 5, np.str_('Cattleya anceps'): 4, np.str_('Cattleya maxima'): 4, np.str_('Cattleya forbesii'): 2})
+form counts Counter({np.str_('plain'): 6671, np.str_('coerulea'): 1928, np.str_('alba'): 1928, np.str_('semialba'): 1421, np.str_('tipo'): 349, np.str_('rubra'): 296, np.str_('flammea'): 159, np.str_('suave'): 86, np.str_('vinicolor'): 36, np.str_('striata'): 34, np.str_('carnea'): 8})
+genus clash in manifest {('C-title-phal', 'Cattleya schilleriana', 'plain'): 1}
+Phal violacea coerulea+neg 388 Counter({'plain': 200, 'coerulea': 188})
+  open 23 Counter({'5': 15, '4': 8}) ['Motohiro Sunouchi', 'involuntarius', 'trixty', '阿橋 KHQ']
+licenses all test Counter({'0': 12374, '4': 164, '1': 152, '3': 97, '5': 79, '15': 20, '2': 11, '6': 8, '9': 5, '10': 4, '12': 2})
+coerulea per-sp AUC min/max 0.6717567567567567 0.9805555555555555 [(0.672, 'Cattleya warscewiczii'), (0.676, 'Cattleya aclandiae'), (0.692, 'Cattleya trianae'), (0.727, 'Cattleya lueddemanniana')]
+n Phal per-sp in coerulea ['Phalaenopsis bellina', 'Phalaenopsis equestris', 'Phalaenopsis pulcherrima', 'Phalaenopsis violacea']
