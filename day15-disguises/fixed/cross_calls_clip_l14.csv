@@ -1,6 +1,6 @@
 file,system,role,taxon,type,before,within,cross
 photos/ant_spider/mimic/Myrmarachne/1998010_2430799.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
-photos/ant_spider/mimic/Myrmarachne/286460689_514990166.jpg,ant_spider,mimic,Myrmarachne,animal,False,False,False
+photos/ant_spider/mimic/Myrmarachne/286460689_514990166.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,False
 photos/ant_spider/mimic/Myrmarachne/295641314_532242046.jpg,ant_spider,mimic,Myrmarachne,animal,False,False,False
 photos/ant_spider/mimic/Myrmarachne/86195668_141955266.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
 photos/ant_spider/mimic/Myrmarachne/309117028_557757812.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
@@ -10,7 +10,7 @@ photos/ant_spider/mimic/Myrmarachne/85888178_141396388.jpg,ant_spider,mimic,Myrm
 photos/ant_spider/mimic/Myrmarachne/86818097_143091082.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
 photos/ant_spider/mimic/Myrmarachne/145272196_249515379.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
 photos/ant_spider/mimic/Myrmarachne/120312307_203475354.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
-photos/ant_spider/mimic/Myrmarachne/329043749_596342404.jpg,ant_spider,mimic,Myrmarachne,animal,False,False,False
+photos/ant_spider/mimic/Myrmarachne/329043749_596342404.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
 photos/ant_spider/mimic/Myrmarachne/303972226_547932440.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
 photos/ant_spider/mimic/Myrmarachne/132017057_224754763.jpg,ant_spider,mimic,Myrmarachne,animal,False,False,False
 photos/ant_spider/mimic/Myrmarachne/216215292_382363446.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
@@ -22,11 +22,11 @@ photos/ant_spider/mimic/Myrmarachne/150649502_259810493.jpg,ant_spider,mimic,Myr
 photos/ant_spider/mimic/Myrmarachne/240875389_429212893.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
 photos/ant_spider/mimic/Myrmarachne/58075592_92685347.jpg,ant_spider,mimic,Myrmarachne,animal,False,False,False
 photos/ant_spider/mimic/Myrmarachne/71133811_115764061.jpg,ant_spider,mimic,Myrmarachne,animal,False,False,False
-photos/ant_spider/mimic/Myrmarachne/315493155_569915110.jpg,ant_spider,mimic,Myrmarachne,animal,False,False,False
+photos/ant_spider/mimic/Myrmarachne/315493155_569915110.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
 photos/ant_spider/mimic/Myrmarachne/120498205_203785784.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
 photos/ant_spider/mimic/Myrmarachne/1962159_2404180.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
 photos/ant_spider/mimic/Myrmarachne/172854422_300116938.jpg,ant_spider,mimic,Myrmarachne,animal,False,False,False
-photos/ant_spider/mimic/Myrmarachne/25907532_40180346.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,False
+photos/ant_spider/mimic/Myrmarachne/25907532_40180346.jpg,ant_spider,mimic,Myrmarachne,animal,False,False,False
 photos/ant_spider/mimic/Myrmarachne/393152547_720591321.jpg,ant_spider,mimic,Myrmarachne,animal,False,False,False
 photos/ant_spider/mimic/Myrmarachne/69083008_112017519.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
 photos/ant_spider/mimic/Myrmarachne/91502613_151367948.jpg,ant_spider,mimic,Myrmarachne,animal,False,False,False
@@ -44,7 +44,7 @@ photos/ant_spider/mimic/Myrmarachne/205630553_363619530.jpg,ant_spider,mimic,Myr
 photos/ant_spider/mimic/Myrmarachne/104569196_175242558.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
 photos/ant_spider/mimic/Myrmarachne/121007355_204724323.jpg,ant_spider,mimic,Myrmarachne,animal,False,False,False
 photos/ant_spider/mimic/Myrmarachne/180330453_314096367.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
-photos/ant_spider/mimic/Myrmarachne/185516621_324011262.jpg,ant_spider,mimic,Myrmarachne,animal,False,False,False
+photos/ant_spider/mimic/Myrmarachne/185516621_324011262.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
 photos/ant_spider/mimic/Myrmarachne/388412898_711354764.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
 photos/ant_spider/mimic/Myrmarachne/350011514_638587451.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
 photos/ant_spider/mimic/Myrmarachne/357805408_652651695.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
@@ -55,20 +55,20 @@ photos/ant_spider/mimic/Myrmarachne/216889447_383621697.jpg,ant_spider,mimic,Myr
 photos/ant_spider/mimic/Myrmarachne/218470175_386592902.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
 photos/ant_spider/mimic/Myrmarachne/218642780_386920971.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
 photos/ant_spider/mimic/Myrmarachne/224327555_397570661.jpg,ant_spider,mimic,Myrmarachne,animal,False,False,False
-photos/ant_spider/mimic/Myrmarachne/109175743_183952260.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,False
+photos/ant_spider/mimic/Myrmarachne/109175743_183952260.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
 photos/ant_spider/mimic/Myrmarachne/108577014_182835967.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
 photos/ant_spider/mimic/Myrmarachne/73985454_120865094.jpg,ant_spider,mimic,Myrmarachne,animal,False,False,False
 photos/ant_spider/mimic/Myrmarachne/77330208_126459322.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
 photos/ant_spider/mimic/Myrmarachne/87249814_143818417.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
 photos/ant_spider/mimic/Myrmarachne/47539189_75400079.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
-photos/ant_spider/mimic/Myrmarachne/41096804_65164656.jpg,ant_spider,mimic,Myrmarachne,animal,True,False,True
+photos/ant_spider/mimic/Myrmarachne/41096804_65164656.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
 photos/ant_spider/mimic/Myrmarachne/402232422_738375526.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
 photos/ant_spider/mimic/Myrmarachne/390214645_714865728.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
 photos/ant_spider/mimic/Myrmarachne/365256638_666853635.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
 photos/ant_spider/mimic/Myrmarachne/184622326_322622353.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
 photos/ant_spider/mimic/Myrmarachne/55594842_88538007.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
 photos/ant_spider/mimic/Myrmarachne/215861902_381698502.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
-photos/ant_spider/mimic/Myrmarachne/326778426_591898536.jpg,ant_spider,mimic,Myrmarachne,animal,False,False,False
+photos/ant_spider/mimic/Myrmarachne/326778426_591898536.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
 photos/ant_spider/mimic/Myrmarachne/148445633_255635509.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
 photos/ant_spider/mimic/Myrmarachne/131269274_223361370.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
 photos/ant_spider/mimic/Myrmarachne/57799932_92227320.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
@@ -78,11 +78,11 @@ photos/ant_spider/mimic/Myrmarachne/206407598_365053694.jpg,ant_spider,mimic,Myr
 photos/ant_spider/mimic/Myrmarachne/354169433_646146945.jpg,ant_spider,mimic,Myrmarachne,animal,False,False,False
 photos/ant_spider/mimic/Myrmarachne/195906890_344776217.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
 photos/ant_spider/mimic/Myrmarachne/309117042_557759085.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
-photos/ant_spider/mimic/Myrmarachne/91595965_151537795.jpg,ant_spider,mimic,Myrmarachne,animal,True,False,True
+photos/ant_spider/mimic/Myrmarachne/91595965_151537795.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
 photos/ant_spider/mimic/Myrmarachne/58790664_93882595.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
-photos/ant_spider/mimic/Myrmarachne/136298851_232594524.jpg,ant_spider,mimic,Myrmarachne,animal,False,False,False
+photos/ant_spider/mimic/Myrmarachne/136298851_232594524.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
 photos/ant_spider/mimic/Myrmarachne/161484236_279123900.jpg,ant_spider,mimic,Myrmarachne,animal,False,False,False
-photos/ant_spider/mimic/Myrmarachne/220720232_390808636.jpg,ant_spider,mimic,Myrmarachne,animal,False,False,False
+photos/ant_spider/mimic/Myrmarachne/220720232_390808636.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
 photos/ant_spider/mimic/Myrmarachne/275072968_494234173.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
 photos/ant_spider/mimic/Myrmarachne/216914607_383668936.jpg,ant_spider,mimic,Myrmarachne,animal,False,False,False
 photos/ant_spider/mimic/Myrmarachne/143011855_245251244.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
@@ -92,14 +92,14 @@ photos/ant_spider/mimic/Myrmarachne/68996297_111858282.jpg,ant_spider,mimic,Myrm
 photos/ant_spider/mimic/Myrmarachne/166829408_288917061.jpg,ant_spider,mimic,Myrmarachne,animal,False,False,False
 photos/ant_spider/mimic/Myrmarachne/164684827_284965233.jpg,ant_spider,mimic,Myrmarachne,animal,False,False,False
 photos/ant_spider/mimic/Myrmarachne/320899183_580269126.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
-photos/ant_spider/mimic/Myrmarachne/302295906_544793167.jpg,ant_spider,mimic,Myrmarachne,animal,False,False,False
+photos/ant_spider/mimic/Myrmarachne/302295906_544793167.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
 photos/ant_spider/mimic/Myrmarachne/161515385_279182497.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
 photos/ant_spider/mimic/Myrmarachne/92534471_153230546.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
 photos/ant_spider/mimic/Myrmarachne/92286447_152781927.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
 photos/ant_spider/mimic/Myrmarachne/86990958_143403043.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
-photos/ant_spider/mimic/Myrmarachne/5067712_6218060.jpg,ant_spider,mimic,Myrmarachne,animal,False,False,False
+photos/ant_spider/mimic/Myrmarachne/5067712_6218060.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
 photos/ant_spider/mimic/Myrmarachne/47768172_75773261.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
-photos/ant_spider/mimic/Myrmarachne/220081821_389610891.jpg,ant_spider,mimic,Myrmarachne,animal,False,False,False
+photos/ant_spider/mimic/Myrmarachne/220081821_389610891.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
 photos/ant_spider/mimic/Myrmarachne/212969633_376344799.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
 photos/ant_spider/mimic/Myrmarachne/220693286_390735218.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
 photos/ant_spider/mimic/Myrmarachne/196492301_345955301.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
@@ -113,8 +113,8 @@ photos/ant_spider/mimic/Myrmarachne/404321878_742488973.jpg,ant_spider,mimic,Myr
 photos/ant_spider/mimic/Myrmarachne/101178339_168938756.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
 photos/ant_spider/mimic/Myrmarachne/331890941_602187821.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
 photos/ant_spider/mimic/Myrmarachne/313187085_565544222.jpg,ant_spider,mimic,Myrmarachne,animal,False,False,False
-photos/ant_spider/mimic/Myrmarachne/164991066_285543254.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,False
-photos/ant_spider/mimic/Myrmarachne/152358514_263004821.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,False
+photos/ant_spider/mimic/Myrmarachne/164991066_285543254.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
+photos/ant_spider/mimic/Myrmarachne/152358514_263004821.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
 photos/ant_spider/mimic/Myrmarachne/90031648_148741771.jpg,ant_spider,mimic,Myrmarachne,animal,False,False,False
 photos/ant_spider/mimic/Myrmarachne/360001921_656875026.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
 photos/ant_spider/mimic/Myrmarachne/319360702_577284448.jpg,ant_spider,mimic,Myrmarachne,animal,True,True,True
@@ -166,21 +166,21 @@ photos/ant_spider/relative/Salticus/65241123_104970929.jpg,ant_spider,relative,S
 photos/ant_spider/relative/Salticus/114424484_193219565.jpg,ant_spider,relative,Salticus,animal,False,False,False
 photos/ant_spider/relative/Salticus/109272890_184139134.jpg,ant_spider,relative,Salticus,animal,False,False,False
 photos/ant_spider/relative/Salticus/123927026_209997278.jpg,ant_spider,relative,Salticus,animal,False,False,False
-photos/ant_spider/relative/Salticus/279759032_502237892.jpg,ant_spider,relative,Salticus,animal,False,False,False
+photos/ant_spider/relative/Salticus/279759032_502237892.jpg,ant_spider,relative,Salticus,animal,True,True,True
 photos/ant_spider/relative/Salticus/23157533_35884095.jpg,ant_spider,relative,Salticus,animal,False,False,False
-photos/ant_spider/relative/Salticus/287910005_517710000.jpg,ant_spider,relative,Salticus,animal,False,False,False
+photos/ant_spider/relative/Salticus/287910005_517710000.jpg,ant_spider,relative,Salticus,animal,True,True,True
 photos/ant_spider/relative/Salticus/283898021_510158773.jpg,ant_spider,relative,Salticus,animal,False,False,False
 photos/ant_spider/relative/Salticus/254010543_454894548.jpg,ant_spider,relative,Salticus,animal,False,False,False
 photos/ant_spider/relative/Salticus/183963595_321039990.jpg,ant_spider,relative,Salticus,animal,False,False,False
 photos/ant_spider/relative/Salticus/206368968_364996999.jpg,ant_spider,relative,Salticus,animal,False,False,False
-photos/ant_spider/relative/Salticus/108722799_183111153.jpg,ant_spider,relative,Salticus,animal,False,False,False
+photos/ant_spider/relative/Salticus/108722799_183111153.jpg,ant_spider,relative,Salticus,animal,True,True,True
 photos/ant_spider/relative/Salticus/296029488_532985853.jpg,ant_spider,relative,Salticus,animal,True,True,True
 photos/ant_spider/relative/Salticus/179235448_312013665.jpg,ant_spider,relative,Salticus,animal,False,False,False
-photos/ant_spider/relative/Salticus/24527561_37926385.jpg,ant_spider,relative,Salticus,animal,True,False,False
-photos/ant_spider/relative/Salticus/123658091_209503976.jpg,ant_spider,relative,Salticus,animal,True,False,False
+photos/ant_spider/relative/Salticus/24527561_37926385.jpg,ant_spider,relative,Salticus,animal,True,True,True
+photos/ant_spider/relative/Salticus/123658091_209503976.jpg,ant_spider,relative,Salticus,animal,True,True,True
 photos/ant_spider/relative/Salticus/271445837_488272790.jpg,ant_spider,relative,Salticus,animal,False,False,False
 photos/ant_spider/relative/Salticus/29121780_45435727.jpg,ant_spider,relative,Salticus,animal,False,False,False
-photos/ant_spider/relative/Salticus/91453745_151274503.jpg,ant_spider,relative,Salticus,animal,False,False,False
+photos/ant_spider/relative/Salticus/91453745_151274503.jpg,ant_spider,relative,Salticus,animal,True,True,True
 photos/ant_spider/relative/Salticus/389597059_713649393.jpg,ant_spider,relative,Salticus,animal,False,False,False
 photos/ant_spider/relative/Salticus/81649047_133933412.jpg,ant_spider,relative,Salticus,animal,False,False,False
 photos/ant_spider/relative/Salticus/64231523_103229574.jpg,ant_spider,relative,Salticus,animal,False,False,False
@@ -313,7 +313,7 @@ photos/ant_spider/target/Camponotus/146691355_252259630.jpg,ant_spider,target,Ca
 photos/ant_spider/target/Camponotus/139647273_238889318.jpg,ant_spider,target,Camponotus,animal,True,True,True
 photos/ant_spider/target/Camponotus/75455892_123447259.jpg,ant_spider,target,Camponotus,animal,True,True,True
 photos/ant_spider/target/Camponotus/130746424_222400321.jpg,ant_spider,target,Camponotus,animal,True,True,True
-photos/ant_spider/target/Camponotus/3719212_4322326.jpg,ant_spider,target,Camponotus,animal,False,False,False
+photos/ant_spider/target/Camponotus/3719212_4322326.jpg,ant_spider,target,Camponotus,animal,True,True,True
 photos/ant_spider/target/Camponotus/111761505_188707528.jpg,ant_spider,target,Camponotus,animal,True,True,True
 photos/ant_spider/target/Camponotus/193497977_339919236.jpg,ant_spider,target,Camponotus,animal,True,True,True
 photos/ant_spider/target/Camponotus/291929294_525280179.jpg,ant_spider,target,Camponotus,animal,True,True,True
@@ -369,22 +369,22 @@ photos/ant_spider/target/Oecophylla/129849494_220726824.jpg,ant_spider,target,Oe
 photos/ant_spider/target/Oecophylla/52770404_83907055.jpg,ant_spider,target,Oecophylla,animal,True,True,True
 photos/ant_spider/target/Oecophylla/51203072_81337705.jpg,ant_spider,target,Oecophylla,animal,True,True,True
 photos/ant_spider/target/Oecophylla/193899519_340692534.jpg,ant_spider,target,Oecophylla,animal,True,True,True
-photos/ant_spider/target/Oecophylla/281988887_506596408.jpg,ant_spider,target,Oecophylla,animal,False,False,False
+photos/ant_spider/target/Oecophylla/281988887_506596408.jpg,ant_spider,target,Oecophylla,animal,True,True,False
 photos/ant_spider/target/Oecophylla/56607424_90222644.jpg,ant_spider,target,Oecophylla,animal,True,True,True
 photos/ant_spider/target/Oecophylla/39605139_62850553.jpg,ant_spider,target,Oecophylla,animal,True,True,True
 photos/ant_spider/target/Oecophylla/7154487_9214281.jpg,ant_spider,target,Oecophylla,animal,True,True,True
 photos/ant_spider/target/Oecophylla/187887967_328682955.jpg,ant_spider,target,Oecophylla,animal,True,True,True
 photos/ant_spider/target/Oecophylla/28242131_44011004.jpg,ant_spider,target,Oecophylla,animal,True,True,True
 photos/ant_spider/target/Oecophylla/192706524_338356115.jpg,ant_spider,target,Oecophylla,animal,True,True,True
-photos/ant_spider/target/Oecophylla/3873057_4542138.jpg,ant_spider,target,Oecophylla,animal,False,False,False
+photos/ant_spider/target/Oecophylla/3873057_4542138.jpg,ant_spider,target,Oecophylla,animal,False,True,False
 photos/ant_spider/target/Oecophylla/289425295_520514563.jpg,ant_spider,target,Oecophylla,animal,True,True,True
 photos/ant_spider/target/Oecophylla/41425786_65718083.jpg,ant_spider,target,Oecophylla,animal,True,True,True
 photos/ant_spider/target/Oecophylla/153807300_265696272.jpg,ant_spider,target,Oecophylla,animal,True,True,True
-photos/ant_spider/target/Oecophylla/72273453_117804963.jpg,ant_spider,target,Oecophylla,animal,True,True,False
+photos/ant_spider/target/Oecophylla/72273453_117804963.jpg,ant_spider,target,Oecophylla,animal,True,True,True
 photos/ant_spider/target/Oecophylla/151199957_260847493.jpg,ant_spider,target,Oecophylla,animal,True,True,True
 photos/ant_spider/target/Oecophylla/1715418_2077481.jpg,ant_spider,target,Oecophylla,animal,True,True,True
 photos/ant_spider/target/Oecophylla/130586511_222105393.jpg,ant_spider,target,Oecophylla,animal,True,True,True
-photos/ant_spider/target/Oecophylla/196270053_345502384.jpg,ant_spider,target,Oecophylla,animal,False,True,False
+photos/ant_spider/target/Oecophylla/196270053_345502384.jpg,ant_spider,target,Oecophylla,animal,False,False,False
 photos/ant_spider/target/Oecophylla/268843864_483296939.jpg,ant_spider,target,Oecophylla,animal,True,True,True
 photos/ant_spider/target/Oecophylla/148106627_254981690.jpg,ant_spider,target,Oecophylla,animal,True,True,True
 photos/ant_spider/target/Oecophylla/313754315_566627894.jpg,ant_spider,target,Oecophylla,animal,False,False,False
@@ -392,8 +392,8 @@ photos/ant_spider/target/Oecophylla/268454448_482544004.jpg,ant_spider,target,Oe
 photos/ant_spider/target/Oecophylla/323188753_584777613.jpg,ant_spider,target,Oecophylla,animal,True,True,True
 photos/ant_spider/target/Oecophylla/357603138_652251793.jpg,ant_spider,target,Oecophylla,animal,True,True,True
 photos/ant_spider/target/Oecophylla/292877414_527097009.jpg,ant_spider,target,Oecophylla,animal,True,True,True
-photos/ant_spider/target/Oecophylla/37312501_59127441.jpg,ant_spider,target,Oecophylla,animal,True,True,False
-photos/ant_spider/target/Oecophylla/269346376_484274645.jpg,ant_spider,target,Oecophylla,animal,False,False,False
+photos/ant_spider/target/Oecophylla/37312501_59127441.jpg,ant_spider,target,Oecophylla,animal,False,False,False
+photos/ant_spider/target/Oecophylla/269346376_484274645.jpg,ant_spider,target,Oecophylla,animal,True,True,True
 photos/ant_spider/target/Oecophylla/278741315_500511301.jpg,ant_spider,target,Oecophylla,animal,True,True,True
 photos/ant_spider/target/Oecophylla/36640800_57945832.jpg,ant_spider,target,Oecophylla,animal,True,True,True
 photos/ant_spider/target/Oecophylla/342905887_624526640.jpg,ant_spider,target,Oecophylla,animal,True,True,True
@@ -449,7 +449,7 @@ photos/clearwing/mimic/Sesia/232406572_412886778.jpg,clearwing,mimic,Sesia,anima
 photos/clearwing/mimic/Sesia/171217499_297335763.jpg,clearwing,mimic,Sesia,animal,True,False,True
 photos/clearwing/mimic/Sesia/121455944_205523757.jpg,clearwing,mimic,Sesia,animal,True,True,True
 photos/clearwing/mimic/Sesia/374589714_684698391.jpg,clearwing,mimic,Sesia,animal,True,False,True
-photos/clearwing/mimic/Sesia/174741175_303607202.jpg,clearwing,mimic,Sesia,animal,True,True,True
+photos/clearwing/mimic/Sesia/174741175_303607202.jpg,clearwing,mimic,Sesia,animal,True,False,True
 photos/clearwing/mimic/Sesia/330098850_598504432.jpg,clearwing,mimic,Sesia,animal,True,False,True
 photos/clearwing/mimic/Sesia/168050158_291193363.jpg,clearwing,mimic,Sesia,animal,True,True,True
 photos/clearwing/mimic/Sesia/130235027_221450819.jpg,clearwing,mimic,Sesia,animal,True,False,True
@@ -466,21 +466,21 @@ photos/clearwing/mimic/Sesia/291730468_524914166.jpg,clearwing,mimic,Sesia,anima
 photos/clearwing/mimic/Sesia/381953040_698944360.jpg,clearwing,mimic,Sesia,animal,True,True,True
 photos/clearwing/mimic/Sesia/225046167_398952408.jpg,clearwing,mimic,Sesia,animal,True,True,True
 photos/clearwing/mimic/Sesia/226111900_400966084.jpg,clearwing,mimic,Sesia,animal,True,True,True
-photos/clearwing/mimic/Sesia/283587650_509581822.jpg,clearwing,mimic,Sesia,animal,True,False,True
+photos/clearwing/mimic/Sesia/283587650_509581822.jpg,clearwing,mimic,Sesia,animal,False,False,True
 photos/clearwing/mimic/Sesia/181972081_317190983.jpg,clearwing,mimic,Sesia,animal,True,False,True
 photos/clearwing/mimic/Sesia/103099380_172481585.jpg,clearwing,mimic,Sesia,animal,True,True,True
-photos/clearwing/mimic/Synanthedon/10082661_13887858.jpg,clearwing,mimic,Synanthedon,animal,False,False,True
+photos/clearwing/mimic/Synanthedon/10082661_13887858.jpg,clearwing,mimic,Synanthedon,animal,False,False,False
 photos/clearwing/mimic/Synanthedon/7177758_9251305.jpg,clearwing,mimic,Synanthedon,animal,True,True,True
 photos/clearwing/mimic/Synanthedon/28172843_43899963.jpg,clearwing,mimic,Synanthedon,animal,False,False,False
 photos/clearwing/mimic/Synanthedon/298299311_537297971.jpg,clearwing,mimic,Synanthedon,animal,True,True,True
 photos/clearwing/mimic/Synanthedon/294316231_529745113.jpg,clearwing,mimic,Synanthedon,animal,True,False,True
 photos/clearwing/mimic/Synanthedon/5782456_7183253.jpg,clearwing,mimic,Synanthedon,animal,False,False,False
 photos/clearwing/mimic/Synanthedon/124029097_210183457.jpg,clearwing,mimic,Synanthedon,animal,True,False,True
-photos/clearwing/mimic/Synanthedon/80828529_132513451.jpg,clearwing,mimic,Synanthedon,animal,False,False,False
+photos/clearwing/mimic/Synanthedon/80828529_132513451.jpg,clearwing,mimic,Synanthedon,animal,True,False,True
 photos/clearwing/mimic/Synanthedon/221294111_391886801.jpg,clearwing,mimic,Synanthedon,animal,True,False,True
 photos/clearwing/mimic/Synanthedon/379942538_695048067.jpg,clearwing,mimic,Synanthedon,animal,False,False,False
 photos/clearwing/mimic/Synanthedon/99637792_166141476.jpg,clearwing,mimic,Synanthedon,animal,True,False,True
-photos/clearwing/mimic/Synanthedon/288698642_519211719.jpg,clearwing,mimic,Synanthedon,animal,False,False,True
+photos/clearwing/mimic/Synanthedon/288698642_519211719.jpg,clearwing,mimic,Synanthedon,animal,True,False,True
 photos/clearwing/mimic/Synanthedon/13877943_20490003.jpg,clearwing,mimic,Synanthedon,animal,True,False,True
 photos/clearwing/mimic/Synanthedon/67263385_108680504.jpg,clearwing,mimic,Synanthedon,animal,False,False,False
 photos/clearwing/mimic/Synanthedon/85880896_141381058.jpg,clearwing,mimic,Synanthedon,animal,True,True,True
@@ -489,8 +489,8 @@ photos/clearwing/mimic/Synanthedon/164619651_284850073.jpg,clearwing,mimic,Synan
 photos/clearwing/mimic/Synanthedon/90720784_149958707.jpg,clearwing,mimic,Synanthedon,animal,True,False,True
 photos/clearwing/mimic/Synanthedon/125802122_213377994.jpg,clearwing,mimic,Synanthedon,animal,True,False,True
 photos/clearwing/mimic/Synanthedon/117411786_198290324.jpg,clearwing,mimic,Synanthedon,animal,True,False,True
-photos/clearwing/mimic/Synanthedon/51478280_81794284.jpg,clearwing,mimic,Synanthedon,animal,False,False,False
-photos/clearwing/mimic/Synanthedon/232196094_412492532.jpg,clearwing,mimic,Synanthedon,animal,True,False,True
+photos/clearwing/mimic/Synanthedon/51478280_81794284.jpg,clearwing,mimic,Synanthedon,animal,False,False,True
+photos/clearwing/mimic/Synanthedon/232196094_412492532.jpg,clearwing,mimic,Synanthedon,animal,False,False,True
 photos/clearwing/mimic/Synanthedon/124216932_210522308.jpg,clearwing,mimic,Synanthedon,animal,True,False,True
 photos/clearwing/mimic/Synanthedon/20383159_31475956.jpg,clearwing,mimic,Synanthedon,animal,True,False,True
 photos/clearwing/mimic/Synanthedon/194373488_341652132.jpg,clearwing,mimic,Synanthedon,animal,True,False,True
@@ -514,12 +514,12 @@ photos/clearwing/mimic/Paranthrene/285669332_513575105.jpg,clearwing,mimic,Paran
 photos/clearwing/mimic/Paranthrene/107802781_181377721.jpg,clearwing,mimic,Paranthrene,animal,True,True,True
 photos/clearwing/mimic/Paranthrene/59476174_95034530.jpg,clearwing,mimic,Paranthrene,animal,True,True,True
 photos/clearwing/mimic/Paranthrene/288862512_519509311.jpg,clearwing,mimic,Paranthrene,animal,True,False,True
-photos/clearwing/mimic/Paranthrene/272225510_489744351.jpg,clearwing,mimic,Paranthrene,animal,True,True,True
+photos/clearwing/mimic/Paranthrene/272225510_489744351.jpg,clearwing,mimic,Paranthrene,animal,True,False,True
 photos/clearwing/mimic/Paranthrene/375473911_686418445.jpg,clearwing,mimic,Paranthrene,animal,True,True,True
 photos/clearwing/mimic/Paranthrene/293318254_527931908.jpg,clearwing,mimic,Paranthrene,animal,True,True,True
 photos/clearwing/mimic/Paranthrene/6948231_8881548.jpg,clearwing,mimic,Paranthrene,animal,True,False,True
 photos/clearwing/mimic/Paranthrene/86036925_141664175.jpg,clearwing,mimic,Paranthrene,animal,True,False,True
-photos/clearwing/mimic/Paranthrene/295447685_531876386.jpg,clearwing,mimic,Paranthrene,animal,True,True,True
+photos/clearwing/mimic/Paranthrene/295447685_531876386.jpg,clearwing,mimic,Paranthrene,animal,True,False,True
 photos/clearwing/mimic/Paranthrene/118325267_199906947.jpg,clearwing,mimic,Paranthrene,animal,True,True,True
 photos/clearwing/mimic/Paranthrene/298924829_538500354.jpg,clearwing,mimic,Paranthrene,animal,True,False,True
 photos/clearwing/mimic/Paranthrene/91816925_151937173.jpg,clearwing,mimic,Paranthrene,animal,True,False,True
@@ -527,14 +527,14 @@ photos/clearwing/mimic/Paranthrene/404741608_743319214.jpg,clearwing,mimic,Paran
 photos/clearwing/mimic/Paranthrene/73349659_119736859.jpg,clearwing,mimic,Paranthrene,animal,True,True,True
 photos/clearwing/mimic/Paranthrene/166430278_288208187.jpg,clearwing,mimic,Paranthrene,animal,True,True,True
 photos/clearwing/mimic/Paranthrene/289199676_520142495.jpg,clearwing,mimic,Paranthrene,animal,True,False,True
-photos/clearwing/mimic/Paranthrene/376885482_689131743.jpg,clearwing,mimic,Paranthrene,animal,True,True,True
+photos/clearwing/mimic/Paranthrene/376885482_689131743.jpg,clearwing,mimic,Paranthrene,animal,True,False,True
 photos/clearwing/mimic/Paranthrene/376237885_687888210.jpg,clearwing,mimic,Paranthrene,animal,True,False,True
 photos/clearwing/mimic/Pennisetia/308419046_556429145.jpg,clearwing,mimic,Pennisetia,animal,False,False,False
 photos/clearwing/mimic/Pennisetia/186550905_326032346.jpg,clearwing,mimic,Pennisetia,animal,True,False,True
 photos/clearwing/mimic/Pennisetia/181856315_316968637.jpg,clearwing,mimic,Pennisetia,animal,True,True,True
 photos/clearwing/mimic/Pennisetia/92455252_153088378.jpg,clearwing,mimic,Pennisetia,animal,True,True,True
 photos/clearwing/mimic/Pennisetia/54763825_87158910.jpg,clearwing,mimic,Pennisetia,animal,True,True,True
-photos/clearwing/mimic/Pennisetia/314920577_568845146.jpg,clearwing,mimic,Pennisetia,animal,True,False,True
+photos/clearwing/mimic/Pennisetia/314920577_568845146.jpg,clearwing,mimic,Pennisetia,animal,True,True,True
 photos/clearwing/mimic/Pennisetia/131120604_223088440.jpg,clearwing,mimic,Pennisetia,animal,True,True,True
 photos/clearwing/mimic/Pennisetia/244254628_435678887.jpg,clearwing,mimic,Pennisetia,animal,True,True,True
 photos/clearwing/mimic/Pennisetia/238360645_424351710.jpg,clearwing,mimic,Pennisetia,animal,True,True,True
@@ -555,7 +555,7 @@ photos/clearwing/mimic/Pennisetia/3934533_4632161.jpg,clearwing,mimic,Pennisetia
 photos/clearwing/mimic/Pennisetia/184835245_322695119.jpg,clearwing,mimic,Pennisetia,animal,True,True,True
 photos/clearwing/mimic/Pennisetia/187303676_327524073.jpg,clearwing,mimic,Pennisetia,animal,True,True,True
 photos/clearwing/mimic/Pennisetia/309560900_558617672.jpg,clearwing,mimic,Pennisetia,animal,True,True,True
-photos/clearwing/mimic/Pennisetia/400351243_734648941.jpg,clearwing,mimic,Pennisetia,animal,True,True,True
+photos/clearwing/mimic/Pennisetia/400351243_734648941.jpg,clearwing,mimic,Pennisetia,animal,True,False,True
 photos/clearwing/mimic/Pennisetia/409443384_752832200.jpg,clearwing,mimic,Pennisetia,animal,True,False,True
 photos/clearwing/mimic/Pennisetia/174539891_303233064.jpg,clearwing,mimic,Pennisetia,animal,True,False,True
 photos/clearwing/mimic/Pennisetia/260525567_467874503.jpg,clearwing,mimic,Pennisetia,animal,True,False,True
@@ -566,7 +566,7 @@ photos/clearwing/relative/Pyrausta/299153703_538941062.jpg,clearwing,relative,Py
 photos/clearwing/relative/Pyrausta/125528914_212880118.jpg,clearwing,relative,Pyrausta,animal,False,False,False
 photos/clearwing/relative/Pyrausta/50089269_79519816.jpg,clearwing,relative,Pyrausta,animal,False,False,False
 photos/clearwing/relative/Pyrausta/48488657_76941070.jpg,clearwing,relative,Pyrausta,animal,False,False,False
-photos/clearwing/relative/Pyrausta/394668241_723563071.jpg,clearwing,relative,Pyrausta,animal,True,False,True
+photos/clearwing/relative/Pyrausta/394668241_723563071.jpg,clearwing,relative,Pyrausta,animal,False,False,False
 photos/clearwing/relative/Pyrausta/240371391_428227518.jpg,clearwing,relative,Pyrausta,animal,False,False,False
 photos/clearwing/relative/Pyrausta/178886007_311355458.jpg,clearwing,relative,Pyrausta,animal,False,False,False
 photos/clearwing/relative/Pyrausta/28381805_44239195.jpg,clearwing,relative,Pyrausta,animal,False,False,False
@@ -632,7 +632,7 @@ photos/clearwing/relative/Autographa/360604106_658014627.jpg,clearwing,relative,
 photos/clearwing/relative/Autographa/174100131_302423394.jpg,clearwing,relative,Autographa,animal,False,False,False
 photos/clearwing/relative/Autographa/163616704_283011652.jpg,clearwing,relative,Autographa,animal,False,False,False
 photos/clearwing/relative/Autographa/184224127_321545488.jpg,clearwing,relative,Autographa,animal,False,False,False
-photos/clearwing/relative/Autographa/51132237_81217968.jpg,clearwing,relative,Autographa,animal,False,False,True
+photos/clearwing/relative/Autographa/51132237_81217968.jpg,clearwing,relative,Autographa,animal,False,False,False
 photos/clearwing/relative/Autographa/17150739_25983600.jpg,clearwing,relative,Autographa,animal,False,False,False
 photos/clearwing/relative/Autographa/316278230_571421224.jpg,clearwing,relative,Autographa,animal,False,False,False
 photos/clearwing/relative/Autographa/93398931_154791587.jpg,clearwing,relative,Autographa,animal,False,False,False
@@ -687,7 +687,7 @@ photos/clearwing/relative/Zygaena/175919665_305784271.jpg,clearwing,relative,Zyg
 photos/clearwing/relative/Zygaena/8837015_11872697.jpg,clearwing,relative,Zygaena,animal,False,False,False
 photos/clearwing/relative/Zygaena/310165764_559766409.jpg,clearwing,relative,Zygaena,animal,False,False,False
 photos/clearwing/relative/Zygaena/287429068_516811209.jpg,clearwing,relative,Zygaena,animal,False,False,False
-photos/clearwing/relative/Zygaena/31001417_48474372.jpg,clearwing,relative,Zygaena,animal,True,False,True
+photos/clearwing/relative/Zygaena/31001417_48474372.jpg,clearwing,relative,Zygaena,animal,False,False,False
 photos/clearwing/relative/Zygaena/175036429_304157319.jpg,clearwing,relative,Zygaena,animal,False,False,False
 photos/clearwing/relative/Zygaena/27711530_43144744.jpg,clearwing,relative,Zygaena,animal,False,False,False
 photos/clearwing/relative/Zygaena/175016223_304122068.jpg,clearwing,relative,Zygaena,animal,False,False,False
@@ -703,7 +703,7 @@ photos/clearwing/relative/Zygaena/279768618_502410661.jpg,clearwing,relative,Zyg
 photos/clearwing/relative/Zygaena/123551922_209314131.jpg,clearwing,relative,Zygaena,animal,False,False,False
 photos/clearwing/relative/Zygaena/227146394_402925213.jpg,clearwing,relative,Zygaena,animal,False,False,False
 photos/clearwing/relative/Zygaena/173375508_301083081.jpg,clearwing,relative,Zygaena,animal,False,False,False
-photos/clearwing/relative/Zygaena/175173591_304407990.jpg,clearwing,relative,Zygaena,animal,False,False,False
+photos/clearwing/relative/Zygaena/175173591_304407990.jpg,clearwing,relative,Zygaena,animal,False,False,True
 photos/clearwing/relative/Zygaena/170688670_296082276.jpg,clearwing,relative,Zygaena,animal,False,False,False
 photos/clearwing/relative/Zygaena/8836994_11872638.jpg,clearwing,relative,Zygaena,animal,False,False,False
 photos/clearwing/relative/Zygaena/53850506_85656155.jpg,clearwing,relative,Zygaena,animal,False,False,False
@@ -713,7 +713,7 @@ photos/clearwing/relative/Zygaena/196832570_346516567.jpg,clearwing,relative,Zyg
 photos/clearwing/relative/Zygaena/151137756_260731588.jpg,clearwing,relative,Zygaena,animal,False,False,False
 photos/clearwing/relative/Zygaena/289742379_521156282.jpg,clearwing,relative,Zygaena,animal,False,False,False
 photos/clearwing/relative/Zygaena/291214227_523939292.jpg,clearwing,relative,Zygaena,animal,False,False,False
-photos/clearwing/relative/Zygaena/299775002_540091458.jpg,clearwing,relative,Zygaena,animal,False,False,True
+photos/clearwing/relative/Zygaena/299775002_540091458.jpg,clearwing,relative,Zygaena,animal,True,False,True
 photos/clearwing/relative/Zygaena/295817915_532580106.jpg,clearwing,relative,Zygaena,animal,False,False,False
 photos/clearwing/relative/Zygaena/257966286_462773696.jpg,clearwing,relative,Zygaena,animal,False,False,False
 photos/clearwing/relative/Zygaena/38194741_60666541.jpg,clearwing,relative,Zygaena,animal,True,False,True
@@ -765,7 +765,7 @@ photos/clearwing/target/Polistes/10013001_13770099.jpg,clearwing,target,Polistes
 photos/clearwing/target/Polistes/81466870_133625894.jpg,clearwing,target,Polistes,animal,True,True,True
 photos/clearwing/target/Polistes/31868767_49923084.jpg,clearwing,target,Polistes,animal,True,True,True
 photos/clearwing/target/Polistes/69156525_112155213.jpg,clearwing,target,Polistes,animal,True,True,True
-photos/clearwing/target/Polistes/193966091_340824736.jpg,clearwing,target,Polistes,animal,True,False,True
+photos/clearwing/target/Polistes/193966091_340824736.jpg,clearwing,target,Polistes,animal,True,True,True
 photos/clearwing/target/Polistes/313696871_566515928.jpg,clearwing,target,Polistes,animal,True,True,True
 photos/clearwing/target/Polistes/656418_827953.jpg,clearwing,target,Polistes,animal,True,True,True
 photos/clearwing/target/Polistes/266992420_479753767.jpg,clearwing,target,Polistes,animal,True,True,True
@@ -805,7 +805,7 @@ photos/clearwing/target/Vespa_crabro/30373401_47451092.jpg,clearwing,target,Vesp
 photos/clearwing/target/Vespa_crabro/330397614_599113642.jpg,clearwing,target,Vespa crabro,animal,True,True,True
 photos/clearwing/target/Vespa_crabro/82178409_134854239.jpg,clearwing,target,Vespa crabro,animal,True,True,True
 photos/clearwing/target/Vespa_crabro/134423424_229125979.jpg,clearwing,target,Vespa crabro,animal,True,True,True
-photos/clearwing/target/Vespa_crabro/238352001_424333573.jpg,clearwing,target,Vespa crabro,animal,True,True,True
+photos/clearwing/target/Vespa_crabro/238352001_424333573.jpg,clearwing,target,Vespa crabro,animal,True,False,True
 photos/clearwing/target/Vespa_crabro/294510915_530111419.jpg,clearwing,target,Vespa crabro,animal,True,True,True
 photos/clearwing/target/Vespa_crabro/82312862_135083995.jpg,clearwing,target,Vespa crabro,animal,True,True,True
 photos/clearwing/target/Vespa_crabro/234331458_416563738.jpg,clearwing,target,Vespa crabro,animal,True,True,True
@@ -926,18 +926,18 @@ photos/coral_mimic/mimic/Lampropeltis_triangulum/193915965_340724341.jpg,coral_m
 photos/coral_mimic/mimic/Lampropeltis_triangulum/399255231_732490204.jpg,coral_mimic,mimic,Lampropeltis triangulum,animal,True,True,True
 photos/coral_mimic/mimic/Lampropeltis_triangulum/216926354_383681488.jpg,coral_mimic,mimic,Lampropeltis triangulum,animal,True,True,True
 photos/coral_mimic/mimic/Lampropeltis_triangulum/362951893_662494128.jpg,coral_mimic,mimic,Lampropeltis triangulum,animal,False,False,False
-photos/coral_mimic/mimic/Lampropeltis_triangulum/389432369_713332869.jpg,coral_mimic,mimic,Lampropeltis triangulum,animal,True,True,True
+photos/coral_mimic/mimic/Lampropeltis_triangulum/389432369_713332869.jpg,coral_mimic,mimic,Lampropeltis triangulum,animal,False,False,False
 photos/coral_mimic/mimic/Lampropeltis_triangulum/16324735_24527339.jpg,coral_mimic,mimic,Lampropeltis triangulum,animal,True,True,True
 photos/coral_mimic/mimic/Lampropeltis_triangulum/169166515_293259890.jpg,coral_mimic,mimic,Lampropeltis triangulum,animal,True,True,True
 photos/coral_mimic/mimic/Lampropeltis_triangulum/265361615_476634131.jpg,coral_mimic,mimic,Lampropeltis triangulum,animal,False,False,False
 photos/coral_mimic/mimic/Lampropeltis_triangulum/156119258_269919231.jpg,coral_mimic,mimic,Lampropeltis triangulum,animal,False,False,False
 photos/coral_mimic/mimic/Lampropeltis_triangulum/162883341_281673183.jpg,coral_mimic,mimic,Lampropeltis triangulum,animal,False,False,False
 photos/coral_mimic/mimic/Lampropeltis_triangulum/230820555_409877565.jpg,coral_mimic,mimic,Lampropeltis triangulum,animal,False,False,False
-photos/coral_mimic/mimic/Lampropeltis_triangulum/64253661_103269903.jpg,coral_mimic,mimic,Lampropeltis triangulum,animal,True,True,True
+photos/coral_mimic/mimic/Lampropeltis_triangulum/64253661_103269903.jpg,coral_mimic,mimic,Lampropeltis triangulum,animal,False,False,False
 photos/coral_mimic/mimic/Lampropeltis_triangulum/329888613_598074167.jpg,coral_mimic,mimic,Lampropeltis triangulum,animal,True,True,True
-photos/coral_mimic/mimic/Lampropeltis_triangulum/56413888_89902302.jpg,coral_mimic,mimic,Lampropeltis triangulum,animal,False,True,True
+photos/coral_mimic/mimic/Lampropeltis_triangulum/56413888_89902302.jpg,coral_mimic,mimic,Lampropeltis triangulum,animal,False,False,False
 photos/coral_mimic/mimic/Lampropeltis_triangulum/286161211_514404732.jpg,coral_mimic,mimic,Lampropeltis triangulum,animal,True,True,True
-photos/coral_mimic/mimic/Lampropeltis_triangulum/183378227_319916802.jpg,coral_mimic,mimic,Lampropeltis triangulum,animal,True,True,True
+photos/coral_mimic/mimic/Lampropeltis_triangulum/183378227_319916802.jpg,coral_mimic,mimic,Lampropeltis triangulum,animal,False,False,False
 photos/coral_mimic/mimic/Lampropeltis_triangulum/345150755_628959576.jpg,coral_mimic,mimic,Lampropeltis triangulum,animal,True,True,True
 photos/coral_mimic/mimic/Lampropeltis_pyromelana/80171314_131373806.jpg,coral_mimic,mimic,Lampropeltis pyromelana,animal,True,True,True
 photos/coral_mimic/mimic/Lampropeltis_pyromelana/49900102_79249405.jpg,coral_mimic,mimic,Lampropeltis pyromelana,animal,True,True,True
@@ -956,7 +956,7 @@ photos/coral_mimic/mimic/Lampropeltis_pyromelana/388113203_710784369.jpg,coral_m
 photos/coral_mimic/mimic/Lampropeltis_pyromelana/162943683_281775717.jpg,coral_mimic,mimic,Lampropeltis pyromelana,animal,True,True,True
 photos/coral_mimic/mimic/Lampropeltis_pyromelana/131253717_223329550.jpg,coral_mimic,mimic,Lampropeltis pyromelana,animal,True,True,True
 photos/coral_mimic/mimic/Lampropeltis_pyromelana/159766140_278118691.jpg,coral_mimic,mimic,Lampropeltis pyromelana,animal,True,True,True
-photos/coral_mimic/mimic/Lampropeltis_pyromelana/260197033_467225244.jpg,coral_mimic,mimic,Lampropeltis pyromelana,animal,False,False,False
+photos/coral_mimic/mimic/Lampropeltis_pyromelana/260197033_467225244.jpg,coral_mimic,mimic,Lampropeltis pyromelana,animal,True,True,True
 photos/coral_mimic/mimic/Lampropeltis_pyromelana/388147465_710852472.jpg,coral_mimic,mimic,Lampropeltis pyromelana,animal,True,True,True
 photos/coral_mimic/mimic/Lampropeltis_pyromelana/25778814_39961908.jpg,coral_mimic,mimic,Lampropeltis pyromelana,animal,True,True,True
 photos/coral_mimic/mimic/Lampropeltis_pyromelana/129044335_219249454.jpg,coral_mimic,mimic,Lampropeltis pyromelana,animal,True,True,True
@@ -965,7 +965,7 @@ photos/coral_mimic/mimic/Lampropeltis_pyromelana/372115657_679946912.jpg,coral_m
 photos/coral_mimic/mimic/Lampropeltis_pyromelana/179544923_312954931.jpg,coral_mimic,mimic,Lampropeltis pyromelana,animal,True,True,True
 photos/coral_mimic/mimic/Lampropeltis_pyromelana/160443372_277257400.jpg,coral_mimic,mimic,Lampropeltis pyromelana,animal,True,True,True
 photos/coral_mimic/mimic/Lampropeltis_pyromelana/105439295_176911868.jpg,coral_mimic,mimic,Lampropeltis pyromelana,animal,True,True,True
-photos/coral_mimic/mimic/Lampropeltis_pyromelana/186116030_325182295.jpg,coral_mimic,mimic,Lampropeltis pyromelana,animal,True,True,True
+photos/coral_mimic/mimic/Lampropeltis_pyromelana/186116030_325182295.jpg,coral_mimic,mimic,Lampropeltis pyromelana,animal,False,False,False
 photos/coral_mimic/mimic/Lampropeltis_pyromelana/6337849_7986586.jpg,coral_mimic,mimic,Lampropeltis pyromelana,animal,True,True,True
 photos/coral_mimic/mimic/Lampropeltis_pyromelana/105340045_176724839.jpg,coral_mimic,mimic,Lampropeltis pyromelana,animal,True,True,True
 photos/coral_mimic/mimic/Lampropeltis_pyromelana/47671509_75615927.jpg,coral_mimic,mimic,Lampropeltis pyromelana,animal,True,True,True
@@ -1002,14 +1002,14 @@ photos/coral_mimic/mimic/Cemophora_coccinea/202342373_357344408.jpg,coral_mimic,
 photos/coral_mimic/relative/Pantherophis/11041253_15579254.jpg,coral_mimic,relative,Pantherophis,animal,False,False,False
 photos/coral_mimic/relative/Pantherophis/197147823_347156071.jpg,coral_mimic,relative,Pantherophis,animal,True,True,True
 photos/coral_mimic/relative/Pantherophis/51111193_81189093.jpg,coral_mimic,relative,Pantherophis,animal,False,False,False
-photos/coral_mimic/relative/Pantherophis/11983611_17167244.jpg,coral_mimic,relative,Pantherophis,animal,True,True,True
+photos/coral_mimic/relative/Pantherophis/11983611_17167244.jpg,coral_mimic,relative,Pantherophis,animal,False,False,False
 photos/coral_mimic/relative/Pantherophis/35994331_56836348.jpg,coral_mimic,relative,Pantherophis,animal,False,False,False
 photos/coral_mimic/relative/Pantherophis/6401332_8075083.jpg,coral_mimic,relative,Pantherophis,animal,False,False,False
 photos/coral_mimic/relative/Pantherophis/277011418_497415790.jpg,coral_mimic,relative,Pantherophis,animal,False,False,False
 photos/coral_mimic/relative/Pantherophis/121512928_205627761.jpg,coral_mimic,relative,Pantherophis,animal,True,True,True
 photos/coral_mimic/relative/Pantherophis/19563650_30113370.jpg,coral_mimic,relative,Pantherophis,animal,False,False,False
-photos/coral_mimic/relative/Pantherophis/43806446_69477161.jpg,coral_mimic,relative,Pantherophis,animal,False,True,False
-photos/coral_mimic/relative/Pantherophis/117476841_198403282.jpg,coral_mimic,relative,Pantherophis,animal,False,False,True
+photos/coral_mimic/relative/Pantherophis/43806446_69477161.jpg,coral_mimic,relative,Pantherophis,animal,False,False,False
+photos/coral_mimic/relative/Pantherophis/117476841_198403282.jpg,coral_mimic,relative,Pantherophis,animal,False,False,False
 photos/coral_mimic/relative/Pantherophis/75068321_123281355.jpg,coral_mimic,relative,Pantherophis,animal,False,False,False
 photos/coral_mimic/relative/Pantherophis/342078001_622869114.jpg,coral_mimic,relative,Pantherophis,animal,False,False,False
 photos/coral_mimic/relative/Pantherophis/18266518_27903695.jpg,coral_mimic,relative,Pantherophis,animal,False,False,False
@@ -1027,36 +1027,36 @@ photos/coral_mimic/relative/Pantherophis/198919606_350697798.jpg,coral_mimic,rel
 photos/coral_mimic/relative/Pantherophis/12245558_17602834.jpg,coral_mimic,relative,Pantherophis,animal,False,False,False
 photos/coral_mimic/relative/Pantherophis/62260366_99729512.jpg,coral_mimic,relative,Pantherophis,animal,False,False,False
 photos/coral_mimic/relative/Pantherophis/113913807_192398367.jpg,coral_mimic,relative,Pantherophis,animal,False,False,False
-photos/coral_mimic/relative/Pantherophis/326808576_591957287.jpg,coral_mimic,relative,Pantherophis,animal,True,False,True
+photos/coral_mimic/relative/Pantherophis/326808576_591957287.jpg,coral_mimic,relative,Pantherophis,animal,False,False,False
 photos/coral_mimic/relative/Pantherophis/406181590_746212035.jpg,coral_mimic,relative,Pantherophis,animal,False,False,False
 photos/coral_mimic/relative/Pantherophis/318564665_575764844.jpg,coral_mimic,relative,Pantherophis,animal,False,False,False
 photos/coral_mimic/relative/Pantherophis/7360990_9544192.jpg,coral_mimic,relative,Pantherophis,animal,False,False,False
 photos/coral_mimic/relative/Pantherophis/20704356_31918606.jpg,coral_mimic,relative,Pantherophis,animal,False,False,False
-photos/coral_mimic/relative/Pantherophis/156462575_270553347.jpg,coral_mimic,relative,Pantherophis,animal,True,True,True
+photos/coral_mimic/relative/Pantherophis/156462575_270553347.jpg,coral_mimic,relative,Pantherophis,animal,True,False,True
 photos/coral_mimic/relative/Pantherophis/49468900_78527438.jpg,coral_mimic,relative,Pantherophis,animal,False,False,False
 photos/coral_mimic/relative/Pantherophis/96841672_160941592.jpg,coral_mimic,relative,Pantherophis,animal,False,False,False
 photos/coral_mimic/relative/Pantherophis/116602759_196837711.jpg,coral_mimic,relative,Pantherophis,animal,False,False,False
 photos/coral_mimic/relative/Pantherophis/139378293_238377354.jpg,coral_mimic,relative,Pantherophis,animal,False,False,False
 photos/coral_mimic/relative/Pantherophis/169582084_294020046.jpg,coral_mimic,relative,Pantherophis,animal,False,False,False
-photos/coral_mimic/relative/Pantherophis/410302975_754578314.jpg,coral_mimic,relative,Pantherophis,animal,False,True,False
+photos/coral_mimic/relative/Pantherophis/410302975_754578314.jpg,coral_mimic,relative,Pantherophis,animal,False,False,False
 photos/coral_mimic/relative/Thamnophis/1203887_1520773.jpg,coral_mimic,relative,Thamnophis,animal,True,True,True
 photos/coral_mimic/relative/Thamnophis/73514377_120026763.jpg,coral_mimic,relative,Thamnophis,animal,False,False,False
 photos/coral_mimic/relative/Thamnophis/61887132_99085291.jpg,coral_mimic,relative,Thamnophis,animal,False,False,False
 photos/coral_mimic/relative/Thamnophis/39130522_62074097.jpg,coral_mimic,relative,Thamnophis,animal,False,False,False
 photos/coral_mimic/relative/Thamnophis/129778404_220597085.jpg,coral_mimic,relative,Thamnophis,animal,False,False,False
 photos/coral_mimic/relative/Thamnophis/62676855_100460965.jpg,coral_mimic,relative,Thamnophis,animal,True,True,True
-photos/coral_mimic/relative/Thamnophis/179281454_312102108.jpg,coral_mimic,relative,Thamnophis,animal,True,True,True
+photos/coral_mimic/relative/Thamnophis/179281454_312102108.jpg,coral_mimic,relative,Thamnophis,animal,False,False,False
 photos/coral_mimic/relative/Thamnophis/323790072_585937668.jpg,coral_mimic,relative,Thamnophis,animal,True,True,True
 photos/coral_mimic/relative/Thamnophis/1808387_2192243.jpg,coral_mimic,relative,Thamnophis,animal,False,False,False
 photos/coral_mimic/relative/Thamnophis/101405955_169352879.jpg,coral_mimic,relative,Thamnophis,animal,True,True,True
 photos/coral_mimic/relative/Thamnophis/10765500_15053645.jpg,coral_mimic,relative,Thamnophis,animal,False,False,False
-photos/coral_mimic/relative/Thamnophis/29858726_46622941.jpg,coral_mimic,relative,Thamnophis,animal,True,True,True
+photos/coral_mimic/relative/Thamnophis/29858726_46622941.jpg,coral_mimic,relative,Thamnophis,animal,False,False,False
 photos/coral_mimic/relative/Thamnophis/110238112_185928264.jpg,coral_mimic,relative,Thamnophis,animal,False,False,False
 photos/coral_mimic/relative/Thamnophis/58392758_93223632.jpg,coral_mimic,relative,Thamnophis,animal,False,False,False
 photos/coral_mimic/relative/Thamnophis/104201472_174582408.jpg,coral_mimic,relative,Thamnophis,animal,False,False,False
 photos/coral_mimic/relative/Thamnophis/405115735_744065381.jpg,coral_mimic,relative,Thamnophis,animal,False,False,False
 photos/coral_mimic/relative/Thamnophis/62356602_99896729.jpg,coral_mimic,relative,Thamnophis,animal,False,False,False
-photos/coral_mimic/relative/Thamnophis/16374413_24620852.jpg,coral_mimic,relative,Thamnophis,animal,True,True,True
+photos/coral_mimic/relative/Thamnophis/16374413_24620852.jpg,coral_mimic,relative,Thamnophis,animal,False,False,False
 photos/coral_mimic/relative/Thamnophis/45519562_72180698.jpg,coral_mimic,relative,Thamnophis,animal,False,False,False
 photos/coral_mimic/relative/Thamnophis/83420592_137004328.jpg,coral_mimic,relative,Thamnophis,animal,False,False,False
 photos/coral_mimic/relative/Thamnophis/301373191_543062595.jpg,coral_mimic,relative,Thamnophis,animal,False,False,False
@@ -1070,9 +1070,9 @@ photos/coral_mimic/relative/Thamnophis/123028103_208374720.jpg,coral_mimic,relat
 photos/coral_mimic/relative/Thamnophis/1879033_2289758.jpg,coral_mimic,relative,Thamnophis,animal,False,False,False
 photos/coral_mimic/relative/Thamnophis/167623071_290396451.jpg,coral_mimic,relative,Thamnophis,animal,False,False,False
 photos/coral_mimic/relative/Thamnophis/154469254_266905258.jpg,coral_mimic,relative,Thamnophis,animal,False,False,False
-photos/coral_mimic/relative/Thamnophis/8392552_11164021.jpg,coral_mimic,relative,Thamnophis,animal,True,True,True
+photos/coral_mimic/relative/Thamnophis/8392552_11164021.jpg,coral_mimic,relative,Thamnophis,animal,False,True,False
 photos/coral_mimic/relative/Thamnophis/56985648_90856767.jpg,coral_mimic,relative,Thamnophis,animal,False,False,False
-photos/coral_mimic/relative/Thamnophis/43969581_69723704.jpg,coral_mimic,relative,Thamnophis,animal,True,True,True
+photos/coral_mimic/relative/Thamnophis/43969581_69723704.jpg,coral_mimic,relative,Thamnophis,animal,False,False,False
 photos/coral_mimic/relative/Thamnophis/404188744_742225110.jpg,coral_mimic,relative,Thamnophis,animal,False,False,False
 photos/coral_mimic/relative/Thamnophis/2309994_2568250.jpg,coral_mimic,relative,Thamnophis,animal,False,False,False
 photos/coral_mimic/relative/Thamnophis/12966297_18871773.jpg,coral_mimic,relative,Thamnophis,animal,False,False,False
@@ -1082,10 +1082,10 @@ photos/coral_mimic/relative/Thamnophis/182883840_318957253.jpg,coral_mimic,relat
 photos/coral_mimic/relative/Nerodia/149683294_257963854.jpg,coral_mimic,relative,Nerodia,animal,True,True,True
 photos/coral_mimic/relative/Nerodia/404706108_743253640.jpg,coral_mimic,relative,Nerodia,animal,False,False,False
 photos/coral_mimic/relative/Nerodia/200674567_354096307.jpg,coral_mimic,relative,Nerodia,animal,False,False,False
-photos/coral_mimic/relative/Nerodia/72186862_117650561.jpg,coral_mimic,relative,Nerodia,animal,True,True,True
+photos/coral_mimic/relative/Nerodia/72186862_117650561.jpg,coral_mimic,relative,Nerodia,animal,False,True,True
 photos/coral_mimic/relative/Nerodia/315360966_569682807.jpg,coral_mimic,relative,Nerodia,animal,False,False,False
 photos/coral_mimic/relative/Nerodia/77786686_127240607.jpg,coral_mimic,relative,Nerodia,animal,False,False,False
-photos/coral_mimic/relative/Nerodia/10978689_15458841.jpg,coral_mimic,relative,Nerodia,animal,True,False,False
+photos/coral_mimic/relative/Nerodia/10978689_15458841.jpg,coral_mimic,relative,Nerodia,animal,True,True,False
 photos/coral_mimic/relative/Nerodia/10134572_13978876.jpg,coral_mimic,relative,Nerodia,animal,True,True,True
 photos/coral_mimic/relative/Nerodia/95400517_158373666.jpg,coral_mimic,relative,Nerodia,animal,False,False,False
 photos/coral_mimic/relative/Nerodia/79337129_129941439.jpg,coral_mimic,relative,Nerodia,animal,False,False,False
@@ -1100,16 +1100,16 @@ photos/coral_mimic/relative/Nerodia/161325104_278839486.jpg,coral_mimic,relative
 photos/coral_mimic/relative/Nerodia/317882240_574454004.jpg,coral_mimic,relative,Nerodia,animal,False,False,False
 photos/coral_mimic/relative/Nerodia/165649267_286763357.jpg,coral_mimic,relative,Nerodia,animal,False,False,False
 photos/coral_mimic/relative/Nerodia/281319500_505334889.jpg,coral_mimic,relative,Nerodia,animal,False,False,False
-photos/coral_mimic/relative/Nerodia/59481112_95043838.jpg,coral_mimic,relative,Nerodia,animal,True,True,True
+photos/coral_mimic/relative/Nerodia/59481112_95043838.jpg,coral_mimic,relative,Nerodia,animal,False,False,False
 photos/coral_mimic/relative/Nerodia/15087476_22532574.jpg,coral_mimic,relative,Nerodia,animal,False,False,False
 photos/coral_mimic/relative/Nerodia/117995094_199318889.jpg,coral_mimic,relative,Nerodia,animal,False,False,False
 photos/coral_mimic/relative/Nerodia/18366697_28071955.jpg,coral_mimic,relative,Nerodia,animal,False,False,False
 photos/coral_mimic/relative/Nerodia/51002914_81010778.jpg,coral_mimic,relative,Nerodia,animal,False,False,False
 photos/coral_mimic/relative/Nerodia/365912767_668107233.jpg,coral_mimic,relative,Nerodia,animal,False,False,False
 photos/coral_mimic/relative/Nerodia/244125952_435429882.jpg,coral_mimic,relative,Nerodia,animal,False,False,False
-photos/coral_mimic/relative/Nerodia/96365272_160080397.jpg,coral_mimic,relative,Nerodia,animal,True,True,True
+photos/coral_mimic/relative/Nerodia/96365272_160080397.jpg,coral_mimic,relative,Nerodia,animal,False,False,False
 photos/coral_mimic/relative/Nerodia/94494188_156755826.jpg,coral_mimic,relative,Nerodia,animal,False,False,False
-photos/coral_mimic/relative/Nerodia/241977239_431330209.jpg,coral_mimic,relative,Nerodia,animal,True,True,True
+photos/coral_mimic/relative/Nerodia/241977239_431330209.jpg,coral_mimic,relative,Nerodia,animal,False,False,False
 photos/coral_mimic/relative/Nerodia/186795346_326338871.jpg,coral_mimic,relative,Nerodia,animal,False,False,False
 photos/coral_mimic/relative/Nerodia/12431244_17927106.jpg,coral_mimic,relative,Nerodia,animal,False,False,False
 photos/coral_mimic/relative/Nerodia/68814692_111520239.jpg,coral_mimic,relative,Nerodia,animal,False,False,False
@@ -1121,39 +1121,39 @@ photos/coral_mimic/relative/Nerodia/203198413_358979336.jpg,coral_mimic,relative
 photos/coral_mimic/relative/Nerodia/17480652_26585815.jpg,coral_mimic,relative,Nerodia,animal,False,False,False
 photos/coral_mimic/relative/Lampropeltis_getula/44688881_70851268.jpg,coral_mimic,relative,Lampropeltis getula,animal,False,False,False
 photos/coral_mimic/relative/Lampropeltis_getula/18964670_29074266.jpg,coral_mimic,relative,Lampropeltis getula,animal,False,False,False
-photos/coral_mimic/relative/Lampropeltis_getula/166735395_288764689.jpg,coral_mimic,relative,Lampropeltis getula,animal,True,True,True
+photos/coral_mimic/relative/Lampropeltis_getula/166735395_288764689.jpg,coral_mimic,relative,Lampropeltis getula,animal,False,False,False
 photos/coral_mimic/relative/Lampropeltis_getula/311074215_561506830.jpg,coral_mimic,relative,Lampropeltis getula,animal,True,True,True
 photos/coral_mimic/relative/Lampropeltis_getula/77714904_127122646.jpg,coral_mimic,relative,Lampropeltis getula,animal,False,False,False
 photos/coral_mimic/relative/Lampropeltis_getula/28416471_44297569.jpg,coral_mimic,relative,Lampropeltis getula,animal,False,False,False
 photos/coral_mimic/relative/Lampropeltis_getula/67632303_109318310.jpg,coral_mimic,relative,Lampropeltis getula,animal,False,False,False
-photos/coral_mimic/relative/Lampropeltis_getula/346711606_632045787.jpg,coral_mimic,relative,Lampropeltis getula,animal,True,False,True
+photos/coral_mimic/relative/Lampropeltis_getula/346711606_632045787.jpg,coral_mimic,relative,Lampropeltis getula,animal,False,False,False
 photos/coral_mimic/relative/Lampropeltis_getula/13404188_19662035.jpg,coral_mimic,relative,Lampropeltis getula,animal,False,False,False
 photos/coral_mimic/relative/Lampropeltis_getula/27272558_42415278.jpg,coral_mimic,relative,Lampropeltis getula,animal,False,False,False
 photos/coral_mimic/relative/Lampropeltis_getula/78310562_128144247.jpg,coral_mimic,relative,Lampropeltis getula,animal,False,False,False
 photos/coral_mimic/relative/Lampropeltis_getula/279650122_502196018.jpg,coral_mimic,relative,Lampropeltis getula,animal,False,False,False
 photos/coral_mimic/relative/Lampropeltis_getula/113913726_192395603.jpg,coral_mimic,relative,Lampropeltis getula,animal,False,False,False
 photos/coral_mimic/relative/Lampropeltis_getula/122611982_207615608.jpg,coral_mimic,relative,Lampropeltis getula,animal,False,False,False
-photos/coral_mimic/relative/Lampropeltis_getula/46962_75583.jpg,coral_mimic,relative,Lampropeltis getula,animal,True,True,True
-photos/coral_mimic/relative/Lampropeltis_getula/24633062_38088672.jpg,coral_mimic,relative,Lampropeltis getula,animal,True,True,True
-photos/coral_mimic/relative/Lampropeltis_getula/5801903_7211215.jpg,coral_mimic,relative,Lampropeltis getula,animal,True,True,True
-photos/coral_mimic/relative/Lampropeltis_getula/285704772_513545327.jpg,coral_mimic,relative,Lampropeltis getula,animal,True,True,False
+photos/coral_mimic/relative/Lampropeltis_getula/46962_75583.jpg,coral_mimic,relative,Lampropeltis getula,animal,False,False,False
+photos/coral_mimic/relative/Lampropeltis_getula/24633062_38088672.jpg,coral_mimic,relative,Lampropeltis getula,animal,False,False,False
+photos/coral_mimic/relative/Lampropeltis_getula/5801903_7211215.jpg,coral_mimic,relative,Lampropeltis getula,animal,False,False,False
+photos/coral_mimic/relative/Lampropeltis_getula/285704772_513545327.jpg,coral_mimic,relative,Lampropeltis getula,animal,False,False,False
 photos/coral_mimic/relative/Lampropeltis_getula/5482048_6751611.jpg,coral_mimic,relative,Lampropeltis getula,animal,True,True,True
-photos/coral_mimic/relative/Lampropeltis_getula/226731735_402145113.jpg,coral_mimic,relative,Lampropeltis getula,animal,True,True,True
-photos/coral_mimic/relative/Lampropeltis_getula/48306033_76641035.jpg,coral_mimic,relative,Lampropeltis getula,animal,True,True,True
+photos/coral_mimic/relative/Lampropeltis_getula/226731735_402145113.jpg,coral_mimic,relative,Lampropeltis getula,animal,False,False,False
+photos/coral_mimic/relative/Lampropeltis_getula/48306033_76641035.jpg,coral_mimic,relative,Lampropeltis getula,animal,False,False,False
 photos/coral_mimic/relative/Lampropeltis_getula/89586099_147955607.jpg,coral_mimic,relative,Lampropeltis getula,animal,False,False,False
 photos/coral_mimic/relative/Lampropeltis_getula/68440254_110819033.jpg,coral_mimic,relative,Lampropeltis getula,animal,True,True,True
 photos/coral_mimic/relative/Lampropeltis_getula/225136215_399119664.jpg,coral_mimic,relative,Lampropeltis getula,animal,False,False,False
 photos/coral_mimic/relative/Lampropeltis_getula/405561944_744955457.jpg,coral_mimic,relative,Lampropeltis getula,animal,False,False,False
-photos/coral_mimic/relative/Lampropeltis_getula/3805252_4445548.jpg,coral_mimic,relative,Lampropeltis getula,animal,True,True,True
-photos/coral_mimic/relative/Lampropeltis_getula/154828149_267562659.jpg,coral_mimic,relative,Lampropeltis getula,animal,True,True,True
+photos/coral_mimic/relative/Lampropeltis_getula/3805252_4445548.jpg,coral_mimic,relative,Lampropeltis getula,animal,False,False,False
+photos/coral_mimic/relative/Lampropeltis_getula/154828149_267562659.jpg,coral_mimic,relative,Lampropeltis getula,animal,False,False,False
 photos/coral_mimic/relative/Lampropeltis_getula/185377495_323750675.jpg,coral_mimic,relative,Lampropeltis getula,animal,True,True,True
-photos/coral_mimic/relative/Lampropeltis_getula/132902734_226298193.jpg,coral_mimic,relative,Lampropeltis getula,animal,True,True,True
+photos/coral_mimic/relative/Lampropeltis_getula/132902734_226298193.jpg,coral_mimic,relative,Lampropeltis getula,animal,False,False,False
 photos/coral_mimic/relative/Lampropeltis_getula/148623403_255978772.jpg,coral_mimic,relative,Lampropeltis getula,animal,False,False,False
 photos/coral_mimic/relative/Lampropeltis_getula/78499574_128472849.jpg,coral_mimic,relative,Lampropeltis getula,animal,False,False,False
-photos/coral_mimic/relative/Lampropeltis_getula/216894367_383631360.jpg,coral_mimic,relative,Lampropeltis getula,animal,True,True,True
-photos/coral_mimic/relative/Lampropeltis_getula/30439834_48258646.jpg,coral_mimic,relative,Lampropeltis getula,animal,True,True,True
+photos/coral_mimic/relative/Lampropeltis_getula/216894367_383631360.jpg,coral_mimic,relative,Lampropeltis getula,animal,False,False,False
+photos/coral_mimic/relative/Lampropeltis_getula/30439834_48258646.jpg,coral_mimic,relative,Lampropeltis getula,animal,False,False,False
 photos/coral_mimic/relative/Lampropeltis_getula/347703554_634014605.jpg,coral_mimic,relative,Lampropeltis getula,animal,False,False,False
-photos/coral_mimic/relative/Lampropeltis_getula/221244450_391799368.jpg,coral_mimic,relative,Lampropeltis getula,animal,True,True,False
+photos/coral_mimic/relative/Lampropeltis_getula/221244450_391799368.jpg,coral_mimic,relative,Lampropeltis getula,animal,False,False,False
 photos/coral_mimic/relative/Lampropeltis_getula/209396392_370558732.jpg,coral_mimic,relative,Lampropeltis getula,animal,False,False,False
 photos/coral_mimic/relative/Lampropeltis_getula/29145484_45474109.jpg,coral_mimic,relative,Lampropeltis getula,animal,False,False,False
 photos/coral_mimic/relative/Lampropeltis_getula/234958944_417770224.jpg,coral_mimic,relative,Lampropeltis getula,animal,False,False,False
@@ -1168,7 +1168,7 @@ photos/coral_mimic/target/Micrurus_fulvius/87294260_143896688.jpg,coral_mimic,ta
 photos/coral_mimic/target/Micrurus_fulvius/417735962_769530619.jpg,coral_mimic,target,Micrurus fulvius,animal,True,True,True
 photos/coral_mimic/target/Micrurus_fulvius/240162181_427831423.jpg,coral_mimic,target,Micrurus fulvius,animal,True,True,True
 photos/coral_mimic/target/Micrurus_fulvius/151480955_261396816.jpg,coral_mimic,target,Micrurus fulvius,animal,True,True,True
-photos/coral_mimic/target/Micrurus_fulvius/262136459_471021778.jpg,coral_mimic,target,Micrurus fulvius,animal,True,True,True
+photos/coral_mimic/target/Micrurus_fulvius/262136459_471021778.jpg,coral_mimic,target,Micrurus fulvius,animal,True,False,True
 photos/coral_mimic/target/Micrurus_fulvius/108433252_182564459.jpg,coral_mimic,target,Micrurus fulvius,animal,True,True,True
 photos/coral_mimic/target/Micrurus_fulvius/265582815_477064612.jpg,coral_mimic,target,Micrurus fulvius,animal,True,True,True
 photos/coral_mimic/target/Micrurus_fulvius/109187023_183978474.jpg,coral_mimic,target,Micrurus fulvius,animal,True,True,True
@@ -1184,7 +1184,7 @@ photos/coral_mimic/target/Micrurus_fulvius/52958791_84213357.jpg,coral_mimic,tar
 photos/coral_mimic/target/Micrurus_fulvius/91586730_151520623.jpg,coral_mimic,target,Micrurus fulvius,animal,True,True,True
 photos/coral_mimic/target/Micrurus_fulvius/281253579_505216651.jpg,coral_mimic,target,Micrurus fulvius,animal,True,True,True
 photos/coral_mimic/target/Micrurus_fulvius/308488508_556555396.jpg,coral_mimic,target,Micrurus fulvius,animal,True,True,True
-photos/coral_mimic/target/Micrurus_fulvius/153636611_265379737.jpg,coral_mimic,target,Micrurus fulvius,animal,False,False,False
+photos/coral_mimic/target/Micrurus_fulvius/153636611_265379737.jpg,coral_mimic,target,Micrurus fulvius,animal,True,True,True
 photos/coral_mimic/target/Micrurus_fulvius/133426148_227269836.jpg,coral_mimic,target,Micrurus fulvius,animal,True,True,True
 photos/coral_mimic/target/Micrurus_fulvius/154976060_267833932.jpg,coral_mimic,target,Micrurus fulvius,animal,True,True,True
 photos/coral_mimic/target/Micrurus_fulvius/265482478_476869307.jpg,coral_mimic,target,Micrurus fulvius,animal,True,True,True
@@ -1195,7 +1195,7 @@ photos/coral_mimic/target/Micrurus_fulvius/157217769_271861350.jpg,coral_mimic,t
 photos/coral_mimic/target/Micrurus_fulvius/172991434_300377415.jpg,coral_mimic,target,Micrurus fulvius,animal,True,True,True
 photos/coral_mimic/target/Micrurus_fulvius/227080826_402804698.jpg,coral_mimic,target,Micrurus fulvius,animal,True,True,True
 photos/coral_mimic/target/Micrurus_fulvius/405302588_744435536.jpg,coral_mimic,target,Micrurus fulvius,animal,True,True,True
-photos/coral_mimic/target/Micrurus_fulvius/170274330_295305244.jpg,coral_mimic,target,Micrurus fulvius,animal,False,False,True
+photos/coral_mimic/target/Micrurus_fulvius/170274330_295305244.jpg,coral_mimic,target,Micrurus fulvius,animal,True,True,True
 photos/coral_mimic/target/Micrurus_fulvius/295398967_531784836.jpg,coral_mimic,target,Micrurus fulvius,animal,True,True,True
 photos/coral_mimic/target/Micrurus_fulvius/71074219_115656556.jpg,coral_mimic,target,Micrurus fulvius,animal,True,True,True
 photos/coral_mimic/target/Micrurus_fulvius/342897554_624509813.jpg,coral_mimic,target,Micrurus fulvius,animal,True,True,True
@@ -1310,17 +1310,17 @@ photos/coral_mimic/target/Micrurus_nigrocinctus/38018568_60361716.jpg,coral_mimi
 photos/coral_mimic/target/Micrurus_nigrocinctus/165503878_286495481.jpg,coral_mimic,target,Micrurus nigrocinctus,animal,True,True,True
 photos/coral_mimic/target/Micrurus_nigrocinctus/104588838_175282638.jpg,coral_mimic,target,Micrurus nigrocinctus,animal,True,True,True
 photos/coral_mimic/target/Micrurus_nigrocinctus/65819834_106003730.jpg,coral_mimic,target,Micrurus nigrocinctus,animal,True,True,True
-photos/bee_hoverfly/mimic/Eristalis/67663618_109377823.jpg,bee_hoverfly,mimic,Eristalis,animal,True,True,True
+photos/bee_hoverfly/mimic/Eristalis/67663618_109377823.jpg,bee_hoverfly,mimic,Eristalis,animal,False,True,False
 photos/bee_hoverfly/mimic/Eristalis/138428533_236598254.jpg,bee_hoverfly,mimic,Eristalis,animal,False,False,False
 photos/bee_hoverfly/mimic/Eristalis/93933208_155748933.jpg,bee_hoverfly,mimic,Eristalis,animal,True,True,True
 photos/bee_hoverfly/mimic/Eristalis/347743833_634097666.jpg,bee_hoverfly,mimic,Eristalis,animal,True,True,True
 photos/bee_hoverfly/mimic/Eristalis/7106436_9136669.jpg,bee_hoverfly,mimic,Eristalis,animal,True,True,True
 photos/bee_hoverfly/mimic/Eristalis/28139726_43840245.jpg,bee_hoverfly,mimic,Eristalis,animal,True,True,True
-photos/bee_hoverfly/mimic/Eristalis/287375252_516685921.jpg,bee_hoverfly,mimic,Eristalis,animal,True,True,True
+photos/bee_hoverfly/mimic/Eristalis/287375252_516685921.jpg,bee_hoverfly,mimic,Eristalis,animal,False,True,False
 photos/bee_hoverfly/mimic/Eristalis/76241858_124717895.jpg,bee_hoverfly,mimic,Eristalis,animal,False,False,False
 photos/bee_hoverfly/mimic/Eristalis/82268492_135007745.jpg,bee_hoverfly,mimic,Eristalis,animal,True,True,True
 photos/bee_hoverfly/mimic/Eristalis/97524013_162208197.jpg,bee_hoverfly,mimic,Eristalis,animal,False,False,False
-photos/bee_hoverfly/mimic/Eristalis/202822765_358259408.jpg,bee_hoverfly,mimic,Eristalis,animal,True,True,True
+photos/bee_hoverfly/mimic/Eristalis/202822765_358259408.jpg,bee_hoverfly,mimic,Eristalis,animal,False,False,False
 photos/bee_hoverfly/mimic/Eristalis/241342232_430102840.jpg,bee_hoverfly,mimic,Eristalis,animal,True,True,True
 photos/bee_hoverfly/mimic/Eristalis/134790712_229812089.jpg,bee_hoverfly,mimic,Eristalis,animal,True,True,True
 photos/bee_hoverfly/mimic/Eristalis/31687767_49618429.jpg,bee_hoverfly,mimic,Eristalis,animal,True,True,True
@@ -1330,10 +1330,10 @@ photos/bee_hoverfly/mimic/Volucella_bombylans/52567848_83574368.jpg,bee_hoverfly
 photos/bee_hoverfly/mimic/Volucella_bombylans/97553951_162258650.jpg,bee_hoverfly,mimic,Volucella bombylans,animal,True,True,True
 photos/bee_hoverfly/mimic/Volucella_bombylans/386959140_708537642.jpg,bee_hoverfly,mimic,Volucella bombylans,animal,True,True,True
 photos/bee_hoverfly/mimic/Volucella_bombylans/177945606_309560300.jpg,bee_hoverfly,mimic,Volucella bombylans,animal,True,False,True
-photos/bee_hoverfly/mimic/Volucella_bombylans/117348944_198142320.jpg,bee_hoverfly,mimic,Volucella bombylans,animal,True,False,True
+photos/bee_hoverfly/mimic/Volucella_bombylans/117348944_198142320.jpg,bee_hoverfly,mimic,Volucella bombylans,animal,False,False,True
 photos/bee_hoverfly/mimic/Volucella_bombylans/122863993_208070589.jpg,bee_hoverfly,mimic,Volucella bombylans,animal,False,False,False
 photos/bee_hoverfly/mimic/Volucella_bombylans/271782713_488904881.jpg,bee_hoverfly,mimic,Volucella bombylans,animal,True,True,True
-photos/bee_hoverfly/mimic/Volucella_bombylans/173242788_300832688.jpg,bee_hoverfly,mimic,Volucella bombylans,animal,True,True,True
+photos/bee_hoverfly/mimic/Volucella_bombylans/173242788_300832688.jpg,bee_hoverfly,mimic,Volucella bombylans,animal,True,False,True
 photos/bee_hoverfly/mimic/Volucella_bombylans/50448030_80102200.jpg,bee_hoverfly,mimic,Volucella bombylans,animal,True,False,True
 photos/bee_hoverfly/mimic/Volucella_bombylans/183465702_320088200.jpg,bee_hoverfly,mimic,Volucella bombylans,animal,True,True,True
 photos/bee_hoverfly/mimic/Volucella_bombylans/189280607_331528556.jpg,bee_hoverfly,mimic,Volucella bombylans,animal,False,False,False
@@ -1344,23 +1344,23 @@ photos/bee_hoverfly/mimic/Merodon_equestris/167605791_290364883.jpg,bee_hoverfly
 photos/bee_hoverfly/mimic/Merodon_equestris/164838106_285258410.jpg,bee_hoverfly,mimic,Merodon equestris,animal,True,True,True
 photos/bee_hoverfly/mimic/Merodon_equestris/165151817_285844347.jpg,bee_hoverfly,mimic,Merodon equestris,animal,True,False,True
 photos/bee_hoverfly/mimic/Merodon_equestris/172033152_298528366.jpg,bee_hoverfly,mimic,Merodon equestris,animal,True,True,True
-photos/bee_hoverfly/mimic/Merodon_equestris/165941911_287306171.jpg,bee_hoverfly,mimic,Merodon equestris,animal,True,False,True
-photos/bee_hoverfly/mimic/Merodon_equestris/167143814_289515570.jpg,bee_hoverfly,mimic,Merodon equestris,animal,True,False,True
-photos/bee_hoverfly/mimic/Merodon_equestris/276943564_497299413.jpg,bee_hoverfly,mimic,Merodon equestris,animal,True,False,True
+photos/bee_hoverfly/mimic/Merodon_equestris/165941911_287306171.jpg,bee_hoverfly,mimic,Merodon equestris,animal,True,True,True
+photos/bee_hoverfly/mimic/Merodon_equestris/167143814_289515570.jpg,bee_hoverfly,mimic,Merodon equestris,animal,False,False,False
+photos/bee_hoverfly/mimic/Merodon_equestris/276943564_497299413.jpg,bee_hoverfly,mimic,Merodon equestris,animal,False,False,False
 photos/bee_hoverfly/mimic/Merodon_equestris/168937364_292827936.jpg,bee_hoverfly,mimic,Merodon equestris,animal,False,False,False
 photos/bee_hoverfly/mimic/Merodon_equestris/364053182_664575376.jpg,bee_hoverfly,mimic,Merodon equestris,animal,True,False,True
 photos/bee_hoverfly/mimic/Merodon_equestris/367077919_670327380.jpg,bee_hoverfly,mimic,Merodon equestris,animal,False,False,False
 photos/bee_hoverfly/mimic/Merodon_equestris/82168525_134838487.jpg,bee_hoverfly,mimic,Merodon equestris,animal,False,False,False
 photos/bee_hoverfly/mimic/Merodon_equestris/85175673_140103752.jpg,bee_hoverfly,mimic,Merodon equestris,animal,True,False,True
-photos/bee_hoverfly/mimic/Merodon_equestris/89313351_147472128.jpg,bee_hoverfly,mimic,Merodon equestris,animal,True,True,True
+photos/bee_hoverfly/mimic/Merodon_equestris/89313351_147472128.jpg,bee_hoverfly,mimic,Merodon equestris,animal,True,False,True
 photos/bee_hoverfly/mimic/Merodon_equestris/278371546_499838148.jpg,bee_hoverfly,mimic,Merodon equestris,animal,True,True,True
 photos/bee_hoverfly/mimic/Merodon_equestris/279187274_501331361.jpg,bee_hoverfly,mimic,Merodon equestris,animal,True,True,True
 photos/bee_hoverfly/mimic/Criorhina/340893157_620443853.jpg,bee_hoverfly,mimic,Criorhina,animal,False,False,False
-photos/bee_hoverfly/mimic/Criorhina/150507976_259538794.jpg,bee_hoverfly,mimic,Criorhina,animal,True,False,True
+photos/bee_hoverfly/mimic/Criorhina/150507976_259538794.jpg,bee_hoverfly,mimic,Criorhina,animal,False,False,False
 photos/bee_hoverfly/mimic/Criorhina/118496141_200215103.jpg,bee_hoverfly,mimic,Criorhina,animal,False,False,False
 photos/bee_hoverfly/mimic/Criorhina/118492746_200208966.jpg,bee_hoverfly,mimic,Criorhina,animal,False,False,False
-photos/bee_hoverfly/mimic/Criorhina/75234071_123033684.jpg,bee_hoverfly,mimic,Criorhina,animal,True,False,True
-photos/bee_hoverfly/mimic/Criorhina/347115560_632848987.jpg,bee_hoverfly,mimic,Criorhina,animal,True,False,True
+photos/bee_hoverfly/mimic/Criorhina/75234071_123033684.jpg,bee_hoverfly,mimic,Criorhina,animal,False,False,False
+photos/bee_hoverfly/mimic/Criorhina/347115560_632848987.jpg,bee_hoverfly,mimic,Criorhina,animal,False,False,False
 photos/bee_hoverfly/mimic/Criorhina/41370831_65624789.jpg,bee_hoverfly,mimic,Criorhina,animal,True,True,True
 photos/bee_hoverfly/mimic/Criorhina/106939005_179756261.jpg,bee_hoverfly,mimic,Criorhina,animal,False,False,False
 photos/bee_hoverfly/mimic/Criorhina/183531939_320206297.jpg,bee_hoverfly,mimic,Criorhina,animal,True,False,True
@@ -1386,7 +1386,7 @@ photos/bee_hoverfly/relative/Musca/181716754_316694658.jpg,bee_hoverfly,relative
 photos/bee_hoverfly/relative/Musca/165816472_287072210.jpg,bee_hoverfly,relative,Musca,animal,False,False,False
 photos/bee_hoverfly/relative/Musca/177216446_308187864.jpg,bee_hoverfly,relative,Musca,animal,False,False,False
 photos/bee_hoverfly/relative/Musca/285895928_513916488.jpg,bee_hoverfly,relative,Musca,animal,False,False,False
-photos/bee_hoverfly/relative/Musca/274927690_494116997.jpg,bee_hoverfly,relative,Musca,animal,True,True,True
+photos/bee_hoverfly/relative/Musca/274927690_494116997.jpg,bee_hoverfly,relative,Musca,animal,True,False,True
 photos/bee_hoverfly/relative/Musca/15430327_23136374.jpg,bee_hoverfly,relative,Musca,animal,False,False,False
 photos/bee_hoverfly/relative/Musca/16027608_24007446.jpg,bee_hoverfly,relative,Musca,animal,False,False,False
 photos/bee_hoverfly/relative/Musca/16064720_24053387.jpg,bee_hoverfly,relative,Musca,animal,False,False,False
@@ -1413,7 +1413,7 @@ photos/bee_hoverfly/relative/Lucilia/99947458_166729684.jpg,bee_hoverfly,relativ
 photos/bee_hoverfly/relative/Calliphora/364549338_665512243.jpg,bee_hoverfly,relative,Calliphora,animal,False,False,False
 photos/bee_hoverfly/relative/Calliphora/41377822_65634751.jpg,bee_hoverfly,relative,Calliphora,animal,False,False,False
 photos/bee_hoverfly/relative/Calliphora/68593937_111111335.jpg,bee_hoverfly,relative,Calliphora,animal,False,False,False
-photos/bee_hoverfly/relative/Calliphora/93436165_154862986.jpg,bee_hoverfly,relative,Calliphora,animal,False,True,False
+photos/bee_hoverfly/relative/Calliphora/93436165_154862986.jpg,bee_hoverfly,relative,Calliphora,animal,False,False,False
 photos/bee_hoverfly/relative/Calliphora/233904226_415750016.jpg,bee_hoverfly,relative,Calliphora,animal,False,False,False
 photos/bee_hoverfly/relative/Calliphora/52870052_84066618.jpg,bee_hoverfly,relative,Calliphora,animal,False,False,False
 photos/bee_hoverfly/relative/Calliphora/121637615_205845596.jpg,bee_hoverfly,relative,Calliphora,animal,False,False,False
@@ -1451,7 +1451,7 @@ photos/bee_hoverfly/relative/Sarcophaga/45144634_71575790.jpg,bee_hoverfly,relat
 photos/bee_hoverfly/relative/Sarcophaga/51925388_82522839.jpg,bee_hoverfly,relative,Sarcophaga,animal,False,False,False
 photos/bee_hoverfly/relative/Sarcophaga/6102512_7634452.jpg,bee_hoverfly,relative,Sarcophaga,animal,False,False,False
 photos/bee_hoverfly/target/Apis_mellifera/209027648_369887302.jpg,bee_hoverfly,target,Apis mellifera,animal,True,True,True
-photos/bee_hoverfly/target/Apis_mellifera/127974816_217330030.jpg,bee_hoverfly,target,Apis mellifera,animal,True,False,True
+photos/bee_hoverfly/target/Apis_mellifera/127974816_217330030.jpg,bee_hoverfly,target,Apis mellifera,animal,True,True,True
 photos/bee_hoverfly/target/Apis_mellifera/137662597_235151060.jpg,bee_hoverfly,target,Apis mellifera,animal,True,True,True
 photos/bee_hoverfly/target/Apis_mellifera/119641320_202271387.jpg,bee_hoverfly,target,Apis mellifera,animal,True,True,True
 photos/bee_hoverfly/target/Apis_mellifera/347831201_634269700.jpg,bee_hoverfly,target,Apis mellifera,animal,True,True,True
@@ -1469,7 +1469,7 @@ photos/bee_hoverfly/target/Apis_mellifera/302358798_544908933.jpg,bee_hoverfly,t
 photos/bee_hoverfly/target/Apis_mellifera/360980818_658743014.jpg,bee_hoverfly,target,Apis mellifera,animal,True,True,True
 photos/bee_hoverfly/target/Apis_mellifera/328125839_594510125.jpg,bee_hoverfly,target,Apis mellifera,animal,True,True,True
 photos/bee_hoverfly/target/Apis_mellifera/27871831_43409415.jpg,bee_hoverfly,target,Apis mellifera,animal,True,True,True
-photos/bee_hoverfly/target/Apis_mellifera/29131551_45451005.jpg,bee_hoverfly,target,Apis mellifera,animal,True,True,True
+photos/bee_hoverfly/target/Apis_mellifera/29131551_45451005.jpg,bee_hoverfly,target,Apis mellifera,animal,True,True,False
 photos/bee_hoverfly/target/Bombus/11402641_16255822.jpg,bee_hoverfly,target,Bombus,animal,True,True,True
 photos/bee_hoverfly/target/Bombus/95918022_159292231.jpg,bee_hoverfly,target,Bombus,animal,True,True,True
 photos/bee_hoverfly/target/Bombus/125085320_212088894.jpg,bee_hoverfly,target,Bombus,animal,True,True,True
@@ -1515,7 +1515,7 @@ photos/bee_hoverfly/target/Andrena/143986116_247035826.jpg,bee_hoverfly,target,A
 photos/bee_hoverfly/target/Andrena/72458388_118138044.jpg,bee_hoverfly,target,Andrena,animal,True,True,True
 photos/bee_hoverfly/target/Andrena/218764830_387145585.jpg,bee_hoverfly,target,Andrena,animal,True,True,True
 photos/bee_hoverfly/target/Andrena/189457925_331899674.jpg,bee_hoverfly,target,Andrena,animal,True,True,True
-photos/bee_hoverfly/target/Andrena/401636416_737191773.jpg,bee_hoverfly,target,Andrena,animal,False,False,False
+photos/bee_hoverfly/target/Andrena/401636416_737191773.jpg,bee_hoverfly,target,Andrena,animal,True,True,True
 photos/bee_hoverfly/target/Andrena/76653055_125372881.jpg,bee_hoverfly,target,Andrena,animal,True,True,True
 photos/bee_hoverfly/target/Andrena/1345296_1664230.jpg,bee_hoverfly,target,Andrena,animal,True,True,True
 photos/bee_hoverfly/target/Andrena/186192303_325329823.jpg,bee_hoverfly,target,Andrena,animal,True,True,True
@@ -1533,43 +1533,43 @@ photos/bee_hoverfly/target/Andrena/110201048_185861758.jpg,bee_hoverfly,target,A
 photos/bee_robberfly/mimic/Laphria/28153611_43867779.jpg,bee_robberfly,mimic,Laphria,animal,True,True,True
 photos/bee_robberfly/mimic/Laphria/50217013_79742725.jpg,bee_robberfly,mimic,Laphria,animal,True,True,True
 photos/bee_robberfly/mimic/Laphria/24651545_38141942.jpg,bee_robberfly,mimic,Laphria,animal,False,False,False
-photos/bee_robberfly/mimic/Laphria/293574498_528396036.jpg,bee_robberfly,mimic,Laphria,animal,True,False,True
+photos/bee_robberfly/mimic/Laphria/293574498_528396036.jpg,bee_robberfly,mimic,Laphria,animal,True,True,True
 photos/bee_robberfly/mimic/Laphria/300200976_540863531.jpg,bee_robberfly,mimic,Laphria,animal,False,False,False
 photos/bee_robberfly/mimic/Laphria/81479242_133640595.jpg,bee_robberfly,mimic,Laphria,animal,False,False,False
-photos/bee_robberfly/mimic/Laphria/28541516_44499909.jpg,bee_robberfly,mimic,Laphria,animal,True,False,True
-photos/bee_robberfly/mimic/Laphria/126195807_214095755.jpg,bee_robberfly,mimic,Laphria,animal,True,False,True
-photos/bee_robberfly/mimic/Laphria/90592709_149738886.jpg,bee_robberfly,mimic,Laphria,animal,False,True,False
+photos/bee_robberfly/mimic/Laphria/28541516_44499909.jpg,bee_robberfly,mimic,Laphria,animal,True,True,True
+photos/bee_robberfly/mimic/Laphria/126195807_214095755.jpg,bee_robberfly,mimic,Laphria,animal,False,False,False
+photos/bee_robberfly/mimic/Laphria/90592709_149738886.jpg,bee_robberfly,mimic,Laphria,animal,False,False,False
 photos/bee_robberfly/mimic/Laphria/175918853_305782465.jpg,bee_robberfly,mimic,Laphria,animal,False,False,False
 photos/bee_robberfly/mimic/Laphria/28057209_43711293.jpg,bee_robberfly,mimic,Laphria,animal,True,True,True
 photos/bee_robberfly/mimic/Laphria/279350379_501624470.jpg,bee_robberfly,mimic,Laphria,animal,True,False,True
 photos/bee_robberfly/mimic/Laphria/154531713_267022763.jpg,bee_robberfly,mimic,Laphria,animal,True,False,True
-photos/bee_robberfly/mimic/Laphria/206081778_364461291.jpg,bee_robberfly,mimic,Laphria,animal,True,True,True
+photos/bee_robberfly/mimic/Laphria/206081778_364461291.jpg,bee_robberfly,mimic,Laphria,animal,False,False,False
 photos/bee_robberfly/mimic/Laphria/129996740_220999596.jpg,bee_robberfly,mimic,Laphria,animal,False,False,False
 photos/bee_robberfly/mimic/Laphria/51582316_81964334.jpg,bee_robberfly,mimic,Laphria,animal,True,False,True
 photos/bee_robberfly/mimic/Laphria/169293904_293487575.jpg,bee_robberfly,mimic,Laphria,animal,False,False,False
 photos/bee_robberfly/mimic/Laphria/343724644_626183540.jpg,bee_robberfly,mimic,Laphria,animal,True,False,True
 photos/bee_robberfly/mimic/Laphria/358042113_653098916.jpg,bee_robberfly,mimic,Laphria,animal,False,False,False
 photos/bee_robberfly/mimic/Laphria/49036810_77833495.jpg,bee_robberfly,mimic,Laphria,animal,True,True,True
-photos/bee_robberfly/mimic/Laphria/81973380_134495206.jpg,bee_robberfly,mimic,Laphria,animal,True,True,True
-photos/bee_robberfly/mimic/Laphria/294833594_530721588.jpg,bee_robberfly,mimic,Laphria,animal,True,False,True
+photos/bee_robberfly/mimic/Laphria/81973380_134495206.jpg,bee_robberfly,mimic,Laphria,animal,True,False,True
+photos/bee_robberfly/mimic/Laphria/294833594_530721588.jpg,bee_robberfly,mimic,Laphria,animal,False,False,True
 photos/bee_robberfly/mimic/Laphria/14403931_21425152.jpg,bee_robberfly,mimic,Laphria,animal,False,False,False
 photos/bee_robberfly/mimic/Laphria/104721954_175530671.jpg,bee_robberfly,mimic,Laphria,animal,False,False,False
 photos/bee_robberfly/mimic/Laphria/143692514_246475438.jpg,bee_robberfly,mimic,Laphria,animal,False,False,False
 photos/bee_robberfly/mimic/Laphria/89505281_147811048.jpg,bee_robberfly,mimic,Laphria,animal,False,False,False
 photos/bee_robberfly/mimic/Laphria/27067550_42075654.jpg,bee_robberfly,mimic,Laphria,animal,True,False,True
 photos/bee_robberfly/mimic/Laphria/28309032_44118691.jpg,bee_robberfly,mimic,Laphria,animal,True,True,True
-photos/bee_robberfly/mimic/Laphria/296098989_533121550.jpg,bee_robberfly,mimic,Laphria,animal,True,True,True
-photos/bee_robberfly/mimic/Laphria/282776737_508066587.jpg,bee_robberfly,mimic,Laphria,animal,True,True,True
+photos/bee_robberfly/mimic/Laphria/296098989_533121550.jpg,bee_robberfly,mimic,Laphria,animal,True,False,True
+photos/bee_robberfly/mimic/Laphria/282776737_508066587.jpg,bee_robberfly,mimic,Laphria,animal,False,False,False
 photos/bee_robberfly/mimic/Laphria/215795840_381568112.jpg,bee_robberfly,mimic,Laphria,animal,False,False,False
 photos/bee_robberfly/mimic/Laphria/320906853_580285806.jpg,bee_robberfly,mimic,Laphria,animal,True,True,True
-photos/bee_robberfly/mimic/Laphria/74207599_121256988.jpg,bee_robberfly,mimic,Laphria,animal,True,True,True
+photos/bee_robberfly/mimic/Laphria/74207599_121256988.jpg,bee_robberfly,mimic,Laphria,animal,True,False,True
 photos/bee_robberfly/mimic/Laphria/224479390_397858872.jpg,bee_robberfly,mimic,Laphria,animal,False,False,False
 photos/bee_robberfly/mimic/Laphria/283184772_508819709.jpg,bee_robberfly,mimic,Laphria,animal,False,False,False
 photos/bee_robberfly/mimic/Laphria/90592711_149739782.jpg,bee_robberfly,mimic,Laphria,animal,False,True,False
-photos/bee_robberfly/mimic/Laphria/124263323_210602784.jpg,bee_robberfly,mimic,Laphria,animal,True,False,True
-photos/bee_robberfly/mimic/Laphria/111711177_188612665.jpg,bee_robberfly,mimic,Laphria,animal,True,True,True
-photos/bee_robberfly/mimic/Laphria/119575306_202154341.jpg,bee_robberfly,mimic,Laphria,animal,True,True,True
-photos/bee_robberfly/mimic/Laphria/27066175_42073344.jpg,bee_robberfly,mimic,Laphria,animal,True,True,True
+photos/bee_robberfly/mimic/Laphria/124263323_210602784.jpg,bee_robberfly,mimic,Laphria,animal,False,False,False
+photos/bee_robberfly/mimic/Laphria/111711177_188612665.jpg,bee_robberfly,mimic,Laphria,animal,True,False,True
+photos/bee_robberfly/mimic/Laphria/119575306_202154341.jpg,bee_robberfly,mimic,Laphria,animal,True,False,True
+photos/bee_robberfly/mimic/Laphria/27066175_42073344.jpg,bee_robberfly,mimic,Laphria,animal,True,False,True
 photos/bee_robberfly/mimic/Laphria/300201125_540865060.jpg,bee_robberfly,mimic,Laphria,animal,True,False,True
 photos/bee_robberfly/mimic/Laphria/282806743_508126483.jpg,bee_robberfly,mimic,Laphria,animal,True,True,True
 photos/bee_robberfly/mimic/Laphria/106994155_179862547.jpg,bee_robberfly,mimic,Laphria,animal,False,False,False
@@ -1581,14 +1581,14 @@ photos/bee_robberfly/mimic/Laphria/53294089_84755482.jpg,bee_robberfly,mimic,Lap
 photos/bee_robberfly/mimic/Laphria/142374354_244072058.jpg,bee_robberfly,mimic,Laphria,animal,True,False,True
 photos/bee_robberfly/mimic/Laphria/6352261_8008943.jpg,bee_robberfly,mimic,Laphria,animal,True,False,True
 photos/bee_robberfly/mimic/Laphria/3280832_3792990.jpg,bee_robberfly,mimic,Laphria,animal,True,False,True
-photos/bee_robberfly/mimic/Laphria/3280878_3793076.jpg,bee_robberfly,mimic,Laphria,animal,True,False,True
-photos/bee_robberfly/mimic/Laphria/125700963_213193234.jpg,bee_robberfly,mimic,Laphria,animal,False,False,False
-photos/bee_robberfly/mimic/Laphria/27736563_43187155.jpg,bee_robberfly,mimic,Laphria,animal,True,True,True
+photos/bee_robberfly/mimic/Laphria/3280878_3793076.jpg,bee_robberfly,mimic,Laphria,animal,False,False,False
+photos/bee_robberfly/mimic/Laphria/125700963_213193234.jpg,bee_robberfly,mimic,Laphria,animal,True,False,True
+photos/bee_robberfly/mimic/Laphria/27736563_43187155.jpg,bee_robberfly,mimic,Laphria,animal,True,False,True
 photos/bee_robberfly/mimic/Laphria/373765704_683094457.jpg,bee_robberfly,mimic,Laphria,animal,True,False,True
-photos/bee_robberfly/mimic/Laphria/82744061_135830410.jpg,bee_robberfly,mimic,Laphria,animal,True,False,True
+photos/bee_robberfly/mimic/Laphria/82744061_135830410.jpg,bee_robberfly,mimic,Laphria,animal,False,False,False
 photos/bee_robberfly/mimic/Laphria/213829589_377911193.jpg,bee_robberfly,mimic,Laphria,animal,False,False,False
 photos/bee_robberfly/mimic/Laphria/10920844_15358018.jpg,bee_robberfly,mimic,Laphria,animal,False,False,False
-photos/bee_robberfly/mimic/Laphria/297999833_536732525.jpg,bee_robberfly,mimic,Laphria,animal,True,False,True
+photos/bee_robberfly/mimic/Laphria/297999833_536732525.jpg,bee_robberfly,mimic,Laphria,animal,False,False,False
 photos/bee_robberfly/mimic/Laphria/164308056_284272579.jpg,bee_robberfly,mimic,Laphria,animal,False,False,False
 photos/bee_robberfly/relative/Efferia/282455573_507459816.jpg,bee_robberfly,relative,Efferia,animal,False,False,False
 photos/bee_robberfly/relative/Efferia/379569669_694319448.jpg,bee_robberfly,relative,Efferia,animal,False,False,False
@@ -1633,20 +1633,20 @@ photos/bee_robberfly/relative/Promachus/150690046_259885964.jpg,bee_robberfly,re
 photos/bee_robberfly/relative/Diogmites/17725529_27047409.jpg,bee_robberfly,relative,Diogmites,animal,False,False,False
 photos/bee_robberfly/relative/Diogmites/309297955_558107161.jpg,bee_robberfly,relative,Diogmites,animal,False,False,False
 photos/bee_robberfly/relative/Diogmites/89543153_147880086.jpg,bee_robberfly,relative,Diogmites,animal,False,False,False
-photos/bee_robberfly/relative/Diogmites/175110559_304287881.jpg,bee_robberfly,relative,Diogmites,animal,False,True,False
+photos/bee_robberfly/relative/Diogmites/175110559_304287881.jpg,bee_robberfly,relative,Diogmites,animal,False,False,False
 photos/bee_robberfly/relative/Diogmites/385424015_705599942.jpg,bee_robberfly,relative,Diogmites,animal,False,False,False
-photos/bee_robberfly/relative/Diogmites/123045630_208406112.jpg,bee_robberfly,relative,Diogmites,animal,False,True,False
+photos/bee_robberfly/relative/Diogmites/123045630_208406112.jpg,bee_robberfly,relative,Diogmites,animal,False,False,False
 photos/bee_robberfly/relative/Diogmites/95063374_157771389.jpg,bee_robberfly,relative,Diogmites,animal,False,False,False
 photos/bee_robberfly/relative/Diogmites/231835514_411808873.jpg,bee_robberfly,relative,Diogmites,animal,False,False,False
 photos/bee_robberfly/relative/Diogmites/57696455_92054650.jpg,bee_robberfly,relative,Diogmites,animal,False,False,False
 photos/bee_robberfly/relative/Diogmites/181841070_316934624.jpg,bee_robberfly,relative,Diogmites,animal,False,False,False
 photos/bee_robberfly/relative/Diogmites/129277829_219674965.jpg,bee_robberfly,relative,Diogmites,animal,False,False,False
-photos/bee_robberfly/relative/Diogmites/85702884_141052034.jpg,bee_robberfly,relative,Diogmites,animal,False,True,False
+photos/bee_robberfly/relative/Diogmites/85702884_141052034.jpg,bee_robberfly,relative,Diogmites,animal,False,False,False
 photos/bee_robberfly/relative/Diogmites/307558957_554759820.jpg,bee_robberfly,relative,Diogmites,animal,False,False,False
 photos/bee_robberfly/relative/Diogmites/30406928_47506311.jpg,bee_robberfly,relative,Diogmites,animal,False,False,False
 photos/bee_robberfly/relative/Diogmites/169939828_294675487.jpg,bee_robberfly,relative,Diogmites,animal,False,False,False
 photos/bee_robberfly/relative/Diogmites/301924319_544090538.jpg,bee_robberfly,relative,Diogmites,animal,False,False,False
-photos/bee_robberfly/relative/Diogmites/181867699_316992116.jpg,bee_robberfly,relative,Diogmites,animal,False,False,False
+photos/bee_robberfly/relative/Diogmites/181867699_316992116.jpg,bee_robberfly,relative,Diogmites,animal,False,True,False
 photos/bee_robberfly/relative/Diogmites/133041666_226557715.jpg,bee_robberfly,relative,Diogmites,animal,False,False,False
 photos/bee_robberfly/relative/Diogmites/57696893_92055418.jpg,bee_robberfly,relative,Diogmites,animal,False,False,False
 photos/bee_robberfly/relative/Diogmites/322189006_582798552.jpg,bee_robberfly,relative,Diogmites,animal,True,True,True
@@ -1684,19 +1684,19 @@ photos/bee_robberfly/target/Apis_mellifera/79610041_130405755.jpg,bee_robberfly,
 photos/bee_robberfly/target/Apis_mellifera/210048206_371587522.jpg,bee_robberfly,target,Apis mellifera,animal,True,True,True
 photos/bee_robberfly/target/Apis_mellifera/89819113_148363607.jpg,bee_robberfly,target,Apis mellifera,animal,True,True,True
 photos/bee_robberfly/target/Apis_mellifera/287403713_516767625.jpg,bee_robberfly,target,Apis mellifera,animal,True,True,True
-photos/bee_robberfly/target/Apis_mellifera/261863850_470538386.jpg,bee_robberfly,target,Apis mellifera,animal,True,False,True
+photos/bee_robberfly/target/Apis_mellifera/261863850_470538386.jpg,bee_robberfly,target,Apis mellifera,animal,True,True,True
 photos/bee_robberfly/target/Apis_mellifera/351185212_640829647.jpg,bee_robberfly,target,Apis mellifera,animal,True,True,True
 photos/bee_robberfly/target/Apis_mellifera/52978539_84245114.jpg,bee_robberfly,target,Apis mellifera,animal,True,True,True
 photos/bee_robberfly/target/Apis_mellifera/387939554_710438829.jpg,bee_robberfly,target,Apis mellifera,animal,True,True,True
 photos/bee_robberfly/target/Apis_mellifera/56892672_90699258.jpg,bee_robberfly,target,Apis mellifera,animal,True,True,True
 photos/bee_robberfly/target/Apis_mellifera/132038023_224792894.jpg,bee_robberfly,target,Apis mellifera,animal,True,True,True
 photos/bee_robberfly/target/Bombus/214571887_379276287.jpg,bee_robberfly,target,Bombus,animal,True,False,True
-photos/bee_robberfly/target/Bombus/304387377_548730042.jpg,bee_robberfly,target,Bombus,animal,True,False,True
+photos/bee_robberfly/target/Bombus/304387377_548730042.jpg,bee_robberfly,target,Bombus,animal,True,True,True
 photos/bee_robberfly/target/Bombus/213452668_377230932.jpg,bee_robberfly,target,Bombus,animal,True,True,True
 photos/bee_robberfly/target/Bombus/106157549_13491801.jpg,bee_robberfly,target,Bombus,animal,True,True,True
 photos/bee_robberfly/target/Bombus/390517669_715461375.jpg,bee_robberfly,target,Bombus,animal,True,True,True
-photos/bee_robberfly/target/Bombus/38184500_60648454.jpg,bee_robberfly,target,Bombus,animal,True,True,True
-photos/bee_robberfly/target/Bombus/183657230_320446918.jpg,bee_robberfly,target,Bombus,animal,True,True,True
+photos/bee_robberfly/target/Bombus/38184500_60648454.jpg,bee_robberfly,target,Bombus,animal,True,False,True
+photos/bee_robberfly/target/Bombus/183657230_320446918.jpg,bee_robberfly,target,Bombus,animal,True,False,True
 photos/bee_robberfly/target/Bombus/26112734_40517141.jpg,bee_robberfly,target,Bombus,animal,True,True,True
 photos/bee_robberfly/target/Bombus/170538672_295798098.jpg,bee_robberfly,target,Bombus,animal,True,True,True
 photos/bee_robberfly/target/Bombus/43141911_68484554.jpg,bee_robberfly,target,Bombus,animal,True,True,True
@@ -1735,7 +1735,7 @@ photos/bee_robberfly/target/Andrena/276540172_496604644.jpg,bee_robberfly,target
 photos/bee_robberfly/target/Andrena/217268895_384345944.jpg,bee_robberfly,target,Andrena,animal,True,True,True
 photos/bee_robberfly/target/Andrena/42349256_67235906.jpg,bee_robberfly,target,Andrena,animal,True,True,True
 photos/bee_robberfly/target/Andrena/53336163_84824754.jpg,bee_robberfly,target,Andrena,animal,True,True,True
-photos/bee_robberfly/target/Andrena/167346546_289891645.jpg,bee_robberfly,target,Andrena,animal,True,False,True
+photos/bee_robberfly/target/Andrena/167346546_289891645.jpg,bee_robberfly,target,Andrena,animal,True,True,True
 photos/bee_robberfly/target/Andrena/206895016_365902005.jpg,bee_robberfly,target,Andrena,animal,True,True,True
 photos/bee_robberfly/target/Andrena/345166084_628991645.jpg,bee_robberfly,target,Andrena,animal,True,True,True
 photos/bee_robberfly/target/Andrena/45033684_71389250.jpg,bee_robberfly,target,Andrena,animal,True,True,True
@@ -1752,15 +1752,15 @@ photos/bee_robberfly/target/Andrena/6106056_7639800.jpg,bee_robberfly,target,And
 photos/bee_robberfly/target/Andrena/111510779_188250718.jpg,bee_robberfly,target,Andrena,animal,True,True,True
 photos/wasp_beetle/mimic/Clytus/143175575_245522042.jpg,wasp_beetle,mimic,Clytus,animal,True,True,True
 photos/wasp_beetle/mimic/Clytus/146750293_252375185.jpg,wasp_beetle,mimic,Clytus,animal,False,False,False
-photos/wasp_beetle/mimic/Clytus/357287957_651637880.jpg,wasp_beetle,mimic,Clytus,animal,True,True,True
+photos/wasp_beetle/mimic/Clytus/357287957_651637880.jpg,wasp_beetle,mimic,Clytus,animal,True,False,True
 photos/wasp_beetle/mimic/Clytus/282830088_508171462.jpg,wasp_beetle,mimic,Clytus,animal,True,False,True
 photos/wasp_beetle/mimic/Clytus/35978346_56807951.jpg,wasp_beetle,mimic,Clytus,animal,False,False,False
 photos/wasp_beetle/mimic/Clytus/38707599_131677834.jpg,wasp_beetle,mimic,Clytus,animal,True,False,True
 photos/wasp_beetle/mimic/Clytus/149078045_256829164.jpg,wasp_beetle,mimic,Clytus,animal,True,False,True
 photos/wasp_beetle/mimic/Clytus/215874231_381721249.jpg,wasp_beetle,mimic,Clytus,animal,False,False,False
-photos/wasp_beetle/mimic/Clytus/287728728_517358896.jpg,wasp_beetle,mimic,Clytus,animal,True,False,True
+photos/wasp_beetle/mimic/Clytus/287728728_517358896.jpg,wasp_beetle,mimic,Clytus,animal,False,False,False
 photos/wasp_beetle/mimic/Clytus/285076401_512384558.jpg,wasp_beetle,mimic,Clytus,animal,False,False,False
-photos/wasp_beetle/mimic/Clytus/214664034_379451264.jpg,wasp_beetle,mimic,Clytus,animal,True,False,False
+photos/wasp_beetle/mimic/Clytus/214664034_379451264.jpg,wasp_beetle,mimic,Clytus,animal,True,False,True
 photos/wasp_beetle/mimic/Clytus/131681515_224126357.jpg,wasp_beetle,mimic,Clytus,animal,False,False,False
 photos/wasp_beetle/mimic/Clytus/122645023_207674599.jpg,wasp_beetle,mimic,Clytus,animal,False,False,False
 photos/wasp_beetle/mimic/Clytus/215479446_380972155.jpg,wasp_beetle,mimic,Clytus,animal,False,False,False
@@ -1772,7 +1772,7 @@ photos/wasp_beetle/mimic/Neoclytus/233872858_415683542.jpg,wasp_beetle,mimic,Neo
 photos/wasp_beetle/mimic/Neoclytus/50985514_80985582.jpg,wasp_beetle,mimic,Neoclytus,animal,True,False,True
 photos/wasp_beetle/mimic/Neoclytus/18961189_29068318.jpg,wasp_beetle,mimic,Neoclytus,animal,False,False,False
 photos/wasp_beetle/mimic/Neoclytus/217369844_384535952.jpg,wasp_beetle,mimic,Neoclytus,animal,True,True,True
-photos/wasp_beetle/mimic/Neoclytus/85800448_141230639.jpg,wasp_beetle,mimic,Neoclytus,animal,False,False,True
+photos/wasp_beetle/mimic/Neoclytus/85800448_141230639.jpg,wasp_beetle,mimic,Neoclytus,animal,False,False,False
 photos/wasp_beetle/mimic/Neoclytus/59961328_95846850.jpg,wasp_beetle,mimic,Neoclytus,animal,False,False,False
 photos/wasp_beetle/mimic/Neoclytus/55026400_87593641.jpg,wasp_beetle,mimic,Neoclytus,animal,True,False,True
 photos/wasp_beetle/mimic/Neoclytus/44778346_70986301.jpg,wasp_beetle,mimic,Neoclytus,animal,True,True,True
@@ -1782,9 +1782,9 @@ photos/wasp_beetle/mimic/Neoclytus/159282232_275190722.jpg,wasp_beetle,mimic,Neo
 photos/wasp_beetle/mimic/Neoclytus/295121644_531260999.jpg,wasp_beetle,mimic,Neoclytus,animal,False,False,False
 photos/wasp_beetle/mimic/Xylotrechus/237629053_422929657.jpg,wasp_beetle,mimic,Xylotrechus,animal,False,False,False
 photos/wasp_beetle/mimic/Xylotrechus/173965558_302174322.jpg,wasp_beetle,mimic,Xylotrechus,animal,False,False,False
-photos/wasp_beetle/mimic/Xylotrechus/287529261_517006075.jpg,wasp_beetle,mimic,Xylotrechus,animal,False,False,True
+photos/wasp_beetle/mimic/Xylotrechus/287529261_517006075.jpg,wasp_beetle,mimic,Xylotrechus,animal,False,False,False
 photos/wasp_beetle/mimic/Xylotrechus/376843721_689061339.jpg,wasp_beetle,mimic,Xylotrechus,animal,False,False,False
-photos/wasp_beetle/mimic/Xylotrechus/116890870_197350224.jpg,wasp_beetle,mimic,Xylotrechus,animal,True,False,True
+photos/wasp_beetle/mimic/Xylotrechus/116890870_197350224.jpg,wasp_beetle,mimic,Xylotrechus,animal,False,False,False
 photos/wasp_beetle/mimic/Xylotrechus/129887498_220797660.jpg,wasp_beetle,mimic,Xylotrechus,animal,True,True,True
 photos/wasp_beetle/mimic/Xylotrechus/391729573_717821491.jpg,wasp_beetle,mimic,Xylotrechus,animal,False,False,False
 photos/wasp_beetle/mimic/Xylotrechus/371545402_678849927.jpg,wasp_beetle,mimic,Xylotrechus,animal,False,False,False
@@ -1794,20 +1794,20 @@ photos/wasp_beetle/mimic/Xylotrechus/247216606_441483766.jpg,wasp_beetle,mimic,X
 photos/wasp_beetle/mimic/Xylotrechus/246553420_440165284.jpg,wasp_beetle,mimic,Xylotrechus,animal,False,False,False
 photos/wasp_beetle/mimic/Xylotrechus/81470822_133633602.jpg,wasp_beetle,mimic,Xylotrechus,animal,False,False,False
 photos/wasp_beetle/mimic/Xylotrechus/246712027_440489403.jpg,wasp_beetle,mimic,Xylotrechus,animal,False,False,False
-photos/wasp_beetle/mimic/Xylotrechus/177483699_308692471.jpg,wasp_beetle,mimic,Xylotrechus,animal,False,False,False
+photos/wasp_beetle/mimic/Xylotrechus/177483699_308692471.jpg,wasp_beetle,mimic,Xylotrechus,animal,True,False,True
 photos/wasp_beetle/mimic/Megacyllene/16187337_24278539.jpg,wasp_beetle,mimic,Megacyllene,animal,False,False,False
 photos/wasp_beetle/mimic/Megacyllene/335226398_610283161.jpg,wasp_beetle,mimic,Megacyllene,animal,False,False,False
 photos/wasp_beetle/mimic/Megacyllene/240306102_428115609.jpg,wasp_beetle,mimic,Megacyllene,animal,False,False,False
 photos/wasp_beetle/mimic/Megacyllene/239494414_426551743.jpg,wasp_beetle,mimic,Megacyllene,animal,False,False,False
 photos/wasp_beetle/mimic/Megacyllene/67919190_109857686.jpg,wasp_beetle,mimic,Megacyllene,animal,False,False,False
-photos/wasp_beetle/mimic/Megacyllene/92266838_152745667.jpg,wasp_beetle,mimic,Megacyllene,animal,True,False,True
+photos/wasp_beetle/mimic/Megacyllene/92266838_152745667.jpg,wasp_beetle,mimic,Megacyllene,animal,False,False,False
 photos/wasp_beetle/mimic/Megacyllene/308289096_556180021.jpg,wasp_beetle,mimic,Megacyllene,animal,True,False,True
-photos/wasp_beetle/mimic/Megacyllene/42637214_67707294.jpg,wasp_beetle,mimic,Megacyllene,animal,True,True,True
-photos/wasp_beetle/mimic/Megacyllene/317282394_573309269.jpg,wasp_beetle,mimic,Megacyllene,animal,True,False,True
-photos/wasp_beetle/mimic/Megacyllene/243619803_434433762.jpg,wasp_beetle,mimic,Megacyllene,animal,True,False,True
-photos/wasp_beetle/mimic/Megacyllene/176198319_306326159.jpg,wasp_beetle,mimic,Megacyllene,animal,False,False,False
-photos/wasp_beetle/mimic/Megacyllene/398545071_731108588.jpg,wasp_beetle,mimic,Megacyllene,animal,True,True,True
-photos/wasp_beetle/mimic/Megacyllene/206870116_365855459.jpg,wasp_beetle,mimic,Megacyllene,animal,True,False,True
+photos/wasp_beetle/mimic/Megacyllene/42637214_67707294.jpg,wasp_beetle,mimic,Megacyllene,animal,True,False,True
+photos/wasp_beetle/mimic/Megacyllene/317282394_573309269.jpg,wasp_beetle,mimic,Megacyllene,animal,False,False,True
+photos/wasp_beetle/mimic/Megacyllene/243619803_434433762.jpg,wasp_beetle,mimic,Megacyllene,animal,False,False,False
+photos/wasp_beetle/mimic/Megacyllene/176198319_306326159.jpg,wasp_beetle,mimic,Megacyllene,animal,True,False,True
+photos/wasp_beetle/mimic/Megacyllene/398545071_731108588.jpg,wasp_beetle,mimic,Megacyllene,animal,True,False,True
+photos/wasp_beetle/mimic/Megacyllene/206870116_365855459.jpg,wasp_beetle,mimic,Megacyllene,animal,True,True,True
 photos/wasp_beetle/mimic/Megacyllene/243881755_434941396.jpg,wasp_beetle,mimic,Megacyllene,animal,False,False,False
 photos/wasp_beetle/mimic/Megacyllene/96108588_159618994.jpg,wasp_beetle,mimic,Megacyllene,animal,True,False,True
 photos/wasp_beetle/relative/Rhagium/115074179_194252726.jpg,wasp_beetle,relative,Rhagium,animal,False,False,False
@@ -1975,27 +1975,27 @@ photos/wasp_moth/mimic/Amata/174428321_303030412.jpg,wasp_moth,mimic,Amata,anima
 photos/wasp_moth/mimic/Amata/178667989_310940280.jpg,wasp_moth,mimic,Amata,animal,True,False,True
 photos/wasp_moth/mimic/Amata/36107392_57034064.jpg,wasp_moth,mimic,Amata,animal,False,False,False
 photos/wasp_moth/mimic/Amata/70819948_115201185.jpg,wasp_moth,mimic,Amata,animal,False,False,False
-photos/wasp_moth/mimic/Amata/52561567_83564483.jpg,wasp_moth,mimic,Amata,animal,False,False,True
+photos/wasp_moth/mimic/Amata/52561567_83564483.jpg,wasp_moth,mimic,Amata,animal,False,False,False
 photos/wasp_moth/mimic/Amata/226471703_401634479.jpg,wasp_moth,mimic,Amata,animal,False,False,False
 photos/wasp_moth/mimic/Amata/193284470_339516612.jpg,wasp_moth,mimic,Amata,animal,True,False,True
 photos/wasp_moth/mimic/Amata/191865594_336694172.jpg,wasp_moth,mimic,Amata,animal,False,False,False
 photos/wasp_moth/mimic/Amata/245050201_437214090.jpg,wasp_moth,mimic,Amata,animal,False,False,False
 photos/wasp_moth/mimic/Amata/52556562_83555734.jpg,wasp_moth,mimic,Amata,animal,False,False,False
-photos/wasp_moth/mimic/Amata/416276035_766611358.jpg,wasp_moth,mimic,Amata,animal,False,False,True
+photos/wasp_moth/mimic/Amata/416276035_766611358.jpg,wasp_moth,mimic,Amata,animal,False,False,False
 photos/wasp_moth/mimic/Amata/233659207_415282367.jpg,wasp_moth,mimic,Amata,animal,False,False,False
-photos/wasp_moth/mimic/Amata/8575374_11456434.jpg,wasp_moth,mimic,Amata,animal,True,False,False
+photos/wasp_moth/mimic/Amata/8575374_11456434.jpg,wasp_moth,mimic,Amata,animal,False,False,False
 photos/wasp_moth/mimic/Amata/317260405_573260934.jpg,wasp_moth,mimic,Amata,animal,False,False,False
 photos/wasp_moth/mimic/Cosmosoma/78119230_127804484.jpg,wasp_moth,mimic,Cosmosoma,animal,False,False,False
-photos/wasp_moth/mimic/Cosmosoma/257841172_462564774.jpg,wasp_moth,mimic,Cosmosoma,animal,True,True,True
-photos/wasp_moth/mimic/Cosmosoma/175628606_305239744.jpg,wasp_moth,mimic,Cosmosoma,animal,False,False,False
+photos/wasp_moth/mimic/Cosmosoma/257841172_462564774.jpg,wasp_moth,mimic,Cosmosoma,animal,True,False,True
+photos/wasp_moth/mimic/Cosmosoma/175628606_305239744.jpg,wasp_moth,mimic,Cosmosoma,animal,False,False,True
 photos/wasp_moth/mimic/Cosmosoma/226901465_402463462.jpg,wasp_moth,mimic,Cosmosoma,animal,False,False,False
-photos/wasp_moth/mimic/Cosmosoma/260947781_468710591.jpg,wasp_moth,mimic,Cosmosoma,animal,True,True,True
+photos/wasp_moth/mimic/Cosmosoma/260947781_468710591.jpg,wasp_moth,mimic,Cosmosoma,animal,True,False,True
 photos/wasp_moth/mimic/Cosmosoma/9008227_12144379.jpg,wasp_moth,mimic,Cosmosoma,animal,False,False,False
 photos/wasp_moth/mimic/Cosmosoma/136613321_233182438.jpg,wasp_moth,mimic,Cosmosoma,animal,True,False,True
 photos/wasp_moth/mimic/Cosmosoma/265058278_476032163.jpg,wasp_moth,mimic,Cosmosoma,animal,False,False,False
 photos/wasp_moth/mimic/Cosmosoma/263407072_473199073.jpg,wasp_moth,mimic,Cosmosoma,animal,False,False,False
 photos/wasp_moth/mimic/Cosmosoma/8362191_11114677.jpg,wasp_moth,mimic,Cosmosoma,animal,True,False,True
-photos/wasp_moth/mimic/Cosmosoma/324156245_586661014.jpg,wasp_moth,mimic,Cosmosoma,animal,False,False,False
+photos/wasp_moth/mimic/Cosmosoma/324156245_586661014.jpg,wasp_moth,mimic,Cosmosoma,animal,False,False,True
 photos/wasp_moth/mimic/Cosmosoma/17181328_26038673.jpg,wasp_moth,mimic,Cosmosoma,animal,False,False,False
 photos/wasp_moth/mimic/Cosmosoma/64648677_103964005.jpg,wasp_moth,mimic,Cosmosoma,animal,False,False,False
 photos/wasp_moth/mimic/Cosmosoma/37231409_58990008.jpg,wasp_moth,mimic,Cosmosoma,animal,False,False,False
@@ -2021,10 +2021,10 @@ photos/wasp_moth/mimic/Horama/9083823_12267466.jpg,wasp_moth,mimic,Horama,animal
 photos/wasp_moth/mimic/Horama/128452750_218185626.jpg,wasp_moth,mimic,Horama,animal,True,False,True
 photos/wasp_moth/mimic/Horama/9222809_12479553.jpg,wasp_moth,mimic,Horama,animal,True,False,True
 photos/wasp_moth/mimic/Horama/185988108_324924405.jpg,wasp_moth,mimic,Horama,animal,True,False,True
-photos/wasp_moth/mimic/Horama/135109180_230400219.jpg,wasp_moth,mimic,Horama,animal,False,False,False
+photos/wasp_moth/mimic/Horama/135109180_230400219.jpg,wasp_moth,mimic,Horama,animal,True,False,True
 photos/wasp_moth/mimic/Horama/414977366_764035467.jpg,wasp_moth,mimic,Horama,animal,True,False,True
 photos/wasp_moth/mimic/Horama/36789520_58211888.jpg,wasp_moth,mimic,Horama,animal,True,False,True
-photos/wasp_moth/mimic/Horama/18709419_28647389.jpg,wasp_moth,mimic,Horama,animal,False,False,False
+photos/wasp_moth/mimic/Horama/18709419_28647389.jpg,wasp_moth,mimic,Horama,animal,True,False,True
 photos/wasp_moth/mimic/Horama/15765719_23552589.jpg,wasp_moth,mimic,Horama,animal,True,False,True
 photos/wasp_moth/mimic/Horama/416811826_767678509.jpg,wasp_moth,mimic,Horama,animal,True,False,True
 photos/wasp_moth/mimic/Horama/200131149_353029055.jpg,wasp_moth,mimic,Horama,animal,True,False,True
@@ -2034,7 +2034,7 @@ photos/wasp_moth/relative/Spilosoma/174110113_302440492.jpg,wasp_moth,relative,S
 photos/wasp_moth/relative/Spilosoma/3630874_4195177.jpg,wasp_moth,relative,Spilosoma,animal,False,False,False
 photos/wasp_moth/relative/Spilosoma/227269842_403162107.jpg,wasp_moth,relative,Spilosoma,animal,False,False,False
 photos/wasp_moth/relative/Spilosoma/179823308_313134139.jpg,wasp_moth,relative,Spilosoma,animal,False,False,False
-photos/wasp_moth/relative/Spilosoma/299837285_540199437.jpg,wasp_moth,relative,Spilosoma,animal,True,False,True
+photos/wasp_moth/relative/Spilosoma/299837285_540199437.jpg,wasp_moth,relative,Spilosoma,animal,False,False,False
 photos/wasp_moth/relative/Spilosoma/88044442_145345578.jpg,wasp_moth,relative,Spilosoma,animal,False,False,False
 photos/wasp_moth/relative/Spilosoma/232688636_413424806.jpg,wasp_moth,relative,Spilosoma,animal,False,False,False
 photos/wasp_moth/relative/Spilosoma/266063446_478005725.jpg,wasp_moth,relative,Spilosoma,animal,False,False,False
@@ -2119,7 +2119,7 @@ photos/wasp_moth/target/Vespula/307851246_555333224.jpg,wasp_moth,target,Vespula
 photos/wasp_moth/target/Vespula/96061356_159538087.jpg,wasp_moth,target,Vespula,animal,True,True,True
 photos/wasp_moth/target/Vespula/142219610_243794127.jpg,wasp_moth,target,Vespula,animal,True,True,True
 photos/wasp_moth/target/Vespula/57503315_91720205.jpg,wasp_moth,target,Vespula,animal,True,True,True
-photos/wasp_moth/target/Vespula/246771998_440609504.jpg,wasp_moth,target,Vespula,animal,True,True,True
+photos/wasp_moth/target/Vespula/246771998_440609504.jpg,wasp_moth,target,Vespula,animal,True,False,True
 photos/wasp_moth/target/Vespula/244586896_436304505.jpg,wasp_moth,target,Vespula,animal,True,True,True
 photos/wasp_moth/target/Vespula/272113325_489535768.jpg,wasp_moth,target,Vespula,animal,True,True,True
 photos/wasp_moth/target/Vespula/295063445_531153454.jpg,wasp_moth,target,Vespula,animal,True,True,True
@@ -2133,7 +2133,7 @@ photos/wasp_moth/target/Vespula/267202581_480160773.jpg,wasp_moth,target,Vespula
 photos/wasp_moth/target/Polistes/326840619_592021484.jpg,wasp_moth,target,Polistes,animal,True,True,True
 photos/wasp_moth/target/Polistes/13603962_20015225.jpg,wasp_moth,target,Polistes,animal,True,True,True
 photos/wasp_moth/target/Polistes/35871611_56621619.jpg,wasp_moth,target,Polistes,animal,True,True,True
-photos/wasp_moth/target/Polistes/38261034_60784532.jpg,wasp_moth,target,Polistes,animal,True,False,True
+photos/wasp_moth/target/Polistes/38261034_60784532.jpg,wasp_moth,target,Polistes,animal,True,True,True
 photos/wasp_moth/target/Polistes/39221833_62195023.jpg,wasp_moth,target,Polistes,animal,True,True,True
 photos/wasp_moth/target/Polistes/9279398_12575230.jpg,wasp_moth,target,Polistes,animal,True,True,True
 photos/wasp_moth/target/Polistes/38401339_61024836.jpg,wasp_moth,target,Polistes,animal,True,True,True
@@ -2167,7 +2167,7 @@ photos/wasp_moth/target/Vespa_crabro/178895448_311373367.jpg,wasp_moth,target,Ve
 photos/wasp_moth/target/Vespa_crabro/242296592_431951579.jpg,wasp_moth,target,Vespa crabro,animal,True,True,True
 photos/wasp_moth/target/Vespa_crabro/218121557_385947081.jpg,wasp_moth,target,Vespa crabro,animal,True,True,True
 photos/wasp_moth/target/Vespa_crabro/304008607_548001609.jpg,wasp_moth,target,Vespa crabro,animal,True,True,True
-photos/wasp_moth/target/Vespa_crabro/392109342_718546552.jpg,wasp_moth,target,Vespa crabro,animal,True,False,True
+photos/wasp_moth/target/Vespa_crabro/392109342_718546552.jpg,wasp_moth,target,Vespa crabro,animal,True,True,True
 photos/wasp_moth/target/Vespa_crabro/235063772_417990245.jpg,wasp_moth,target,Vespa crabro,animal,True,True,True
 photos/wasp_moth/target/Vespa_crabro/398260067_730556572.jpg,wasp_moth,target,Vespa crabro,animal,True,True,True
 photos/wasp_moth/target/Dolichovespula/321469296_581387679.jpg,wasp_moth,target,Dolichovespula,animal,True,True,True
@@ -2189,14 +2189,14 @@ photos/wasp_moth/target/Dolichovespula/304719952_549344920.jpg,wasp_moth,target,
 photos/wasp_moth/target/Dolichovespula/305627364_551071242.jpg,wasp_moth,target,Dolichovespula,animal,True,True,True
 photos/wasp_moth/target/Dolichovespula/185408956_323809407.jpg,wasp_moth,target,Dolichovespula,animal,True,True,True
 photos/wasp_moth/target/Dolichovespula/236517941_420789586.jpg,wasp_moth,target,Dolichovespula,animal,True,True,True
-photos/wasp_moth/target/Dolichovespula/373108074_681840607.jpg,wasp_moth,target,Dolichovespula,animal,True,False,True
+photos/wasp_moth/target/Dolichovespula/373108074_681840607.jpg,wasp_moth,target,Dolichovespula,animal,True,True,True
 photos/snake_caterpillar/mimic/Deilephila/181777470_316813281.jpg,snake_caterpillar,mimic,Deilephila,animal,False,False,False
 photos/snake_caterpillar/mimic/Deilephila/131374858_223561123.jpg,snake_caterpillar,mimic,Deilephila,animal,False,False,False
 photos/snake_caterpillar/mimic/Deilephila/300473520_541396707.jpg,snake_caterpillar,mimic,Deilephila,animal,False,False,False
 photos/snake_caterpillar/mimic/Deilephila/235380785_418622678.jpg,snake_caterpillar,mimic,Deilephila,animal,False,False,False
 photos/snake_caterpillar/mimic/Deilephila/59801990_95579192.jpg,snake_caterpillar,mimic,Deilephila,animal,False,False,False
 photos/snake_caterpillar/mimic/Deilephila/234410193_416717718.jpg,snake_caterpillar,mimic,Deilephila,animal,False,False,False
-photos/snake_caterpillar/mimic/Deilephila/395366378_724924592.jpg,snake_caterpillar,mimic,Deilephila,animal,True,True,False
+photos/snake_caterpillar/mimic/Deilephila/395366378_724924592.jpg,snake_caterpillar,mimic,Deilephila,animal,True,True,True
 photos/snake_caterpillar/mimic/Deilephila/228476228_405442555.jpg,snake_caterpillar,mimic,Deilephila,animal,False,False,False
 photos/snake_caterpillar/mimic/Deilephila/132662244_225881984.jpg,snake_caterpillar,mimic,Deilephila,animal,False,False,False
 photos/snake_caterpillar/mimic/Deilephila/32876708_51598880.jpg,snake_caterpillar,mimic,Deilephila,animal,False,False,False
@@ -2207,10 +2207,10 @@ photos/snake_caterpillar/mimic/Deilephila/209222114_370250944.jpg,snake_caterpil
 photos/snake_caterpillar/mimic/Deilephila/109820563_185164751.jpg,snake_caterpillar,mimic,Deilephila,animal,False,False,False
 photos/snake_caterpillar/mimic/Hemeroplanes/251878081_450776267.jpg,snake_caterpillar,mimic,Hemeroplanes,animal,True,True,True
 photos/snake_caterpillar/mimic/Hemeroplanes/200972673_354684220.jpg,snake_caterpillar,mimic,Hemeroplanes,animal,False,False,False
-photos/snake_caterpillar/mimic/Hemeroplanes/180984255_315354635.jpg,snake_caterpillar,mimic,Hemeroplanes,animal,True,True,False
+photos/snake_caterpillar/mimic/Hemeroplanes/180984255_315354635.jpg,snake_caterpillar,mimic,Hemeroplanes,animal,False,False,False
 photos/snake_caterpillar/mimic/Eumorpha/131091130_223032288.jpg,snake_caterpillar,mimic,Eumorpha,animal,False,False,False
 photos/snake_caterpillar/mimic/Eumorpha/59625854_95283163.jpg,snake_caterpillar,mimic,Eumorpha,animal,False,False,False
-photos/snake_caterpillar/mimic/Eumorpha/1048375_1315314.jpg,snake_caterpillar,mimic,Eumorpha,animal,True,True,False
+photos/snake_caterpillar/mimic/Eumorpha/1048375_1315314.jpg,snake_caterpillar,mimic,Eumorpha,animal,True,True,True
 photos/snake_caterpillar/mimic/Eumorpha/18364830_28069145.jpg,snake_caterpillar,mimic,Eumorpha,animal,True,True,False
 photos/snake_caterpillar/mimic/Eumorpha/5513228_6798704.jpg,snake_caterpillar,mimic,Eumorpha,animal,False,False,False
 photos/snake_caterpillar/mimic/Eumorpha/301729795_543733119.jpg,snake_caterpillar,mimic,Eumorpha,animal,False,False,False
@@ -2240,7 +2240,7 @@ photos/snake_caterpillar/mimic/Papilio_troilus/403244966_740358885.jpg,snake_cat
 photos/snake_caterpillar/mimic/Papilio_troilus/180122986_313701849.jpg,snake_caterpillar,mimic,Papilio troilus,animal,False,False,False
 photos/snake_caterpillar/relative/Manduca/307406559_554474164.jpg,snake_caterpillar,relative,Manduca,animal,False,False,False
 photos/snake_caterpillar/relative/Manduca/57177294_91180338.jpg,snake_caterpillar,relative,Manduca,animal,False,False,False
-photos/snake_caterpillar/relative/Manduca/285361425_512918831.jpg,snake_caterpillar,relative,Manduca,animal,False,False,True
+photos/snake_caterpillar/relative/Manduca/285361425_512918831.jpg,snake_caterpillar,relative,Manduca,animal,False,True,True
 photos/snake_caterpillar/relative/Manduca/232375795_412822551.jpg,snake_caterpillar,relative,Manduca,animal,False,False,False
 photos/snake_caterpillar/relative/Manduca/302502244_545171494.jpg,snake_caterpillar,relative,Manduca,animal,False,False,False
 photos/snake_caterpillar/relative/Manduca/389243334_712971733.jpg,snake_caterpillar,relative,Manduca,animal,False,False,False
@@ -2398,12 +2398,12 @@ photos/snake_caterpillar/target/Coluber/136726809_233391176.jpg,snake_caterpilla
 photos/snake_caterpillar/target/Coluber/282150929_506889548.jpg,snake_caterpillar,target,Coluber,animal,True,True,True
 photos/snake_caterpillar/target/Coluber/37105567_58768279.jpg,snake_caterpillar,target,Coluber,animal,True,True,True
 photos/snake_caterpillar/target/Coluber/12338343_17765090.jpg,snake_caterpillar,target,Coluber,animal,True,True,True
-photos/leaf_butterfly/mimic/Kallima/165714443_286887277.jpg,leaf_butterfly,mimic,Kallima,object,True,False,True
+photos/leaf_butterfly/mimic/Kallima/165714443_286887277.jpg,leaf_butterfly,mimic,Kallima,object,False,False,False
 photos/leaf_butterfly/mimic/Kallima/306430283_552610079.jpg,leaf_butterfly,mimic,Kallima,object,False,False,False
 photos/leaf_butterfly/mimic/Kallima/377356617_690055744.jpg,leaf_butterfly,mimic,Kallima,object,False,False,False
 photos/leaf_butterfly/mimic/Kallima/115034659_194190697.jpg,leaf_butterfly,mimic,Kallima,object,True,False,True
 photos/leaf_butterfly/mimic/Kallima/106070569_178115159.jpg,leaf_butterfly,mimic,Kallima,object,False,False,False
-photos/leaf_butterfly/mimic/Kallima/284268953_510862269.jpg,leaf_butterfly,mimic,Kallima,object,True,False,True
+photos/leaf_butterfly/mimic/Kallima/284268953_510862269.jpg,leaf_butterfly,mimic,Kallima,object,False,False,False
 photos/leaf_butterfly/mimic/Kallima/135258605_230670008.jpg,leaf_butterfly,mimic,Kallima,object,False,False,False
 photos/leaf_butterfly/mimic/Kallima/184972042_322966092.jpg,leaf_butterfly,mimic,Kallima,object,False,False,False
 photos/leaf_butterfly/mimic/Kallima/231656363_411467434.jpg,leaf_butterfly,mimic,Kallima,object,False,False,False
@@ -2412,26 +2412,26 @@ photos/leaf_butterfly/mimic/Kallima/135368465_230869142.jpg,leaf_butterfly,mimic
 photos/leaf_butterfly/mimic/Kallima/210961398_373049531.jpg,leaf_butterfly,mimic,Kallima,object,True,True,True
 photos/leaf_butterfly/mimic/Kallima/35817370_56523011.jpg,leaf_butterfly,mimic,Kallima,object,False,False,False
 photos/leaf_butterfly/mimic/Kallima/283589100_509552117.jpg,leaf_butterfly,mimic,Kallima,object,True,True,True
-photos/leaf_butterfly/mimic/Kallima/301882795_543933320.jpg,leaf_butterfly,mimic,Kallima,object,True,False,True
+photos/leaf_butterfly/mimic/Kallima/301882795_543933320.jpg,leaf_butterfly,mimic,Kallima,object,False,False,True
 photos/leaf_butterfly/mimic/Zaretis/61092873_97727080.jpg,leaf_butterfly,mimic,Zaretis,object,False,False,False
-photos/leaf_butterfly/mimic/Zaretis/16424127_25344339.jpg,leaf_butterfly,mimic,Zaretis,object,True,False,True
+photos/leaf_butterfly/mimic/Zaretis/16424127_25344339.jpg,leaf_butterfly,mimic,Zaretis,object,False,False,False
 photos/leaf_butterfly/mimic/Zaretis/103853823_173921876.jpg,leaf_butterfly,mimic,Zaretis,object,True,False,True
-photos/leaf_butterfly/mimic/Zaretis/59641192_95309997.jpg,leaf_butterfly,mimic,Zaretis,object,True,True,True
+photos/leaf_butterfly/mimic/Zaretis/59641192_95309997.jpg,leaf_butterfly,mimic,Zaretis,object,True,False,True
 photos/leaf_butterfly/mimic/Zaretis/111011338_187355175.jpg,leaf_butterfly,mimic,Zaretis,object,False,False,False
 photos/leaf_butterfly/mimic/Zaretis/61089146_97722193.jpg,leaf_butterfly,mimic,Zaretis,object,False,False,False
-photos/leaf_butterfly/mimic/Zaretis/206467993_365164786.jpg,leaf_butterfly,mimic,Zaretis,object,True,False,True
+photos/leaf_butterfly/mimic/Zaretis/206467993_365164786.jpg,leaf_butterfly,mimic,Zaretis,object,False,False,False
 photos/leaf_butterfly/mimic/Zaretis/168729853_292454510.jpg,leaf_butterfly,mimic,Zaretis,object,True,True,True
 photos/leaf_butterfly/mimic/Zaretis/264550482_475043789.jpg,leaf_butterfly,mimic,Zaretis,object,False,False,False
 photos/leaf_butterfly/mimic/Zaretis/59129083_94457646.jpg,leaf_butterfly,mimic,Zaretis,object,False,False,False
 photos/leaf_butterfly/mimic/Zaretis/206372547_364999519.jpg,leaf_butterfly,mimic,Zaretis,object,False,False,False
 photos/leaf_butterfly/mimic/Zaretis/252534010_452082822.jpg,leaf_butterfly,mimic,Zaretis,object,False,False,False
-photos/leaf_butterfly/mimic/Zaretis/197385915_347636960.jpg,leaf_butterfly,mimic,Zaretis,object,True,False,True
-photos/leaf_butterfly/mimic/Zaretis/35434137_55872989.jpg,leaf_butterfly,mimic,Zaretis,object,True,True,True
+photos/leaf_butterfly/mimic/Zaretis/197385915_347636960.jpg,leaf_butterfly,mimic,Zaretis,object,False,False,False
+photos/leaf_butterfly/mimic/Zaretis/35434137_55872989.jpg,leaf_butterfly,mimic,Zaretis,object,False,False,False
 photos/leaf_butterfly/mimic/Zaretis/407104205_748058399.jpg,leaf_butterfly,mimic,Zaretis,object,False,False,False
 photos/leaf_butterfly/mimic/Anaea/4878301_5929974.jpg,leaf_butterfly,mimic,Anaea,object,False,False,False
 photos/leaf_butterfly/mimic/Anaea/240686566_428844352.jpg,leaf_butterfly,mimic,Anaea,object,False,False,False
 photos/leaf_butterfly/mimic/Anaea/71924242_117178848.jpg,leaf_butterfly,mimic,Anaea,object,False,False,False
-photos/leaf_butterfly/mimic/Anaea/258297542_463391321.jpg,leaf_butterfly,mimic,Anaea,object,True,False,True
+photos/leaf_butterfly/mimic/Anaea/258297542_463391321.jpg,leaf_butterfly,mimic,Anaea,object,False,False,False
 photos/leaf_butterfly/mimic/Anaea/73487696_119978185.jpg,leaf_butterfly,mimic,Anaea,object,False,False,False
 photos/leaf_butterfly/mimic/Anaea/391978853_718291877.jpg,leaf_butterfly,mimic,Anaea,object,False,False,False
 photos/leaf_butterfly/mimic/Anaea/108041592_181829312.jpg,leaf_butterfly,mimic,Anaea,object,False,False,False
@@ -2448,7 +2448,7 @@ photos/leaf_butterfly/mimic/Memphis/107140690_180138797.jpg,leaf_butterfly,mimic
 photos/leaf_butterfly/mimic/Memphis/53743987_85487086.jpg,leaf_butterfly,mimic,Memphis,object,False,False,False
 photos/leaf_butterfly/mimic/Memphis/254263085_455393455.jpg,leaf_butterfly,mimic,Memphis,object,False,False,False
 photos/leaf_butterfly/mimic/Memphis/502952_640118.jpg,leaf_butterfly,mimic,Memphis,object,False,False,False
-photos/leaf_butterfly/mimic/Memphis/2458758_2750615.jpg,leaf_butterfly,mimic,Memphis,object,False,False,True
+photos/leaf_butterfly/mimic/Memphis/2458758_2750615.jpg,leaf_butterfly,mimic,Memphis,object,True,False,True
 photos/leaf_butterfly/mimic/Memphis/149739647_258070946.jpg,leaf_butterfly,mimic,Memphis,object,False,False,False
 photos/leaf_butterfly/mimic/Memphis/100716849_168125525.jpg,leaf_butterfly,mimic,Memphis,object,False,False,False
 photos/leaf_butterfly/mimic/Memphis/387276625_709149775.jpg,leaf_butterfly,mimic,Memphis,object,False,False,False
@@ -2538,7 +2538,7 @@ photos/leaf_butterfly/relative/Heliconius/68809992_111511921.jpg,leaf_butterfly,
 photos/leaf_butterfly/relative/Heliconius/336525642_611553540.jpg,leaf_butterfly,relative,Heliconius,object,False,False,False
 photos/leaf_butterfly/relative/Heliconius/107083281_180029584.jpg,leaf_butterfly,relative,Heliconius,object,False,False,False
 photos/leaf_butterfly/relative/Heliconius/298584346_537848484.jpg,leaf_butterfly,relative,Heliconius,object,False,False,False
-photos/leaf_butterfly/target/Quercus/28810734_44934162.jpg,leaf_butterfly,target,Quercus,object,False,True,True
+photos/leaf_butterfly/target/Quercus/28810734_44934162.jpg,leaf_butterfly,target,Quercus,object,False,True,False
 photos/leaf_butterfly/target/Quercus/20482764_31649163.jpg,leaf_butterfly,target,Quercus,object,True,True,True
 photos/leaf_butterfly/target/Quercus/71525905_116466201.jpg,leaf_butterfly,target,Quercus,object,True,True,True
 photos/leaf_butterfly/target/Quercus/99736291_166328135.jpg,leaf_butterfly,target,Quercus,object,True,True,True
@@ -2546,21 +2546,21 @@ photos/leaf_butterfly/target/Quercus/135252942_230659710.jpg,leaf_butterfly,targ
 photos/leaf_butterfly/target/Quercus/25504098_39510602.jpg,leaf_butterfly,target,Quercus,object,False,False,False
 photos/leaf_butterfly/target/Quercus/32357308_50740108.jpg,leaf_butterfly,target,Quercus,object,True,True,True
 photos/leaf_butterfly/target/Quercus/367950400_672001617.jpg,leaf_butterfly,target,Quercus,object,False,True,False
-photos/leaf_butterfly/target/Quercus/96509859_160342878.jpg,leaf_butterfly,target,Quercus,object,True,False,True
+photos/leaf_butterfly/target/Quercus/96509859_160342878.jpg,leaf_butterfly,target,Quercus,object,False,False,False
 photos/leaf_butterfly/target/Quercus/155342165_268509608.jpg,leaf_butterfly,target,Quercus,object,True,True,True
 photos/leaf_butterfly/target/Quercus/8477937_11304773.jpg,leaf_butterfly,target,Quercus,object,True,True,True
 photos/leaf_butterfly/target/Quercus/173354377_301026039.jpg,leaf_butterfly,target,Quercus,object,False,True,False
 photos/leaf_butterfly/target/Quercus/223144320_395344814.jpg,leaf_butterfly,target,Quercus,object,False,False,False
-photos/leaf_butterfly/target/Quercus/21793178_33756136.jpg,leaf_butterfly,target,Quercus,object,True,True,True
+photos/leaf_butterfly/target/Quercus/21793178_33756136.jpg,leaf_butterfly,target,Quercus,object,False,True,False
 photos/leaf_butterfly/target/Quercus/191235757_335436213.jpg,leaf_butterfly,target,Quercus,object,True,True,True
 photos/leaf_butterfly/target/Quercus/131859030_224459081.jpg,leaf_butterfly,target,Quercus,object,True,False,True
-photos/leaf_butterfly/target/Quercus/107149408_180154904.jpg,leaf_butterfly,target,Quercus,object,True,True,True
-photos/leaf_butterfly/target/Quercus/307427429_554519267.jpg,leaf_butterfly,target,Quercus,object,True,False,True
+photos/leaf_butterfly/target/Quercus/107149408_180154904.jpg,leaf_butterfly,target,Quercus,object,False,False,False
+photos/leaf_butterfly/target/Quercus/307427429_554519267.jpg,leaf_butterfly,target,Quercus,object,True,True,True
 photos/leaf_butterfly/target/Quercus/261207617_469230541.jpg,leaf_butterfly,target,Quercus,object,True,True,True
 photos/leaf_butterfly/target/Quercus/117178252_197864442.jpg,leaf_butterfly,target,Quercus,object,False,False,False
 photos/leaf_butterfly/target/Fagus/63210673_101410279.jpg,leaf_butterfly,target,Fagus,object,True,True,True
 photos/leaf_butterfly/target/Fagus/170459019_295652308.jpg,leaf_butterfly,target,Fagus,object,True,True,True
-photos/leaf_butterfly/target/Fagus/241724096_430844101.jpg,leaf_butterfly,target,Fagus,object,True,False,True
+photos/leaf_butterfly/target/Fagus/241724096_430844101.jpg,leaf_butterfly,target,Fagus,object,False,False,False
 photos/leaf_butterfly/target/Fagus/322646714_583712201.jpg,leaf_butterfly,target,Fagus,object,True,False,True
 photos/leaf_butterfly/target/Fagus/7980356_10551201.jpg,leaf_butterfly,target,Fagus,object,True,True,True
 photos/leaf_butterfly/target/Fagus/35907041_56682000.jpg,leaf_butterfly,target,Fagus,object,True,True,True
@@ -2568,10 +2568,10 @@ photos/leaf_butterfly/target/Fagus/16002269_23963442.jpg,leaf_butterfly,target,F
 photos/leaf_butterfly/target/Fagus/53274945_84724811.jpg,leaf_butterfly,target,Fagus,object,True,True,True
 photos/leaf_butterfly/target/Fagus/54568662_86833705.jpg,leaf_butterfly,target,Fagus,object,True,False,True
 photos/leaf_butterfly/target/Fagus/230066466_408459425.jpg,leaf_butterfly,target,Fagus,object,True,True,True
-photos/leaf_butterfly/target/Fagus/198314097_349506389.jpg,leaf_butterfly,target,Fagus,object,False,True,True
+photos/leaf_butterfly/target/Fagus/198314097_349506389.jpg,leaf_butterfly,target,Fagus,object,False,True,False
 photos/leaf_butterfly/target/Fagus/319421835_577399180.jpg,leaf_butterfly,target,Fagus,object,True,True,True
 photos/leaf_butterfly/target/Fagus/250115846_447247041.jpg,leaf_butterfly,target,Fagus,object,True,True,True
-photos/leaf_butterfly/target/Fagus/74949351_122560036.jpg,leaf_butterfly,target,Fagus,object,True,False,True
+photos/leaf_butterfly/target/Fagus/74949351_122560036.jpg,leaf_butterfly,target,Fagus,object,True,True,True
 photos/leaf_butterfly/target/Fagus/21483582_33242423.jpg,leaf_butterfly,target,Fagus,object,True,True,True
 photos/leaf_butterfly/target/Fagus/406821557_747498778.jpg,leaf_butterfly,target,Fagus,object,True,True,True
 photos/leaf_butterfly/target/Fagus/350084699_638701732.jpg,leaf_butterfly,target,Fagus,object,True,True,True
@@ -2579,15 +2579,15 @@ photos/leaf_butterfly/target/Fagus/19935172_30755336.jpg,leaf_butterfly,target,F
 photos/leaf_butterfly/target/Fagus/229136142_406694441.jpg,leaf_butterfly,target,Fagus,object,True,True,True
 photos/leaf_butterfly/target/Fagus/350400203_639326385.jpg,leaf_butterfly,target,Fagus,object,True,True,True
 photos/leaf_butterfly/target/Acer/20022859_30907600.jpg,leaf_butterfly,target,Acer,object,True,True,True
-photos/leaf_butterfly/target/Acer/95821824_159122191.jpg,leaf_butterfly,target,Acer,object,True,True,True
+photos/leaf_butterfly/target/Acer/95821824_159122191.jpg,leaf_butterfly,target,Acer,object,False,True,True
 photos/leaf_butterfly/target/Acer/138816618_237322690.jpg,leaf_butterfly,target,Acer,object,True,True,True
-photos/leaf_butterfly/target/Acer/265289492_476491608.jpg,leaf_butterfly,target,Acer,object,True,False,True
+photos/leaf_butterfly/target/Acer/265289492_476491608.jpg,leaf_butterfly,target,Acer,object,False,True,False
 photos/leaf_butterfly/target/Acer/34816512_54842851.jpg,leaf_butterfly,target,Acer,object,False,False,True
 photos/leaf_butterfly/target/Acer/34643990_54545340.jpg,leaf_butterfly,target,Acer,object,True,True,True
 photos/leaf_butterfly/target/Acer/202585574_357809759.jpg,leaf_butterfly,target,Acer,object,True,True,True
 photos/leaf_butterfly/target/Acer/210497521_372309030.jpg,leaf_butterfly,target,Acer,object,True,True,True
 photos/leaf_butterfly/target/Acer/39821366_63216101.jpg,leaf_butterfly,target,Acer,object,True,True,True
-photos/leaf_butterfly/target/Acer/141023115_241492669.jpg,leaf_butterfly,target,Acer,object,True,False,True
+photos/leaf_butterfly/target/Acer/141023115_241492669.jpg,leaf_butterfly,target,Acer,object,False,True,True
 photos/leaf_butterfly/target/Acer/1949481_2388538.jpg,leaf_butterfly,target,Acer,object,True,True,True
 photos/leaf_butterfly/target/Acer/116575825_196793270.jpg,leaf_butterfly,target,Acer,object,True,True,True
 photos/leaf_butterfly/target/Acer/175881633_305711941.jpg,leaf_butterfly,target,Acer,object,True,True,True
@@ -2598,71 +2598,71 @@ photos/leaf_butterfly/target/Acer/73874329_120668662.jpg,leaf_butterfly,target,A
 photos/leaf_butterfly/target/Acer/160467207_277288242.jpg,leaf_butterfly,target,Acer,object,True,True,True
 photos/leaf_butterfly/target/Acer/33459054_52552681.jpg,leaf_butterfly,target,Acer,object,True,True,True
 photos/leaf_butterfly/target/Acer/134059199_228447149.jpg,leaf_butterfly,target,Acer,object,True,True,True
-photos/leaf_butterfly/target/Ficus/113731658_192123334.jpg,leaf_butterfly,target,Ficus,object,True,True,True
+photos/leaf_butterfly/target/Ficus/113731658_192123334.jpg,leaf_butterfly,target,Ficus,object,False,False,False
 photos/leaf_butterfly/target/Ficus/300065740_540629888.jpg,leaf_butterfly,target,Ficus,object,True,True,True
 photos/leaf_butterfly/target/Ficus/113736743_192133322.jpg,leaf_butterfly,target,Ficus,object,False,True,False
-photos/leaf_butterfly/target/Ficus/218370407_386404780.jpg,leaf_butterfly,target,Ficus,object,True,True,False
-photos/leaf_butterfly/target/Ficus/33803671_53131042.jpg,leaf_butterfly,target,Ficus,object,True,True,True
-photos/leaf_butterfly/target/Ficus/138617881_236955328.jpg,leaf_butterfly,target,Ficus,object,True,True,True
-photos/leaf_butterfly/target/Ficus/400319028_734586632.jpg,leaf_butterfly,target,Ficus,object,True,True,True
+photos/leaf_butterfly/target/Ficus/218370407_386404780.jpg,leaf_butterfly,target,Ficus,object,False,False,False
+photos/leaf_butterfly/target/Ficus/33803671_53131042.jpg,leaf_butterfly,target,Ficus,object,False,True,False
+photos/leaf_butterfly/target/Ficus/138617881_236955328.jpg,leaf_butterfly,target,Ficus,object,False,True,False
+photos/leaf_butterfly/target/Ficus/400319028_734586632.jpg,leaf_butterfly,target,Ficus,object,False,False,False
 photos/leaf_butterfly/target/Ficus/256888435_460692093.jpg,leaf_butterfly,target,Ficus,object,True,True,True
-photos/leaf_butterfly/target/Ficus/43273852_68686108.jpg,leaf_butterfly,target,Ficus,object,True,False,True
+photos/leaf_butterfly/target/Ficus/43273852_68686108.jpg,leaf_butterfly,target,Ficus,object,False,False,False
 photos/leaf_butterfly/target/Ficus/231097903_410406330.jpg,leaf_butterfly,target,Ficus,object,True,True,True
-photos/leaf_butterfly/target/Ficus/109744965_185020789.jpg,leaf_butterfly,target,Ficus,object,False,True,False
+photos/leaf_butterfly/target/Ficus/109744965_185020789.jpg,leaf_butterfly,target,Ficus,object,False,False,False
 photos/leaf_butterfly/target/Ficus/79513667_130243134.jpg,leaf_butterfly,target,Ficus,object,True,True,True
 photos/leaf_butterfly/target/Ficus/68363511_110676062.jpg,leaf_butterfly,target,Ficus,object,False,False,False
-photos/leaf_butterfly/target/Ficus/94742498_157200192.jpg,leaf_butterfly,target,Ficus,object,True,True,True
-photos/leaf_butterfly/target/Ficus/309292077_558102445.jpg,leaf_butterfly,target,Ficus,object,True,True,True
-photos/leaf_butterfly/target/Ficus/225553653_399911294.jpg,leaf_butterfly,target,Ficus,object,True,False,False
+photos/leaf_butterfly/target/Ficus/94742498_157200192.jpg,leaf_butterfly,target,Ficus,object,False,True,False
+photos/leaf_butterfly/target/Ficus/309292077_558102445.jpg,leaf_butterfly,target,Ficus,object,False,True,False
+photos/leaf_butterfly/target/Ficus/225553653_399911294.jpg,leaf_butterfly,target,Ficus,object,False,False,False
 photos/leaf_butterfly/target/Ficus/114496273_193339992.jpg,leaf_butterfly,target,Ficus,object,True,True,True
-photos/leaf_butterfly/target/Ficus/206257391_364785497.jpg,leaf_butterfly,target,Ficus,object,True,False,True
+photos/leaf_butterfly/target/Ficus/206257391_364785497.jpg,leaf_butterfly,target,Ficus,object,False,False,False
 photos/leaf_butterfly/target/Ficus/208629062_369146317.jpg,leaf_butterfly,target,Ficus,object,False,False,False
-photos/leaf_butterfly/target/Ficus/113736804_192134859.jpg,leaf_butterfly,target,Ficus,object,False,True,False
-photos/twig_stick/mimic/Diapheromera/136443659_232879352.jpg,twig_stick,mimic,Diapheromera,object,True,True,True
+photos/leaf_butterfly/target/Ficus/113736804_192134859.jpg,leaf_butterfly,target,Ficus,object,False,False,False
+photos/twig_stick/mimic/Diapheromera/136443659_232879352.jpg,twig_stick,mimic,Diapheromera,object,True,False,True
 photos/twig_stick/mimic/Diapheromera/10326060_14312889.jpg,twig_stick,mimic,Diapheromera,object,True,False,True
-photos/twig_stick/mimic/Diapheromera/34856496_54911553.jpg,twig_stick,mimic,Diapheromera,object,True,False,True
+photos/twig_stick/mimic/Diapheromera/34856496_54911553.jpg,twig_stick,mimic,Diapheromera,object,False,False,True
 photos/twig_stick/mimic/Diapheromera/174762093_303645275.jpg,twig_stick,mimic,Diapheromera,object,False,False,False
 photos/twig_stick/mimic/Diapheromera/139804785_239190862.jpg,twig_stick,mimic,Diapheromera,object,True,True,True
 photos/twig_stick/mimic/Diapheromera/57981181_92528919.jpg,twig_stick,mimic,Diapheromera,object,False,False,False
-photos/twig_stick/mimic/Diapheromera/34929096_55034247.jpg,twig_stick,mimic,Diapheromera,object,True,False,True
+photos/twig_stick/mimic/Diapheromera/34929096_55034247.jpg,twig_stick,mimic,Diapheromera,object,False,False,False
 photos/twig_stick/mimic/Diapheromera/238603604_424816776.jpg,twig_stick,mimic,Diapheromera,object,True,False,True
 photos/twig_stick/mimic/Diapheromera/171407574_297431271.jpg,twig_stick,mimic,Diapheromera,object,False,False,False
 photos/twig_stick/mimic/Diapheromera/88181434_145461224.jpg,twig_stick,mimic,Diapheromera,object,True,False,True
-photos/twig_stick/mimic/Diapheromera/241172142_429784677.jpg,twig_stick,mimic,Diapheromera,object,True,True,True
+photos/twig_stick/mimic/Diapheromera/241172142_429784677.jpg,twig_stick,mimic,Diapheromera,object,True,False,True
 photos/twig_stick/mimic/Diapheromera/130762390_222428228.jpg,twig_stick,mimic,Diapheromera,object,True,False,True
-photos/twig_stick/mimic/Diapheromera/64750211_104153167.jpg,twig_stick,mimic,Diapheromera,object,True,False,True
+photos/twig_stick/mimic/Diapheromera/64750211_104153167.jpg,twig_stick,mimic,Diapheromera,object,False,False,False
 photos/twig_stick/mimic/Diapheromera/187714412_328341983.jpg,twig_stick,mimic,Diapheromera,object,True,False,True
 photos/twig_stick/mimic/Diapheromera/57538838_91788237.jpg,twig_stick,mimic,Diapheromera,object,True,False,True
-photos/twig_stick/mimic/Ramulus/72236244_117739511.jpg,twig_stick,mimic,Ramulus,object,True,True,True
+photos/twig_stick/mimic/Ramulus/72236244_117739511.jpg,twig_stick,mimic,Ramulus,object,True,False,True
 photos/twig_stick/mimic/Ramulus/48339144_76669858.jpg,twig_stick,mimic,Ramulus,object,True,True,True
 photos/twig_stick/mimic/Ramulus/23986451_37097669.jpg,twig_stick,mimic,Ramulus,object,True,False,True
 photos/twig_stick/mimic/Ramulus/95507193_158565080.jpg,twig_stick,mimic,Ramulus,object,True,False,True
 photos/twig_stick/mimic/Ramulus/173195175_300748007.jpg,twig_stick,mimic,Ramulus,object,True,False,True
 photos/twig_stick/mimic/Ramulus/371563293_678888644.jpg,twig_stick,mimic,Ramulus,object,True,False,True
 photos/twig_stick/mimic/Ramulus/396505059_727132212.jpg,twig_stick,mimic,Ramulus,object,True,False,True
-photos/twig_stick/mimic/Ramulus/57822692_92266127.jpg,twig_stick,mimic,Ramulus,object,True,True,True
+photos/twig_stick/mimic/Ramulus/57822692_92266127.jpg,twig_stick,mimic,Ramulus,object,True,False,True
 photos/twig_stick/mimic/Ramulus/217634283_385028858.jpg,twig_stick,mimic,Ramulus,object,True,False,True
-photos/twig_stick/mimic/Ramulus/173392860_301115964.jpg,twig_stick,mimic,Ramulus,object,True,False,True
+photos/twig_stick/mimic/Ramulus/173392860_301115964.jpg,twig_stick,mimic,Ramulus,object,False,False,True
 photos/twig_stick/mimic/Ramulus/288192363_518245722.jpg,twig_stick,mimic,Ramulus,object,False,False,False
 photos/twig_stick/mimic/Ramulus/217634279_385028848.jpg,twig_stick,mimic,Ramulus,object,False,False,True
-photos/twig_stick/mimic/Ramulus/291142887_523810691.jpg,twig_stick,mimic,Ramulus,object,True,False,True
+photos/twig_stick/mimic/Ramulus/291142887_523810691.jpg,twig_stick,mimic,Ramulus,object,False,False,True
 photos/twig_stick/mimic/Ramulus/285892699_513907238.jpg,twig_stick,mimic,Ramulus,object,False,False,True
 photos/twig_stick/mimic/Ramulus/78413674_128326381.jpg,twig_stick,mimic,Ramulus,object,False,False,False
 photos/twig_stick/mimic/Clitarchus_hookeri/9150644_12372433.jpg,twig_stick,mimic,Clitarchus hookeri,object,False,False,False
 photos/twig_stick/mimic/Clitarchus_hookeri/261081163_468977297.jpg,twig_stick,mimic,Clitarchus hookeri,object,False,False,False
-photos/twig_stick/mimic/Clitarchus_hookeri/72646953_118481964.jpg,twig_stick,mimic,Clitarchus hookeri,object,True,False,True
+photos/twig_stick/mimic/Clitarchus_hookeri/72646953_118481964.jpg,twig_stick,mimic,Clitarchus hookeri,object,False,False,True
 photos/twig_stick/mimic/Clitarchus_hookeri/24427992_37775608.jpg,twig_stick,mimic,Clitarchus hookeri,object,True,True,True
 photos/twig_stick/mimic/Clitarchus_hookeri/151160905_260758950.jpg,twig_stick,mimic,Clitarchus hookeri,object,True,True,True
-photos/twig_stick/mimic/Clitarchus_hookeri/274449273_493393534.jpg,twig_stick,mimic,Clitarchus hookeri,object,True,False,True
+photos/twig_stick/mimic/Clitarchus_hookeri/274449273_493393534.jpg,twig_stick,mimic,Clitarchus hookeri,object,True,True,True
 photos/twig_stick/mimic/Clitarchus_hookeri/413729125_761520951.jpg,twig_stick,mimic,Clitarchus hookeri,object,True,False,True
 photos/twig_stick/mimic/Clitarchus_hookeri/187937496_328774059.jpg,twig_stick,mimic,Clitarchus hookeri,object,True,False,True
 photos/twig_stick/mimic/Clitarchus_hookeri/966189_1217776.jpg,twig_stick,mimic,Clitarchus hookeri,object,True,False,True
-photos/twig_stick/mimic/Clitarchus_hookeri/20378740_31471656.jpg,twig_stick,mimic,Clitarchus hookeri,object,False,False,False
+photos/twig_stick/mimic/Clitarchus_hookeri/20378740_31471656.jpg,twig_stick,mimic,Clitarchus hookeri,object,False,False,True
 photos/twig_stick/mimic/Clitarchus_hookeri/38564925_61309806.jpg,twig_stick,mimic,Clitarchus hookeri,object,True,True,True
 photos/twig_stick/mimic/Clitarchus_hookeri/20136907_31056370.jpg,twig_stick,mimic,Clitarchus hookeri,object,True,True,True
 photos/twig_stick/mimic/Clitarchus_hookeri/20025372_30911326.jpg,twig_stick,mimic,Clitarchus hookeri,object,False,False,False
-photos/twig_stick/mimic/Clitarchus_hookeri/40740547_64586338.jpg,twig_stick,mimic,Clitarchus hookeri,object,True,True,True
-photos/twig_stick/mimic/Clitarchus_hookeri/333537587_605546181.jpg,twig_stick,mimic,Clitarchus hookeri,object,True,False,True
+photos/twig_stick/mimic/Clitarchus_hookeri/40740547_64586338.jpg,twig_stick,mimic,Clitarchus hookeri,object,True,False,True
+photos/twig_stick/mimic/Clitarchus_hookeri/333537587_605546181.jpg,twig_stick,mimic,Clitarchus hookeri,object,False,False,True
 photos/twig_stick/relative/Melanoplus/33290644_52276730.jpg,twig_stick,relative,Melanoplus,object,False,False,False
 photos/twig_stick/relative/Melanoplus/112124565_189369661.jpg,twig_stick,relative,Melanoplus,object,False,False,False
 photos/twig_stick/relative/Melanoplus/128008085_217388160.jpg,twig_stick,relative,Melanoplus,object,False,False,False
@@ -2697,7 +2697,7 @@ photos/twig_stick/relative/Schistocerca/33927795_53339904.jpg,twig_stick,relativ
 photos/twig_stick/relative/Schistocerca/56589176_90190766.jpg,twig_stick,relative,Schistocerca,object,False,False,False
 photos/twig_stick/relative/Schistocerca/60128646_96121389.jpg,twig_stick,relative,Schistocerca,object,False,False,False
 photos/twig_stick/relative/Schistocerca/417942622_769946245.jpg,twig_stick,relative,Schistocerca,object,False,False,False
-photos/twig_stick/relative/Schistocerca/188097097_330570523.jpg,twig_stick,relative,Schistocerca,object,True,False,True
+photos/twig_stick/relative/Schistocerca/188097097_330570523.jpg,twig_stick,relative,Schistocerca,object,False,False,False
 photos/twig_stick/relative/Schistocerca/213905977_378041745.jpg,twig_stick,relative,Schistocerca,object,False,False,False
 photos/twig_stick/relative/Schistocerca/256052407_458985119.jpg,twig_stick,relative,Schistocerca,object,False,False,False
 photos/twig_stick/relative/Schistocerca/265590013_477079212.jpg,twig_stick,relative,Schistocerca,object,False,False,False
@@ -2710,13 +2710,13 @@ photos/twig_stick/relative/Dissosteira_carolina/1893098_2309103.jpg,twig_stick,r
 photos/twig_stick/relative/Dissosteira_carolina/91886420_152058468.jpg,twig_stick,relative,Dissosteira carolina,object,False,False,False
 photos/twig_stick/relative/Dissosteira_carolina/31708395_49655948.jpg,twig_stick,relative,Dissosteira carolina,object,False,False,False
 photos/twig_stick/relative/Dissosteira_carolina/14092606_20867314.jpg,twig_stick,relative,Dissosteira carolina,object,False,False,False
-photos/twig_stick/relative/Dissosteira_carolina/386060490_706824985.jpg,twig_stick,relative,Dissosteira carolina,object,True,True,True
+photos/twig_stick/relative/Dissosteira_carolina/386060490_706824985.jpg,twig_stick,relative,Dissosteira carolina,object,False,False,True
 photos/twig_stick/relative/Dissosteira_carolina/237130220_421971099.jpg,twig_stick,relative,Dissosteira carolina,object,False,False,False
 photos/twig_stick/relative/Dissosteira_carolina/178979513_311535825.jpg,twig_stick,relative,Dissosteira carolina,object,False,False,False
 photos/twig_stick/relative/Dissosteira_carolina/51161279_81266368.jpg,twig_stick,relative,Dissosteira carolina,object,False,False,False
 photos/twig_stick/relative/Dissosteira_carolina/26718765_41503831.jpg,twig_stick,relative,Dissosteira carolina,object,False,False,False
 photos/twig_stick/relative/Dissosteira_carolina/55279528_88013506.jpg,twig_stick,relative,Dissosteira carolina,object,False,False,False
-photos/twig_stick/relative/Dissosteira_carolina/234405964_416650919.jpg,twig_stick,relative,Dissosteira carolina,object,True,False,True
+photos/twig_stick/relative/Dissosteira_carolina/234405964_416650919.jpg,twig_stick,relative,Dissosteira carolina,object,False,False,False
 photos/twig_stick/relative/Dissosteira_carolina/137382365_234628983.jpg,twig_stick,relative,Dissosteira carolina,object,False,False,False
 photos/twig_stick/relative/Dissosteira_carolina/8330835_11067917.jpg,twig_stick,relative,Dissosteira carolina,object,False,False,False
 photos/twig_stick/relative/Dissosteira_carolina/96936361_161110683.jpg,twig_stick,relative,Dissosteira carolina,object,False,False,False
@@ -2749,16 +2749,16 @@ photos/twig_stick/target/twig/0d47fd7c-8ffe-4302-b8c6-30f9df555b85.jpg,twig_stic
 photos/twig_stick/target/twig/4a5e4b08-31de-4946-88a1-dd470cbacf6b.jpg,twig_stick,target,ov:twig,object,False,True,False
 photos/twig_stick/target/twig/0318b984-cc15-4859-ab41-6cfce3edb631.jpg,twig_stick,target,ov:twig,object,True,True,True
 photos/twig_stick/target/twig/f77e66c4-5151-4e9f-97a9-97635532dbb2.jpg,twig_stick,target,ov:twig,object,True,True,True
-photos/twig_stick/target/twig/80ddd64e-49bf-44ea-b9cc-e6f49559ec0f.jpg,twig_stick,target,ov:twig,object,True,True,True
+photos/twig_stick/target/twig/80ddd64e-49bf-44ea-b9cc-e6f49559ec0f.jpg,twig_stick,target,ov:twig,object,False,True,False
 photos/twig_stick/target/twig/fabefd55-b343-45ba-9533-e090104bd432.jpg,twig_stick,target,ov:twig,object,True,True,True
 photos/twig_stick/target/twig/20f831c3-97e1-4c2c-b879-eb57026b8539.jpg,twig_stick,target,ov:twig,object,True,True,True
 photos/twig_stick/target/twig/8cb31144-2251-4ff0-bafb-a7979eeacabc.jpg,twig_stick,target,ov:twig,object,True,True,True
 photos/twig_stick/target/twig/72495ae4-4d47-4c59-aaa0-1526bb255971.jpg,twig_stick,target,ov:twig,object,True,True,True
-photos/twig_stick/target/twig/babd7410-3d30-4045-aabd-1aed9bc4e1c2.jpg,twig_stick,target,ov:twig,object,True,True,True
+photos/twig_stick/target/twig/babd7410-3d30-4045-aabd-1aed9bc4e1c2.jpg,twig_stick,target,ov:twig,object,False,True,False
 photos/twig_stick/target/twig/3b4e3a3c-59f0-476c-9226-aec8b4d728cb.jpg,twig_stick,target,ov:twig,object,True,True,True
 photos/twig_stick/target/twig/e4501f67-7d1a-42ab-8e5e-2f137b61845b.jpg,twig_stick,target,ov:twig,object,True,True,True
 photos/twig_stick/target/twig/c6344ba9-f9d6-4e07-a829-5ae4a7b7066c.jpg,twig_stick,target,ov:twig,object,False,True,False
-photos/twig_stick/target/twig/da93f09f-eeef-4253-ae18-12829888c151.jpg,twig_stick,target,ov:twig,object,False,True,False
+photos/twig_stick/target/twig/da93f09f-eeef-4253-ae18-12829888c151.jpg,twig_stick,target,ov:twig,object,True,True,True
 photos/twig_stick/target/twig/77519b9c-4887-44f9-9083-bdedc02c1611.jpg,twig_stick,target,ov:twig,object,True,True,True
 photos/twig_stick/target/twig/057a70eb-4b41-406d-b17a-2932dea1d0a1.jpg,twig_stick,target,ov:twig,object,False,True,False
 photos/twig_stick/target/twig/568a28ce-f58a-485a-8228-e7c248489064.jpg,twig_stick,target,ov:twig,object,True,True,True
@@ -2769,7 +2769,7 @@ photos/twig_stick/target/twigs_branch/9547635b-8071-462f-92ac-f6b4ad674139.jpg,t
 photos/twig_stick/target/twigs_branch/365a90cc-8661-4cc4-9295-e38711b88fd9.jpg,twig_stick,target,ov:twigs branch,object,True,True,True
 photos/twig_stick/target/twigs_branch/8cfbbb94-b9a3-4374-bf7e-7dd00f46c4e8.jpg,twig_stick,target,ov:twigs branch,object,True,True,True
 photos/twig_stick/target/twigs_branch/9c961a1b-92bc-44c9-9939-85db5b3a9e4c.jpg,twig_stick,target,ov:twigs branch,object,True,True,True
-photos/twig_stick/target/twigs_branch/e031f55d-2daa-4422-b4d3-4582d4a92b23.jpg,twig_stick,target,ov:twigs branch,object,True,True,True
+photos/twig_stick/target/twigs_branch/e031f55d-2daa-4422-b4d3-4582d4a92b23.jpg,twig_stick,target,ov:twigs branch,object,False,True,False
 photos/twig_stick/target/twigs_branch/6e06ceb7-30b8-4f52-8381-b8da0ab1c64c.jpg,twig_stick,target,ov:twigs branch,object,True,True,True
 photos/twig_stick/target/twigs_branch/6b9b32f6-5c5a-44f2-81d7-8242c3ef768d.jpg,twig_stick,target,ov:twigs branch,object,True,True,True
 photos/twig_stick/target/twigs_branch/b448f8a5-318a-4045-a02f-a7f328f21501.jpg,twig_stick,target,ov:twigs branch,object,True,True,True
@@ -2785,7 +2785,7 @@ photos/twig_stick/target/twigs_branch/519abf72-9f38-4ce6-bf7e-1cefb16cb1dd.jpg,t
 photos/twig_stick/target/twigs_branch/fbbcd5a3-70c8-4c17-85be-aa13647d20b1.jpg,twig_stick,target,ov:twigs branch,object,True,True,True
 photos/twig_stick/target/dry_twig/5594aa5b-308a-440d-8b88-2811b9a93271.jpg,twig_stick,target,ov:dry twig,object,True,True,True
 photos/twig_stick/target/dry_twig/65590a7e-9e16-47e6-a58b-9f98d5d91166.jpg,twig_stick,target,ov:dry twig,object,True,True,True
-photos/twig_stick/target/dry_twig/6310faa5-33b6-409f-8ab4-b4bedd2bb90d.jpg,twig_stick,target,ov:dry twig,object,True,False,True
+photos/twig_stick/target/dry_twig/6310faa5-33b6-409f-8ab4-b4bedd2bb90d.jpg,twig_stick,target,ov:dry twig,object,False,False,False
 photos/twig_stick/target/dry_twig/e6be8a19-59f8-403a-afbe-be0cb0f08227.jpg,twig_stick,target,ov:dry twig,object,True,True,True
 photos/twig_stick/target/dry_twig/9fa91156-7a16-4f27-9885-28ad33db6e5c.jpg,twig_stick,target,ov:dry twig,object,True,True,True
 photos/twig_stick/target/dry_twig/3c88a950-660f-45b7-9b46-b53add6d06a4.jpg,twig_stick,target,ov:dry twig,object,False,False,False
@@ -2794,7 +2794,7 @@ photos/twig_stick/target/dry_twig/5d47f06b-72e0-4c06-9ccc-6aa1d5dc629f.jpg,twig_
 photos/twig_stick/target/dry_twig/d9bb53f1-ee38-43b8-8714-6f71904c0573.jpg,twig_stick,target,ov:dry twig,object,False,False,False
 photos/twig_stick/target/dry_twig/6e3eff6d-c788-445e-958c-4091a1ff678e.jpg,twig_stick,target,ov:dry twig,object,True,True,True
 photos/twig_stick/target/dry_twig/e7e281a4-86fb-4e50-a278-e2b550a28b8a.jpg,twig_stick,target,ov:dry twig,object,True,True,True
-photos/twig_stick/target/dry_twig/ab70432e-6e66-4375-829c-e3f9da4318de.jpg,twig_stick,target,ov:dry twig,object,True,True,True
+photos/twig_stick/target/dry_twig/ab70432e-6e66-4375-829c-e3f9da4318de.jpg,twig_stick,target,ov:dry twig,object,False,True,False
 photos/twig_stick/target/dry_twig/1d6e49f4-4ee5-456d-a182-777953f42673.jpg,twig_stick,target,ov:dry twig,object,True,True,True
 photos/twig_stick/target/dry_twig/0e8c63eb-2294-44a1-b729-e1305ed7a8c6.jpg,twig_stick,target,ov:dry twig,object,False,False,False
 photos/twig_stick/target/dry_twig/7e382938-7a2f-4be2-b1f0-cc9b1087fd68.jpg,twig_stick,target,ov:dry twig,object,True,True,True
@@ -2808,7 +2808,7 @@ photos/twig_stick/target/bare_twigs/3b4f5034-72cd-49be-a2cf-2d7b3cc39461.jpg,twi
 photos/twig_stick/target/bare_twigs/03e51dcf-d00b-4e03-8dbb-1f0ed2dd99ca.jpg,twig_stick,target,ov:bare twigs,object,True,True,True
 photos/twig_stick/target/bare_twigs/21c67a02-4b8f-442d-8bb1-f634a4b25d68.jpg,twig_stick,target,ov:bare twigs,object,True,True,True
 photos/twig_stick/target/bare_twigs/79a46617-31c5-4881-8c70-e794a917932e.jpg,twig_stick,target,ov:bare twigs,object,True,True,True
-photos/twig_stick/target/bare_twigs/4b052e87-e135-4308-b94d-e923395047f7.jpg,twig_stick,target,ov:bare twigs,object,True,True,True
+photos/twig_stick/target/bare_twigs/4b052e87-e135-4308-b94d-e923395047f7.jpg,twig_stick,target,ov:bare twigs,object,False,True,False
 photos/twig_stick/target/bare_twigs/fe2ede4a-94f7-48b1-aaab-8aee566fa7ac.jpg,twig_stick,target,ov:bare twigs,object,True,True,True
 photos/twig_stick/target/bare_twigs/15328b61-0202-4a38-943d-caf5c9a5f9c4.jpg,twig_stick,target,ov:bare twigs,object,True,True,True
 photos/twig_stick/target/bare_twigs/ed25f7a1-729c-4b05-b4e6-bb4b5a5d04c4.jpg,twig_stick,target,ov:bare twigs,object,True,True,True
@@ -2832,7 +2832,7 @@ photos/twig_inchworm/mimic/Biston_betularia/399014683_731995315.jpg,twig_inchwor
 photos/twig_inchworm/mimic/Biston_betularia/134385306_229055453.jpg,twig_inchworm,mimic,Biston betularia,object,False,False,False
 photos/twig_inchworm/mimic/Biston_betularia/131573868_223930265.jpg,twig_inchworm,mimic,Biston betularia,object,False,False,False
 photos/twig_inchworm/mimic/Biston_betularia/163158596_282194673.jpg,twig_inchworm,mimic,Biston betularia,object,False,False,False
-photos/twig_inchworm/mimic/Biston_betularia/101760439_169984645.jpg,twig_inchworm,mimic,Biston betularia,object,True,True,True
+photos/twig_inchworm/mimic/Biston_betularia/101760439_169984645.jpg,twig_inchworm,mimic,Biston betularia,object,True,False,False
 photos/twig_inchworm/mimic/Biston_betularia/319321444_577211349.jpg,twig_inchworm,mimic,Biston betularia,object,False,False,False
 photos/twig_inchworm/mimic/Biston_betularia/143290388_245727161.jpg,twig_inchworm,mimic,Biston betularia,object,True,True,True
 photos/twig_inchworm/mimic/Biston_betularia/185504736_323986356.jpg,twig_inchworm,mimic,Biston betularia,object,False,False,False
@@ -2842,23 +2842,23 @@ photos/twig_inchworm/mimic/Nematocampa_resistaria/74806225_122310781.jpg,twig_in
 photos/twig_inchworm/mimic/Nematocampa_resistaria/183943689_320999594.jpg,twig_inchworm,mimic,Nematocampa resistaria,object,False,False,False
 photos/twig_inchworm/mimic/Nematocampa_resistaria/121662153_205898448.jpg,twig_inchworm,mimic,Nematocampa resistaria,object,False,False,False
 photos/twig_inchworm/mimic/Nematocampa_resistaria/112480713_189988184.jpg,twig_inchworm,mimic,Nematocampa resistaria,object,False,False,False
-photos/twig_inchworm/mimic/Nematocampa_resistaria/231334161_410858429.jpg,twig_inchworm,mimic,Nematocampa resistaria,object,True,False,True
+photos/twig_inchworm/mimic/Nematocampa_resistaria/231334161_410858429.jpg,twig_inchworm,mimic,Nematocampa resistaria,object,False,False,False
 photos/twig_inchworm/mimic/Nematocampa_resistaria/168779381_292546902.jpg,twig_inchworm,mimic,Nematocampa resistaria,object,False,False,False
 photos/twig_inchworm/mimic/Nematocampa_resistaria/204355561_361195274.jpg,twig_inchworm,mimic,Nematocampa resistaria,object,False,False,False
 photos/twig_inchworm/mimic/Nematocampa_resistaria/74081763_121035048.jpg,twig_inchworm,mimic,Nematocampa resistaria,object,False,False,False
 photos/twig_inchworm/mimic/Nematocampa_resistaria/28728136_44801812.jpg,twig_inchworm,mimic,Nematocampa resistaria,object,True,False,True
 photos/twig_inchworm/mimic/Nematocampa_resistaria/74601655_121945208.jpg,twig_inchworm,mimic,Nematocampa resistaria,object,False,False,False
 photos/twig_inchworm/mimic/Nematocampa_resistaria/151985129_262321687.jpg,twig_inchworm,mimic,Nematocampa resistaria,object,False,False,False
-photos/twig_inchworm/mimic/Nematocampa_resistaria/79805851_130742064.jpg,twig_inchworm,mimic,Nematocampa resistaria,object,True,True,True
+photos/twig_inchworm/mimic/Nematocampa_resistaria/79805851_130742064.jpg,twig_inchworm,mimic,Nematocampa resistaria,object,True,False,True
 photos/twig_inchworm/mimic/Nematocampa_resistaria/80937156_132699139.jpg,twig_inchworm,mimic,Nematocampa resistaria,object,False,False,False
 photos/twig_inchworm/mimic/Nematocampa_resistaria/120568916_203938736.jpg,twig_inchworm,mimic,Nematocampa resistaria,object,False,False,False
-photos/twig_inchworm/mimic/Nematocampa_resistaria/121596995_205782953.jpg,twig_inchworm,mimic,Nematocampa resistaria,object,True,False,False
+photos/twig_inchworm/mimic/Nematocampa_resistaria/121596995_205782953.jpg,twig_inchworm,mimic,Nematocampa resistaria,object,True,False,True
 photos/twig_inchworm/mimic/Campaea_margaritaria/384815749_704453790.jpg,twig_inchworm,mimic,Campaea margaritaria,object,False,False,False
 photos/twig_inchworm/mimic/Campaea_margaritaria/349814605_638178729.jpg,twig_inchworm,mimic,Campaea margaritaria,object,False,False,False
-photos/twig_inchworm/mimic/Campaea_margaritaria/107502460_180818200.jpg,twig_inchworm,mimic,Campaea margaritaria,object,True,False,False
-photos/twig_inchworm/mimic/Campaea_margaritaria/341488007_621677101.jpg,twig_inchworm,mimic,Campaea margaritaria,object,True,True,True
+photos/twig_inchworm/mimic/Campaea_margaritaria/107502460_180818200.jpg,twig_inchworm,mimic,Campaea margaritaria,object,False,False,False
+photos/twig_inchworm/mimic/Campaea_margaritaria/341488007_621677101.jpg,twig_inchworm,mimic,Campaea margaritaria,object,True,True,False
 photos/twig_inchworm/mimic/Campaea_margaritaria/205066858_362542672.jpg,twig_inchworm,mimic,Campaea margaritaria,object,False,False,False
-photos/twig_inchworm/mimic/Campaea_margaritaria/73873219_120660426.jpg,twig_inchworm,mimic,Campaea margaritaria,object,True,False,True
+photos/twig_inchworm/mimic/Campaea_margaritaria/73873219_120660426.jpg,twig_inchworm,mimic,Campaea margaritaria,object,True,False,False
 photos/twig_inchworm/mimic/Campaea_margaritaria/160917640_278091837.jpg,twig_inchworm,mimic,Campaea margaritaria,object,False,False,False
 photos/twig_inchworm/mimic/Campaea_margaritaria/108812958_183279813.jpg,twig_inchworm,mimic,Campaea margaritaria,object,False,False,False
 photos/twig_inchworm/mimic/Campaea_margaritaria/144915639_248827483.jpg,twig_inchworm,mimic,Campaea margaritaria,object,True,False,True
@@ -2867,17 +2867,17 @@ photos/twig_inchworm/mimic/Campaea_margaritaria/192196294_337346085.jpg,twig_inc
 photos/twig_inchworm/mimic/Campaea_margaritaria/104459297_175036752.jpg,twig_inchworm,mimic,Campaea margaritaria,object,False,False,False
 photos/twig_inchworm/mimic/Campaea_margaritaria/266963605_479698309.jpg,twig_inchworm,mimic,Campaea margaritaria,object,False,False,False
 photos/twig_inchworm/mimic/Campaea_margaritaria/106922495_179726059.jpg,twig_inchworm,mimic,Campaea margaritaria,object,False,False,False
-photos/twig_inchworm/mimic/Campaea_margaritaria/192196635_337346368.jpg,twig_inchworm,mimic,Campaea margaritaria,object,True,False,True
-photos/twig_inchworm/mimic/Ennomos/167037776_289314710.jpg,twig_inchworm,mimic,Ennomos,object,True,False,False
+photos/twig_inchworm/mimic/Campaea_margaritaria/192196635_337346368.jpg,twig_inchworm,mimic,Campaea margaritaria,object,True,False,False
+photos/twig_inchworm/mimic/Ennomos/167037776_289314710.jpg,twig_inchworm,mimic,Ennomos,object,False,False,False
 photos/twig_inchworm/mimic/Ennomos/295841261_532623870.jpg,twig_inchworm,mimic,Ennomos,object,False,False,False
-photos/twig_inchworm/mimic/Ennomos/259795712_466434306.jpg,twig_inchworm,mimic,Ennomos,object,True,False,False
+photos/twig_inchworm/mimic/Ennomos/259795712_466434306.jpg,twig_inchworm,mimic,Ennomos,object,False,False,False
 photos/twig_inchworm/mimic/Ennomos/220735476_390837598.jpg,twig_inchworm,mimic,Ennomos,object,True,True,True
 photos/twig_inchworm/mimic/Ennomos/235395553_418625702.jpg,twig_inchworm,mimic,Ennomos,object,False,False,False
 photos/twig_inchworm/mimic/Ennomos/50313801_79891619.jpg,twig_inchworm,mimic,Ennomos,object,False,False,False
 photos/twig_inchworm/mimic/Ennomos/192814025_338570533.jpg,twig_inchworm,mimic,Ennomos,object,True,True,True
 photos/twig_inchworm/mimic/Ennomos/170512818_295750501.jpg,twig_inchworm,mimic,Ennomos,object,False,False,False
 photos/twig_inchworm/mimic/Ennomos/146770512_252412908.jpg,twig_inchworm,mimic,Ennomos,object,False,False,False
-photos/twig_inchworm/mimic/Ennomos/46127591_73159656.jpg,twig_inchworm,mimic,Ennomos,object,True,False,True
+photos/twig_inchworm/mimic/Ennomos/46127591_73159656.jpg,twig_inchworm,mimic,Ennomos,object,True,False,False
 photos/twig_inchworm/mimic/Ennomos/54354022_86485026.jpg,twig_inchworm,mimic,Ennomos,object,True,True,True
 photos/twig_inchworm/mimic/Ennomos/167121160_289471526.jpg,twig_inchworm,mimic,Ennomos,object,False,False,False
 photos/twig_inchworm/relative/Danaus_plexippus/68558388_111043173.jpg,twig_inchworm,relative,Danaus plexippus,object,False,False,False
@@ -2915,11 +2915,11 @@ photos/twig_inchworm/relative/Hyphantria_cunea/192265622_337481531.jpg,twig_inch
 photos/twig_inchworm/relative/Hyphantria_cunea/31695028_49630022.jpg,twig_inchworm,relative,Hyphantria cunea,object,False,False,False
 photos/twig_inchworm/relative/Hyphantria_cunea/235111032_418079803.jpg,twig_inchworm,relative,Hyphantria cunea,object,False,False,False
 photos/twig_inchworm/relative/Hyphantria_cunea/218008836_385734742.jpg,twig_inchworm,relative,Hyphantria cunea,object,False,False,False
-photos/twig_inchworm/relative/Hyphantria_cunea/93713598_155364248.jpg,twig_inchworm,relative,Hyphantria cunea,object,True,True,True
+photos/twig_inchworm/relative/Hyphantria_cunea/93713598_155364248.jpg,twig_inchworm,relative,Hyphantria cunea,object,False,False,False
 photos/twig_inchworm/relative/Hyphantria_cunea/206272164_364807792.jpg,twig_inchworm,relative,Hyphantria cunea,object,False,False,False
 photos/twig_inchworm/relative/Hyphantria_cunea/240072065_427661139.jpg,twig_inchworm,relative,Hyphantria cunea,object,False,False,False
 photos/twig_inchworm/relative/Hyphantria_cunea/19524913_30047367.jpg,twig_inchworm,relative,Hyphantria cunea,object,False,False,False
-photos/twig_inchworm/relative/Hyphantria_cunea/177589741_308890015.jpg,twig_inchworm,relative,Hyphantria cunea,object,True,False,False
+photos/twig_inchworm/relative/Hyphantria_cunea/177589741_308890015.jpg,twig_inchworm,relative,Hyphantria cunea,object,True,True,True
 photos/twig_inchworm/relative/Malacosoma_americana/161408825_278989346.jpg,twig_inchworm,relative,Malacosoma americana,object,False,False,False
 photos/twig_inchworm/relative/Malacosoma_americana/283409517_509352680.jpg,twig_inchworm,relative,Malacosoma americana,object,False,False,False
 photos/twig_inchworm/relative/Malacosoma_americana/353911031_645670375.jpg,twig_inchworm,relative,Malacosoma americana,object,False,False,False
@@ -2965,7 +2965,7 @@ photos/twig_inchworm/target/twig/b12fd041-9658-421a-b4f3-5af5b73edd83.jpg,twig_i
 photos/twig_inchworm/target/twig/9342994a-ca24-4d47-bc48-b057c3d2b495.jpg,twig_inchworm,target,ov:twig,object,True,True,True
 photos/twig_inchworm/target/twig/41eb867e-c336-45aa-9926-f7c53f1af803.jpg,twig_inchworm,target,ov:twig,object,True,True,True
 photos/twig_inchworm/target/twig/738f8e39-b81b-4341-9784-382e74a668a1.jpg,twig_inchworm,target,ov:twig,object,True,True,True
-photos/twig_inchworm/target/twig/e3f2fbd5-fd6e-4807-ada6-e6722829a1c9.jpg,twig_inchworm,target,ov:twig,object,True,True,True
+photos/twig_inchworm/target/twig/e3f2fbd5-fd6e-4807-ada6-e6722829a1c9.jpg,twig_inchworm,target,ov:twig,object,False,True,False
 photos/twig_inchworm/target/twig/e94fc2c6-ee1d-4c5c-b494-a9bf14256346.jpg,twig_inchworm,target,ov:twig,object,True,True,True
 photos/twig_inchworm/target/twig/e3d258c0-53e5-44a4-9a7a-ce7632259770.jpg,twig_inchworm,target,ov:twig,object,True,True,True
 photos/twig_inchworm/target/twig/5212dc9f-c0cc-40ef-a4fd-b24042a5cab5.jpg,twig_inchworm,target,ov:twig,object,True,True,True
@@ -2975,7 +2975,7 @@ photos/twig_inchworm/target/twig/253406ae-c196-4fa3-ad96-e9c9764fb682.jpg,twig_i
 photos/twig_inchworm/target/twig/7c967503-1c4d-4c51-bb5e-13c824be347f.jpg,twig_inchworm,target,ov:twig,object,True,True,True
 photos/twig_inchworm/target/twig/1dfb7b0f-87f7-44be-a1a5-ab9bc7843d95.jpg,twig_inchworm,target,ov:twig,object,True,True,True
 photos/twig_inchworm/target/twig/abac2182-25a3-4921-b2d9-d5a03a23ec3e.jpg,twig_inchworm,target,ov:twig,object,True,True,True
-photos/twig_inchworm/target/twig/01f6ff8c-1494-4f79-bec6-47c9dc9dc93c.jpg,twig_inchworm,target,ov:twig,object,False,False,False
+photos/twig_inchworm/target/twig/01f6ff8c-1494-4f79-bec6-47c9dc9dc93c.jpg,twig_inchworm,target,ov:twig,object,True,True,True
 photos/twig_inchworm/target/twig/ea0b3991-6a46-4f41-afd5-e48f8bfd5a25.jpg,twig_inchworm,target,ov:twig,object,True,True,True
 photos/twig_inchworm/target/twig/f5d76b2b-1355-4ff4-83eb-4bd081a46658.jpg,twig_inchworm,target,ov:twig,object,True,True,True
 photos/twig_inchworm/target/twig/dacc797d-47fa-4f05-8e0f-b306253018c0.jpg,twig_inchworm,target,ov:twig,object,True,True,True
@@ -2986,7 +2986,7 @@ photos/twig_inchworm/target/twigs_branch/1ea10076-599d-442f-a5fc-ca9f520df646.jp
 photos/twig_inchworm/target/twigs_branch/d1412172-5fea-4375-aa0f-0832a9036253.jpg,twig_inchworm,target,ov:twigs branch,object,True,True,True
 photos/twig_inchworm/target/twigs_branch/d666b1c7-fcd9-48ef-90d4-677b619aee80.jpg,twig_inchworm,target,ov:twigs branch,object,True,True,True
 photos/twig_inchworm/target/twigs_branch/221c7971-7294-45d3-8a28-3e96ad9ba673.jpg,twig_inchworm,target,ov:twigs branch,object,True,True,True
-photos/twig_inchworm/target/twigs_branch/5c791605-8c8e-4d5f-a235-d3d757f9596b.jpg,twig_inchworm,target,ov:twigs branch,object,True,False,True
+photos/twig_inchworm/target/twigs_branch/5c791605-8c8e-4d5f-a235-d3d757f9596b.jpg,twig_inchworm,target,ov:twigs branch,object,True,True,True
 photos/twig_inchworm/target/twigs_branch/5ad03b91-5d7d-4631-8c91-e397ea23f282.jpg,twig_inchworm,target,ov:twigs branch,object,True,True,True
 photos/twig_inchworm/target/twigs_branch/d4f22119-63b0-42cc-ad19-1bfb20ab520c.jpg,twig_inchworm,target,ov:twigs branch,object,True,True,True
 photos/twig_inchworm/target/twigs_branch/7184bed1-93fa-440d-a34b-eb3477eb2362.jpg,twig_inchworm,target,ov:twigs branch,object,True,True,True
@@ -3013,14 +3013,14 @@ photos/twig_inchworm/target/dry_twig/d756f0db-2583-4437-9998-54395fcfe5cd.jpg,tw
 photos/twig_inchworm/target/dry_twig/d84ce853-fca1-4120-8722-2fcfb3220fe5.jpg,twig_inchworm,target,ov:dry twig,object,True,True,True
 photos/twig_inchworm/target/dry_twig/4f0a555e-0341-4e2e-9482-4b31a5538e3b.jpg,twig_inchworm,target,ov:dry twig,object,True,True,True
 photos/twig_inchworm/target/dry_twig/ae8df628-c4f7-4029-a3b9-06489ca76b67.jpg,twig_inchworm,target,ov:dry twig,object,True,True,True
-photos/twig_inchworm/target/dry_twig/d1182628-30af-4d43-972a-fab848c77e84.jpg,twig_inchworm,target,ov:dry twig,object,False,False,False
+photos/twig_inchworm/target/dry_twig/d1182628-30af-4d43-972a-fab848c77e84.jpg,twig_inchworm,target,ov:dry twig,object,False,True,False
 photos/twig_inchworm/target/dry_twig/f6073e1a-a087-45bc-ab4b-3987d40754ee.jpg,twig_inchworm,target,ov:dry twig,object,False,False,False
 photos/twig_inchworm/target/dry_twig/4e8a8b4f-f9e2-4d7c-bf74-1780014a2788.jpg,twig_inchworm,target,ov:dry twig,object,True,True,True
 photos/twig_inchworm/target/dry_twig/e8f267e9-cfbb-4593-bf46-ebbcc40287a2.jpg,twig_inchworm,target,ov:dry twig,object,True,True,True
 photos/twig_inchworm/target/dry_twig/9dea2a7d-42da-443f-a6dd-e0035d1965a9.jpg,twig_inchworm,target,ov:dry twig,object,True,True,True
 photos/twig_inchworm/target/dry_twig/b8d79243-ecaa-4ce2-a527-01228cf1f10b.jpg,twig_inchworm,target,ov:dry twig,object,True,True,True
 photos/twig_inchworm/target/dry_twig/96d178df-3c6e-4b61-b946-cc70d50ca685.jpg,twig_inchworm,target,ov:dry twig,object,True,True,True
-photos/twig_inchworm/target/bare_twigs/1032af91-72fd-4fef-b6de-23012737de29.jpg,twig_inchworm,target,ov:bare twigs,object,False,True,False
+photos/twig_inchworm/target/bare_twigs/1032af91-72fd-4fef-b6de-23012737de29.jpg,twig_inchworm,target,ov:bare twigs,object,True,True,True
 photos/twig_inchworm/target/bare_twigs/1c2f55eb-8c62-4432-ad9b-ed852e895850.jpg,twig_inchworm,target,ov:bare twigs,object,True,True,True
 photos/twig_inchworm/target/bare_twigs/3cdb3d59-17bb-40dc-b1bf-427e7157ee6d.jpg,twig_inchworm,target,ov:bare twigs,object,True,True,True
 photos/twig_inchworm/target/bare_twigs/95bb8766-cfa4-4652-a9e4-eb5b58e4256f.jpg,twig_inchworm,target,ov:bare twigs,object,True,True,True
@@ -3051,52 +3051,52 @@ photos/leaf_mantis/mimic/Deroplatys/304673852_549271438.jpg,leaf_mantis,mimic,De
 photos/leaf_mantis/mimic/Deroplatys/209481559_370697012.jpg,leaf_mantis,mimic,Deroplatys,object,False,False,False
 photos/leaf_mantis/mimic/Deroplatys/257467090_461870004.jpg,leaf_mantis,mimic,Deroplatys,object,False,False,False
 photos/leaf_mantis/mimic/Deroplatys/109018073_183662075.jpg,leaf_mantis,mimic,Deroplatys,object,False,False,False
-photos/leaf_mantis/mimic/Deroplatys/146165717_700676347.jpg,leaf_mantis,mimic,Deroplatys,object,True,False,True
+photos/leaf_mantis/mimic/Deroplatys/146165717_700676347.jpg,leaf_mantis,mimic,Deroplatys,object,False,False,False
 photos/leaf_mantis/mimic/Deroplatys/385667228_706061149.jpg,leaf_mantis,mimic,Deroplatys,object,False,False,False
 photos/leaf_mantis/mimic/Deroplatys/332377188_603185936.jpg,leaf_mantis,mimic,Deroplatys,object,False,False,False
 photos/leaf_mantis/mimic/Deroplatys/304636735_549193876.jpg,leaf_mantis,mimic,Deroplatys,object,False,False,False
-photos/leaf_mantis/mimic/Deroplatys/65905781_106153953.jpg,leaf_mantis,mimic,Deroplatys,object,True,False,True
+photos/leaf_mantis/mimic/Deroplatys/65905781_106153953.jpg,leaf_mantis,mimic,Deroplatys,object,False,False,False
 photos/leaf_mantis/mimic/Deroplatys/332033465_606057149.jpg,leaf_mantis,mimic,Deroplatys,object,False,False,False
 photos/leaf_mantis/mimic/Deroplatys/338051224_614678980.jpg,leaf_mantis,mimic,Deroplatys,object,False,False,False
 photos/leaf_mantis/mimic/Deroplatys/29810629_46543789.jpg,leaf_mantis,mimic,Deroplatys,object,False,False,False
 photos/leaf_mantis/mimic/Deroplatys/144588031_248189609.jpg,leaf_mantis,mimic,Deroplatys,object,False,False,False
-photos/leaf_mantis/mimic/Phyllocrania_paradoxa/56437896_89939198.jpg,leaf_mantis,mimic,Phyllocrania paradoxa,object,True,True,True
-photos/leaf_mantis/mimic/Phyllocrania_paradoxa/29569642_46155208.jpg,leaf_mantis,mimic,Phyllocrania paradoxa,object,True,True,True
+photos/leaf_mantis/mimic/Phyllocrania_paradoxa/56437896_89939198.jpg,leaf_mantis,mimic,Phyllocrania paradoxa,object,False,False,True
+photos/leaf_mantis/mimic/Phyllocrania_paradoxa/29569642_46155208.jpg,leaf_mantis,mimic,Phyllocrania paradoxa,object,True,False,True
 photos/leaf_mantis/mimic/Phyllocrania_paradoxa/10817749_15152693.jpg,leaf_mantis,mimic,Phyllocrania paradoxa,object,False,False,False
-photos/leaf_mantis/mimic/Phyllocrania_paradoxa/11204250_15884737.jpg,leaf_mantis,mimic,Phyllocrania paradoxa,object,True,True,True
+photos/leaf_mantis/mimic/Phyllocrania_paradoxa/11204250_15884737.jpg,leaf_mantis,mimic,Phyllocrania paradoxa,object,True,False,True
 photos/leaf_mantis/mimic/Phyllocrania_paradoxa/332292873_603007044.jpg,leaf_mantis,mimic,Phyllocrania paradoxa,object,True,True,True
 photos/leaf_mantis/mimic/Phyllocrania_paradoxa/58575077_93527670.jpg,leaf_mantis,mimic,Phyllocrania paradoxa,object,False,False,False
-photos/leaf_mantis/mimic/Phyllocrania_paradoxa/310251295_559923427.jpg,leaf_mantis,mimic,Phyllocrania paradoxa,object,True,False,True
-photos/leaf_mantis/mimic/Phyllocrania_paradoxa/101482433_169488534.jpg,leaf_mantis,mimic,Phyllocrania paradoxa,object,True,False,True
+photos/leaf_mantis/mimic/Phyllocrania_paradoxa/310251295_559923427.jpg,leaf_mantis,mimic,Phyllocrania paradoxa,object,False,False,False
+photos/leaf_mantis/mimic/Phyllocrania_paradoxa/101482433_169488534.jpg,leaf_mantis,mimic,Phyllocrania paradoxa,object,False,False,False
 photos/leaf_mantis/mimic/Phyllocrania_paradoxa/214173230_378537217.jpg,leaf_mantis,mimic,Phyllocrania paradoxa,object,False,False,False
-photos/leaf_mantis/mimic/Phyllocrania_paradoxa/159133210_274932570.jpg,leaf_mantis,mimic,Phyllocrania paradoxa,object,True,False,True
+photos/leaf_mantis/mimic/Phyllocrania_paradoxa/159133210_274932570.jpg,leaf_mantis,mimic,Phyllocrania paradoxa,object,False,False,False
 photos/leaf_mantis/mimic/Phyllocrania_paradoxa/38150713_60594685.jpg,leaf_mantis,mimic,Phyllocrania paradoxa,object,False,False,False
 photos/leaf_mantis/mimic/Phyllocrania_paradoxa/2417115_2695907.jpg,leaf_mantis,mimic,Phyllocrania paradoxa,object,True,True,True
-photos/leaf_mantis/mimic/Phyllocrania_paradoxa/278769290_500559322.jpg,leaf_mantis,mimic,Phyllocrania paradoxa,object,True,False,True
+photos/leaf_mantis/mimic/Phyllocrania_paradoxa/278769290_500559322.jpg,leaf_mantis,mimic,Phyllocrania paradoxa,object,True,True,True
 photos/leaf_mantis/mimic/Phyllocrania_paradoxa/19288805_29647447.jpg,leaf_mantis,mimic,Phyllocrania paradoxa,object,False,False,False
 photos/leaf_mantis/mimic/Phyllocrania_paradoxa/372391647_680473272.jpg,leaf_mantis,mimic,Phyllocrania paradoxa,object,False,False,False
 photos/leaf_mantis/mimic/Phyllocrania_paradoxa/267513429_480727489.jpg,leaf_mantis,mimic,Phyllocrania paradoxa,object,True,True,True
 photos/leaf_mantis/mimic/Phyllocrania_paradoxa/76144712_124573923.jpg,leaf_mantis,mimic,Phyllocrania paradoxa,object,False,False,False
-photos/leaf_mantis/mimic/Phyllocrania_paradoxa/188931689_330818878.jpg,leaf_mantis,mimic,Phyllocrania paradoxa,object,True,False,True
+photos/leaf_mantis/mimic/Phyllocrania_paradoxa/188931689_330818878.jpg,leaf_mantis,mimic,Phyllocrania paradoxa,object,False,False,False
 photos/leaf_mantis/mimic/Phyllocrania_paradoxa/191331389_335626380.jpg,leaf_mantis,mimic,Phyllocrania paradoxa,object,False,False,False
-photos/leaf_mantis/mimic/Phyllocrania_paradoxa/102990700_172276465.jpg,leaf_mantis,mimic,Phyllocrania paradoxa,object,True,True,True
+photos/leaf_mantis/mimic/Phyllocrania_paradoxa/102990700_172276465.jpg,leaf_mantis,mimic,Phyllocrania paradoxa,object,True,False,True
 photos/leaf_mantis/mimic/Acanthops/44287208_70209933.jpg,leaf_mantis,mimic,Acanthops,object,False,False,False
 photos/leaf_mantis/mimic/Acanthops/139248216_238132803.jpg,leaf_mantis,mimic,Acanthops,object,False,False,False
 photos/leaf_mantis/mimic/Acanthops/289315316_520353971.jpg,leaf_mantis,mimic,Acanthops,object,False,False,False
 photos/leaf_mantis/mimic/Acanthops/108524555_182716805.jpg,leaf_mantis,mimic,Acanthops,object,False,False,False
-photos/leaf_mantis/mimic/Acanthops/122561853_207519254.jpg,leaf_mantis,mimic,Acanthops,object,True,True,True
+photos/leaf_mantis/mimic/Acanthops/122561853_207519254.jpg,leaf_mantis,mimic,Acanthops,object,False,False,False
 photos/leaf_mantis/mimic/Acanthops/123036297_208389360.jpg,leaf_mantis,mimic,Acanthops,object,False,False,False
 photos/leaf_mantis/mimic/Acanthops/142991489_245214428.jpg,leaf_mantis,mimic,Acanthops,object,False,False,False
-photos/leaf_mantis/mimic/Acanthops/154335433_266661694.jpg,leaf_mantis,mimic,Acanthops,object,True,False,True
+photos/leaf_mantis/mimic/Acanthops/154335433_266661694.jpg,leaf_mantis,mimic,Acanthops,object,False,False,False
 photos/leaf_mantis/mimic/Acanthops/155374770_268570320.jpg,leaf_mantis,mimic,Acanthops,object,True,False,True
-photos/leaf_mantis/mimic/Acanthops/303191147_546450270.jpg,leaf_mantis,mimic,Acanthops,object,True,False,True
+photos/leaf_mantis/mimic/Acanthops/303191147_546450270.jpg,leaf_mantis,mimic,Acanthops,object,False,False,True
 photos/leaf_mantis/mimic/Acanthops/257769981_462460352.jpg,leaf_mantis,mimic,Acanthops,object,True,False,True
 photos/leaf_mantis/mimic/Acanthops/130721730_222351525.jpg,leaf_mantis,mimic,Acanthops,object,False,False,False
 photos/leaf_mantis/mimic/Acanthops/221942398_393091237.jpg,leaf_mantis,mimic,Acanthops,object,False,False,False
 photos/leaf_mantis/mimic/Acanthops/224087416_397118328.jpg,leaf_mantis,mimic,Acanthops,object,True,False,True
 photos/leaf_mantis/mimic/Acanthops/312610255_564440522.jpg,leaf_mantis,mimic,Acanthops,object,True,False,True
 photos/leaf_mantis/mimic/Acanthops/131975316_224678505.jpg,leaf_mantis,mimic,Acanthops,object,False,False,False
-photos/leaf_mantis/mimic/Acanthops/154336581_266662647.jpg,leaf_mantis,mimic,Acanthops,object,False,False,True
+photos/leaf_mantis/mimic/Acanthops/154336581_266662647.jpg,leaf_mantis,mimic,Acanthops,object,False,False,False
 photos/leaf_mantis/mimic/Acanthops/199940485_352664150.jpg,leaf_mantis,mimic,Acanthops,object,True,False,True
 photos/leaf_mantis/mimic/Acanthops/138056206_235892641.jpg,leaf_mantis,mimic,Acanthops,object,False,False,False
 photos/leaf_mantis/mimic/Acanthops/118836280_200823958.jpg,leaf_mantis,mimic,Acanthops,object,False,False,False
@@ -3124,13 +3124,13 @@ photos/leaf_mantis/relative/Tenodera_sinensis/89960009_148610508.jpg,leaf_mantis
 photos/leaf_mantis/relative/Tenodera_sinensis/238101226_423844062.jpg,leaf_mantis,relative,Tenodera sinensis,object,False,False,False
 photos/leaf_mantis/relative/Tenodera_sinensis/328494021_595263437.jpg,leaf_mantis,relative,Tenodera sinensis,object,False,False,False
 photos/leaf_mantis/relative/Tenodera_sinensis/50116297_79581209.jpg,leaf_mantis,relative,Tenodera sinensis,object,False,False,False
-photos/leaf_mantis/relative/Tenodera_sinensis/107286606_180412565.jpg,leaf_mantis,relative,Tenodera sinensis,object,True,False,True
+photos/leaf_mantis/relative/Tenodera_sinensis/107286606_180412565.jpg,leaf_mantis,relative,Tenodera sinensis,object,False,False,False
 photos/leaf_mantis/relative/Tenodera_sinensis/135531001_231172861.jpg,leaf_mantis,relative,Tenodera sinensis,object,False,False,False
 photos/leaf_mantis/relative/Tenodera_sinensis/333478183_605433535.jpg,leaf_mantis,relative,Tenodera sinensis,object,False,False,False
 photos/leaf_mantis/relative/Tenodera_sinensis/314006640_567109545.jpg,leaf_mantis,relative,Tenodera sinensis,object,False,False,False
 photos/leaf_mantis/relative/Tenodera_sinensis/238298397_424227647.jpg,leaf_mantis,relative,Tenodera sinensis,object,False,False,False
 photos/leaf_mantis/relative/Tenodera_sinensis/325348737_589045822.jpg,leaf_mantis,relative,Tenodera sinensis,object,False,False,False
-photos/leaf_mantis/relative/Tenodera_sinensis/26416954_41018146.jpg,leaf_mantis,relative,Tenodera sinensis,object,True,False,True
+photos/leaf_mantis/relative/Tenodera_sinensis/26416954_41018146.jpg,leaf_mantis,relative,Tenodera sinensis,object,False,False,False
 photos/leaf_mantis/relative/Tenodera_sinensis/44549568_70632170.jpg,leaf_mantis,relative,Tenodera sinensis,object,False,False,False
 photos/leaf_mantis/relative/Tenodera_sinensis/394799721_723819757.jpg,leaf_mantis,relative,Tenodera sinensis,object,False,False,False
 photos/leaf_mantis/relative/Tenodera_sinensis/315099038_569183294.jpg,leaf_mantis,relative,Tenodera sinensis,object,False,False,False
@@ -3194,8 +3194,8 @@ photos/leaf_mantis/target/dead_leaf/e78517bf-6bb5-4174-8c67-b6bf24e28012.jpg,lea
 photos/leaf_mantis/target/dead_leaf/6d5c614f-78f6-43ff-b74e-e569189baecd.jpg,leaf_mantis,target,ov:dead leaf,object,True,True,True
 photos/leaf_mantis/target/dead_leaf/85b47204-f8f4-4ce7-903c-f49c8f60e482.jpg,leaf_mantis,target,ov:dead leaf,object,True,True,True
 photos/leaf_mantis/target/dead_leaf/bc572547-29e2-4cd8-b7ad-0ccb8393f5bc.jpg,leaf_mantis,target,ov:dead leaf,object,True,True,True
-photos/leaf_mantis/target/dead_leaf/211ab4c1-970b-4b54-acbb-a4958dac3aea.jpg,leaf_mantis,target,ov:dead leaf,object,False,False,True
-photos/leaf_mantis/target/dead_leaf/42ccc16d-23ae-41dd-9b4b-037239a402dd.jpg,leaf_mantis,target,ov:dead leaf,object,False,False,True
+photos/leaf_mantis/target/dead_leaf/211ab4c1-970b-4b54-acbb-a4958dac3aea.jpg,leaf_mantis,target,ov:dead leaf,object,False,False,False
+photos/leaf_mantis/target/dead_leaf/42ccc16d-23ae-41dd-9b4b-037239a402dd.jpg,leaf_mantis,target,ov:dead leaf,object,False,False,False
 photos/leaf_mantis/target/dead_leaf/2801a012-5f35-41ec-bbd4-f7c2903b4ca5.jpg,leaf_mantis,target,ov:dead leaf,object,True,True,True
 photos/leaf_mantis/target/dead_leaf/0ac8b5ec-3fda-4c8b-85d0-d990e42a90ba.jpg,leaf_mantis,target,ov:dead leaf,object,True,True,True
 photos/leaf_mantis/target/dead_leaf/21a6639d-c13d-46cc-8c0b-c4f8125ece35.jpg,leaf_mantis,target,ov:dead leaf,object,True,True,True
@@ -3228,7 +3228,7 @@ photos/leaf_mantis/target/brown_leaf/0e47fefe-0771-48a8-8ae4-76c64f57adef.jpg,le
 photos/leaf_mantis/target/brown_leaf/eade8a88-66b0-4342-ab3c-f241054f1424.jpg,leaf_mantis,target,ov:brown leaf,object,True,True,True
 photos/leaf_mantis/target/brown_leaf/333c4aa3-1fc4-489a-8aff-59df7d597a26.jpg,leaf_mantis,target,ov:brown leaf,object,True,True,True
 photos/leaf_mantis/target/brown_leaf/f2d0d84d-6f5e-4d76-a1c1-75edaaea9eba.jpg,leaf_mantis,target,ov:brown leaf,object,True,True,True
-photos/leaf_mantis/target/brown_leaf/928d19f3-364a-4c0d-97bf-44c40608cfe8.jpg,leaf_mantis,target,ov:brown leaf,object,True,False,True
+photos/leaf_mantis/target/brown_leaf/928d19f3-364a-4c0d-97bf-44c40608cfe8.jpg,leaf_mantis,target,ov:brown leaf,object,True,True,True
 photos/leaf_mantis/target/brown_leaf/6c3c7ee7-1fbb-420a-88be-9eec7426793d.jpg,leaf_mantis,target,ov:brown leaf,object,True,True,True
 photos/leaf_mantis/target/brown_leaf/70f7f986-b7d9-4ec1-a0a0-7ea8f955326b.jpg,leaf_mantis,target,ov:brown leaf,object,True,True,True
 photos/leaf_mantis/target/brown_leaf/deb92357-ec59-438c-9730-d5a2992ec7c1.jpg,leaf_mantis,target,ov:brown leaf,object,False,False,False
@@ -3239,11 +3239,11 @@ photos/leaf_mantis/target/brown_leaf/2b54d3f5-dda8-4b7a-bed1-5d0559b08b68.jpg,le
 photos/leaf_mantis/target/brown_leaf/81c5c498-0572-4687-8922-a338890aeb58.jpg,leaf_mantis,target,ov:brown leaf,object,True,True,True
 photos/leaf_mantis/target/brown_leaf/e9e2422c-ede2-4c5e-8e06-f9eba7d37d0c.jpg,leaf_mantis,target,ov:brown leaf,object,True,True,True
 photos/leaf_mantis/target/brown_leaf/7c7e2b36-5324-44cb-9298-b9471fb1bb85.jpg,leaf_mantis,target,ov:brown leaf,object,True,True,True
-photos/leaf_mantis/target/brown_leaf/d9129ecc-5ab5-4935-9786-5cd880241d17.jpg,leaf_mantis,target,ov:brown leaf,object,True,False,True
+photos/leaf_mantis/target/brown_leaf/d9129ecc-5ab5-4935-9786-5cd880241d17.jpg,leaf_mantis,target,ov:brown leaf,object,True,True,True
 photos/leaf_mantis/target/fallen_leaf/c6562547-c967-4fbc-8eeb-cd93bf0183cc.jpg,leaf_mantis,target,ov:fallen leaf,object,True,True,True
 photos/leaf_mantis/target/fallen_leaf/d0b4188c-aa4a-4c70-86fb-68a654756c0d.jpg,leaf_mantis,target,ov:fallen leaf,object,True,True,False
 photos/leaf_mantis/target/fallen_leaf/9312a985-72da-4336-a62f-ba1251ef0125.jpg,leaf_mantis,target,ov:fallen leaf,object,True,True,True
-photos/leaf_mantis/target/fallen_leaf/238c7eec-c67b-49df-9aef-4791ff7a5a4c.jpg,leaf_mantis,target,ov:fallen leaf,object,True,True,True
+photos/leaf_mantis/target/fallen_leaf/238c7eec-c67b-49df-9aef-4791ff7a5a4c.jpg,leaf_mantis,target,ov:fallen leaf,object,False,True,False
 photos/leaf_mantis/target/fallen_leaf/1dca9f97-4c2c-4844-8edb-5dc09409efcb.jpg,leaf_mantis,target,ov:fallen leaf,object,True,True,True
 photos/leaf_mantis/target/fallen_leaf/c90da84f-2fb8-405d-9f46-f02722907463.jpg,leaf_mantis,target,ov:fallen leaf,object,True,True,True
 photos/leaf_mantis/target/fallen_leaf/27489af4-f3cf-44e8-a67f-c55dab8175b9.jpg,leaf_mantis,target,ov:fallen leaf,object,True,True,True
@@ -3261,11 +3261,11 @@ photos/leaf_mantis/target/fallen_leaf/26b6ccd0-447b-4a58-8e09-00b4d2f203dd.jpg,l
 photos/leaf_mantis/target/fallen_leaf/0f6070b3-614f-47d9-85cf-4a6ccd3d7e97.jpg,leaf_mantis,target,ov:fallen leaf,object,True,True,True
 photos/leaf_mantis/target/fallen_leaf/1d43c705-878d-4756-bbf8-08a749e2bb5f.jpg,leaf_mantis,target,ov:fallen leaf,object,True,True,True
 photos/dropping_spider/mimic/Celaenia_excavata/18323567_27999918.jpg,dropping_spider,mimic,Celaenia excavata,object,False,False,False
-photos/dropping_spider/mimic/Celaenia_excavata/2789067_3164500.jpg,dropping_spider,mimic,Celaenia excavata,object,False,False,False
+photos/dropping_spider/mimic/Celaenia_excavata/2789067_3164500.jpg,dropping_spider,mimic,Celaenia excavata,object,False,False,True
 photos/dropping_spider/mimic/Celaenia_excavata/153927108_265917029.jpg,dropping_spider,mimic,Celaenia excavata,object,False,False,False
 photos/dropping_spider/mimic/Celaenia_excavata/2789029_3164439.jpg,dropping_spider,mimic,Celaenia excavata,object,False,False,True
 photos/dropping_spider/mimic/Celaenia_excavata/248685127_444401942.jpg,dropping_spider,mimic,Celaenia excavata,object,False,False,False
-photos/dropping_spider/mimic/Celaenia_excavata/77526123_126796291.jpg,dropping_spider,mimic,Celaenia excavata,object,True,True,True
+photos/dropping_spider/mimic/Celaenia_excavata/77526123_126796291.jpg,dropping_spider,mimic,Celaenia excavata,object,False,False,False
 photos/dropping_spider/mimic/Celaenia_excavata/67742377_109529042.jpg,dropping_spider,mimic,Celaenia excavata,object,False,False,False
 photos/dropping_spider/mimic/Celaenia_excavata/1236062_1556070.jpg,dropping_spider,mimic,Celaenia excavata,object,False,False,False
 photos/dropping_spider/mimic/Celaenia_excavata/405946593_745737666.jpg,dropping_spider,mimic,Celaenia excavata,object,False,False,False
@@ -3275,38 +3275,38 @@ photos/dropping_spider/mimic/Celaenia_excavata/130574466_222082864.jpg,dropping_
 photos/dropping_spider/mimic/Celaenia_excavata/215701533_381391509.jpg,dropping_spider,mimic,Celaenia excavata,object,False,False,False
 photos/dropping_spider/mimic/Celaenia_excavata/320753257_579982617.jpg,dropping_spider,mimic,Celaenia excavata,object,False,False,False
 photos/dropping_spider/mimic/Celaenia_excavata/335179138_608851916.jpg,dropping_spider,mimic,Celaenia excavata,object,False,False,False
-photos/dropping_spider/mimic/Celaenia_excavata/187410869_327736258.jpg,dropping_spider,mimic,Celaenia excavata,object,True,True,True
+photos/dropping_spider/mimic/Celaenia_excavata/187410869_327736258.jpg,dropping_spider,mimic,Celaenia excavata,object,False,False,True
 photos/dropping_spider/mimic/Celaenia_excavata/309675652_558846012.jpg,dropping_spider,mimic,Celaenia excavata,object,False,False,False
 photos/dropping_spider/mimic/Celaenia_excavata/2829538_3221740.jpg,dropping_spider,mimic,Celaenia excavata,object,True,True,True
-photos/dropping_spider/mimic/Celaenia_excavata/165122392_285792649.jpg,dropping_spider,mimic,Celaenia excavata,object,False,False,True
+photos/dropping_spider/mimic/Celaenia_excavata/165122392_285792649.jpg,dropping_spider,mimic,Celaenia excavata,object,False,False,False
 photos/dropping_spider/mimic/Celaenia_excavata/252375416_451775364.jpg,dropping_spider,mimic,Celaenia excavata,object,False,False,False
 photos/dropping_spider/mimic/Phrynarachne/123769903_209708639.jpg,dropping_spider,mimic,Phrynarachne,object,False,False,False
 photos/dropping_spider/mimic/Phrynarachne/145655913_250236080.jpg,dropping_spider,mimic,Phrynarachne,object,False,False,False
-photos/dropping_spider/mimic/Phrynarachne/43376282_68832028.jpg,dropping_spider,mimic,Phrynarachne,object,True,False,True
+photos/dropping_spider/mimic/Phrynarachne/43376282_68832028.jpg,dropping_spider,mimic,Phrynarachne,object,False,False,False
 photos/dropping_spider/mimic/Phrynarachne/139959159_239491210.jpg,dropping_spider,mimic,Phrynarachne,object,False,False,False
 photos/dropping_spider/mimic/Phrynarachne/99487710_165856146.jpg,dropping_spider,mimic,Phrynarachne,object,False,False,False
-photos/dropping_spider/mimic/Phrynarachne/19818462_30545861.jpg,dropping_spider,mimic,Phrynarachne,object,False,False,True
+photos/dropping_spider/mimic/Phrynarachne/19818462_30545861.jpg,dropping_spider,mimic,Phrynarachne,object,False,False,False
 photos/dropping_spider/mimic/Phrynarachne/348664027_635916842.jpg,dropping_spider,mimic,Phrynarachne,object,False,False,False
 photos/dropping_spider/mimic/Phrynarachne/80694310_132280825.jpg,dropping_spider,mimic,Phrynarachne,object,False,False,False
-photos/dropping_spider/mimic/Phrynarachne/130109446_221214789.jpg,dropping_spider,mimic,Phrynarachne,object,False,False,True
-photos/dropping_spider/mimic/Phrynarachne/198930762_350718370.jpg,dropping_spider,mimic,Phrynarachne,object,False,False,True
-photos/dropping_spider/mimic/Phrynarachne/169407643_293696733.jpg,dropping_spider,mimic,Phrynarachne,object,True,True,True
+photos/dropping_spider/mimic/Phrynarachne/130109446_221214789.jpg,dropping_spider,mimic,Phrynarachne,object,False,False,False
+photos/dropping_spider/mimic/Phrynarachne/198930762_350718370.jpg,dropping_spider,mimic,Phrynarachne,object,False,False,False
+photos/dropping_spider/mimic/Phrynarachne/169407643_293696733.jpg,dropping_spider,mimic,Phrynarachne,object,True,False,True
 photos/dropping_spider/mimic/Phrynarachne/306207831_552184148.jpg,dropping_spider,mimic,Phrynarachne,object,False,False,False
 photos/dropping_spider/mimic/Phrynarachne/20873833_32206646.jpg,dropping_spider,mimic,Phrynarachne,object,True,True,False
 photos/dropping_spider/mimic/Phrynarachne/195837056_344632127.jpg,dropping_spider,mimic,Phrynarachne,object,True,True,True
 photos/dropping_spider/mimic/Phrynarachne/199984156_352747335.jpg,dropping_spider,mimic,Phrynarachne,object,False,False,False
 photos/dropping_spider/mimic/Phrynarachne/267105819_480134536.jpg,dropping_spider,mimic,Phrynarachne,object,False,False,False
-photos/dropping_spider/mimic/Phrynarachne/407302485_748461246.jpg,dropping_spider,mimic,Phrynarachne,object,True,False,True
+photos/dropping_spider/mimic/Phrynarachne/407302485_748461246.jpg,dropping_spider,mimic,Phrynarachne,object,False,False,False
 photos/dropping_spider/mimic/Phrynarachne/200535395_353830080.jpg,dropping_spider,mimic,Phrynarachne,object,True,True,True
-photos/dropping_spider/mimic/Phrynarachne/148118512_255005519.jpg,dropping_spider,mimic,Phrynarachne,object,True,True,True
-photos/dropping_spider/mimic/Phrynarachne/326105004_590449893.jpg,dropping_spider,mimic,Phrynarachne,object,False,False,True
+photos/dropping_spider/mimic/Phrynarachne/148118512_255005519.jpg,dropping_spider,mimic,Phrynarachne,object,False,False,False
+photos/dropping_spider/mimic/Phrynarachne/326105004_590449893.jpg,dropping_spider,mimic,Phrynarachne,object,False,False,False
 photos/dropping_spider/mimic/Cyrtarachne/379074792_693369217.jpg,dropping_spider,mimic,Cyrtarachne,object,True,True,True
 photos/dropping_spider/mimic/Cyrtarachne/231379885_410947785.jpg,dropping_spider,mimic,Cyrtarachne,object,True,True,True
-photos/dropping_spider/mimic/Cyrtarachne/24831846_38406577.jpg,dropping_spider,mimic,Cyrtarachne,object,True,False,True
+photos/dropping_spider/mimic/Cyrtarachne/24831846_38406577.jpg,dropping_spider,mimic,Cyrtarachne,object,False,False,False
 photos/dropping_spider/mimic/Cyrtarachne/230619205_409496200.jpg,dropping_spider,mimic,Cyrtarachne,object,False,False,False
 photos/dropping_spider/mimic/Cyrtarachne/64737256_104129004.jpg,dropping_spider,mimic,Cyrtarachne,object,True,True,True
 photos/dropping_spider/mimic/Cyrtarachne/373309157_682224093.jpg,dropping_spider,mimic,Cyrtarachne,object,True,True,True
-photos/dropping_spider/mimic/Cyrtarachne/227399380_403395226.jpg,dropping_spider,mimic,Cyrtarachne,object,False,False,True
+photos/dropping_spider/mimic/Cyrtarachne/227399380_403395226.jpg,dropping_spider,mimic,Cyrtarachne,object,False,False,False
 photos/dropping_spider/mimic/Cyrtarachne/176619080_307133881.jpg,dropping_spider,mimic,Cyrtarachne,object,False,False,False
 photos/dropping_spider/mimic/Cyrtarachne/304512287_548962364.jpg,dropping_spider,mimic,Cyrtarachne,object,False,False,False
 photos/dropping_spider/mimic/Cyrtarachne/233469797_414920770.jpg,dropping_spider,mimic,Cyrtarachne,object,True,False,True
@@ -3318,7 +3318,7 @@ photos/dropping_spider/mimic/Cyrtarachne/57307302_91397470.jpg,dropping_spider,m
 photos/dropping_spider/mimic/Cyrtarachne/302179642_544560365.jpg,dropping_spider,mimic,Cyrtarachne,object,True,True,True
 photos/dropping_spider/mimic/Cyrtarachne/299499172_539557944.jpg,dropping_spider,mimic,Cyrtarachne,object,True,True,True
 photos/dropping_spider/mimic/Cyrtarachne/340936736_620535445.jpg,dropping_spider,mimic,Cyrtarachne,object,False,False,False
-photos/dropping_spider/mimic/Cyrtarachne/134709213_229661879.jpg,dropping_spider,mimic,Cyrtarachne,object,False,False,True
+photos/dropping_spider/mimic/Cyrtarachne/134709213_229661879.jpg,dropping_spider,mimic,Cyrtarachne,object,False,False,False
 photos/dropping_spider/mimic/Cyrtarachne/169331234_293560268.jpg,dropping_spider,mimic,Cyrtarachne,object,True,True,True
 photos/dropping_spider/relative/Araneus_diadematus/59807939_95588174.jpg,dropping_spider,relative,Araneus diadematus,object,False,False,False
 photos/dropping_spider/relative/Araneus_diadematus/132681045_227107396.jpg,dropping_spider,relative,Araneus diadematus,object,False,False,False
@@ -3372,7 +3372,7 @@ photos/dropping_spider/relative/Araneus_trifolium/326151184_590650527.jpg,droppi
 photos/dropping_spider/relative/Araneus_trifolium/56552555_90130292.jpg,dropping_spider,relative,Araneus trifolium,object,False,False,False
 photos/dropping_spider/relative/Araneus_trifolium/399598472_733156627.jpg,dropping_spider,relative,Araneus trifolium,object,False,False,False
 photos/dropping_spider/relative/Araneus_trifolium/313415661_565982619.jpg,dropping_spider,relative,Araneus trifolium,object,False,False,False
-photos/dropping_spider/relative/Araneus_trifolium/244189319_435543782.jpg,dropping_spider,relative,Araneus trifolium,object,False,False,True
+photos/dropping_spider/relative/Araneus_trifolium/244189319_435543782.jpg,dropping_spider,relative,Araneus trifolium,object,False,False,False
 photos/dropping_spider/relative/Araneus_trifolium/91710220_151744337.jpg,dropping_spider,relative,Araneus trifolium,object,False,False,False
 photos/dropping_spider/relative/Araneus_trifolium/8919609_12009838.jpg,dropping_spider,relative,Araneus trifolium,object,False,False,False
 photos/dropping_spider/relative/Araneus_trifolium/3129451_3620844.jpg,dropping_spider,relative,Araneus trifolium,object,False,False,False
@@ -3401,12 +3401,12 @@ photos/dropping_spider/relative/Larinioides/113934504_192439965.jpg,dropping_spi
 photos/dropping_spider/relative/Larinioides/55893581_89029703.jpg,dropping_spider,relative,Larinioides,object,False,False,False
 photos/dropping_spider/relative/Larinioides/160528322_277400523.jpg,dropping_spider,relative,Larinioides,object,False,False,False
 photos/dropping_spider/target/bird_poop/762d729e-7355-40bc-a79b-a0c3f781cbb0.jpg,dropping_spider,target,ov:bird poop,object,True,True,True
-photos/dropping_spider/target/bird_poop/898af427-bc76-4bea-96c7-a85c4426a9c4.jpg,dropping_spider,target,ov:bird poop,object,True,True,True
-photos/dropping_spider/target/bird_poop/89cd5e54-6a46-4031-bf35-203163e5b416.jpg,dropping_spider,target,ov:bird poop,object,False,False,False
+photos/dropping_spider/target/bird_poop/898af427-bc76-4bea-96c7-a85c4426a9c4.jpg,dropping_spider,target,ov:bird poop,object,False,True,False
+photos/dropping_spider/target/bird_poop/89cd5e54-6a46-4031-bf35-203163e5b416.jpg,dropping_spider,target,ov:bird poop,object,False,True,True
 photos/dropping_spider/target/bird_poop/4d2e0822-4c9c-4bd4-8b51-57860934d165.jpg,dropping_spider,target,ov:bird poop,object,True,True,True
 photos/dropping_spider/target/bird_poop/93899596-f4eb-49bc-924e-3c4c588a0326.jpg,dropping_spider,target,ov:bird poop,object,True,True,True
-photos/dropping_spider/target/bird_poop/6e94a2fe-d4e9-45a2-8019-96bbbcaa05e8.jpg,dropping_spider,target,ov:bird poop,object,True,True,True
-photos/dropping_spider/target/bird_poop/de18e774-383d-4b36-a7b7-af56d3a65272.jpg,dropping_spider,target,ov:bird poop,object,False,False,False
+photos/dropping_spider/target/bird_poop/6e94a2fe-d4e9-45a2-8019-96bbbcaa05e8.jpg,dropping_spider,target,ov:bird poop,object,False,False,True
+photos/dropping_spider/target/bird_poop/de18e774-383d-4b36-a7b7-af56d3a65272.jpg,dropping_spider,target,ov:bird poop,object,True,True,False
 photos/dropping_spider/target/bird_poop/3c9804a0-f957-4f12-8065-48fbd66e7472.jpg,dropping_spider,target,ov:bird poop,object,True,True,True
 photos/dropping_spider/target/bird_poop/80c8d3f1-7b73-4584-90b4-215f60c50438.jpg,dropping_spider,target,ov:bird poop,object,True,True,True
 photos/dropping_spider/target/bird_poop/d4ca0c26-f556-43fa-8f43-0d940f18ef08.jpg,dropping_spider,target,ov:bird poop,object,True,True,True
@@ -3419,7 +3419,7 @@ photos/dropping_spider/target/bird_poop/e5bea4d8-b47e-4b02-9f11-c05a8b625f1a.jpg
 photos/dropping_spider/target/pigeon_droppings/d9fbb0a2-cd12-4e96-b199-a5b20b461e3b.jpg,dropping_spider,target,ov:pigeon droppings,object,False,False,False
 photos/dropping_spider/target/pigeon_droppings/bef02bec-a507-428f-b8b0-b023d10f8453.jpg,dropping_spider,target,ov:pigeon droppings,object,True,True,True
 photos/dropping_spider/target/pigeon_droppings/51aa5e05-140b-4101-ae95-3012ffb14f77.jpg,dropping_spider,target,ov:pigeon droppings,object,True,True,True
-photos/dropping_spider/target/pigeon_droppings/e4b89301-f6e9-48dd-b656-0ed4928ab55f.jpg,dropping_spider,target,ov:pigeon droppings,object,False,False,False
+photos/dropping_spider/target/pigeon_droppings/e4b89301-f6e9-48dd-b656-0ed4928ab55f.jpg,dropping_spider,target,ov:pigeon droppings,object,False,True,False
 photos/dropping_spider/target/pigeon_droppings/d1ea055e-7b53-4925-9d33-af9e7ff3a02e.jpg,dropping_spider,target,ov:pigeon droppings,object,True,True,True
 photos/dropping_spider/target/pigeon_droppings/371779ff-f055-4bdd-82d8-8cbd78f3a923.jpg,dropping_spider,target,ov:pigeon droppings,object,True,True,True
 photos/dropping_spider/target/pigeon_droppings/9ff8d1f1-f822-45c5-9fd0-e2f0469aa33d.jpg,dropping_spider,target,ov:pigeon droppings,object,True,True,True
@@ -3431,7 +3431,7 @@ photos/dropping_spider/target/pigeon_droppings/a6b8a909-2467-4f60-90d4-495793c5d
 photos/dropping_spider/target/pigeon_droppings/be77cc79-c099-4932-9756-f1ed34433a93.jpg,dropping_spider,target,ov:pigeon droppings,object,True,True,True
 photos/dropping_spider/target/pigeon_droppings/31bfd9e9-26e5-4af8-ab24-1e52b408dd29.jpg,dropping_spider,target,ov:pigeon droppings,object,True,True,True
 photos/dropping_spider/target/pigeon_droppings/fa1ed538-d5c7-4755-915c-c9423f9b96a8.jpg,dropping_spider,target,ov:pigeon droppings,object,True,True,True
-photos/dropping_spider/target/pigeon_droppings/8bafaf24-3807-48d8-826a-97be4e21ee34.jpg,dropping_spider,target,ov:pigeon droppings,object,True,True,False
+photos/dropping_spider/target/pigeon_droppings/8bafaf24-3807-48d8-826a-97be4e21ee34.jpg,dropping_spider,target,ov:pigeon droppings,object,True,True,True
 photos/dropping_spider/target/pigeon_droppings/d8cb50f8-5842-4ad9-abd2-6cad369b1ffe.jpg,dropping_spider,target,ov:pigeon droppings,object,True,True,True
 photos/dropping_spider/target/pigeon_droppings/0d1dccb8-5b18-455a-a559-4521b5d177a6.jpg,dropping_spider,target,ov:pigeon droppings,object,True,True,True
 photos/dropping_spider/target/pigeon_droppings/6877690c-9396-4ec4-a200-7d8c7f1dc056.jpg,dropping_spider,target,ov:pigeon droppings,object,True,True,True

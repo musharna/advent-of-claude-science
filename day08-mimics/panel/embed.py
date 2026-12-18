@@ -20,7 +20,7 @@ signal.alarm(3600)
 PROMPTS = [f"a photo of {a(p[k])}" for p in PANEL.values() for k in ("word", "truth")]
 MODELS = {
     "bioclip2": ("hf-hub:imageomics/bioclip-2", None),
-    "clip_l14": ("ViT-L-14", "openai"),
+    "clip_l14": ("ViT-L-14-quickgelu", "openai"),
 }
 rows = list(csv.DictReader(open("photos.csv")))
 for tag, (name, pre) in MODELS.items():

@@ -1,16 +1,16 @@
 model,mode,word,level,ophrys,ophrys_lo,ophrys_hi,control,ratio,lo_ratio,verdict,flagged,gate_insect,gate_control,gate_lo
-clip_l14,A2,bee,original,0.108,0.066,0.152,0.0,inf,inf,PASS,False,0.997,0.006,89.474
-clip_l14,A0,bee|wasp|fly,original,0.108,0.066,0.152,0.003,32.128,9.638,PASS,False,1.0,0.006,90.0
-clip_l14,A2,bee,family,0.019,0.008,0.031,0.01,1.862,0.664,no claim,False,1.0,0.003,120.0
-clip_l14,A0,bee|wasp|fly,family,0.02,0.01,0.032,0.01,2.018,0.754,no claim,False,1.0,0.003,120.0
-clip_l14,A2,bee,group,0.0,0.0,0.0,0.01,0.0,0.0,no claim,True,0.997,0.003,119.474
-clip_l14,A0,bee|wasp|fly,group,0.002,0.0,0.005,0.01,0.155,0.0,no claim,True,0.997,0.003,119.474
-clip_l14,A2,bee,common,0.011,0.003,0.023,0.007,1.63,0.313,no claim,True,0.993,0.006,89.176
-clip_l14,A0,bee|wasp|fly,common,0.012,0.003,0.025,0.007,1.862,0.345,no claim,True,0.995,0.006,89.402
-clip_l14,A2,bee,genus,0.014,0.005,0.025,0.05,0.279,0.065,no claim,False,0.998,0.014,27.65
-clip_l14,A0,bee|wasp|fly,genus,0.014,0.005,0.025,0.05,0.279,0.065,no claim,False,0.999,0.014,27.671
-clip_l14,A2,bee,kingdom,0.212,0.145,0.284,0.007,31.662,12.157,PASS,False,0.991,0.006,88.75
-clip_l14,A0,bee|wasp|fly,kingdom,0.212,0.145,0.284,0.007,31.662,12.157,PASS,False,0.997,0.006,89.25
+clip_l14,A2,bee,original,0.1,0.059,0.143,0.013,7.45,2.394,PASS,False,1.0,0.003,120.0
+clip_l14,A0,bee|wasp|fly,original,0.1,0.059,0.143,0.013,7.45,2.394,PASS,False,1.0,0.003,120.0
+clip_l14,A2,bee,family,0.033,0.018,0.049,0.027,1.222,0.498,no claim,False,1.0,0.008,51.429
+clip_l14,A0,bee|wasp|fly,family,0.033,0.018,0.049,0.027,1.222,0.498,no claim,False,1.0,0.008,51.429
+clip_l14,A2,bee,group,0.0,0.0,0.0,0.027,0.0,0.0,no claim,True,0.996,0.008,51.19
+clip_l14,A0,bee|wasp|fly,group,0.0,0.0,0.0,0.027,0.0,0.0,no claim,True,0.996,0.008,51.19
+clip_l14,A2,bee,common,0.012,0.003,0.023,0.023,0.532,0.146,no claim,True,0.987,0.006,59.153
+clip_l14,A0,bee|wasp|fly,common,0.012,0.003,0.023,0.023,0.532,0.146,no claim,True,0.99,0.006,59.28
+clip_l14,A2,bee,genus,0.005,0.0,0.01,0.007,0.698,0.0,no claim,False,0.979,0.0,inf
+clip_l14,A0,bee|wasp|fly,genus,0.005,0.0,0.01,0.007,0.698,0.0,no claim,False,0.985,0.0,inf
+clip_l14,A2,bee,kingdom,0.3,0.218,0.388,0.017,17.88,6.785,PASS,False,1.0,0.006,90.0
+clip_l14,A0,bee|wasp|fly,kingdom,0.3,0.218,0.388,0.017,17.88,6.785,PASS,False,1.0,0.006,90.0
 bioclip2,A2,bee,original,0.061,0.034,0.095,0.02,3.027,1.27,no claim,False,1.0,0.031,10.909
 bioclip2,A0,bee|wasp|fly,original,0.408,0.286,0.535,0.121,3.376,1.704,no claim,False,1.0,0.053,8.78
 bioclip2,A2,bee,family,0.002,0.0,0.005,0.0,inf,0.0,no claim,False,0.994,0.006,88.889

@@ -23,7 +23,7 @@ PROMPTS = [
 ]
 MODELS = {
     "bioclip2": ("hf-hub:imageomics/bioclip-2", None),
-    "clip_l14": ("ViT-L-14", "openai"),
+    "clip_l14": ("ViT-L-14-quickgelu", "openai"),
 }
 CSV, SUF = (sys.argv[1:3] + ["photos.csv", ""][len(sys.argv) - 1:])[:2]
 rows = list(csv.DictReader(open(CSV)))

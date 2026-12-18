@@ -9,7 +9,7 @@ signal.signal(signal.SIGALRM, lambda *_: (sys.stderr.write("aborting: walltime g
 a = lambda w: ("an " if w[0] in "aeiou" else "a ") + w
 P = pd.read_csv("photos.csv"); rng = np.random.default_rng(0); rows = []
 PROMPTS = [f"a photo of {a(p[k])}" for p in PANEL2.values() for k in ("word", "truth")]
-for tag, name, pre in (("clip_l14", "ViT-L-14", "openai"), ("bioclip2", "hf-hub:imageomics/bioclip-2", None)):
+for tag, name, pre in (("clip_l14", "ViT-L-14-quickgelu", "openai"), ("bioclip2", "hf-hub:imageomics/bioclip-2", None)):
     model, _, tf = open_clip.create_model_and_transforms(name, pretrained=pre); model = model.cuda().eval(); tok = open_clip.get_tokenizer(name)
     with torch.no_grad():
         e = np.concatenate([torch.nn.functional.normalize(model.encode_image(torch.stack([tf(Image.open(f).convert("RGB")) for f in P.file[i:i + 64]]).cuda()).float(), dim=-1).cpu().numpy()

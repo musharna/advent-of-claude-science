@@ -14,7 +14,7 @@ def crop224(f):
     im = Image.open(f"{D}/" + f).convert("RGB"); w, h = im.size; c = min(w, h)
     return im.crop(((w - c) // 2, (h - c) // 2, (w - c) // 2 + c, (h - c) // 2 + c)).resize((224, 224), Image.BICUBIC)
 res = {}
-for tag, name, pre in (("clip_l14", "ViT-L-14", "openai"), ("bioclip2", "hf-hub:imageomics/bioclip-2", None)):
+for tag, name, pre in (("clip_l14", "ViT-L-14-quickgelu", "openai"), ("bioclip2", "hf-hub:imageomics/bioclip-2", None)):
     model, _, tf = open_clip.create_model_and_transforms(name, pretrained=pre); model.eval(); tok = open_clip.get_tokenizer(name)
     norm = tf.transforms[-1]; to_t = lambda im: norm(torch.from_numpy(np.asarray(im, np.float32) / 255).permute(2, 0, 1))
     scale = model.logit_scale.exp().item(); res[f"scale_{tag}"] = scale

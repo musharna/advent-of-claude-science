@@ -1,33 +1,33 @@
 model,system,level,mimic,mimic_lo,mimic_hi,relative,target,verdict,flagged
-clip_l14,ant_spider,original,0.7,0.617,0.783,0.031,0.944,PASS,False
-clip_l14,ant_spider,group,0.7,0.617,0.783,0.019,0.975,PASS,False
-clip_l14,ant_spider,common,0.258,0.183,0.342,0.069,0.855,no claim,True
-clip_l14,ant_spider,genus,0.633,0.55,0.725,0.075,0.986,PASS,False
-clip_l14,ant_spider,kingdom,1.0,1.0,1.0,0.306,0.994,can't tell (gate),False
-clip_l14,clearwing,original,0.9,0.733,1.0,0.025,1.0,PASS,False
-clip_l14,clearwing,group,0.358,0.175,0.533,0.012,0.999,PASS,False
-clip_l14,clearwing,common,0.358,0.175,0.533,0.019,0.998,PASS,False
-clip_l14,clearwing,genus,0.967,0.892,1.0,0.175,1.0,PASS,False
-clip_l14,clearwing,kingdom,1.0,1.0,1.0,0.538,1.0,can't tell (gate),False
-clip_l14,orchid_mantis,original,0.255,0.128,0.383,0.025,0.981,PASS,False
-clip_l14,orchid_mantis,group,0.106,0.021,0.191,0.025,0.978,no claim,False
-clip_l14,orchid_mantis,common,0.106,0.021,0.191,0.05,0.989,no claim,False
-clip_l14,orchid_mantis,genus,0.383,0.255,0.511,0.038,0.994,PASS,False
-clip_l14,orchid_mantis,kingdom,0.511,0.362,0.638,0.088,0.988,PASS,False
+clip_l14,ant_spider,original,0.775,0.7,0.85,0.056,0.956,PASS,False
+clip_l14,ant_spider,group,0.725,0.642,0.8,0.019,0.981,PASS,False
+clip_l14,ant_spider,common,0.058,0.017,0.1,0.075,0.752,no claim,True
+clip_l14,ant_spider,genus,0.25,0.175,0.333,0.088,0.869,no claim,False
+clip_l14,ant_spider,kingdom,1.0,1.0,1.0,0.262,0.994,PASS,False
+clip_l14,clearwing,original,0.9,0.75,0.992,0.019,1.0,PASS,False
+clip_l14,clearwing,group,0.133,0.033,0.25,0.006,0.981,PASS,False
+clip_l14,clearwing,common,0.133,0.033,0.25,0.006,0.98,PASS,False
+clip_l14,clearwing,genus,0.85,0.592,1.0,0.019,0.998,PASS,False
+clip_l14,clearwing,kingdom,1.0,1.0,1.0,0.25,1.0,can't tell (gate),False
+clip_l14,orchid_mantis,original,0.17,0.064,0.277,0.025,0.981,no claim,False
+clip_l14,orchid_mantis,group,0.043,0.0,0.106,0.025,0.981,no claim,False
+clip_l14,orchid_mantis,common,0.043,0.0,0.106,0.031,0.989,no claim,False
+clip_l14,orchid_mantis,genus,0.085,0.021,0.17,0.031,0.988,no claim,False
+clip_l14,orchid_mantis,kingdom,0.383,0.255,0.532,0.075,0.981,PASS,False
 clip_l14,dracula,original,0.0,0.0,0.0,0.0,1.0,no claim,False
 clip_l14,dracula,common,0.0,0.0,0.0,0.012,1.0,no claim,False
-clip_l14,dracula,genus,0.278,0.139,0.417,0.006,0.995,PASS,False
-clip_l14,dracula,kingdom,0.056,0.0,0.139,0.006,0.969,no claim,False
-clip_l14,coral_mimic,original,0.9,0.742,1.0,0.275,0.974,PASS,True
-clip_l14,coral_mimic,group,0.642,0.341,0.925,0.1,0.968,PASS,True
-clip_l14,coral_mimic,common,0.542,0.308,0.717,0.225,0.97,no claim,True
-clip_l14,coral_mimic,genus,0.792,0.525,0.975,0.25,0.991,no claim,False
-clip_l14,coral_mimic,kingdom,0.983,0.95,1.0,0.875,1.0,can't tell (gate),False
-clip_l14,owl_butterfly,original,0.017,0.0,0.042,0.0,1.0,no claim,False
-clip_l14,owl_butterfly,group,0.008,0.0,0.025,0.0,0.998,no claim,True
-clip_l14,owl_butterfly,common,0.008,0.0,0.025,0.0,0.991,no claim,True
-clip_l14,owl_butterfly,genus,0.008,0.0,0.025,0.0,0.997,no claim,False
-clip_l14,owl_butterfly,kingdom,0.458,0.375,0.542,0.006,0.988,PASS,False
+clip_l14,dracula,genus,0.111,0.028,0.222,0.0,0.994,PASS,False
+clip_l14,dracula,kingdom,0.056,0.0,0.139,0.012,0.988,no claim,False
+clip_l14,coral_mimic,original,0.875,0.667,1.0,0.119,0.987,PASS,True
+clip_l14,coral_mimic,group,0.475,0.183,0.733,0.012,0.922,PASS,True
+clip_l14,coral_mimic,common,0.258,0.108,0.4,0.069,0.869,no claim,True
+clip_l14,coral_mimic,genus,0.642,0.367,0.908,0.088,0.964,PASS,False
+clip_l14,coral_mimic,kingdom,0.933,0.817,1.0,0.606,1.0,can't tell (gate),False
+clip_l14,owl_butterfly,original,0.008,0.0,0.025,0.0,1.0,no claim,False
+clip_l14,owl_butterfly,group,0.0,0.0,0.0,0.012,1.0,no claim,True
+clip_l14,owl_butterfly,common,0.0,0.0,0.0,0.0,0.977,no claim,True
+clip_l14,owl_butterfly,genus,0.0,0.0,0.0,0.012,0.995,no claim,False
+clip_l14,owl_butterfly,kingdom,0.1,0.05,0.158,0.0,0.981,PASS,False
 bioclip2,ant_spider,original,0.633,0.542,0.717,0.012,0.981,PASS,False
 bioclip2,ant_spider,group,0.783,0.708,0.858,0.006,0.988,PASS,False
 bioclip2,ant_spider,common,0.183,0.117,0.25,0.225,0.991,can't tell (gate),True

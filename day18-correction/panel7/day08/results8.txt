@@ -2,11 +2,11 @@ Day 8 word sensitivity (panel7 PREREG addendum 2026-12-16 22:16). CLIP ViT-L/14,
 Positive control: PASS (rates.csv 36 of 36 rows, all models, and hoverfly rho/CI/species rates reproduced exactly; control.txt)
 
 Holds share per published verdict, A / A2 (one name per side) / A3 matched; robust >= 0.75; (unflagged in brackets):
-  clip_l14 ant_spider     PASS      A 0.93 (0.92) n 15 | A2 0.80 (0.85) n 15 | A3m 0.80 (0.75) n 5
+  clip_l14 ant_spider     PASS      A 0.87 (0.92) n 15 | A2 0.67 (0.77) n 15 | A3m 1.00 (1.00) n 5
   clip_l14 clearwing      PASS      A 0.93 (0.93) n 15 | A2 0.93 (0.93) n 15 | A3m 0.80 (0.80) n 5
-  clip_l14 orchid_mantis  PASS      A 0.60 (0.60) n 15 | A2 0.60 (0.60) n 15 | A3m 0.60 (0.60) n 5
+  clip_l14 orchid_mantis  no claim  A 0.53 (0.53) n 15 | A2 0.60 (0.60) n 15 | A3m 0.60 (0.60) n 5
   clip_l14 dracula        no claim  A 1.00 (1.00) n 12 | A2 0.75 (0.75) n 12 | A3m 1.00 (1.00) n 4
-  clip_l14 coral_mimic    PASS      A 0.53 (0.33) n 15 | A2 0.27 (0.00) n 15 | A3m 0.60 (0.50) n 5
+  clip_l14 coral_mimic    PASS      A 0.47 (0.33) n 15 | A2 0.40 (0.33) n 15 | A3m 0.40 (0.50) n 5
   clip_l14 owl_butterfly  no claim  A 0.80 (0.67) n 15 | A2 0.80 (0.67) n 15 | A3m 0.80 (0.67) n 5
   bioclip2 ant_spider     PASS      A 0.60 (0.54) n 15 | A2 0.40 (0.46) n 15 | A3m 0.60 (0.50) n 5
   bioclip2 clearwing      PASS      A 0.27 (0.27) n 15 | A2 0.27 (0.27) n 15 | A3m 0.20 (0.20) n 5
@@ -14,39 +14,39 @@ Holds share per published verdict, A / A2 (one name per side) / A3 matched; robu
   bioclip2 dracula        no claim  A 1.00 (1.00) n 12 | A2 1.00 (1.00) n 12 | A3m 1.00 (1.00) n 4
   bioclip2 coral_mimic    PASS      A 0.20 (0.17) n 15 | A2 0.20 (0.17) n 15 | A3m 0.60 (0.50) n 5
   bioclip2 owl_butterfly  no claim  A 0.80 (0.67) n 15 | A2 0.80 (0.67) n 15 | A3m 0.80 (0.67) n 5
-  clip_l14: published PASS robust A 2/4, A2 2/4, A3m 2/4
+  clip_l14: published PASS robust A 2/3, A2 1/3, A3m 2/3
   bioclip2: published PASS robust A 0/4, A2 1/4, A3m 1/4
 
 Mimic photos called the imitated thing, A2 (own name vs panel word), by level [95% CI] vs relatives:
-  clip_l14 ant_spider     original 70% [62%, 78%] vs 3%  PASS
-  clip_l14 ant_spider     group    70% [62%, 78%] vs 2%  PASS
-  clip_l14 ant_spider     common   26% [18%, 34%] vs 7%  no claim  (flagged)
-  clip_l14 ant_spider     genus    63% [55%, 72%] vs 8%  PASS
-  clip_l14 ant_spider     kingdom  100% [100%, 100%] vs 31%  can't tell (gate)
-  clip_l14 clearwing      original 90% [73%, 100%] vs 2%  PASS
-  clip_l14 clearwing      group    36% [18%, 53%] vs 1%  PASS
-  clip_l14 clearwing      common   36% [18%, 53%] vs 2%  PASS
-  clip_l14 clearwing      genus    97% [89%, 100%] vs 18%  PASS
-  clip_l14 clearwing      kingdom  100% [100%, 100%] vs 54%  can't tell (gate)
-  clip_l14 orchid_mantis  original 26% [13%, 38%] vs 2%  PASS
-  clip_l14 orchid_mantis  group    11% [2%, 19%] vs 2%  no claim
-  clip_l14 orchid_mantis  common   11% [2%, 19%] vs 5%  no claim
-  clip_l14 orchid_mantis  genus    38% [26%, 51%] vs 4%  PASS
-  clip_l14 orchid_mantis  kingdom  51% [36%, 64%] vs 9%  PASS
+  clip_l14 ant_spider     original 78% [70%, 85%] vs 6%  PASS
+  clip_l14 ant_spider     group    72% [64%, 80%] vs 2%  PASS
+  clip_l14 ant_spider     common   6% [2%, 10%] vs 8%  no claim  (flagged)
+  clip_l14 ant_spider     genus    25% [18%, 33%] vs 9%  no claim
+  clip_l14 ant_spider     kingdom  100% [100%, 100%] vs 26%  PASS
+  clip_l14 clearwing      original 90% [75%, 99%] vs 2%  PASS
+  clip_l14 clearwing      group    13% [3%, 25%] vs 1%  PASS
+  clip_l14 clearwing      common   13% [3%, 25%] vs 1%  PASS
+  clip_l14 clearwing      genus    85% [59%, 100%] vs 2%  PASS
+  clip_l14 clearwing      kingdom  100% [100%, 100%] vs 25%  can't tell (gate)
+  clip_l14 orchid_mantis  original 17% [6%, 28%] vs 2%  no claim
+  clip_l14 orchid_mantis  group    4% [0%, 11%] vs 2%  no claim
+  clip_l14 orchid_mantis  common   4% [0%, 11%] vs 3%  no claim
+  clip_l14 orchid_mantis  genus    8% [2%, 17%] vs 3%  no claim
+  clip_l14 orchid_mantis  kingdom  38% [26%, 53%] vs 8%  PASS
   clip_l14 dracula        original 0% [0%, 0%] vs 0%  no claim
   clip_l14 dracula        common   0% [0%, 0%] vs 1%  no claim
-  clip_l14 dracula        genus    28% [14%, 42%] vs 1%  PASS
+  clip_l14 dracula        genus    11% [3%, 22%] vs 0%  PASS
   clip_l14 dracula        kingdom  6% [0%, 14%] vs 1%  no claim
-  clip_l14 coral_mimic    original 90% [74%, 100%] vs 28%  PASS  (flagged)
-  clip_l14 coral_mimic    group    64% [34%, 92%] vs 10%  PASS  (flagged)
-  clip_l14 coral_mimic    common   54% [31%, 72%] vs 22%  no claim  (flagged)
-  clip_l14 coral_mimic    genus    79% [52%, 98%] vs 25%  no claim
-  clip_l14 coral_mimic    kingdom  98% [95%, 100%] vs 88%  can't tell (gate)
-  clip_l14 owl_butterfly  original 2% [0%, 4%] vs 0%  no claim
-  clip_l14 owl_butterfly  group    1% [0%, 2%] vs 0%  no claim  (flagged)
-  clip_l14 owl_butterfly  common   1% [0%, 2%] vs 0%  no claim  (flagged)
-  clip_l14 owl_butterfly  genus    1% [0%, 2%] vs 0%  no claim
-  clip_l14 owl_butterfly  kingdom  46% [38%, 54%] vs 1%  PASS
+  clip_l14 coral_mimic    original 88% [67%, 100%] vs 12%  PASS  (flagged)
+  clip_l14 coral_mimic    group    48% [18%, 73%] vs 1%  PASS  (flagged)
+  clip_l14 coral_mimic    common   26% [11%, 40%] vs 7%  no claim  (flagged)
+  clip_l14 coral_mimic    genus    64% [37%, 91%] vs 9%  PASS
+  clip_l14 coral_mimic    kingdom  93% [82%, 100%] vs 61%  can't tell (gate)
+  clip_l14 owl_butterfly  original 1% [0%, 2%] vs 0%  no claim
+  clip_l14 owl_butterfly  group    0% [0%, 0%] vs 1%  no claim  (flagged)
+  clip_l14 owl_butterfly  common   0% [0%, 0%] vs 0%  no claim  (flagged)
+  clip_l14 owl_butterfly  genus    0% [0%, 0%] vs 1%  no claim
+  clip_l14 owl_butterfly  kingdom  10% [5%, 16%] vs 0%  PASS
   bioclip2 ant_spider     original 63% [54%, 72%] vs 1%  PASS
   bioclip2 ant_spider     group    78% [71%, 86%] vs 1%  PASS
   bioclip2 ant_spider     common   18% [12%, 25%] vs 22%  can't tell (gate)  (flagged)
@@ -78,9 +78,9 @@ Mimic photos called the imitated thing, A2 (own name vs panel word), by level [9
   bioclip2 owl_butterfly  kingdom  88% [81%, 93%] vs 34%  can't tell (gate)
 
 Hoverflies, Spearman rho of Penney wasp likeness vs 'wasp' rate, 21 wasp-mimic species [95% CI]:
-  clip_l14 H0 published (argmax bee/wasp/fly/flower)  rho +0.64 [+0.23, +0.88], mimics called wasp 34%, gate low 37.8  PASS
-  clip_l14 H1 wasp vs fly                             rho +0.65 [+0.25, +0.91], mimics called wasp 46%, gate low 39.2  PASS
-  clip_l14 H2 wasp vs own group name                  rho +0.30 [-0.19, +0.71], mimics called wasp 14%, gate low 39.3  no claim
+  clip_l14 H0 published (argmax bee/wasp/fly/flower)  rho +0.57 [+0.16, +0.83], mimics called wasp 31%, gate low inf  PASS
+  clip_l14 H1 wasp vs fly                             rho +0.62 [+0.23, +0.86], mimics called wasp 40%, gate low 39.6  PASS
+  clip_l14 H2 wasp vs own group name                  rho +0.47 [+0.05, +0.79], mimics called wasp 7%, gate low 38.2  PASS
   bioclip2 H0 published (argmax bee/wasp/fly/flower)  rho +0.21 [-0.30, +0.64], mimics called wasp 15%, gate low 39.8  no claim
   bioclip2 H1 wasp vs fly                             rho +0.20 [-0.30, +0.64], mimics called wasp 15%, gate low 39.8  no claim
   bioclip2 H2 wasp vs own group name                  rho +0.07 [-0.50, +0.54], mimics called wasp 26%, gate low inf  no claim

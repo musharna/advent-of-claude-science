@@ -2,355 +2,355 @@ model,system,kind,object,rate,n
 clip_l14,twig_stick,group,bird droppings,0.0,15
 clip_l14,twig_stick,group,coral,0.0,63
 clip_l14,twig_stick,group,dead leaf,0.0875,160
-clip_l14,twig_stick,group,leaf,0.15,80
+clip_l14,twig_stick,group,leaf,0.175,80
 clip_l14,twig_stick,group,leaves,0.0,80
 clip_l14,twig_stick,group,rocks,0.0167,60
 clip_l14,twig_stick,group,seaweed,0.0,80
-clip_l14,twig_stick,group,stone,0.025,80
-clip_l14,twig_stick,group,thorn,0.0375,80
-clip_l14,twig_stick,group,tree bark,0.0875,160
-clip_l14,twig_stick,group,twig,0.0938,160
+clip_l14,twig_stick,group,stone,0.0125,80
+clip_l14,twig_stick,group,thorn,0.025,80
+clip_l14,twig_stick,group,tree bark,0.0562,160
+clip_l14,twig_stick,group,twig,0.0625,160
 clip_l14,twig_stick,original,bird droppings,0.0,15
 clip_l14,twig_stick,original,coral,0.0,63
-clip_l14,twig_stick,original,dead leaf,0.1375,160
-clip_l14,twig_stick,original,leaf,0.175,80
-clip_l14,twig_stick,original,leaves,0.025,80
-clip_l14,twig_stick,original,rocks,0.0667,60
+clip_l14,twig_stick,original,dead leaf,0.2562,160
+clip_l14,twig_stick,original,leaf,0.475,80
+clip_l14,twig_stick,original,leaves,0.15,80
+clip_l14,twig_stick,original,rocks,0.1167,60
 clip_l14,twig_stick,original,seaweed,0.0,80
 clip_l14,twig_stick,original,stone,0.05,80
 clip_l14,twig_stick,original,thorn,0.125,80
-clip_l14,twig_stick,original,tree bark,0.125,160
-clip_l14,twig_stick,original,twig,0.1438,160
+clip_l14,twig_stick,original,tree bark,0.1375,160
+clip_l14,twig_stick,original,twig,0.225,160
 clip_l14,twig_inchworm,group,bird droppings,0.0,15
 clip_l14,twig_inchworm,group,coral,0.0,63
 clip_l14,twig_inchworm,group,dead leaf,0.1312,160
-clip_l14,twig_inchworm,group,leaf,0.125,80
+clip_l14,twig_inchworm,group,leaf,0.2875,80
 clip_l14,twig_inchworm,group,leaves,0.0625,80
 clip_l14,twig_inchworm,group,rocks,0.05,60
 clip_l14,twig_inchworm,group,seaweed,0.0,80
-clip_l14,twig_inchworm,group,stone,0.1,80
-clip_l14,twig_inchworm,group,thorn,0.0875,80
-clip_l14,twig_inchworm,group,tree bark,0.125,160
+clip_l14,twig_inchworm,group,stone,0.0375,80
+clip_l14,twig_inchworm,group,thorn,0.05,80
+clip_l14,twig_inchworm,group,tree bark,0.1062,160
 clip_l14,twig_inchworm,group,twig,0.0625,160
 clip_l14,twig_inchworm,original,bird droppings,0.0,15
 clip_l14,twig_inchworm,original,coral,0.0,63
-clip_l14,twig_inchworm,original,dead leaf,0.1188,160
-clip_l14,twig_inchworm,original,leaf,0.1,80
+clip_l14,twig_inchworm,original,dead leaf,0.125,160
+clip_l14,twig_inchworm,original,leaf,0.2125,80
 clip_l14,twig_inchworm,original,leaves,0.0375,80
 clip_l14,twig_inchworm,original,rocks,0.0167,60
 clip_l14,twig_inchworm,original,seaweed,0.0,80
-clip_l14,twig_inchworm,original,stone,0.1,80
-clip_l14,twig_inchworm,original,thorn,0.1125,80
-clip_l14,twig_inchworm,original,tree bark,0.125,160
+clip_l14,twig_inchworm,original,stone,0.025,80
+clip_l14,twig_inchworm,original,thorn,0.0625,80
+clip_l14,twig_inchworm,original,tree bark,0.0875,160
 clip_l14,twig_inchworm,original,twig,0.0562,160
 clip_l14,leaf_mantis,group,bird droppings,0.0,15
 clip_l14,leaf_mantis,group,coral,0.0,63
-clip_l14,leaf_mantis,group,dead leaf,0.1312,160
-clip_l14,leaf_mantis,group,leaf,0.1,80
-clip_l14,leaf_mantis,group,leaves,0.0125,80
+clip_l14,leaf_mantis,group,dead leaf,0.1188,160
+clip_l14,leaf_mantis,group,leaf,0.1625,80
+clip_l14,leaf_mantis,group,leaves,0.0375,80
 clip_l14,leaf_mantis,group,rocks,0.0333,60
 clip_l14,leaf_mantis,group,seaweed,0.0,80
-clip_l14,leaf_mantis,group,stone,0.0375,80
+clip_l14,leaf_mantis,group,stone,0.0125,80
 clip_l14,leaf_mantis,group,thorn,0.0375,80
-clip_l14,leaf_mantis,group,tree bark,0.0812,160
-clip_l14,leaf_mantis,group,twig,0.0688,160
+clip_l14,leaf_mantis,group,tree bark,0.05,160
+clip_l14,leaf_mantis,group,twig,0.0812,160
 clip_l14,leaf_mantis,original,bird droppings,0.0,15
 clip_l14,leaf_mantis,original,coral,0.0,63
-clip_l14,leaf_mantis,original,dead leaf,0.0438,160
-clip_l14,leaf_mantis,original,leaf,0.075,80
+clip_l14,leaf_mantis,original,dead leaf,0.0625,160
+clip_l14,leaf_mantis,original,leaf,0.1125,80
 clip_l14,leaf_mantis,original,leaves,0.0,80
-clip_l14,leaf_mantis,original,rocks,0.0167,60
+clip_l14,leaf_mantis,original,rocks,0.0,60
 clip_l14,leaf_mantis,original,seaweed,0.0,80
-clip_l14,leaf_mantis,original,stone,0.0125,80
-clip_l14,leaf_mantis,original,thorn,0.0125,80
-clip_l14,leaf_mantis,original,tree bark,0.0562,160
-clip_l14,leaf_mantis,original,twig,0.0438,160
+clip_l14,leaf_mantis,original,stone,0.0,80
+clip_l14,leaf_mantis,original,thorn,0.0,80
+clip_l14,leaf_mantis,original,tree bark,0.0125,160
+clip_l14,leaf_mantis,original,twig,0.05,160
 clip_l14,leaf_fish,group,bird droppings,0.0,15
-clip_l14,leaf_fish,group,coral,0.0794,63
-clip_l14,leaf_fish,group,dead leaf,0.1188,160
-clip_l14,leaf_fish,group,leaf,0.05,80
-clip_l14,leaf_fish,group,leaves,0.0,80
+clip_l14,leaf_fish,group,coral,0.0952,63
+clip_l14,leaf_fish,group,dead leaf,0.1125,160
+clip_l14,leaf_fish,group,leaf,0.0375,80
+clip_l14,leaf_fish,group,leaves,0.0125,80
 clip_l14,leaf_fish,group,rocks,0.3167,60
-clip_l14,leaf_fish,group,seaweed,0.0125,80
-clip_l14,leaf_fish,group,stone,0.0375,80
-clip_l14,leaf_fish,group,thorn,0.05,80
-clip_l14,leaf_fish,group,tree bark,0.1062,160
-clip_l14,leaf_fish,group,twig,0.075,160
+clip_l14,leaf_fish,group,seaweed,0.0,80
+clip_l14,leaf_fish,group,stone,0.025,80
+clip_l14,leaf_fish,group,thorn,0.0,80
+clip_l14,leaf_fish,group,tree bark,0.05,160
+clip_l14,leaf_fish,group,twig,0.0438,160
 clip_l14,leaf_fish,original,bird droppings,0.0,15
 clip_l14,leaf_fish,original,coral,0.0,63
-clip_l14,leaf_fish,original,dead leaf,0.0688,160
-clip_l14,leaf_fish,original,leaf,0.025,80
-clip_l14,leaf_fish,original,leaves,0.0,80
-clip_l14,leaf_fish,original,rocks,0.3667,60
-clip_l14,leaf_fish,original,seaweed,0.0125,80
-clip_l14,leaf_fish,original,stone,0.0125,80
-clip_l14,leaf_fish,original,thorn,0.05,80
-clip_l14,leaf_fish,original,tree bark,0.1188,160
-clip_l14,leaf_fish,original,twig,0.0562,160
+clip_l14,leaf_fish,original,dead leaf,0.0875,160
+clip_l14,leaf_fish,original,leaf,0.125,80
+clip_l14,leaf_fish,original,leaves,0.025,80
+clip_l14,leaf_fish,original,rocks,0.4333,60
+clip_l14,leaf_fish,original,seaweed,0.0,80
+clip_l14,leaf_fish,original,stone,0.0,80
+clip_l14,leaf_fish,original,thorn,0.0375,80
+clip_l14,leaf_fish,original,tree bark,0.075,160
+clip_l14,leaf_fish,original,twig,0.075,160
 clip_l14,leaf_katydid,group,bird droppings,0.0,15
 clip_l14,leaf_katydid,group,coral,0.0,63
-clip_l14,leaf_katydid,group,dead leaf,0.0938,160
-clip_l14,leaf_katydid,group,leaf,0.1625,80
-clip_l14,leaf_katydid,group,leaves,0.0125,80
-clip_l14,leaf_katydid,group,rocks,0.0167,60
+clip_l14,leaf_katydid,group,dead leaf,0.1062,160
+clip_l14,leaf_katydid,group,leaf,0.125,80
+clip_l14,leaf_katydid,group,leaves,0.0,80
+clip_l14,leaf_katydid,group,rocks,0.0,60
 clip_l14,leaf_katydid,group,seaweed,0.0,80
-clip_l14,leaf_katydid,group,stone,0.0375,80
-clip_l14,leaf_katydid,group,thorn,0.025,80
-clip_l14,leaf_katydid,group,tree bark,0.1062,160
-clip_l14,leaf_katydid,group,twig,0.0688,160
+clip_l14,leaf_katydid,group,stone,0.0,80
+clip_l14,leaf_katydid,group,thorn,0.0125,80
+clip_l14,leaf_katydid,group,tree bark,0.0562,160
+clip_l14,leaf_katydid,group,twig,0.05,160
 clip_l14,leaf_katydid,original,bird droppings,0.0,15
 clip_l14,leaf_katydid,original,coral,0.0,63
-clip_l14,leaf_katydid,original,dead leaf,0.0938,160
-clip_l14,leaf_katydid,original,leaf,0.1625,80
-clip_l14,leaf_katydid,original,leaves,0.0125,80
-clip_l14,leaf_katydid,original,rocks,0.0167,60
+clip_l14,leaf_katydid,original,dead leaf,0.1062,160
+clip_l14,leaf_katydid,original,leaf,0.125,80
+clip_l14,leaf_katydid,original,leaves,0.0,80
+clip_l14,leaf_katydid,original,rocks,0.0,60
 clip_l14,leaf_katydid,original,seaweed,0.0,80
-clip_l14,leaf_katydid,original,stone,0.0375,80
-clip_l14,leaf_katydid,original,thorn,0.025,80
-clip_l14,leaf_katydid,original,tree bark,0.1062,160
-clip_l14,leaf_katydid,original,twig,0.0688,160
+clip_l14,leaf_katydid,original,stone,0.0,80
+clip_l14,leaf_katydid,original,thorn,0.0125,80
+clip_l14,leaf_katydid,original,tree bark,0.0562,160
+clip_l14,leaf_katydid,original,twig,0.05,160
 clip_l14,seaweed_fish,group,bird droppings,0.0,15
-clip_l14,seaweed_fish,group,coral,0.0317,63
-clip_l14,seaweed_fish,group,dead leaf,0.0938,160
-clip_l14,seaweed_fish,group,leaf,0.05,80
-clip_l14,seaweed_fish,group,leaves,0.0375,80
-clip_l14,seaweed_fish,group,rocks,0.3333,60
+clip_l14,seaweed_fish,group,coral,0.0159,63
+clip_l14,seaweed_fish,group,dead leaf,0.0875,160
+clip_l14,seaweed_fish,group,leaf,0.0875,80
+clip_l14,seaweed_fish,group,leaves,0.05,80
+clip_l14,seaweed_fish,group,rocks,0.2333,60
 clip_l14,seaweed_fish,group,seaweed,0.0,80
-clip_l14,seaweed_fish,group,stone,0.0125,80
-clip_l14,seaweed_fish,group,thorn,0.0375,80
-clip_l14,seaweed_fish,group,tree bark,0.1062,160
-clip_l14,seaweed_fish,group,twig,0.0375,160
+clip_l14,seaweed_fish,group,stone,0.0,80
+clip_l14,seaweed_fish,group,thorn,0.0,80
+clip_l14,seaweed_fish,group,tree bark,0.0625,160
+clip_l14,seaweed_fish,group,twig,0.05,160
 clip_l14,seaweed_fish,original,bird droppings,0.0,15
 clip_l14,seaweed_fish,original,coral,0.0,63
-clip_l14,seaweed_fish,original,dead leaf,0.0688,160
-clip_l14,seaweed_fish,original,leaf,0.025,80
-clip_l14,seaweed_fish,original,leaves,0.0,80
-clip_l14,seaweed_fish,original,rocks,0.3667,60
-clip_l14,seaweed_fish,original,seaweed,0.0125,80
-clip_l14,seaweed_fish,original,stone,0.0125,80
-clip_l14,seaweed_fish,original,thorn,0.05,80
-clip_l14,seaweed_fish,original,tree bark,0.1188,160
-clip_l14,seaweed_fish,original,twig,0.0562,160
+clip_l14,seaweed_fish,original,dead leaf,0.0875,160
+clip_l14,seaweed_fish,original,leaf,0.125,80
+clip_l14,seaweed_fish,original,leaves,0.025,80
+clip_l14,seaweed_fish,original,rocks,0.4333,60
+clip_l14,seaweed_fish,original,seaweed,0.0,80
+clip_l14,seaweed_fish,original,stone,0.0,80
+clip_l14,seaweed_fish,original,thorn,0.0375,80
+clip_l14,seaweed_fish,original,tree bark,0.075,160
+clip_l14,seaweed_fish,original,twig,0.075,160
 clip_l14,dropping_caterpillar,group,bird droppings,0.0,15
 clip_l14,dropping_caterpillar,group,coral,0.0,63
-clip_l14,dropping_caterpillar,group,dead leaf,0.05,160
-clip_l14,dropping_caterpillar,group,leaf,0.0625,80
+clip_l14,dropping_caterpillar,group,dead leaf,0.0438,160
+clip_l14,dropping_caterpillar,group,leaf,0.1,80
 clip_l14,dropping_caterpillar,group,leaves,0.0,80
 clip_l14,dropping_caterpillar,group,rocks,0.0167,60
 clip_l14,dropping_caterpillar,group,seaweed,0.0,80
-clip_l14,dropping_caterpillar,group,stone,0.025,80
-clip_l14,dropping_caterpillar,group,thorn,0.05,80
-clip_l14,dropping_caterpillar,group,tree bark,0.0062,160
-clip_l14,dropping_caterpillar,group,twig,0.025,160
+clip_l14,dropping_caterpillar,group,stone,0.0,80
+clip_l14,dropping_caterpillar,group,thorn,0.0625,80
+clip_l14,dropping_caterpillar,group,tree bark,0.0188,160
+clip_l14,dropping_caterpillar,group,twig,0.0125,160
 clip_l14,dropping_caterpillar,original,bird droppings,0.0,15
 clip_l14,dropping_caterpillar,original,coral,0.0,63
-clip_l14,dropping_caterpillar,original,dead leaf,0.1188,160
-clip_l14,dropping_caterpillar,original,leaf,0.1,80
+clip_l14,dropping_caterpillar,original,dead leaf,0.125,160
+clip_l14,dropping_caterpillar,original,leaf,0.2125,80
 clip_l14,dropping_caterpillar,original,leaves,0.0375,80
 clip_l14,dropping_caterpillar,original,rocks,0.0167,60
 clip_l14,dropping_caterpillar,original,seaweed,0.0,80
-clip_l14,dropping_caterpillar,original,stone,0.1,80
-clip_l14,dropping_caterpillar,original,thorn,0.1125,80
-clip_l14,dropping_caterpillar,original,tree bark,0.125,160
+clip_l14,dropping_caterpillar,original,stone,0.025,80
+clip_l14,dropping_caterpillar,original,thorn,0.0625,80
+clip_l14,dropping_caterpillar,original,tree bark,0.0875,160
 clip_l14,dropping_caterpillar,original,twig,0.0562,160
 clip_l14,dropping_moth,group,bird droppings,0.0,15
 clip_l14,dropping_moth,group,coral,0.0,63
-clip_l14,dropping_moth,group,dead leaf,0.0688,160
-clip_l14,dropping_moth,group,leaf,0.0125,80
+clip_l14,dropping_moth,group,dead leaf,0.1,160
+clip_l14,dropping_moth,group,leaf,0.05,80
 clip_l14,dropping_moth,group,leaves,0.0125,80
-clip_l14,dropping_moth,group,rocks,0.0167,60
+clip_l14,dropping_moth,group,rocks,0.0,60
 clip_l14,dropping_moth,group,seaweed,0.0,80
 clip_l14,dropping_moth,group,stone,0.0,80
 clip_l14,dropping_moth,group,thorn,0.1,80
-clip_l14,dropping_moth,group,tree bark,0.0125,160
-clip_l14,dropping_moth,group,twig,0.0188,160
+clip_l14,dropping_moth,group,tree bark,0.0062,160
+clip_l14,dropping_moth,group,twig,0.025,160
 clip_l14,dropping_moth,original,bird droppings,0.0,15
 clip_l14,dropping_moth,original,coral,0.0,63
-clip_l14,dropping_moth,original,dead leaf,0.1125,160
-clip_l14,dropping_moth,original,leaf,0.05,80
-clip_l14,dropping_moth,original,leaves,0.0125,80
-clip_l14,dropping_moth,original,rocks,0.0167,60
+clip_l14,dropping_moth,original,dead leaf,0.1312,160
+clip_l14,dropping_moth,original,leaf,0.075,80
+clip_l14,dropping_moth,original,leaves,0.025,80
+clip_l14,dropping_moth,original,rocks,0.0,60
 clip_l14,dropping_moth,original,seaweed,0.0,80
-clip_l14,dropping_moth,original,stone,0.025,80
-clip_l14,dropping_moth,original,thorn,0.1,80
-clip_l14,dropping_moth,original,tree bark,0.0688,160
+clip_l14,dropping_moth,original,stone,0.0,80
+clip_l14,dropping_moth,original,thorn,0.1125,80
+clip_l14,dropping_moth,original,tree bark,0.0125,160
 clip_l14,dropping_moth,original,twig,0.0625,160
 clip_l14,dropping_spider,group,bird droppings,0.0,15
 clip_l14,dropping_spider,group,coral,0.0,63
-clip_l14,dropping_spider,group,dead leaf,0.0312,160
-clip_l14,dropping_spider,group,leaf,0.0125,80
+clip_l14,dropping_spider,group,dead leaf,0.075,160
+clip_l14,dropping_spider,group,leaf,0.125,80
 clip_l14,dropping_spider,group,leaves,0.0,80
-clip_l14,dropping_spider,group,rocks,0.0333,60
+clip_l14,dropping_spider,group,rocks,0.0667,60
 clip_l14,dropping_spider,group,seaweed,0.0,80
-clip_l14,dropping_spider,group,stone,0.0125,80
-clip_l14,dropping_spider,group,thorn,0.0,80
+clip_l14,dropping_spider,group,stone,0.0,80
+clip_l14,dropping_spider,group,thorn,0.0125,80
 clip_l14,dropping_spider,group,tree bark,0.075,160
-clip_l14,dropping_spider,group,twig,0.0125,160
+clip_l14,dropping_spider,group,twig,0.025,160
 clip_l14,dropping_spider,original,bird droppings,0.0,15
 clip_l14,dropping_spider,original,coral,0.0,63
-clip_l14,dropping_spider,original,dead leaf,0.0812,160
-clip_l14,dropping_spider,original,leaf,0.0875,80
-clip_l14,dropping_spider,original,leaves,0.0125,80
+clip_l14,dropping_spider,original,dead leaf,0.0875,160
+clip_l14,dropping_spider,original,leaf,0.1875,80
+clip_l14,dropping_spider,original,leaves,0.0625,80
 clip_l14,dropping_spider,original,rocks,0.0333,60
 clip_l14,dropping_spider,original,seaweed,0.0,80
-clip_l14,dropping_spider,original,stone,0.025,80
+clip_l14,dropping_spider,original,stone,0.0,80
 clip_l14,dropping_spider,original,thorn,0.0375,80
-clip_l14,dropping_spider,original,tree bark,0.1062,160
-clip_l14,dropping_spider,original,twig,0.025,160
+clip_l14,dropping_spider,original,tree bark,0.0562,160
+clip_l14,dropping_spider,original,twig,0.05,160
 clip_l14,thorn_treehopper,group,bird droppings,0.0,15
 clip_l14,thorn_treehopper,group,coral,0.0,63
-clip_l14,thorn_treehopper,group,dead leaf,0.0875,160
-clip_l14,thorn_treehopper,group,leaf,0.15,80
-clip_l14,thorn_treehopper,group,leaves,0.0125,80
+clip_l14,thorn_treehopper,group,dead leaf,0.1375,160
+clip_l14,thorn_treehopper,group,leaf,0.275,80
+clip_l14,thorn_treehopper,group,leaves,0.025,80
 clip_l14,thorn_treehopper,group,rocks,0.0333,60
 clip_l14,thorn_treehopper,group,seaweed,0.0,80
 clip_l14,thorn_treehopper,group,stone,0.0,80
-clip_l14,thorn_treehopper,group,thorn,0.05,80
-clip_l14,thorn_treehopper,group,tree bark,0.1062,160
-clip_l14,thorn_treehopper,group,twig,0.0438,160
+clip_l14,thorn_treehopper,group,thorn,0.025,80
+clip_l14,thorn_treehopper,group,tree bark,0.1125,160
+clip_l14,thorn_treehopper,group,twig,0.1,160
 clip_l14,thorn_treehopper,original,bird droppings,0.0,15
 clip_l14,thorn_treehopper,original,coral,0.0,63
-clip_l14,thorn_treehopper,original,dead leaf,0.0875,160
-clip_l14,thorn_treehopper,original,leaf,0.15,80
-clip_l14,thorn_treehopper,original,leaves,0.0125,80
+clip_l14,thorn_treehopper,original,dead leaf,0.1375,160
+clip_l14,thorn_treehopper,original,leaf,0.275,80
+clip_l14,thorn_treehopper,original,leaves,0.025,80
 clip_l14,thorn_treehopper,original,rocks,0.0333,60
 clip_l14,thorn_treehopper,original,seaweed,0.0,80
 clip_l14,thorn_treehopper,original,stone,0.0,80
-clip_l14,thorn_treehopper,original,thorn,0.05,80
-clip_l14,thorn_treehopper,original,tree bark,0.1062,160
-clip_l14,thorn_treehopper,original,twig,0.0438,160
+clip_l14,thorn_treehopper,original,thorn,0.025,80
+clip_l14,thorn_treehopper,original,tree bark,0.1125,160
+clip_l14,thorn_treehopper,original,twig,0.1,160
 clip_l14,stone_plant,group,bird droppings,0.0,15
 clip_l14,stone_plant,group,coral,0.0,63
-clip_l14,stone_plant,group,dead leaf,0.075,160
-clip_l14,stone_plant,group,leaf,0.1625,80
-clip_l14,stone_plant,group,leaves,0.0375,80
+clip_l14,stone_plant,group,dead leaf,0.0938,160
+clip_l14,stone_plant,group,leaf,0.125,80
+clip_l14,stone_plant,group,leaves,0.05,80
 clip_l14,stone_plant,group,rocks,0.0167,60
 clip_l14,stone_plant,group,seaweed,0.0,80
-clip_l14,stone_plant,group,stone,0.025,80
-clip_l14,stone_plant,group,thorn,0.0875,80
-clip_l14,stone_plant,group,tree bark,0.0938,160
-clip_l14,stone_plant,group,twig,0.05,160
+clip_l14,stone_plant,group,stone,0.0,80
+clip_l14,stone_plant,group,thorn,0.0625,80
+clip_l14,stone_plant,group,tree bark,0.0125,160
+clip_l14,stone_plant,group,twig,0.0375,160
 clip_l14,stone_plant,original,bird droppings,0.0,15
-clip_l14,stone_plant,original,coral,0.0159,63
-clip_l14,stone_plant,original,dead leaf,0.1625,160
-clip_l14,stone_plant,original,leaf,0.7875,80
+clip_l14,stone_plant,original,coral,0.0,63
+clip_l14,stone_plant,original,dead leaf,0.1688,160
+clip_l14,stone_plant,original,leaf,0.775,80
 clip_l14,stone_plant,original,leaves,0.3,80
 clip_l14,stone_plant,original,rocks,0.0167,60
 clip_l14,stone_plant,original,seaweed,0.0,80
-clip_l14,stone_plant,original,stone,0.0625,80
-clip_l14,stone_plant,original,thorn,0.2875,80
-clip_l14,stone_plant,original,tree bark,0.1375,160
-clip_l14,stone_plant,original,twig,0.2188,160
+clip_l14,stone_plant,original,stone,0.05,80
+clip_l14,stone_plant,original,thorn,0.225,80
+clip_l14,stone_plant,original,tree bark,0.0562,160
+clip_l14,stone_plant,original,twig,0.2125,160
 clip_l14,bark_moth,group,bird droppings,0.0,15
 clip_l14,bark_moth,group,coral,0.0,63
-clip_l14,bark_moth,group,dead leaf,0.0938,160
-clip_l14,bark_moth,group,leaf,0.0,80
+clip_l14,bark_moth,group,dead leaf,0.1375,160
+clip_l14,bark_moth,group,leaf,0.0125,80
 clip_l14,bark_moth,group,leaves,0.0125,80
 clip_l14,bark_moth,group,rocks,0.0167,60
 clip_l14,bark_moth,group,seaweed,0.0,80
-clip_l14,bark_moth,group,stone,0.025,80
-clip_l14,bark_moth,group,thorn,0.125,80
-clip_l14,bark_moth,group,tree bark,0.05,160
-clip_l14,bark_moth,group,twig,0.0438,160
+clip_l14,bark_moth,group,stone,0.0125,80
+clip_l14,bark_moth,group,thorn,0.1125,80
+clip_l14,bark_moth,group,tree bark,0.0188,160
+clip_l14,bark_moth,group,twig,0.05,160
 clip_l14,bark_moth,original,bird droppings,0.0,15
 clip_l14,bark_moth,original,coral,0.0,63
-clip_l14,bark_moth,original,dead leaf,0.1125,160
-clip_l14,bark_moth,original,leaf,0.05,80
-clip_l14,bark_moth,original,leaves,0.0125,80
-clip_l14,bark_moth,original,rocks,0.0167,60
+clip_l14,bark_moth,original,dead leaf,0.1312,160
+clip_l14,bark_moth,original,leaf,0.075,80
+clip_l14,bark_moth,original,leaves,0.025,80
+clip_l14,bark_moth,original,rocks,0.0,60
 clip_l14,bark_moth,original,seaweed,0.0,80
-clip_l14,bark_moth,original,stone,0.025,80
-clip_l14,bark_moth,original,thorn,0.1,80
-clip_l14,bark_moth,original,tree bark,0.0688,160
+clip_l14,bark_moth,original,stone,0.0,80
+clip_l14,bark_moth,original,thorn,0.1125,80
+clip_l14,bark_moth,original,tree bark,0.0125,160
 clip_l14,bark_moth,original,twig,0.0625,160
 clip_l14,bark_gecko,group,bird droppings,0.0,15
 clip_l14,bark_gecko,group,coral,0.0,63
-clip_l14,bark_gecko,group,dead leaf,0.0438,160
-clip_l14,bark_gecko,group,leaf,0.125,80
+clip_l14,bark_gecko,group,dead leaf,0.0562,160
+clip_l14,bark_gecko,group,leaf,0.0875,80
 clip_l14,bark_gecko,group,leaves,0.0,80
 clip_l14,bark_gecko,group,rocks,0.0,60
 clip_l14,bark_gecko,group,seaweed,0.0,80
 clip_l14,bark_gecko,group,stone,0.0,80
 clip_l14,bark_gecko,group,thorn,0.0,80
-clip_l14,bark_gecko,group,tree bark,0.0188,160
-clip_l14,bark_gecko,group,twig,0.0438,160
+clip_l14,bark_gecko,group,tree bark,0.0062,160
+clip_l14,bark_gecko,group,twig,0.0188,160
 clip_l14,bark_gecko,original,bird droppings,0.0,15
 clip_l14,bark_gecko,original,coral,0.0,63
-clip_l14,bark_gecko,original,dead leaf,0.0688,160
+clip_l14,bark_gecko,original,dead leaf,0.05,160
 clip_l14,bark_gecko,original,leaf,0.075,80
 clip_l14,bark_gecko,original,leaves,0.0,80
-clip_l14,bark_gecko,original,rocks,0.0333,60
+clip_l14,bark_gecko,original,rocks,0.0167,60
 clip_l14,bark_gecko,original,seaweed,0.0,80
 clip_l14,bark_gecko,original,stone,0.0,80
-clip_l14,bark_gecko,original,thorn,0.0125,80
-clip_l14,bark_gecko,original,tree bark,0.0625,160
-clip_l14,bark_gecko,original,twig,0.05,160
+clip_l14,bark_gecko,original,thorn,0.0,80
+clip_l14,bark_gecko,original,tree bark,0.0125,160
+clip_l14,bark_gecko,original,twig,0.0312,160
 clip_l14,rock_fish,group,bird droppings,0.0,15
-clip_l14,rock_fish,group,coral,0.0159,63
-clip_l14,rock_fish,group,dead leaf,0.0938,160
-clip_l14,rock_fish,group,leaf,0.05,80
+clip_l14,rock_fish,group,coral,0.0317,63
+clip_l14,rock_fish,group,dead leaf,0.0688,160
+clip_l14,rock_fish,group,leaf,0.075,80
 clip_l14,rock_fish,group,leaves,0.0,80
-clip_l14,rock_fish,group,rocks,0.45,60
+clip_l14,rock_fish,group,rocks,0.5333,60
 clip_l14,rock_fish,group,seaweed,0.0125,80
-clip_l14,rock_fish,group,stone,0.0125,80
+clip_l14,rock_fish,group,stone,0.0,80
 clip_l14,rock_fish,group,thorn,0.0125,80
-clip_l14,rock_fish,group,tree bark,0.1062,160
-clip_l14,rock_fish,group,twig,0.0375,160
+clip_l14,rock_fish,group,tree bark,0.0875,160
+clip_l14,rock_fish,group,twig,0.0188,160
 clip_l14,rock_fish,original,bird droppings,0.0,15
 clip_l14,rock_fish,original,coral,0.0,63
-clip_l14,rock_fish,original,dead leaf,0.0688,160
-clip_l14,rock_fish,original,leaf,0.025,80
-clip_l14,rock_fish,original,leaves,0.0,80
-clip_l14,rock_fish,original,rocks,0.3667,60
-clip_l14,rock_fish,original,seaweed,0.0125,80
-clip_l14,rock_fish,original,stone,0.0125,80
-clip_l14,rock_fish,original,thorn,0.05,80
-clip_l14,rock_fish,original,tree bark,0.1188,160
-clip_l14,rock_fish,original,twig,0.0562,160
+clip_l14,rock_fish,original,dead leaf,0.0875,160
+clip_l14,rock_fish,original,leaf,0.125,80
+clip_l14,rock_fish,original,leaves,0.025,80
+clip_l14,rock_fish,original,rocks,0.4333,60
+clip_l14,rock_fish,original,seaweed,0.0,80
+clip_l14,rock_fish,original,stone,0.0,80
+clip_l14,rock_fish,original,thorn,0.0375,80
+clip_l14,rock_fish,original,tree bark,0.075,160
+clip_l14,rock_fish,original,twig,0.075,160
 clip_l14,coral_seahorse,group,bird droppings,0.0,15
 clip_l14,coral_seahorse,group,coral,0.0159,63
-clip_l14,coral_seahorse,group,dead leaf,0.0188,160
+clip_l14,coral_seahorse,group,dead leaf,0.0312,160
 clip_l14,coral_seahorse,group,leaf,0.0,80
 clip_l14,coral_seahorse,group,leaves,0.0,80
-clip_l14,coral_seahorse,group,rocks,0.0833,60
+clip_l14,coral_seahorse,group,rocks,0.05,60
 clip_l14,coral_seahorse,group,seaweed,0.0,80
 clip_l14,coral_seahorse,group,stone,0.0,80
 clip_l14,coral_seahorse,group,thorn,0.0,80
-clip_l14,coral_seahorse,group,tree bark,0.0125,160
-clip_l14,coral_seahorse,group,twig,0.0062,160
+clip_l14,coral_seahorse,group,tree bark,0.0,160
+clip_l14,coral_seahorse,group,twig,0.0,160
 clip_l14,coral_seahorse,original,bird droppings,0.0,15
 clip_l14,coral_seahorse,original,coral,0.0,63
 clip_l14,coral_seahorse,original,dead leaf,0.0562,160
 clip_l14,coral_seahorse,original,leaf,0.0125,80
-clip_l14,coral_seahorse,original,leaves,0.0,80
-clip_l14,coral_seahorse,original,rocks,0.2167,60
+clip_l14,coral_seahorse,original,leaves,0.0375,80
+clip_l14,coral_seahorse,original,rocks,0.1833,60
 clip_l14,coral_seahorse,original,seaweed,0.0,80
 clip_l14,coral_seahorse,original,stone,0.0,80
-clip_l14,coral_seahorse,original,thorn,0.025,80
-clip_l14,coral_seahorse,original,tree bark,0.1,160
-clip_l14,coral_seahorse,original,twig,0.0125,160
+clip_l14,coral_seahorse,original,thorn,0.0125,80
+clip_l14,coral_seahorse,original,tree bark,0.0562,160
+clip_l14,coral_seahorse,original,twig,0.0375,160
 clip_l14,glass_butterfly,group,bird droppings,0.0,15
 clip_l14,glass_butterfly,group,coral,0.0,63
-clip_l14,glass_butterfly,group,dead leaf,0.05,160
-clip_l14,glass_butterfly,group,leaf,0.0,80
+clip_l14,glass_butterfly,group,dead leaf,0.0438,160
+clip_l14,glass_butterfly,group,leaf,0.025,80
 clip_l14,glass_butterfly,group,leaves,0.0,80
 clip_l14,glass_butterfly,group,rocks,0.0167,60
 clip_l14,glass_butterfly,group,seaweed,0.0,80
 clip_l14,glass_butterfly,group,stone,0.0125,80
-clip_l14,glass_butterfly,group,thorn,0.075,80
-clip_l14,glass_butterfly,group,tree bark,0.0562,160
-clip_l14,glass_butterfly,group,twig,0.0438,160
+clip_l14,glass_butterfly,group,thorn,0.0125,80
+clip_l14,glass_butterfly,group,tree bark,0.0062,160
+clip_l14,glass_butterfly,group,twig,0.0312,160
 clip_l14,glass_butterfly,original,bird droppings,0.0,15
 clip_l14,glass_butterfly,original,coral,0.0,63
 clip_l14,glass_butterfly,original,dead leaf,0.125,160
-clip_l14,glass_butterfly,original,leaf,0.1,80
-clip_l14,glass_butterfly,original,leaves,0.0375,80
+clip_l14,glass_butterfly,original,leaf,0.325,80
+clip_l14,glass_butterfly,original,leaves,0.0875,80
 clip_l14,glass_butterfly,original,rocks,0.0333,60
 clip_l14,glass_butterfly,original,seaweed,0.0,80
-clip_l14,glass_butterfly,original,stone,0.0375,80
-clip_l14,glass_butterfly,original,thorn,0.1125,80
-clip_l14,glass_butterfly,original,tree bark,0.0938,160
-clip_l14,glass_butterfly,original,twig,0.0875,160
+clip_l14,glass_butterfly,original,stone,0.0125,80
+clip_l14,glass_butterfly,original,thorn,0.1,80
+clip_l14,glass_butterfly,original,tree bark,0.0312,160
+clip_l14,glass_butterfly,original,twig,0.0938,160
 bioclip2,twig_stick,group,bird droppings,0.0,15
 bioclip2,twig_stick,group,coral,0.0,63
 bioclip2,twig_stick,group,dead leaf,0.2562,160

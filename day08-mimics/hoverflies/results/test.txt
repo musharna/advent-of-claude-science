@@ -16,9 +16,9 @@ qwen: rho +0.22 [-0.32, +0.63] over 21 wasp-mimic species  no claim
 bioclip2: rho +0.21 [-0.29, +0.65] over 21 wasp-mimic species  no claim
   gate wasp 0.990 vs fly 0.008, ratio 118.80 [39.80, inf]
   pooled wasp mimics 0.147 vs fly 0.008, ratio 17.64 [4.73, inf]
-clip_l14: rho +0.63 [+0.21, +0.89] over 21 wasp-mimic species  PASS
-  gate wasp 0.925 vs fly 0.008, ratio 111.00 [37.40, inf]
-  pooled wasp mimics 0.345 vs fly 0.008, ratio 41.35 [13.52, inf]
+clip_l14: rho +0.57 [+0.14, +0.84] over 21 wasp-mimic species  PASS
+  gate wasp 0.970 vs fly 0.000, ratio inf [inf, inf]
+  pooled wasp mimics 0.308 vs fly 0.000, ratio inf [inf, inf]
 SAM 3 'bee' rate (shown, no claim):
 group      taxon               
 bee        Apis mellifera          0.92

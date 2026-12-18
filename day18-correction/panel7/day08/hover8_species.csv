@@ -1,67 +1,67 @@
 model,variant,taxon,rate,fidelity_px
-clip_l14,H0 published (argmax bee/wasp/fly/flower),Dasysyrphus albostriatus,0.462,128.0
-clip_l14,H0 published (argmax bee/wasp/fly/flower),Episyrphus balteatus,0.3,122.0
-clip_l14,H0 published (argmax bee/wasp/fly/flower),Eupeodes corollae,0.375,109.0
-clip_l14,H0 published (argmax bee/wasp/fly/flower),Eupeodes latifasciatus,0.375,140.0
+clip_l14,H0 published (argmax bee/wasp/fly/flower),Dasysyrphus albostriatus,0.333,128.0
+clip_l14,H0 published (argmax bee/wasp/fly/flower),Episyrphus balteatus,0.175,122.0
+clip_l14,H0 published (argmax bee/wasp/fly/flower),Eupeodes corollae,0.325,109.0
+clip_l14,H0 published (argmax bee/wasp/fly/flower),Eupeodes latifasciatus,0.3,140.0
 clip_l14,H0 published (argmax bee/wasp/fly/flower),Eupeodes luniger,0.25,100.0
-clip_l14,H0 published (argmax bee/wasp/fly/flower),Helophilus pendulus,0.55,95.0
-clip_l14,H0 published (argmax bee/wasp/fly/flower),Melanostoma mellinum,0.15,67.0
-clip_l14,H0 published (argmax bee/wasp/fly/flower),Melanostoma scalare,0.1,62.0
-clip_l14,H0 published (argmax bee/wasp/fly/flower),Meliscaeva auricollis,0.1,58.0
-clip_l14,H0 published (argmax bee/wasp/fly/flower),Platycheirus granditarsa,0.2,30.0
+clip_l14,H0 published (argmax bee/wasp/fly/flower),Helophilus pendulus,0.45,95.0
+clip_l14,H0 published (argmax bee/wasp/fly/flower),Melanostoma mellinum,0.125,67.0
+clip_l14,H0 published (argmax bee/wasp/fly/flower),Melanostoma scalare,0.075,62.0
+clip_l14,H0 published (argmax bee/wasp/fly/flower),Meliscaeva auricollis,0.075,58.0
+clip_l14,H0 published (argmax bee/wasp/fly/flower),Platycheirus granditarsa,0.225,30.0
 clip_l14,H0 published (argmax bee/wasp/fly/flower),Platycheirus manicatus,0.0,61.0
 clip_l14,H0 published (argmax bee/wasp/fly/flower),Platycheirus peltatus,0.032,56.0
 clip_l14,H0 published (argmax bee/wasp/fly/flower),Platycheirus scutatus,0.025,38.0
-clip_l14,H0 published (argmax bee/wasp/fly/flower),Scaeva pyrastri,0.1,95.0
-clip_l14,H0 published (argmax bee/wasp/fly/flower),Sphaerophoria scripta,0.75,37.0
-clip_l14,H0 published (argmax bee/wasp/fly/flower),Spilomyia longicornis,0.95,175.0
-clip_l14,H0 published (argmax bee/wasp/fly/flower),Spilomyia sayi,0.875,115.0
-clip_l14,H0 published (argmax bee/wasp/fly/flower),Syritta pipiens,0.175,5.0
-clip_l14,H0 published (argmax bee/wasp/fly/flower),Syrphus ribesii,0.25,135.0
+clip_l14,H0 published (argmax bee/wasp/fly/flower),Scaeva pyrastri,0.0,95.0
+clip_l14,H0 published (argmax bee/wasp/fly/flower),Sphaerophoria scripta,0.625,37.0
+clip_l14,H0 published (argmax bee/wasp/fly/flower),Spilomyia longicornis,0.925,175.0
+clip_l14,H0 published (argmax bee/wasp/fly/flower),Spilomyia sayi,0.9,115.0
+clip_l14,H0 published (argmax bee/wasp/fly/flower),Syritta pipiens,0.125,5.0
+clip_l14,H0 published (argmax bee/wasp/fly/flower),Syrphus ribesii,0.225,135.0
 clip_l14,H0 published (argmax bee/wasp/fly/flower),Syrphus vitripennis,0.25,111.0
-clip_l14,H0 published (argmax bee/wasp/fly/flower),Temnostoma alternans,0.9,143.0
-clip_l14,H1 wasp vs fly,Dasysyrphus albostriatus,0.59,128.0
-clip_l14,H1 wasp vs fly,Episyrphus balteatus,0.5,122.0
-clip_l14,H1 wasp vs fly,Eupeodes corollae,0.5,109.0
-clip_l14,H1 wasp vs fly,Eupeodes latifasciatus,0.55,140.0
+clip_l14,H0 published (argmax bee/wasp/fly/flower),Temnostoma alternans,0.975,143.0
+clip_l14,H1 wasp vs fly,Dasysyrphus albostriatus,0.487,128.0
+clip_l14,H1 wasp vs fly,Episyrphus balteatus,0.375,122.0
+clip_l14,H1 wasp vs fly,Eupeodes corollae,0.475,109.0
+clip_l14,H1 wasp vs fly,Eupeodes latifasciatus,0.45,140.0
 clip_l14,H1 wasp vs fly,Eupeodes luniger,0.325,100.0
-clip_l14,H1 wasp vs fly,Helophilus pendulus,0.65,95.0
-clip_l14,H1 wasp vs fly,Melanostoma mellinum,0.225,67.0
-clip_l14,H1 wasp vs fly,Melanostoma scalare,0.125,62.0
-clip_l14,H1 wasp vs fly,Meliscaeva auricollis,0.175,58.0
+clip_l14,H1 wasp vs fly,Helophilus pendulus,0.575,95.0
+clip_l14,H1 wasp vs fly,Melanostoma mellinum,0.15,67.0
+clip_l14,H1 wasp vs fly,Melanostoma scalare,0.1,62.0
+clip_l14,H1 wasp vs fly,Meliscaeva auricollis,0.125,58.0
 clip_l14,H1 wasp vs fly,Platycheirus granditarsa,0.25,30.0
-clip_l14,H1 wasp vs fly,Platycheirus manicatus,0.05,61.0
+clip_l14,H1 wasp vs fly,Platycheirus manicatus,0.0,61.0
 clip_l14,H1 wasp vs fly,Platycheirus peltatus,0.032,56.0
 clip_l14,H1 wasp vs fly,Platycheirus scutatus,0.025,38.0
-clip_l14,H1 wasp vs fly,Scaeva pyrastri,0.25,95.0
-clip_l14,H1 wasp vs fly,Sphaerophoria scripta,0.925,37.0
+clip_l14,H1 wasp vs fly,Scaeva pyrastri,0.075,95.0
+clip_l14,H1 wasp vs fly,Sphaerophoria scripta,0.875,37.0
 clip_l14,H1 wasp vs fly,Spilomyia longicornis,0.975,175.0
 clip_l14,H1 wasp vs fly,Spilomyia sayi,0.975,115.0
-clip_l14,H1 wasp vs fly,Syritta pipiens,0.375,5.0
-clip_l14,H1 wasp vs fly,Syrphus ribesii,0.6,135.0
-clip_l14,H1 wasp vs fly,Syrphus vitripennis,0.525,111.0
-clip_l14,H1 wasp vs fly,Temnostoma alternans,0.95,143.0
-clip_l14,H2 wasp vs own group name,Dasysyrphus albostriatus,0.128,128.0
-clip_l14,H2 wasp vs own group name,Episyrphus balteatus,0.15,122.0
-clip_l14,H2 wasp vs own group name,Eupeodes corollae,0.025,109.0
-clip_l14,H2 wasp vs own group name,Eupeodes latifasciatus,0.05,140.0
+clip_l14,H1 wasp vs fly,Syritta pipiens,0.2,5.0
+clip_l14,H1 wasp vs fly,Syrphus ribesii,0.475,135.0
+clip_l14,H1 wasp vs fly,Syrphus vitripennis,0.45,111.0
+clip_l14,H1 wasp vs fly,Temnostoma alternans,0.975,143.0
+clip_l14,H2 wasp vs own group name,Dasysyrphus albostriatus,0.077,128.0
+clip_l14,H2 wasp vs own group name,Episyrphus balteatus,0.05,122.0
+clip_l14,H2 wasp vs own group name,Eupeodes corollae,0.0,109.0
+clip_l14,H2 wasp vs own group name,Eupeodes latifasciatus,0.025,140.0
 clip_l14,H2 wasp vs own group name,Eupeodes luniger,0.025,100.0
 clip_l14,H2 wasp vs own group name,Helophilus pendulus,0.1,95.0
-clip_l14,H2 wasp vs own group name,Melanostoma mellinum,0.075,67.0
-clip_l14,H2 wasp vs own group name,Melanostoma scalare,0.05,62.0
+clip_l14,H2 wasp vs own group name,Melanostoma mellinum,0.05,67.0
+clip_l14,H2 wasp vs own group name,Melanostoma scalare,0.0,62.0
 clip_l14,H2 wasp vs own group name,Meliscaeva auricollis,0.0,58.0
-clip_l14,H2 wasp vs own group name,Platycheirus granditarsa,0.1,30.0
-clip_l14,H2 wasp vs own group name,Platycheirus manicatus,0.025,61.0
-clip_l14,H2 wasp vs own group name,Platycheirus peltatus,0.032,56.0
+clip_l14,H2 wasp vs own group name,Platycheirus granditarsa,0.075,30.0
+clip_l14,H2 wasp vs own group name,Platycheirus manicatus,0.0,61.0
+clip_l14,H2 wasp vs own group name,Platycheirus peltatus,0.0,56.0
 clip_l14,H2 wasp vs own group name,Platycheirus scutatus,0.0,38.0
-clip_l14,H2 wasp vs own group name,Scaeva pyrastri,0.025,95.0
-clip_l14,H2 wasp vs own group name,Sphaerophoria scripta,0.225,37.0
-clip_l14,H2 wasp vs own group name,Spilomyia longicornis,0.625,175.0
-clip_l14,H2 wasp vs own group name,Spilomyia sayi,0.825,115.0
-clip_l14,H2 wasp vs own group name,Syritta pipiens,0.075,5.0
+clip_l14,H2 wasp vs own group name,Scaeva pyrastri,0.0,95.0
+clip_l14,H2 wasp vs own group name,Sphaerophoria scripta,0.075,37.0
+clip_l14,H2 wasp vs own group name,Spilomyia longicornis,0.25,175.0
+clip_l14,H2 wasp vs own group name,Spilomyia sayi,0.5,115.0
+clip_l14,H2 wasp vs own group name,Syritta pipiens,0.0,5.0
 clip_l14,H2 wasp vs own group name,Syrphus ribesii,0.025,135.0
-clip_l14,H2 wasp vs own group name,Syrphus vitripennis,0.025,111.0
-clip_l14,H2 wasp vs own group name,Temnostoma alternans,0.4,143.0
+clip_l14,H2 wasp vs own group name,Syrphus vitripennis,0.0,111.0
+clip_l14,H2 wasp vs own group name,Temnostoma alternans,0.125,143.0
 bioclip2,H0 published (argmax bee/wasp/fly/flower),Dasysyrphus albostriatus,0.128,128.0
 bioclip2,H0 published (argmax bee/wasp/fly/flower),Episyrphus balteatus,0.05,122.0
 bioclip2,H0 published (argmax bee/wasp/fly/flower),Eupeodes corollae,0.0,109.0

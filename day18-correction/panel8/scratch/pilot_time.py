@@ -3,7 +3,7 @@ import signal, sys, time
 signal.signal(signal.SIGALRM, lambda *_: (sys.stderr.write("aborting: walltime guard\n"), sys.exit(2))); signal.alarm(900)
 import torch, open_clip
 torch.set_num_threads(int(sys.argv[2]))
-name, pre = ("ViT-L-14", "openai") if sys.argv[1] == "clip" else ("hf-hub:imageomics/bioclip-2", None)
+name, pre = ("ViT-L-14-quickgelu", "openai") if sys.argv[1] == "clip" else ("hf-hub:imageomics/bioclip-2", None)
 t0 = time.time(); model, _, _ = open_clip.create_model_and_transforms(name, pretrained=pre); model.eval(); tok = open_clip.get_tokenizer(name)
 print("load", round(time.time() - t0, 1), flush=True)
 pr = [f"a bad photo of a test word {i}." for i in range(512)]

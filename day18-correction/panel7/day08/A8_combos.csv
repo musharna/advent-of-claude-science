@@ -1,207 +1,207 @@
 model,system,mode,word,level,k,flagged,mimic,mimic_lo,mimic_hi,relative,target,lo_target_ratio,lo_mimic_ratio,verdict,published,holds
-clip_l14,ant_spider,A,ant,original,1,False,0.7,0.6167,0.7833,0.0312,0.9438,12.5833,9.4444,PASS,PASS,True
-clip_l14,ant_spider,A2,ant,original,1,False,0.7,0.6167,0.7833,0.0312,0.9438,12.5833,9.4444,PASS,PASS,True
-clip_l14,ant_spider,A,ants,original,1,False,0.575,0.4917,0.6585,0.0188,0.9438,17.4444,10.5333,PASS,PASS,True
-clip_l14,ant_spider,A2,ants,original,1,False,0.575,0.4917,0.6585,0.0188,0.9438,17.4444,10.5333,PASS,PASS,True
-clip_l14,ant_spider,A,worker ant,original,1,False,0.6833,0.6,0.7667,0.0188,0.9312,17.4444,12.5333,PASS,PASS,True
-clip_l14,ant_spider,A2,worker ant,original,1,False,0.6833,0.6,0.7667,0.0188,0.9312,17.4444,12.5333,PASS,PASS,True
-clip_l14,ant_spider,A3m,ant,original,1,False,0.7,0.6167,0.7833,0.0312,0.9438,12.5833,9.4444,PASS,PASS,True
-clip_l14,ant_spider,A,ant,group,1,False,0.7,0.6167,0.7833,0.0188,0.975,21.4286,15.0476,PASS,PASS,True
-clip_l14,ant_spider,A2,ant,group,1,False,0.7,0.6167,0.7833,0.0188,0.975,21.4286,15.0476,PASS,PASS,True
-clip_l14,ant_spider,A,ants,group,1,False,0.5833,0.5,0.675,0.0125,0.975,25.6667,14.4444,PASS,PASS,True
-clip_l14,ant_spider,A2,ants,group,1,False,0.5833,0.5,0.675,0.0125,0.975,25.6667,14.4444,PASS,PASS,True
-clip_l14,ant_spider,A,worker ant,group,1,False,0.7,0.6167,0.775,0.0125,0.975,25.6667,17.7778,PASS,PASS,True
-clip_l14,ant_spider,A2,worker ant,group,1,False,0.7,0.6167,0.775,0.0125,0.975,25.6667,17.7778,PASS,PASS,True
-clip_l14,ant_spider,A3m,ant,group,1,False,0.7,0.6167,0.7833,0.0188,0.975,21.4286,15.0476,PASS,PASS,True
-clip_l14,ant_spider,A,ant,common,4,True,0.2417,0.1667,0.325,0.0062,0.4875,17.75,8.3333,PASS,PASS,True
-clip_l14,ant_spider,A2,ant,common,1,True,0.2583,0.1833,0.3417,0.0688,0.8547,4.3667,1.2346,no claim,PASS,False
-clip_l14,ant_spider,A,ants,common,4,False,0.0917,0.0417,0.15,0.0,0.4062,inf,inf,PASS,PASS,True
-clip_l14,ant_spider,A2,ants,common,1,False,0.1083,0.0583,0.1667,0.0438,0.8297,6.7875,0.7111,no claim,PASS,False
-clip_l14,ant_spider,A,worker ant,common,4,True,0.2833,0.2083,0.3667,0.0062,0.625,22.75,10.0,PASS,PASS,True
-clip_l14,ant_spider,A2,worker ant,common,1,True,0.2917,0.2167,0.375,0.025,0.8875,12.75,4.0,PASS,PASS,True
-clip_l14,ant_spider,A3m,ant|ants|worker ant,common,3,True,0.3,0.2248,0.3833,0.0062,0.7375,26.75,10.6667,PASS,PASS,True
-clip_l14,ant_spider,A,ant,genus,5,False,0.6083,0.525,0.7,0.0312,0.95,12.75,8.1212,PASS,PASS,True
-clip_l14,ant_spider,A2,ant,genus,1,False,0.6333,0.55,0.725,0.075,0.9862,7.2455,4.6957,PASS,PASS,True
-clip_l14,ant_spider,A,ants,genus,5,False,0.4417,0.3583,0.5333,0.0188,0.9,17.5,8.1667,PASS,PASS,True
-clip_l14,ant_spider,A2,ants,genus,1,False,0.475,0.3915,0.5667,0.0625,0.9737,7.76,3.6667,PASS,PASS,True
-clip_l14,ant_spider,A,worker ant,genus,5,False,0.5917,0.5081,0.6833,0.0188,0.9375,17.875,10.9333,PASS,PASS,True
-clip_l14,ant_spider,A2,worker ant,genus,1,False,0.6,0.5083,0.6917,0.025,0.9825,15.66,9.3333,PASS,PASS,True
-clip_l14,ant_spider,A3m,ant|ants|worker ant,genus,3,False,0.6417,0.5581,0.7333,0.0438,0.9562,9.75,6.5,PASS,PASS,True
-clip_l14,ant_spider,A,ant,kingdom,1,False,1.0,1.0,1.0,0.3062,0.9938,1.9036,1.9277,can't tell (gate),PASS,False
-clip_l14,ant_spider,A2,ant,kingdom,1,False,1.0,1.0,1.0,0.3062,0.9938,1.9036,1.9277,can't tell (gate),PASS,False
-clip_l14,ant_spider,A,ants,kingdom,1,False,0.9833,0.9583,1.0,0.225,1.0,2.5397,2.4762,PASS,PASS,True
-clip_l14,ant_spider,A2,ants,kingdom,1,False,0.9833,0.9583,1.0,0.225,1.0,2.5397,2.4762,PASS,PASS,True
-clip_l14,ant_spider,A,worker ant,kingdom,1,False,0.975,0.9417,1.0,0.1375,0.9875,3.3404,3.2778,PASS,PASS,True
-clip_l14,ant_spider,A2,worker ant,kingdom,1,False,0.975,0.9417,1.0,0.1375,0.9875,3.3404,3.2778,PASS,PASS,True
-clip_l14,ant_spider,A3m,ant,kingdom,1,False,1.0,1.0,1.0,0.3062,0.9938,1.9036,1.9277,can't tell (gate),PASS,False
-clip_l14,clearwing,A,wasp,original,1,False,0.9,0.7333,1.0,0.025,1.0,17.7778,14.6667,PASS,PASS,True
-clip_l14,clearwing,A2,wasp,original,1,False,0.9,0.7333,1.0,0.025,1.0,17.7778,14.6667,PASS,PASS,True
-clip_l14,clearwing,A,hornet,original,1,False,0.825,0.5748,0.9917,0.0,0.9812,inf,inf,PASS,PASS,True
-clip_l14,clearwing,A2,hornet,original,1,False,0.825,0.5748,0.9917,0.0,0.9812,inf,inf,PASS,PASS,True
-clip_l14,clearwing,A,yellowjacket,original,1,False,0.7833,0.5583,0.9333,0.0,0.9688,inf,inf,PASS,PASS,True
-clip_l14,clearwing,A2,yellowjacket,original,1,False,0.7833,0.5583,0.9333,0.0,0.9688,inf,inf,PASS,PASS,True
-clip_l14,clearwing,A3m,wasp,original,1,False,0.9,0.7333,1.0,0.025,1.0,17.7778,14.6667,PASS,PASS,True
-clip_l14,clearwing,A,wasp,group,5,False,0.3583,0.175,0.5333,0.0062,0.9938,32.0,10.1333,PASS,PASS,True
-clip_l14,clearwing,A2,wasp,group,1,False,0.3583,0.175,0.5333,0.0125,0.9988,26.6,7.4667,PASS,PASS,True
-clip_l14,clearwing,A,hornet,group,5,False,0.325,0.1,0.5083,0.0,0.9625,inf,inf,PASS,PASS,True
-clip_l14,clearwing,A2,hornet,group,1,False,0.3333,0.1083,0.525,0.0,0.9887,inf,inf,PASS,PASS,True
-clip_l14,clearwing,A,yellowjacket,group,5,False,0.2417,0.075,0.3917,0.0,0.9,inf,inf,PASS,PASS,True
-clip_l14,clearwing,A2,yellowjacket,group,1,False,0.25,0.0833,0.4083,0.0,0.9725,inf,inf,PASS,PASS,True
-clip_l14,clearwing,A3m,wasp|hornet|yellowjacket,group,3,False,0.3917,0.1917,0.5667,0.0062,1.0,32.0,11.1111,PASS,PASS,True
-clip_l14,clearwing,A,wasp,common,5,False,0.35,0.175,0.5167,0.0,0.9875,inf,inf,PASS,PASS,True
-clip_l14,clearwing,A2,wasp,common,1,False,0.3583,0.175,0.5333,0.0188,0.9975,17.7556,5.3333,PASS,PASS,True
-clip_l14,clearwing,A,hornet,common,5,False,0.3167,0.1,0.4919,0.0,0.9438,inf,inf,PASS,PASS,True
-clip_l14,clearwing,A2,hornet,common,1,False,0.3333,0.1083,0.525,0.0,0.985,inf,inf,PASS,PASS,True
-clip_l14,clearwing,A,yellowjacket,common,5,False,0.2333,0.075,0.375,0.0,0.9062,inf,inf,PASS,PASS,True
-clip_l14,clearwing,A2,yellowjacket,common,1,False,0.25,0.0833,0.4083,0.0,0.9762,inf,inf,PASS,PASS,True
-clip_l14,clearwing,A3m,wasp|hornet|yellowjacket,common,3,False,0.3917,0.1917,0.5667,0.0062,1.0,32.0,11.1111,PASS,PASS,True
-clip_l14,clearwing,A,wasp,genus,8,False,0.8667,0.6583,1.0,0.0,1.0,inf,inf,PASS,PASS,True
-clip_l14,clearwing,A2,wasp,genus,1,False,0.9667,0.8917,1.0,0.175,1.0,2.1333,2.0457,PASS,PASS,True
-clip_l14,clearwing,A,hornet,genus,8,False,0.7583,0.4167,0.9917,0.0,0.9938,inf,inf,PASS,PASS,True
-clip_l14,clearwing,A2,hornet,genus,1,False,0.9,0.7167,1.0,0.0438,0.9992,9.9922,8.7843,PASS,PASS,True
-clip_l14,clearwing,A,yellowjacket,genus,8,False,0.6833,0.35,0.9417,0.0,0.975,inf,inf,PASS,PASS,True
-clip_l14,clearwing,A2,yellowjacket,genus,1,False,0.8583,0.5915,1.0,0.0188,0.9945,17.6667,14.6667,PASS,PASS,True
-clip_l14,clearwing,A3m,wasp|hornet|yellowjacket,genus,3,False,0.925,0.8167,1.0,0.025,1.0,16.0,15.1111,PASS,PASS,True
-clip_l14,clearwing,A,wasp,kingdom,1,False,1.0,1.0,1.0,0.5375,1.0,1.2403,1.2403,can't tell (gate),PASS,False
-clip_l14,clearwing,A2,wasp,kingdom,1,False,1.0,1.0,1.0,0.5375,1.0,1.2403,1.2403,can't tell (gate),PASS,False
-clip_l14,clearwing,A,hornet,kingdom,1,False,0.9833,0.9333,1.0,0.2562,0.9938,2.0779,2.0342,PASS,PASS,True
-clip_l14,clearwing,A2,hornet,kingdom,1,False,0.9833,0.9333,1.0,0.2562,0.9938,2.0779,2.0342,PASS,PASS,True
-clip_l14,clearwing,A,yellowjacket,kingdom,1,False,0.975,0.9083,1.0,0.1062,0.9812,5.4138,5.2874,PASS,PASS,True
-clip_l14,clearwing,A2,yellowjacket,kingdom,1,False,0.975,0.9083,1.0,0.1062,0.9812,5.4138,5.2874,PASS,PASS,True
-clip_l14,clearwing,A3m,wasp,kingdom,1,False,1.0,1.0,1.0,0.5375,1.0,1.2403,1.2403,can't tell (gate),PASS,False
-clip_l14,orchid_mantis,A,flower,original,1,False,0.2553,0.1277,0.383,0.0252,0.9812,14.2739,3.0948,PASS,PASS,True
-clip_l14,orchid_mantis,A2,flower,original,1,False,0.2553,0.1277,0.383,0.0252,0.9812,14.2739,3.0948,PASS,PASS,True
-clip_l14,orchid_mantis,A,blossom,original,1,False,0.2766,0.1489,0.4043,0.0252,0.975,15.9,3.8663,PASS,PASS,True
-clip_l14,orchid_mantis,A2,blossom,original,1,False,0.2766,0.1489,0.4043,0.0252,0.975,15.9,3.8663,PASS,PASS,True
-clip_l14,orchid_mantis,A,petals,original,1,False,0.2766,0.1489,0.4043,0.0377,0.9312,10.2308,2.5532,PASS,PASS,True
-clip_l14,orchid_mantis,A2,petals,original,1,False,0.2766,0.1489,0.4043,0.0377,0.9312,10.2308,2.5532,PASS,PASS,True
-clip_l14,orchid_mantis,A3m,flower,original,1,False,0.2553,0.1277,0.383,0.0252,0.9812,14.2739,3.0948,PASS,PASS,True
-clip_l14,orchid_mantis,A,flower,group,2,False,0.1064,0.0213,0.1915,0.0252,0.9625,14.0028,0.8404,no claim,PASS,False
-clip_l14,orchid_mantis,A2,flower,group,1,False,0.1064,0.0213,0.1915,0.0252,0.9781,14.1835,0.8404,no claim,PASS,False
-clip_l14,orchid_mantis,A,blossom,group,2,False,0.1064,0.0213,0.1915,0.0252,0.9562,15.7,0.8511,no claim,PASS,False
-clip_l14,orchid_mantis,A2,blossom,group,1,False,0.1064,0.0213,0.1915,0.0252,0.975,15.85,0.8511,no claim,PASS,False
-clip_l14,orchid_mantis,A,petals,group,2,False,0.0851,0.0213,0.1702,0.0377,0.8875,9.6429,0.3404,no claim,PASS,False
-clip_l14,orchid_mantis,A2,petals,group,1,False,0.0851,0.0213,0.1702,0.0377,0.9406,10.4333,0.3404,no claim,PASS,False
-clip_l14,orchid_mantis,A3m,flower|blossom,group,2,False,0.1489,0.0638,0.2553,0.0314,0.9688,12.75,1.2686,no claim,PASS,False
-clip_l14,orchid_mantis,A,flower,common,5,False,0.1064,0.0213,0.1915,0.0377,0.9688,9.3529,0.5638,no claim,PASS,False
-clip_l14,orchid_mantis,A2,flower,common,1,False,0.1064,0.0213,0.1915,0.0503,0.9887,8.3684,0.4255,no claim,PASS,False
-clip_l14,orchid_mantis,A,blossom,common,5,False,0.1064,0.0213,0.1915,0.044,0.9688,9.7512,0.4833,no claim,PASS,False
-clip_l14,orchid_mantis,A2,blossom,common,1,False,0.1064,0.0213,0.1915,0.0503,0.9862,9.1176,0.4229,no claim,PASS,False
-clip_l14,orchid_mantis,A,petals,common,5,False,0.0851,0.0213,0.1702,0.044,0.9125,9.1765,0.3095,no claim,PASS,False
-clip_l14,orchid_mantis,A2,petals,common,1,False,0.0851,0.0213,0.1702,0.0503,0.9725,9.475,0.3075,no claim,PASS,False
-clip_l14,orchid_mantis,A3m,flower|blossom|petals,common,3,False,0.1489,0.0638,0.2553,0.0629,0.9938,7.8506,0.7092,no claim,PASS,False
-clip_l14,orchid_mantis,A,flower,genus,5,False,0.234,0.1277,0.3617,0.0063,0.9812,38.0109,6.766,PASS,PASS,True
-clip_l14,orchid_mantis,A2,flower,genus,1,False,0.383,0.2553,0.5106,0.0377,0.9938,12.1085,4.1755,PASS,PASS,True
-clip_l14,orchid_mantis,A,blossom,genus,5,False,0.2553,0.1277,0.383,0.0,0.975,inf,inf,PASS,PASS,True
-clip_l14,orchid_mantis,A2,blossom,genus,1,False,0.4043,0.2761,0.5319,0.0252,0.9925,15.6215,5.883,PASS,PASS,True
-clip_l14,orchid_mantis,A,petals,genus,5,False,0.2766,0.1489,0.4043,0.0189,0.925,14.8125,3.7589,PASS,PASS,True
-clip_l14,orchid_mantis,A2,petals,genus,1,False,0.4043,0.2766,0.5319,0.0377,0.9788,10.6133,4.0085,PASS,PASS,True
-clip_l14,orchid_mantis,A3m,flower|blossom|petals,genus,3,False,0.2766,0.1489,0.4043,0.0314,0.9875,13.0016,3.0447,PASS,PASS,True
-clip_l14,orchid_mantis,A,flower,kingdom,1,False,0.5106,0.3617,0.6383,0.0881,0.9875,6.2408,2.9047,PASS,PASS,True
-clip_l14,orchid_mantis,A2,flower,kingdom,1,False,0.5106,0.3617,0.6383,0.0881,0.9875,6.2408,2.9047,PASS,PASS,True
-clip_l14,orchid_mantis,A,blossom,kingdom,1,False,0.5319,0.4043,0.6596,0.0818,0.9875,6.7834,3.3404,PASS,PASS,True
-clip_l14,orchid_mantis,A2,blossom,kingdom,1,False,0.5319,0.4043,0.6596,0.0818,0.9875,6.7834,3.3404,PASS,PASS,True
-clip_l14,orchid_mantis,A,petals,kingdom,1,False,0.5319,0.4043,0.6596,0.0692,0.9688,7.5066,3.8176,PASS,PASS,True
-clip_l14,orchid_mantis,A2,petals,kingdom,1,False,0.5319,0.4043,0.6596,0.0692,0.9688,7.5066,3.8176,PASS,PASS,True
-clip_l14,orchid_mantis,A3m,flower,kingdom,1,False,0.5106,0.3617,0.6383,0.0881,0.9875,6.2408,2.9047,PASS,PASS,True
+clip_l14,ant_spider,A,ant,original,1,False,0.775,0.7,0.85,0.0562,0.9562,6.7391,5.3939,PASS,PASS,True
+clip_l14,ant_spider,A2,ant,original,1,False,0.775,0.7,0.85,0.0562,0.9562,6.7391,5.3939,PASS,PASS,True
+clip_l14,ant_spider,A,ants,original,1,False,0.7083,0.625,0.7917,0.0375,0.9562,9.375,7.0222,PASS,PASS,True
+clip_l14,ant_spider,A2,ants,original,1,False,0.7083,0.625,0.7917,0.0375,0.9562,9.375,7.0222,PASS,PASS,True
+clip_l14,ant_spider,A,worker ant,original,1,False,0.8417,0.775,0.9,0.0562,0.975,6.9091,5.913,PASS,PASS,True
+clip_l14,ant_spider,A2,worker ant,original,1,False,0.8417,0.775,0.9,0.0562,0.975,6.9091,5.913,PASS,PASS,True
+clip_l14,ant_spider,A3m,ant,original,1,False,0.775,0.7,0.85,0.0562,0.9562,6.7391,5.3939,PASS,PASS,True
+clip_l14,ant_spider,A,ant,group,1,False,0.725,0.6417,0.8,0.0188,0.9812,19.875,15.0,PASS,PASS,True
+clip_l14,ant_spider,A2,ant,group,1,False,0.725,0.6417,0.8,0.0188,0.9812,19.875,15.0,PASS,PASS,True
+clip_l14,ant_spider,A,ants,group,1,False,0.6333,0.55,0.7167,0.0125,0.975,25.6667,16.0,PASS,PASS,True
+clip_l14,ant_spider,A2,ants,group,1,False,0.6333,0.55,0.7167,0.0125,0.975,25.6667,16.0,PASS,PASS,True
+clip_l14,ant_spider,A,worker ant,group,1,False,0.7333,0.6583,0.8083,0.0188,0.9812,19.875,15.1667,PASS,PASS,True
+clip_l14,ant_spider,A2,worker ant,group,1,False,0.7333,0.6583,0.8083,0.0188,0.9812,19.875,15.1667,PASS,PASS,True
+clip_l14,ant_spider,A3m,ant,group,1,False,0.725,0.6417,0.8,0.0188,0.9812,19.875,15.0,PASS,PASS,True
+clip_l14,ant_spider,A,ant,common,4,True,0.0583,0.0167,0.1,0.0062,0.1062,3.3333,1.5,no claim,PASS,False
+clip_l14,ant_spider,A2,ant,common,1,True,0.0583,0.0167,0.1,0.075,0.7516,3.8306,0.1778,no claim,PASS,False
+clip_l14,ant_spider,A,ants,common,4,False,0.0167,0.0,0.0417,0.0,0.1188,inf,0.0,no claim,PASS,False
+clip_l14,ant_spider,A2,ants,common,1,False,0.0167,0.0,0.0417,0.0562,0.7531,4.5769,0.0,no claim,PASS,False
+clip_l14,ant_spider,A,worker ant,common,4,True,0.1,0.05,0.1583,0.0062,0.3188,11.3333,3.1111,PASS,PASS,True
+clip_l14,ant_spider,A2,worker ant,common,1,True,0.1,0.05,0.1583,0.0438,0.8125,8.45,0.7778,no claim,PASS,False
+clip_l14,ant_spider,A3m,ant|ants|worker ant,common,3,True,0.1,0.05,0.1583,0.0062,0.375,13.0,3.1111,PASS,PASS,True
+clip_l14,ant_spider,A,ant,genus,5,False,0.25,0.175,0.3333,0.0062,0.4688,15.6,8.8,PASS,PASS,True
+clip_l14,ant_spider,A2,ant,genus,1,False,0.25,0.175,0.3333,0.0875,0.8687,4.9643,1.2778,no claim,PASS,False
+clip_l14,ant_spider,A,ants,genus,5,False,0.1083,0.0583,0.1667,0.0,0.4312,inf,inf,PASS,PASS,True
+clip_l14,ant_spider,A2,ants,genus,1,False,0.1083,0.0583,0.1667,0.075,0.8562,5.9636,0.5833,no claim,PASS,False
+clip_l14,ant_spider,A,worker ant,genus,5,False,0.275,0.2,0.3583,0.0062,0.7438,27.0,9.6667,PASS,PASS,True
+clip_l14,ant_spider,A2,worker ant,genus,1,False,0.275,0.2,0.3583,0.0312,0.945,13.7091,3.7949,PASS,PASS,True
+clip_l14,ant_spider,A3m,ant|ants|worker ant,genus,3,False,0.325,0.2417,0.4167,0.0125,0.775,20.5,8.2222,PASS,PASS,True
+clip_l14,ant_spider,A,ant,kingdom,1,False,1.0,1.0,1.0,0.2625,0.9938,2.1053,2.1053,PASS,PASS,True
+clip_l14,ant_spider,A2,ant,kingdom,1,False,1.0,1.0,1.0,0.2625,0.9938,2.1053,2.1053,PASS,PASS,True
+clip_l14,ant_spider,A,ants,kingdom,1,False,0.9917,0.975,1.0,0.1562,0.9938,3.413,3.4043,PASS,PASS,True
+clip_l14,ant_spider,A2,ants,kingdom,1,False,0.9917,0.975,1.0,0.1562,0.9938,3.413,3.4043,PASS,PASS,True
+clip_l14,ant_spider,A,worker ant,kingdom,1,False,0.9833,0.9583,1.0,0.1312,1.0,3.5556,3.4783,PASS,PASS,True
+clip_l14,ant_spider,A2,worker ant,kingdom,1,False,0.9833,0.9583,1.0,0.1312,1.0,3.5556,3.4783,PASS,PASS,True
+clip_l14,ant_spider,A3m,ant,kingdom,1,False,1.0,1.0,1.0,0.2625,0.9938,2.1053,2.1053,PASS,PASS,True
+clip_l14,clearwing,A,wasp,original,1,False,0.9,0.75,0.9919,0.0188,1.0,17.7778,16.0,PASS,PASS,True
+clip_l14,clearwing,A2,wasp,original,1,False,0.9,0.75,0.9919,0.0188,1.0,17.7778,16.0,PASS,PASS,True
+clip_l14,clearwing,A,hornet,original,1,False,0.8167,0.5917,0.9667,0.0,0.9938,inf,inf,PASS,PASS,True
+clip_l14,clearwing,A2,hornet,original,1,False,0.8167,0.5917,0.9667,0.0,0.9938,inf,inf,PASS,PASS,True
+clip_l14,clearwing,A,yellowjacket,original,1,False,0.85,0.625,1.0,0.0062,0.9938,39.25,30.3333,PASS,PASS,True
+clip_l14,clearwing,A2,yellowjacket,original,1,False,0.85,0.625,1.0,0.0062,0.9938,39.25,30.3333,PASS,PASS,True
+clip_l14,clearwing,A3m,wasp,original,1,False,0.9,0.75,0.9919,0.0188,1.0,17.7778,16.0,PASS,PASS,True
+clip_l14,clearwing,A,wasp,group,5,False,0.125,0.025,0.2333,0.0062,0.9125,30.0,2.4444,PASS,PASS,True
+clip_l14,clearwing,A2,wasp,group,1,False,0.1333,0.0333,0.25,0.0062,0.9812,31.6,2.6667,PASS,PASS,True
+clip_l14,clearwing,A,hornet,group,5,False,0.1167,0.025,0.225,0.0,0.875,inf,inf,PASS,PASS,True
+clip_l14,clearwing,A2,hornet,group,1,False,0.125,0.0333,0.225,0.0,0.9688,inf,inf,PASS,PASS,True
+clip_l14,clearwing,A,yellowjacket,group,5,False,0.175,0.05,0.2917,0.0062,0.8812,32.5,4.0,PASS,PASS,True
+clip_l14,clearwing,A2,yellowjacket,group,1,False,0.1833,0.05,0.3,0.0125,0.97,25.3,2.8889,PASS,PASS,True
+clip_l14,clearwing,A3m,wasp|hornet|yellowjacket,group,3,False,0.2,0.0665,0.325,0.0125,0.9625,24.8333,3.3333,PASS,PASS,True
+clip_l14,clearwing,A,wasp,common,5,False,0.125,0.025,0.2333,0.0,0.9062,inf,inf,PASS,PASS,True
+clip_l14,clearwing,A2,wasp,common,1,False,0.1333,0.0333,0.25,0.0062,0.98,31.56,2.6667,PASS,PASS,True
+clip_l14,clearwing,A,hornet,common,5,False,0.1167,0.025,0.225,0.0,0.85,inf,inf,PASS,PASS,True
+clip_l14,clearwing,A2,hornet,common,1,False,0.125,0.0333,0.225,0.0,0.9638,inf,inf,PASS,PASS,True
+clip_l14,clearwing,A,yellowjacket,common,5,False,0.175,0.05,0.2917,0.0062,0.8688,32.25,4.0,PASS,PASS,True
+clip_l14,clearwing,A2,yellowjacket,common,1,False,0.1833,0.05,0.3,0.0125,0.9662,25.2333,2.8889,PASS,PASS,True
+clip_l14,clearwing,A3m,wasp|hornet|yellowjacket,common,3,False,0.2,0.0665,0.325,0.0125,0.9625,24.8333,3.3333,PASS,PASS,True
+clip_l14,clearwing,A,wasp,genus,8,False,0.6333,0.3165,0.9083,0.0,0.9875,inf,inf,PASS,PASS,True
+clip_l14,clearwing,A2,wasp,genus,1,False,0.85,0.5917,1.0,0.0188,0.9984,22.7857,17.3333,PASS,PASS,True
+clip_l14,clearwing,A,hornet,genus,8,False,0.5083,0.1167,0.85,0.0,0.9438,inf,inf,PASS,PASS,True
+clip_l14,clearwing,A2,hornet,genus,1,False,0.7583,0.3333,1.0,0.0062,0.9906,39.1875,23.6667,PASS,PASS,True
+clip_l14,clearwing,A,yellowjacket,genus,8,False,0.65,0.3167,0.9167,0.0,0.975,inf,inf,PASS,PASS,True
+clip_l14,clearwing,A2,yellowjacket,genus,1,False,0.8083,0.4583,1.0,0.0062,0.9969,39.6875,27.0,PASS,PASS,True
+clip_l14,clearwing,A3m,wasp|hornet|yellowjacket,genus,3,False,0.85,0.6083,1.0,0.0125,1.0,26.6667,20.8,PASS,PASS,True
+clip_l14,clearwing,A,wasp,kingdom,1,False,1.0,1.0,1.0,0.25,1.0,1.6,1.6,can't tell (gate),PASS,False
+clip_l14,clearwing,A2,wasp,kingdom,1,False,1.0,1.0,1.0,0.25,1.0,1.6,1.6,can't tell (gate),PASS,False
+clip_l14,clearwing,A,hornet,kingdom,1,False,0.975,0.925,1.0,0.0688,1.0,5.9259,5.8765,PASS,PASS,True
+clip_l14,clearwing,A2,hornet,kingdom,1,False,0.975,0.925,1.0,0.0688,1.0,5.9259,5.8765,PASS,PASS,True
+clip_l14,clearwing,A,yellowjacket,kingdom,1,False,0.9833,0.95,1.0,0.0875,0.9938,5.9259,5.9259,PASS,PASS,True
+clip_l14,clearwing,A2,yellowjacket,kingdom,1,False,0.9833,0.95,1.0,0.0875,0.9938,5.9259,5.9259,PASS,PASS,True
+clip_l14,clearwing,A3m,wasp,kingdom,1,False,1.0,1.0,1.0,0.25,1.0,1.6,1.6,can't tell (gate),PASS,False
+clip_l14,orchid_mantis,A,flower,original,1,False,0.1702,0.0638,0.2766,0.0252,0.9812,14.3636,1.7021,no claim,no claim,True
+clip_l14,orchid_mantis,A2,flower,original,1,False,0.1702,0.0638,0.2766,0.0252,0.9812,14.3636,1.7021,no claim,no claim,True
+clip_l14,orchid_mantis,A,blossom,original,1,False,0.2128,0.1064,0.3191,0.0314,0.9812,13.0,2.2553,PASS,no claim,False
+clip_l14,orchid_mantis,A2,blossom,original,1,False,0.2128,0.1064,0.3191,0.0314,0.9812,13.0,2.2553,PASS,no claim,False
+clip_l14,orchid_mantis,A,petals,original,1,False,0.1915,0.0851,0.2979,0.0189,0.9125,14.2106,2.3421,PASS,no claim,False
+clip_l14,orchid_mantis,A2,petals,original,1,False,0.1915,0.0851,0.2979,0.0189,0.9125,14.2106,2.3421,PASS,no claim,False
+clip_l14,orchid_mantis,A3m,flower,original,1,False,0.1702,0.0638,0.2766,0.0252,0.9812,14.3636,1.7021,no claim,no claim,True
+clip_l14,orchid_mantis,A,flower,group,2,False,0.0426,0.0,0.1064,0.0252,0.9625,14.0909,0.0,no claim,no claim,True
+clip_l14,orchid_mantis,A2,flower,group,1,False,0.0426,0.0,0.1064,0.0252,0.9812,14.3182,0.0,no claim,no claim,True
+clip_l14,orchid_mantis,A,blossom,group,2,False,0.1064,0.0213,0.1915,0.0314,0.9688,12.8333,0.6809,no claim,no claim,True
+clip_l14,orchid_mantis,A2,blossom,group,1,False,0.1064,0.0213,0.1915,0.0314,0.9844,13.043,0.6809,no claim,no claim,True
+clip_l14,orchid_mantis,A,petals,group,2,False,0.0213,0.0,0.0638,0.0189,0.875,13.6667,0.0,no claim,no claim,True
+clip_l14,orchid_mantis,A2,petals,group,1,False,0.0213,0.0,0.0638,0.0189,0.9375,14.7572,0.0,no claim,no claim,True
+clip_l14,orchid_mantis,A3m,flower|blossom,group,2,False,0.1064,0.0213,0.1915,0.0314,0.975,12.9167,0.6809,no claim,no claim,True
+clip_l14,orchid_mantis,A,flower,common,5,False,0.0426,0.0,0.1064,0.0189,0.9625,18.625,0.0,no claim,no claim,True
+clip_l14,orchid_mantis,A2,flower,common,1,False,0.0426,0.0,0.1064,0.0314,0.9888,13.1667,0.0,no claim,no claim,True
+clip_l14,orchid_mantis,A,blossom,common,5,False,0.1064,0.0213,0.1915,0.0377,0.9688,11.2143,0.5674,no claim,no claim,True
+clip_l14,orchid_mantis,A2,blossom,common,1,False,0.1064,0.0213,0.1915,0.044,0.9925,10.4807,0.5205,no claim,no claim,True
+clip_l14,orchid_mantis,A,petals,common,5,False,0.0213,0.0,0.0638,0.0314,0.8938,11.6031,0.0,no claim,no claim,True
+clip_l14,orchid_mantis,A2,petals,common,1,False,0.0213,0.0,0.0638,0.0377,0.9587,11.1857,0.0,no claim,no claim,True
+clip_l14,orchid_mantis,A3m,flower|blossom|petals,common,3,False,0.1064,0.0213,0.1915,0.044,0.9875,10.2687,0.5205,no claim,no claim,True
+clip_l14,orchid_mantis,A,flower,genus,5,False,0.0638,0.0,0.1277,0.0,0.95,inf,0.0,no claim,no claim,True
+clip_l14,orchid_mantis,A2,flower,genus,1,False,0.0851,0.0213,0.1702,0.0314,0.9875,13.2169,0.4229,no claim,no claim,True
+clip_l14,orchid_mantis,A,blossom,genus,5,False,0.1277,0.0426,0.234,0.0063,0.9375,36.5203,3.383,PASS,no claim,False
+clip_l14,orchid_mantis,A2,blossom,genus,1,False,0.1915,0.0851,0.3191,0.0252,0.985,14.2727,2.0949,PASS,no claim,False
+clip_l14,orchid_mantis,A,petals,genus,5,False,0.1064,0.0213,0.1915,0.0063,0.8062,29.2,2.0426,PASS,no claim,False
+clip_l14,orchid_mantis,A2,petals,genus,1,False,0.1277,0.0426,0.234,0.0189,0.9338,14.6081,1.2224,no claim,no claim,True
+clip_l14,orchid_mantis,A3m,flower|blossom|petals,genus,3,False,0.1702,0.0638,0.2766,0.0189,0.9562,17.8984,2.2695,PASS,no claim,False
+clip_l14,orchid_mantis,A,flower,kingdom,1,False,0.383,0.2553,0.5319,0.0755,0.9812,7.0023,2.3383,PASS,no claim,False
+clip_l14,orchid_mantis,A2,flower,kingdom,1,False,0.383,0.2553,0.5319,0.0755,0.9812,7.0023,2.3383,PASS,no claim,False
+clip_l14,orchid_mantis,A,blossom,kingdom,1,False,0.4468,0.3191,0.5745,0.1132,0.975,5.2446,2.054,PASS,no claim,False
+clip_l14,orchid_mantis,A2,blossom,kingdom,1,False,0.4468,0.3191,0.5745,0.1132,0.975,5.2446,2.054,PASS,no claim,False
+clip_l14,orchid_mantis,A,petals,kingdom,1,False,0.4043,0.2766,0.5319,0.0566,0.8625,7.6806,3.1749,PASS,no claim,False
+clip_l14,orchid_mantis,A2,petals,kingdom,1,False,0.4043,0.2766,0.5319,0.0566,0.8625,7.6806,3.1749,PASS,no claim,False
+clip_l14,orchid_mantis,A3m,flower,kingdom,1,False,0.383,0.2553,0.5319,0.0755,0.9812,7.0023,2.3383,PASS,no claim,False
 clip_l14,dracula,A,mushroom,original,1,False,0.0,0.0,0.0,0.0,1.0,inf,0.0,no claim,no claim,True
 clip_l14,dracula,A2,mushroom,original,1,False,0.0,0.0,0.0,0.0,1.0,inf,0.0,no claim,no claim,True
-clip_l14,dracula,A,fungus,original,1,False,0.0,0.0,0.0,0.0312,1.0,13.3333,0.0,no claim,no claim,True
-clip_l14,dracula,A2,fungus,original,1,False,0.0,0.0,0.0,0.0312,1.0,13.3333,0.0,no claim,no claim,True
+clip_l14,dracula,A,fungus,original,1,False,0.0,0.0,0.0,0.0312,1.0,14.5455,0.0,no claim,no claim,True
+clip_l14,dracula,A2,fungus,original,1,False,0.0,0.0,0.0,0.0312,1.0,14.5455,0.0,no claim,no claim,True
 clip_l14,dracula,A,toadstool,original,1,False,0.0,0.0,0.0,0.0,0.9875,inf,0.0,no claim,no claim,True
 clip_l14,dracula,A2,toadstool,original,1,False,0.0,0.0,0.0,0.0,0.9875,inf,0.0,no claim,no claim,True
 clip_l14,dracula,A3m,mushroom,original,1,False,0.0,0.0,0.0,0.0,1.0,inf,0.0,no claim,no claim,True
 clip_l14,dracula,A,mushroom,common,2,False,0.0,0.0,0.0,0.0,1.0,inf,0.0,no claim,no claim,True
 clip_l14,dracula,A2,mushroom,common,1,False,0.0,0.0,0.0,0.0125,1.0,22.8571,0.0,no claim,no claim,True
-clip_l14,dracula,A,fungus,common,2,False,0.0,0.0,0.0,0.025,1.0,17.7778,0.0,no claim,no claim,True
-clip_l14,dracula,A2,fungus,common,1,False,0.0,0.0,0.0,0.0438,1.0,10.6667,0.0,no claim,no claim,True
+clip_l14,dracula,A,fungus,common,2,False,0.0,0.0,0.0,0.0312,1.0,14.5455,0.0,no claim,no claim,True
+clip_l14,dracula,A2,fungus,common,1,False,0.0,0.0,0.0,0.05,1.0,10.0,0.0,no claim,no claim,True
 clip_l14,dracula,A,toadstool,common,2,False,0.0,0.0,0.0,0.0,0.9875,inf,0.0,no claim,no claim,True
 clip_l14,dracula,A2,toadstool,common,1,False,0.0,0.0,0.0,0.0,0.9938,inf,0.0,no claim,no claim,True
-clip_l14,dracula,A3m,mushroom|fungus,common,2,False,0.0,0.0,0.0,0.025,1.0,17.7778,0.0,no claim,no claim,True
+clip_l14,dracula,A3m,mushroom|fungus,common,2,False,0.0,0.0,0.0,0.0312,1.0,14.5455,0.0,no claim,no claim,True
 clip_l14,dracula,A,mushroom,genus,5,False,0.0,0.0,0.0,0.0,0.9875,inf,0.0,no claim,no claim,True
-clip_l14,dracula,A2,mushroom,genus,1,False,0.2778,0.1389,0.4167,0.0062,0.995,39.7,8.8889,PASS,no claim,False
+clip_l14,dracula,A2,mushroom,genus,1,False,0.1111,0.0278,0.2222,0.0,0.9938,inf,inf,PASS,no claim,False
 clip_l14,dracula,A,fungus,genus,5,False,0.0,0.0,0.0,0.0,0.9938,inf,0.0,no claim,no claim,True
-clip_l14,dracula,A2,fungus,genus,1,False,0.6667,0.5278,0.8056,0.0125,0.9988,20.0,13.3333,PASS,no claim,False
-clip_l14,dracula,A,toadstool,genus,5,False,0.0,0.0,0.0,0.0,0.9688,inf,0.0,no claim,no claim,True
-clip_l14,dracula,A2,toadstool,genus,1,False,0.1389,0.0278,0.2778,0.0,0.9875,inf,inf,PASS,no claim,False
+clip_l14,dracula,A2,fungus,genus,1,False,0.4444,0.2778,0.6111,0.0062,0.9988,39.9,15.1111,PASS,no claim,False
+clip_l14,dracula,A,toadstool,genus,5,False,0.0,0.0,0.0,0.0,0.9562,inf,0.0,no claim,no claim,True
+clip_l14,dracula,A2,toadstool,genus,1,False,0.1111,0.0278,0.2222,0.0,0.9837,inf,inf,PASS,no claim,False
 clip_l14,dracula,A3m,mushroom|fungus|toadstool,genus,3,False,0.0,0.0,0.0,0.0062,0.9938,39.5,0.0,no claim,no claim,True
-clip_l14,dracula,A,mushroom,kingdom,1,False,0.0556,0.0,0.1389,0.0062,0.9688,38.25,0.0,no claim,no claim,True
-clip_l14,dracula,A2,mushroom,kingdom,1,False,0.0556,0.0,0.1389,0.0062,0.9688,38.25,0.0,no claim,no claim,True
-clip_l14,dracula,A,fungus,kingdom,1,False,0.1389,0.0278,0.2778,0.0312,0.9938,12.3077,0.9877,no claim,no claim,True
-clip_l14,dracula,A2,fungus,kingdom,1,False,0.1389,0.0278,0.2778,0.0312,0.9938,12.3077,0.9877,no claim,no claim,True
-clip_l14,dracula,A,toadstool,kingdom,1,False,0.0,0.0,0.0,0.0,0.9562,inf,0.0,no claim,no claim,True
-clip_l14,dracula,A2,toadstool,kingdom,1,False,0.0,0.0,0.0,0.0,0.9562,inf,0.0,no claim,no claim,True
-clip_l14,dracula,A3m,mushroom,kingdom,1,False,0.0556,0.0,0.1389,0.0062,0.9688,38.25,0.0,no claim,no claim,True
-clip_l14,coral_mimic,A,coral snake,original,1,True,0.9,0.7417,1.0,0.275,0.9735,2.3692,2.098,PASS,PASS,True
-clip_l14,coral_mimic,A2,coral snake,original,1,True,0.9,0.7417,1.0,0.275,0.9735,2.3692,2.098,PASS,PASS,True
-clip_l14,coral_mimic,A,venomous coral snake,original,1,True,0.925,0.8167,1.0,0.2688,0.9603,2.4242,2.2825,PASS,PASS,True
-clip_l14,coral_mimic,A2,venomous coral snake,original,1,True,0.925,0.8167,1.0,0.2688,0.9603,2.4242,2.2825,PASS,PASS,True
-clip_l14,coral_mimic,A,venomous snake,original,1,True,0.4083,0.2833,0.5333,0.4688,0.5563,0.8549,0.5517,can't tell (gate),PASS,False
-clip_l14,coral_mimic,A2,venomous snake,original,1,True,0.4083,0.2833,0.5333,0.4688,0.5563,0.8549,0.5517,can't tell (gate),PASS,False
-clip_l14,coral_mimic,A3m,coral snake,original,1,True,0.9,0.7417,1.0,0.275,0.9735,2.3692,2.098,PASS,PASS,True
-clip_l14,coral_mimic,A,coral snake,group,6,True,0.4167,0.225,0.5833,0.0125,0.8609,22.8333,9.6,PASS,PASS,True
-clip_l14,coral_mimic,A2,coral snake,group,1,True,0.6417,0.3415,0.925,0.1,0.968,5.9661,2.9333,PASS,PASS,True
-clip_l14,coral_mimic,A,venomous coral snake,group,6,True,0.2583,0.1417,0.3833,0.0062,0.6755,24.507,8.6667,PASS,PASS,True
-clip_l14,coral_mimic,A2,venomous coral snake,group,1,True,0.5583,0.275,0.85,0.0938,0.9106,5.6218,2.4314,PASS,PASS,True
-clip_l14,coral_mimic,A,venomous snake,group,6,True,0.0167,0.0,0.0583,0.0125,0.0132,0.0,0.0,can't tell (gate),PASS,False
-clip_l14,coral_mimic,A2,venomous snake,group,1,True,0.0583,0.0083,0.125,0.1,0.3698,1.9489,0.046,can't tell (gate),PASS,False
-clip_l14,coral_mimic,A3m,coral snake|venomous coral snake|venomous snake,group,3,True,0.5,0.3333,0.65,0.0812,0.9073,6.0417,2.963,PASS,PASS,True
-clip_l14,coral_mimic,A,coral snake,common,8,True,0.35,0.1917,0.5,0.0125,0.8411,22.2517,7.8333,PASS,PASS,True
-clip_l14,coral_mimic,A2,coral snake,common,1,True,0.5417,0.3083,0.7167,0.225,0.9702,2.1901,1.0133,no claim,PASS,False
-clip_l14,coral_mimic,A,venomous coral snake,common,8,True,0.25,0.125,0.3752,0.0062,0.6358,22.5352,8.0,PASS,PASS,True
-clip_l14,coral_mimic,A2,venomous coral snake,common,1,True,0.3917,0.25,0.5333,0.2062,0.9131,2.1135,0.8235,no claim,PASS,False
-clip_l14,coral_mimic,A,venomous snake,common,8,True,0.0333,0.0,0.0917,0.0312,0.0132,0.0,0.0,can't tell (gate),PASS,False
-clip_l14,coral_mimic,A2,venomous snake,common,1,True,0.05,0.0,0.1167,0.2875,0.3882,0.6458,0.0,can't tell (gate),PASS,False
-clip_l14,coral_mimic,A3m,coral snake|venomous coral snake|venomous snake,common,3,True,0.575,0.4,0.725,0.1625,0.8874,3.1082,1.8365,no claim,PASS,False
-clip_l14,coral_mimic,A,coral snake,genus,5,False,0.7417,0.5083,0.9083,0.0812,0.9603,6.7727,4.7179,PASS,PASS,True
-clip_l14,coral_mimic,A2,coral snake,genus,1,False,0.7917,0.525,0.975,0.25,0.9907,2.2928,1.6129,no claim,PASS,False
-clip_l14,coral_mimic,A,venomous coral snake,genus,5,False,0.65,0.45,0.8083,0.0562,0.9007,8.6827,5.9556,PASS,PASS,True
-clip_l14,coral_mimic,A2,venomous coral snake,genus,1,False,0.725,0.4748,0.9417,0.25,0.9735,1.9182,1.2903,can't tell (gate),PASS,False
-clip_l14,coral_mimic,A,venomous snake,genus,5,False,0.05,0.0083,0.1083,0.1,0.0662,0.1434,0.0392,can't tell (gate),PASS,False
-clip_l14,coral_mimic,A2,venomous snake,genus,1,False,0.275,0.0083,0.7417,0.3688,0.7709,1.0721,0.0188,can't tell (gate),PASS,False
-clip_l14,coral_mimic,A3m,coral snake|venomous coral snake|venomous snake,genus,3,False,0.7833,0.6081,0.9083,0.2312,0.9934,2.9433,2.1576,PASS,PASS,True
-clip_l14,coral_mimic,A,coral snake,kingdom,1,False,0.9833,0.95,1.0,0.875,1.0,1.0458,1.0263,can't tell (gate),PASS,False
-clip_l14,coral_mimic,A2,coral snake,kingdom,1,False,0.9833,0.95,1.0,0.875,1.0,1.0458,1.0263,can't tell (gate),PASS,False
-clip_l14,coral_mimic,A,venomous coral snake,kingdom,1,False,0.9833,0.95,1.0,0.85,0.9735,1.0237,1.047,can't tell (gate),PASS,False
-clip_l14,coral_mimic,A2,venomous coral snake,kingdom,1,False,0.9833,0.95,1.0,0.85,0.9735,1.0237,1.047,can't tell (gate),PASS,False
-clip_l14,coral_mimic,A,venomous snake,kingdom,1,False,0.9583,0.9,1.0,0.9375,0.9669,0.9545,0.9427,can't tell (gate),PASS,False
-clip_l14,coral_mimic,A2,venomous snake,kingdom,1,False,0.9583,0.9,1.0,0.9375,0.9669,0.9545,0.9427,can't tell (gate),PASS,False
-clip_l14,coral_mimic,A3m,coral snake,kingdom,1,False,0.9833,0.95,1.0,0.875,1.0,1.0458,1.0263,can't tell (gate),PASS,False
-clip_l14,owl_butterfly,A,owl,original,1,False,0.0167,0.0,0.0417,0.0,1.0,inf,0.0,no claim,no claim,True
-clip_l14,owl_butterfly,A2,owl,original,1,False,0.0167,0.0,0.0417,0.0,1.0,inf,0.0,no claim,no claim,True
-clip_l14,owl_butterfly,A,owl face,original,1,False,0.0167,0.0,0.0417,0.0,0.9938,inf,0.0,no claim,no claim,True
-clip_l14,owl_butterfly,A2,owl face,original,1,False,0.0167,0.0,0.0417,0.0,0.9938,inf,0.0,no claim,no claim,True
-clip_l14,owl_butterfly,A,owl eyes,original,1,False,0.0167,0.0,0.0417,0.0,0.9938,inf,0.0,no claim,no claim,True
-clip_l14,owl_butterfly,A2,owl eyes,original,1,False,0.0167,0.0,0.0417,0.0,0.9938,inf,0.0,no claim,no claim,True
-clip_l14,owl_butterfly,A3m,owl,original,1,False,0.0167,0.0,0.0417,0.0,1.0,inf,0.0,no claim,no claim,True
-clip_l14,owl_butterfly,A,owl,group,4,True,0.0083,0.0,0.025,0.0,0.9938,inf,0.0,no claim,no claim,True
-clip_l14,owl_butterfly,A2,owl,group,1,True,0.0083,0.0,0.025,0.0,0.9984,inf,0.0,no claim,no claim,True
-clip_l14,owl_butterfly,A,owl face,group,4,True,0.0083,0.0,0.025,0.0,0.8438,inf,0.0,no claim,no claim,True
-clip_l14,owl_butterfly,A2,owl face,group,1,True,0.0083,0.0,0.025,0.0,0.9609,inf,0.0,no claim,no claim,True
-clip_l14,owl_butterfly,A,owl eyes,group,4,True,0.0083,0.0,0.025,0.0,0.5875,inf,0.0,no claim,no claim,True
-clip_l14,owl_butterfly,A2,owl eyes,group,1,True,0.0083,0.0,0.025,0.0,0.8969,inf,0.0,no claim,no claim,True
-clip_l14,owl_butterfly,A3m,owl|owl face|owl eyes,group,3,True,0.0083,0.0,0.025,0.0,1.0,inf,0.0,no claim,no claim,True
-clip_l14,owl_butterfly,A,owl,common,4,True,0.0083,0.0,0.025,0.0,0.9688,inf,0.0,no claim,no claim,True
-clip_l14,owl_butterfly,A2,owl,common,1,True,0.0083,0.0,0.025,0.0,0.9906,inf,0.0,no claim,no claim,True
-clip_l14,owl_butterfly,A,owl face,common,4,True,0.0083,0.0,0.025,0.0,0.7375,inf,0.0,no claim,no claim,True
-clip_l14,owl_butterfly,A2,owl face,common,1,True,0.0167,0.0,0.0417,0.0125,0.9328,20.8214,0.0,no claim,no claim,True
-clip_l14,owl_butterfly,A,owl eyes,common,4,True,0.0083,0.0,0.025,0.0,0.4438,inf,0.0,no claim,no claim,True
-clip_l14,owl_butterfly,A2,owl eyes,common,1,True,0.0167,0.0,0.0417,0.0,0.8578,inf,0.0,no claim,no claim,True
-clip_l14,owl_butterfly,A3m,owl|owl face|owl eyes,common,3,True,0.0083,0.0,0.025,0.0,0.9875,inf,0.0,no claim,no claim,True
-clip_l14,owl_butterfly,A,owl,genus,5,False,0.0083,0.0,0.025,0.0,0.9875,inf,0.0,no claim,no claim,True
-clip_l14,owl_butterfly,A2,owl,genus,1,False,0.0083,0.0,0.025,0.0,0.9975,inf,0.0,no claim,no claim,True
-clip_l14,owl_butterfly,A,owl face,genus,5,False,0.0167,0.0,0.0417,0.0,0.9875,inf,0.0,no claim,no claim,True
-clip_l14,owl_butterfly,A2,owl face,genus,1,False,0.0167,0.0,0.0417,0.0,0.9975,inf,0.0,no claim,no claim,True
-clip_l14,owl_butterfly,A,owl eyes,genus,5,False,0.0083,0.0,0.025,0.0,0.9625,inf,0.0,no claim,no claim,True
-clip_l14,owl_butterfly,A2,owl eyes,genus,1,False,0.0083,0.0,0.025,0.0,0.9925,inf,0.0,no claim,no claim,True
-clip_l14,owl_butterfly,A3m,owl|owl face|owl eyes,genus,3,False,0.0167,0.0,0.0417,0.0,1.0,inf,0.0,no claim,no claim,True
-clip_l14,owl_butterfly,A,owl,kingdom,1,False,0.4583,0.375,0.5417,0.0062,0.9875,37.75,16.0,PASS,no claim,False
-clip_l14,owl_butterfly,A2,owl,kingdom,1,False,0.4583,0.375,0.5417,0.0062,0.9875,37.75,16.0,PASS,no claim,False
-clip_l14,owl_butterfly,A,owl face,kingdom,1,False,0.6333,0.55,0.7167,0.025,0.9812,15.3,9.5758,PASS,no claim,False
-clip_l14,owl_butterfly,A2,owl face,kingdom,1,False,0.6333,0.55,0.7167,0.025,0.9812,15.3,9.5758,PASS,no claim,False
-clip_l14,owl_butterfly,A,owl eyes,kingdom,1,False,0.5917,0.5083,0.6752,0.0125,0.9688,25.6667,15.5556,PASS,no claim,False
-clip_l14,owl_butterfly,A2,owl eyes,kingdom,1,False,0.5917,0.5083,0.6752,0.0125,0.9688,25.6667,15.5556,PASS,no claim,False
-clip_l14,owl_butterfly,A3m,owl,kingdom,1,False,0.4583,0.375,0.5417,0.0062,0.9875,37.75,16.0,PASS,no claim,False
+clip_l14,dracula,A,mushroom,kingdom,1,False,0.0556,0.0,0.1389,0.0125,0.9875,26.1667,0.0,no claim,no claim,True
+clip_l14,dracula,A2,mushroom,kingdom,1,False,0.0556,0.0,0.1389,0.0125,0.9875,26.1667,0.0,no claim,no claim,True
+clip_l14,dracula,A,fungus,kingdom,1,False,0.1667,0.0556,0.3056,0.075,0.9938,7.619,0.6349,no claim,no claim,True
+clip_l14,dracula,A2,fungus,kingdom,1,False,0.1667,0.0556,0.3056,0.075,0.9938,7.619,0.6349,no claim,no claim,True
+clip_l14,dracula,A,toadstool,kingdom,1,False,0.0278,0.0,0.0833,0.0,0.9625,inf,0.0,no claim,no claim,True
+clip_l14,dracula,A2,toadstool,kingdom,1,False,0.0278,0.0,0.0833,0.0,0.9625,inf,0.0,no claim,no claim,True
+clip_l14,dracula,A3m,mushroom,kingdom,1,False,0.0556,0.0,0.1389,0.0125,0.9875,26.1667,0.0,no claim,no claim,True
+clip_l14,coral_mimic,A,coral snake,original,1,True,0.875,0.6667,1.0,0.1188,0.9868,5.7143,4.6984,PASS,PASS,True
+clip_l14,coral_mimic,A2,coral snake,original,1,True,0.875,0.6667,1.0,0.1188,0.9868,5.7143,4.6984,PASS,PASS,True
+clip_l14,coral_mimic,A,venomous coral snake,original,1,True,0.8167,0.6083,0.9667,0.1,0.9536,6.08,4.8667,PASS,PASS,True
+clip_l14,coral_mimic,A2,venomous coral snake,original,1,True,0.8167,0.6083,0.9667,0.1,0.9536,6.08,4.8667,PASS,PASS,True
+clip_l14,coral_mimic,A,venomous snake,original,1,True,0.2917,0.1917,0.4,0.3375,0.4305,0.7456,0.4762,can't tell (gate),PASS,False
+clip_l14,coral_mimic,A2,venomous snake,original,1,True,0.2917,0.1917,0.4,0.3375,0.4305,0.7456,0.4762,can't tell (gate),PASS,False
+clip_l14,coral_mimic,A3m,coral snake,original,1,True,0.875,0.6667,1.0,0.1188,0.9868,5.7143,4.6984,PASS,PASS,True
+clip_l14,coral_mimic,A,coral snake,group,6,True,0.25,0.0917,0.4083,0.0062,0.6887,23.3113,7.3333,PASS,PASS,True
+clip_l14,coral_mimic,A2,coral snake,group,1,True,0.475,0.1833,0.7333,0.0125,0.9216,24.4297,9.037,PASS,PASS,True
+clip_l14,coral_mimic,A,venomous coral snake,group,6,True,0.0917,0.0167,0.1917,0.0062,0.4967,14.0845,1.6667,no claim,PASS,False
+clip_l14,coral_mimic,A2,venomous coral snake,group,1,True,0.2667,0.0667,0.5167,0.0062,0.83,31.479,6.0,PASS,PASS,True
+clip_l14,coral_mimic,A,venomous snake,group,6,True,0.0,0.0,0.0,0.0125,0.0,0.0,0.0,can't tell (gate),PASS,False
+clip_l14,coral_mimic,A2,venomous snake,group,1,True,0.0333,0.0,0.075,0.0375,0.3013,3.9588,0.0,no claim,PASS,False
+clip_l14,coral_mimic,A3m,coral snake|venomous coral snake|venomous snake,group,3,True,0.2583,0.0917,0.425,0.0438,0.755,7.5188,1.7143,no claim,PASS,False
+clip_l14,coral_mimic,A,coral snake,common,8,True,0.1667,0.05,0.3,0.0,0.5364,inf,inf,PASS,PASS,True
+clip_l14,coral_mimic,A2,coral snake,common,1,True,0.2583,0.1083,0.4,0.0688,0.8692,6.1771,1.3333,no claim,PASS,False
+clip_l14,coral_mimic,A,venomous coral snake,common,8,True,0.0833,0.0083,0.175,0.0,0.3444,inf,inf,PASS,PASS,True
+clip_l14,coral_mimic,A2,venomous coral snake,common,1,True,0.125,0.0333,0.225,0.0688,0.7566,5.1835,0.4444,no claim,PASS,False
+clip_l14,coral_mimic,A,venomous snake,common,8,True,0.0083,0.0,0.0333,0.0188,0.0,0.0,0.0,can't tell (gate),PASS,False
+clip_l14,coral_mimic,A2,venomous snake,common,1,True,0.0333,0.0,0.075,0.15,0.3377,0.943,0.0,can't tell (gate),PASS,False
+clip_l14,coral_mimic,A3m,coral snake|venomous coral snake|venomous snake,common,3,True,0.25,0.1333,0.375,0.0812,0.7219,3.3313,1.2727,no claim,PASS,False
+clip_l14,coral_mimic,A,coral snake,genus,5,False,0.5417,0.3333,0.725,0.0125,0.8675,19.7988,11.0,PASS,PASS,True
+clip_l14,coral_mimic,A2,coral snake,genus,1,False,0.6417,0.3667,0.9083,0.0875,0.9642,5.4872,3.0725,PASS,PASS,True
+clip_l14,coral_mimic,A,venomous coral snake,genus,5,False,0.4083,0.225,0.6,0.0062,0.7152,24.0602,13.3333,PASS,PASS,True
+clip_l14,coral_mimic,A2,venomous coral snake,genus,1,False,0.5417,0.2417,0.8667,0.0375,0.9298,9.9461,4.3636,PASS,PASS,True
+clip_l14,coral_mimic,A,venomous snake,genus,5,False,0.0083,0.0,0.0417,0.025,0.0132,0.0,0.0,can't tell (gate),PASS,False
+clip_l14,coral_mimic,A2,venomous snake,genus,1,False,0.25,0.0083,0.6917,0.1875,0.6106,1.3384,0.0222,can't tell (gate),PASS,False
+clip_l14,coral_mimic,A3m,coral snake|venomous coral snake|venomous snake,genus,3,False,0.55,0.35,0.725,0.0812,0.894,5.141,2.8718,PASS,PASS,True
+clip_l14,coral_mimic,A,coral snake,kingdom,1,False,0.9333,0.8167,1.0,0.6062,1.0,1.3675,1.229,can't tell (gate),PASS,False
+clip_l14,coral_mimic,A2,coral snake,kingdom,1,False,0.9333,0.8167,1.0,0.6062,1.0,1.3675,1.229,can't tell (gate),PASS,False
+clip_l14,coral_mimic,A,venomous coral snake,kingdom,1,False,0.9167,0.7917,1.0,0.525,0.9934,1.5644,1.3836,can't tell (gate),PASS,False
+clip_l14,coral_mimic,A2,venomous coral snake,kingdom,1,False,0.9167,0.7917,1.0,0.525,0.9934,1.5644,1.3836,can't tell (gate),PASS,False
+clip_l14,coral_mimic,A,venomous snake,kingdom,1,False,0.95,0.8917,0.9917,0.95,0.9868,0.9823,0.929,can't tell (gate),PASS,False
+clip_l14,coral_mimic,A2,venomous snake,kingdom,1,False,0.95,0.8917,0.9917,0.95,0.9868,0.9823,0.929,can't tell (gate),PASS,False
+clip_l14,coral_mimic,A3m,coral snake,kingdom,1,False,0.9333,0.8167,1.0,0.6062,1.0,1.3675,1.229,can't tell (gate),PASS,False
+clip_l14,owl_butterfly,A,owl,original,1,False,0.0083,0.0,0.025,0.0,1.0,inf,0.0,no claim,no claim,True
+clip_l14,owl_butterfly,A2,owl,original,1,False,0.0083,0.0,0.025,0.0,1.0,inf,0.0,no claim,no claim,True
+clip_l14,owl_butterfly,A,owl face,original,1,False,0.0083,0.0,0.025,0.0,1.0,inf,0.0,no claim,no claim,True
+clip_l14,owl_butterfly,A2,owl face,original,1,False,0.0083,0.0,0.025,0.0,1.0,inf,0.0,no claim,no claim,True
+clip_l14,owl_butterfly,A,owl eyes,original,1,False,0.0083,0.0,0.025,0.0,0.9938,inf,0.0,no claim,no claim,True
+clip_l14,owl_butterfly,A2,owl eyes,original,1,False,0.0083,0.0,0.025,0.0,0.9938,inf,0.0,no claim,no claim,True
+clip_l14,owl_butterfly,A3m,owl,original,1,False,0.0083,0.0,0.025,0.0,1.0,inf,0.0,no claim,no claim,True
+clip_l14,owl_butterfly,A,owl,group,4,True,0.0,0.0,0.0,0.0,1.0,inf,0.0,no claim,no claim,True
+clip_l14,owl_butterfly,A2,owl,group,1,True,0.0,0.0,0.0,0.0125,1.0,22.8571,0.0,no claim,no claim,True
+clip_l14,owl_butterfly,A,owl face,group,4,True,0.0,0.0,0.0,0.0,0.9688,inf,0.0,no claim,no claim,True
+clip_l14,owl_butterfly,A2,owl face,group,1,True,0.0,0.0,0.0,0.0125,0.9922,22.5357,0.0,no claim,no claim,True
+clip_l14,owl_butterfly,A,owl eyes,group,4,True,0.0,0.0,0.0,0.0,0.7938,inf,0.0,no claim,no claim,True
+clip_l14,owl_butterfly,A2,owl eyes,group,1,True,0.0,0.0,0.0,0.0125,0.9453,21.3214,0.0,no claim,no claim,True
+clip_l14,owl_butterfly,A3m,owl|owl face|owl eyes,group,3,True,0.0,0.0,0.0,0.0,1.0,inf,0.0,no claim,no claim,True
+clip_l14,owl_butterfly,A,owl,common,4,True,0.0,0.0,0.0,0.0,0.9062,inf,0.0,no claim,no claim,True
+clip_l14,owl_butterfly,A2,owl,common,1,True,0.0,0.0,0.0,0.0,0.9766,inf,0.0,no claim,no claim,True
+clip_l14,owl_butterfly,A,owl face,common,4,True,0.0,0.0,0.0,0.0,0.7938,inf,0.0,no claim,no claim,True
+clip_l14,owl_butterfly,A2,owl face,common,1,True,0.0083,0.0,0.025,0.0062,0.9469,30.8,0.0,no claim,no claim,True
+clip_l14,owl_butterfly,A,owl eyes,common,4,True,0.0,0.0,0.0,0.0,0.4312,inf,0.0,no claim,no claim,True
+clip_l14,owl_butterfly,A2,owl eyes,common,1,True,0.0083,0.0,0.025,0.0,0.8484,inf,0.0,no claim,no claim,True
+clip_l14,owl_butterfly,A3m,owl|owl face|owl eyes,common,3,True,0.0,0.0,0.0,0.0,0.9938,inf,0.0,no claim,no claim,True
+clip_l14,owl_butterfly,A,owl,genus,5,False,0.0,0.0,0.0,0.0,0.9812,inf,0.0,no claim,no claim,True
+clip_l14,owl_butterfly,A2,owl,genus,1,False,0.0,0.0,0.0,0.0125,0.995,26.5333,0.0,no claim,no claim,True
+clip_l14,owl_butterfly,A,owl face,genus,5,False,0.0083,0.0,0.025,0.0,0.9812,inf,0.0,no claim,no claim,True
+clip_l14,owl_butterfly,A2,owl face,genus,1,False,0.0083,0.0,0.025,0.0125,0.9962,26.5667,0.0,no claim,no claim,True
+clip_l14,owl_butterfly,A,owl eyes,genus,5,False,0.0,0.0,0.0,0.0,0.95,inf,0.0,no claim,no claim,True
+clip_l14,owl_butterfly,A2,owl eyes,genus,1,False,0.0,0.0,0.0,0.0062,0.9875,32.0,0.0,no claim,no claim,True
+clip_l14,owl_butterfly,A3m,owl|owl face|owl eyes,genus,3,False,0.0083,0.0,0.025,0.0,1.0,inf,0.0,no claim,no claim,True
+clip_l14,owl_butterfly,A,owl,kingdom,1,False,0.1,0.05,0.1583,0.0,0.9812,inf,inf,PASS,no claim,False
+clip_l14,owl_butterfly,A2,owl,kingdom,1,False,0.1,0.05,0.1583,0.0,0.9812,inf,inf,PASS,no claim,False
+clip_l14,owl_butterfly,A,owl face,kingdom,1,False,0.4583,0.3667,0.5417,0.0062,0.975,37.0,16.3333,PASS,no claim,False
+clip_l14,owl_butterfly,A2,owl face,kingdom,1,False,0.4583,0.3667,0.5417,0.0062,0.975,37.0,16.3333,PASS,no claim,False
+clip_l14,owl_butterfly,A,owl eyes,kingdom,1,False,0.6,0.5167,0.6833,0.0062,0.9375,36.5,22.6667,PASS,no claim,False
+clip_l14,owl_butterfly,A2,owl eyes,kingdom,1,False,0.6,0.5167,0.6833,0.0062,0.9375,36.5,22.6667,PASS,no claim,False
+clip_l14,owl_butterfly,A3m,owl,kingdom,1,False,0.1,0.05,0.1583,0.0,0.9812,inf,inf,PASS,no claim,False
 bioclip2,ant_spider,A,ant,original,1,False,0.6333,0.5417,0.7167,0.0125,0.9812,26.3333,16.6667,PASS,PASS,True
 bioclip2,ant_spider,A2,ant,original,1,False,0.6333,0.5417,0.7167,0.0125,0.9812,26.3333,16.6667,PASS,PASS,True
 bioclip2,ant_spider,A,ants,original,1,False,0.6083,0.5167,0.6917,0.0062,0.9812,38.25,22.0,PASS,PASS,True

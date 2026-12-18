@@ -1,30 +1,30 @@
 clip_l14 v4: trained on Day 8 x6 + ['bee_hoverfly', 'bee_robberfly', 'leaf_butterfly', 'snake_caterpillar', 'wasp_beetle', 'wasp_moth'] + ['twig_stick', 'twig_inchworm', 'leaf_mantis', 'dropping_spider']
-  ant_spider         mimic 0.70 -> cv 0.13; target 0.94 -> cv 0.88
-  bee_hoverfly       mimic 0.72 -> cv 0.20; target 0.95 -> cv 0.91
-  bee_robberfly      mimic 0.63 -> cv 0.00; target 1.00 -> cv 0.91
+  ant_spider         mimic 0.78 -> cv 0.11; target 0.96 -> cv 0.88
+  bee_hoverfly       mimic 0.57 -> cv 0.17; target 0.96 -> cv 0.93
+  bee_robberfly      mimic 0.52 -> cv 0.00; target 1.00 -> cv 0.93
   clearwing          mimic 0.90 -> cv 0.11; target 1.00 -> cv 0.97
-  coral_mimic        mimic 0.90 -> cv 0.16; target 0.97 -> cv 0.87
+  coral_mimic        mimic 0.88 -> cv 0.17; target 0.99 -> cv 0.91
   dracula            mimic 0.00 -> cv 0.00; target 1.00 -> cv 1.00
-  dropping_spider    mimic 0.35 -> cv 0.03 / loso 0.33; target 0.86 -> cv 1.00 / loso 0.86 | ratio CI up 0.26 -> PASS
-  leaf_butterfly     mimic 0.27 -> cv 0.08; target 0.84 -> cv 0.97
-  leaf_mantis        mimic 0.38 -> cv 0.07 / loso 0.18; target 0.95 -> cv 0.94 / loso 0.94 | ratio CI up 0.42 -> PASS
-  orchid_mantis      mimic 0.26 -> cv 0.04; target 0.98 -> cv 0.99
-  owl_butterfly      mimic 0.02 -> cv 0.01; target 1.00 -> cv 1.00
-  snake_caterpillar  mimic 0.10 -> cv 0.02; target 0.99 -> cv 0.99
-  twig_inchworm      mimic 0.32 -> cv 0.02 / loso 0.11; target 0.95 -> cv 0.93 / loso 0.96 | ratio CI up 0.28 -> PASS
-  twig_stick         mimic 0.76 -> cv 0.02 / loso 0.33; target 0.85 -> cv 0.90 / loso 0.90 | ratio CI up 0.13 -> PASS
-  wasp_beetle        mimic 0.43 -> cv 0.05; target 1.00 -> cv 0.97
-  wasp_moth          mimic 0.38 -> cv 0.02; target 1.00 -> cv 0.97
-  untrained dropping_caterpillar mimic 0.08 -> 0.00; relative 0.07 -> 0.04; target 0.80 -> 0.87
-  untrained dropping_moth      mimic 0.17 -> 0.02; relative 0.03 -> 0.00; target 0.80 -> 0.88
-  untrained leaf_fish          mimic 0.00 -> 0.00; relative 0.00 -> 0.00; target 0.94 -> 0.96
-  untrained leaf_katydid       mimic 0.09 -> 0.02; relative 0.01 -> 0.03; target 0.84 -> 0.96
-  untrained seaweed_fish       mimic 0.65 -> 0.69; relative 0.51 -> 0.51; target 0.99 -> 0.99
-  untrained stone_plant        mimic 0.37 -> 0.33; relative 0.03 -> 0.01; target 0.94 -> 0.93
-  untrained thorn_treehopper   mimic 0.08 -> 0.08; relative 0.03 -> 0.04; target 0.95 -> 0.95
-  rare shards 7-8 (txt_sci, 2662): zero 0.119 -> v4 0.115; drop CI +0.000 to +0.009 -> PASS
-  rare shards 7-8 (txt_tax, 2662): zero 0.332 -> v4 0.332; drop CI -0.005 to +0.007 -> PASS
-  hoverflies zero: 'wasp' wasps 0.93, wasp-mimic hoverflies 0.34, flies 0.01
-  hoverflies v4: 'wasp' wasps 0.86, wasp-mimic hoverflies 0.10, flies 0.00
-  limenitis zero: viceroy called monarch 0.73, red-spotted purple called pipevine 0.22, monarchs called monarch 0.88
-  limenitis v4: viceroy called monarch 0.74, red-spotted purple called pipevine 0.14, monarchs called monarch 0.88
+  dropping_spider    mimic 0.25 -> cv 0.02 / loso 0.22; target 0.83 -> cv 0.94 / loso 0.89 | ratio CI up 0.21 -> PASS
+  leaf_butterfly     mimic 0.15 -> cv 0.05; target 0.62 -> cv 0.99
+  leaf_mantis        mimic 0.22 -> cv 0.07 / loso 0.12; target 0.94 -> cv 0.96 / loso 0.96 | ratio CI up 0.70 -> FAIL
+  orchid_mantis      mimic 0.17 -> cv 0.04; target 0.98 -> cv 0.99
+  owl_butterfly      mimic 0.01 -> cv 0.01; target 1.00 -> cv 1.00
+  snake_caterpillar  mimic 0.08 -> cv 0.06; target 0.99 -> cv 0.99
+  twig_inchworm      mimic 0.25 -> cv 0.02 / loso 0.02; target 0.96 -> cv 0.99 / loso 0.99 | ratio CI up 0.33 -> PASS
+  twig_stick         mimic 0.60 -> cv 0.02 / loso 0.27; target 0.79 -> cv 0.90 / loso 0.90 | ratio CI up 0.16 -> PASS
+  wasp_beetle        mimic 0.38 -> cv 0.05; target 1.00 -> cv 0.97
+  wasp_moth          mimic 0.40 -> cv 0.00; target 1.00 -> cv 0.97
+  untrained dropping_caterpillar mimic 0.03 -> 0.00; relative 0.07 -> 0.04; target 0.78 -> 0.80
+  untrained dropping_moth      mimic 0.05 -> 0.00; relative 0.00 -> 0.00; target 0.75 -> 0.85
+  untrained leaf_fish          mimic 0.00 -> 0.00; relative 0.00 -> 0.00; target 0.91 -> 0.94
+  untrained leaf_katydid       mimic 0.03 -> 0.00; relative 0.03 -> 0.01; target 0.88 -> 0.97
+  untrained seaweed_fish       mimic 0.51 -> 0.53; relative 0.25 -> 0.28; target 1.00 -> 1.00
+  untrained stone_plant        mimic 0.32 -> 0.27; relative 0.04 -> 0.03; target 0.95 -> 0.95
+  untrained thorn_treehopper   mimic 0.07 -> 0.07; relative 0.01 -> 0.00; target 0.97 -> 0.99
+  rare shards 7-8 (txt_sci, 2662): zero 0.138 -> v4 0.137; drop CI -0.004 to +0.005 -> PASS
+  rare shards 7-8 (txt_tax, 2662): zero 0.393 -> v4 0.385; drop CI +0.002 to +0.014 -> FAIL
+  hoverflies zero: 'wasp' wasps 0.97, wasp-mimic hoverflies 0.31, flies 0.00
+  hoverflies v4: 'wasp' wasps 0.86, wasp-mimic hoverflies 0.09, flies 0.01
+  limenitis zero: viceroy called monarch 0.45, red-spotted purple called pipevine 0.22, monarchs called monarch 0.74
+  limenitis v4: viceroy called monarch 0.64, red-spotted purple called pipevine 0.16, monarchs called monarch 0.81

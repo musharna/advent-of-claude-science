@@ -44,7 +44,7 @@ assert all(f in row3 for f in P.file[old]), (
     "panel3 photo missing from panel3 photos.csv"
 )
 for tag, name, pre in (
-    ("clip_l14", "ViT-L-14", "openai"),
+    ("clip_l14", "ViT-L-14-quickgelu", "openai"),
     ("bioclip2", "hf-hub:imageomics/bioclip-2", None),
 ):
     model, _, tf = open_clip.create_model_and_transforms(name, pretrained=pre)

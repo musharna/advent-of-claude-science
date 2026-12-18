@@ -25,7 +25,7 @@ W += ["bee", "wasp", "fly", "flower", "hoverfly", "house fly", "blow fly"]
 W = list(dict.fromkeys(W))
 PR = [f"a photo of {a(w)}" for w in W]
 for tag, name, pre in (
-    ("clip_l14", "ViT-L-14", "openai"),
+    ("clip_l14", "ViT-L-14-quickgelu", "openai"),
     ("bioclip2", "hf-hub:imageomics/bioclip-2", None),
 ):
     model, _, _ = open_clip.create_model_and_transforms(name, pretrained=pre)

@@ -71,30 +71,30 @@ Panel, share of mimic photos called the thing imitated, vs relatives (pass = ora
 
 | Mimic → word | SAM 3 | Qwen2.5-VL | BioCLIP 2 | CLIP |
 |---|---|---|---|---|
-| Ant-mimic spiders (*Myrmarachne*) → ant | 99 vs 3%, pass | 55 vs 0%, pass | 63 vs 1%, pass | 70 vs 3%, pass |
-| Clearwing moths (Sesiidae) → wasp | 94 vs 1%, pass | 68 vs 0%, pass | 83 vs 1%, pass | 90 vs 3%, pass |
-| Coral snake mimics → coral snake | 78 vs 8%, pass | 51 vs 1%, pass | 88 vs 18%, pass | 90 vs 28%, pass |
-| Orchid mantis → flower | 32 vs 12% | 43 vs 12%, pass | 11 vs 0%, pass | 26 vs 3%, pass |
+| Ant-mimic spiders (*Myrmarachne*) → ant | 99 vs 3%, pass | 55 vs 0%, pass | 63 vs 1%, pass | 78 vs 6%, pass |
+| Clearwing moths (Sesiidae) → wasp | 94 vs 1%, pass | 68 vs 0%, pass | 83 vs 1%, pass | 90 vs 2%, pass |
+| Coral snake mimics → coral snake | 78 vs 8%, pass | 51 vs 1%, pass | 88 vs 18%, pass | 88 vs 12%, pass |
+| Orchid mantis → flower | 32 vs 12% | 43 vs 12%, pass | 11 vs 0%, pass | 17 vs 3% |
 | *Dracula* orchids → mushroom | 6 vs 1% | 3 vs 0% | 0 vs 0% | 0 vs 0% |
-| Owl butterflies (*Caligo*) → owl | 4 vs 0%, pass | 0 vs 0% | 1 vs 0% | 2 vs 0% |
+| Owl butterflies (*Caligo*) → owl | 4 vs 0%, pass | 0 vs 0% | 1 vs 0% | 1 vs 0% |
 
 Every model calls photos of the real thing 80 to 100%. OWLv2 and Grounding DINO call the relatives
 as often as the real thing for every mimic but two: OWLv2 passes for *Dracula* (28 vs 4%) and owl
 butterflies (11 vs 1%). Blind check: a real flower in 1 or 2 of 22 orchid mantis calls but 10 to 12
 of 23 calls on other mantises; no real ant, wasp, coral snake, mushroom or owl in any other call.
 
-Hoverflies: CLIP passes, rank correlation 0.63 (95% CI 0.21 to 0.89); real wasps 93%, wasp mimics
-35%, non-mimic flies 1%. BioCLIP 2 0.21 (-0.29 to 0.65) and Qwen2.5-VL 0.22 (-0.32 to 0.63): no
+Hoverflies: CLIP passes, rank correlation 0.57 (95% CI 0.14 to 0.84); real wasps 97%, wasp mimics
+31%, non-mimic flies 0%. BioCLIP 2 0.21 (-0.29 to 0.65) and Qwen2.5-VL 0.22 (-0.32 to 0.63): no
 claim. SAM 3, OWLv2 and Grounding DINO call non-mimic flies "wasp" as often as wasps. Blind check:
 no real wasp in 78; 4 too small to be sure.
 
 ## Known issues
 
 - CLIP and BioCLIP 2 weighed the imitated thing against a broad word for the mimic. With every animal's name on the
-  list (`../day18-correction/panel8/`), CLIP's four verdicts stand: ant-mimic spiders "ant" 50% vs 0.6%, clearwing
-  moths "wasp" 44 vs 0.6%, coral snake mimics "coral snake" 54 vs 3%, orchid mantises "flower" 15 vs 0%. No BioCLIP 2
-  verdict stands. The hoverfly correlation holds under 2 of 5 prompt wordings, and not with "hoverfly" as the
-  alternative (rho 0.31, CI -0.19 to 0.71; `../day18-correction/panel7/day08/`).
+  list (`../day18-correction/panel8/`), CLIP's three verdicts stand: ant-mimic spiders "ant" 31% vs 0.6%, clearwing
+  moths "wasp" 40 vs 0%, coral snake mimics "coral snake" 35 vs 4%; orchid mantises, not a pass here, are called
+  "flower" 9 vs 0%. No BioCLIP 2 verdict stands. The hoverfly correlation holds under 1 of 5 prompt wordings, and with
+  "hoverfly" as the alternative (rho 0.47, CI 0.05 to 0.79; `../day18-correction/panel7/day08/`).
 - Owl butterfly SAM 3 passes on 5 of 120 photos against none of 160; read it as no effect.
 - Some photos show larvae or pupae (several of the first 24 *Caligo*), which cannot look like the
   thing imitated; all photos are scored.
@@ -102,7 +102,11 @@ no real wasp in 78; 4 too small to be sure.
 - Qwen2.5-VL ratios with no relative calls have no upper CI bound (`inf` in `rates.csv`).
 - Video heat maps: occlusion maps change with the fill (a blurred patch over the clearwing raises
   CLIP's "wasp"); the RISE maps shown agree between two independent mask sets (r 0.97, 0.98), but
-  only 42% of CLIP's hottest tenth lies on the moth.
+  only 35% of CLIP's hottest tenth lies on the moth.
+- CLIP ViT-L/14 was first built with GELU instead of the QuickGELU its weights were trained with (open_clip warns, it
+  doesn't fail); numbers here are rerun with QuickGELU; the videos `video/mimics.mp4` and `video/day08_chat.mp4` show
+  the old numbers: CLIP ant-mimic spiders 70%, coral snake mimics 90 vs 28%, orchid mantises 26% (a pass), and the
+  chat's CLIP heat map and pair odds. The blind checks looked at the old CLIP calls.
 
 ## Run
 
