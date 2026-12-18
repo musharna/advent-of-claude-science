@@ -18,5 +18,8 @@ Data, scripts and methods: `../day15-disguises/panel5/` and its [README](../day1
 - Only SAM 3 shows the effect; CLIP and BioCLIP 2 fail their gate and Qwen's planned run is not fooled, so read
   "AI" as "SAM 3". Whether the fake head or the tails cause it is untested: none of the relatives has tails
   (`audit/`).
+- CLIP ViT-L/14 was first built with GELU instead of the QuickGELU its weights were trained with (open_clip warns, it
+  doesn't fail); numbers here are rerun with QuickGELU (CLIP 54 vs 39% wrong, gate still fails; `panel5/fh.txt`); the
+  posted video shows no CLIP numbers.
 
 Code and analysis written by Claude (Anthropic) in Claude Code, directed and checked by Jaret Arnold.

@@ -8,10 +8,10 @@ Video: [`../day15-disguises/video/1_masquerade.mp4`](../day15-disguises/video/1_
 
 | Disguise | CLIP | BioCLIP 2 |
 |---|---|---|
-| Stick insects → "twig" | 76 vs 4% | 89 vs 0% |
-| Inchworms → "twig" | 32 vs 4% | 9 vs 0% |
-| Dead-leaf mantises → "dead leaf" | 38 vs 2.5% | 67 vs 0% |
-| Bird-dropping spiders → "bird droppings" | 35 vs 0% | 10 vs 0% |
+| Stick insects → "twig" | 60 vs 0% | 89 vs 0% |
+| Inchworms → "twig" | 25 vs 2.5% | 9 vs 0% |
+| Dead-leaf mantises → "dead leaf" | 22 vs 0% | 67 vs 0% |
+| Bird-dropping spiders → "bird droppings" | 25 vs 0% | 10 vs 0% |
 
 Disguised vs relatives; all fooled. Data, scripts, methods and the other 7 masquerades: `../day15-disguises/panel3/`
 and its [README](../day15-disguises/README.md).
@@ -19,7 +19,11 @@ and its [README](../day15-disguises/README.md).
 ## Known issues
 
 - "Fooled" here means the object label beat a broad word for the animal ("insect", "spider"). With the animal's own
-  name also offered ([day 18](../day18-correction/)), CLIP names stick insects 93% of the time (0% "twig") and BioCLIP 2
-  is fooled by none; CLIP still calls inchworms, dead-leaf mantises and bird-dropping spiders the object 12-19% vs 0%.
+  name also offered ([day 18](../day18-correction/)), CLIP names stick insects 96% of the time (0% "twig") and BioCLIP 2
+  is fooled by none; CLIP still calls inchworms the object (11% vs 0%), but dead-leaf mantises and bird-dropping
+  spiders drop to 0%.
+- CLIP ViT-L/14 was first built with GELU instead of the QuickGELU its weights were trained with (open_clip warns, it
+  doesn't fail); numbers here are rerun with QuickGELU; the posted video and caption show the old numbers: stick insects
+  76% vs 4%, inchworms 32%, dead-leaf mantises 38%, bird-dropping spiders 35%, and the fix's after-values.
 
 Code and analysis written by Claude (Anthropic) in Claude Code, directed and checked by Jaret Arnold.

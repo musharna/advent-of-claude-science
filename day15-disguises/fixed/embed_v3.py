@@ -10,7 +10,7 @@ M = pd.read_csv("rare/metadata.csv").drop_duplicates("sciName").sort_values("sci
 tax = [" ".join(map(str, r[["kingdom", "phylum", "class", "order", "family", "genus", "species"]])) for _, r in M.iterrows()]
 LIM = sorted(glob.glob("/home/mjarnold/advent-work/mimics/expand/media/photo/*/*.jpg"))
 LAB = ["a pipevine swallowtail", "a monarch butterfly", "a white admiral", "a red-spotted purple", "a viceroy butterfly", "a butterfly"]
-for tag, name, pre in (("clip_l14", "ViT-L-14", "openai"), ("bioclip2", "hf-hub:imageomics/bioclip-2", None)):
+for tag, name, pre in (("clip_l14", "ViT-L-14-quickgelu", "openai"), ("bioclip2", "hf-hub:imageomics/bioclip-2", None)):
     model, _, tf = open_clip.create_model_and_transforms(name, pretrained=pre); model = model.cuda().eval(); tok = open_clip.get_tokenizer(name)
     nz = lambda x: torch.nn.functional.normalize(x.float(), dim=-1).cpu().numpy()
     with torch.no_grad():

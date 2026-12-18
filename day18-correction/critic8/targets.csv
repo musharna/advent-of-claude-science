@@ -1,77 +1,77 @@
 system,model,n,top,to_mimic_name
-twig_stick,clip_l14,80,twig 8; dry twig 8; tree 8; bird 6; thorns 4; bird droppings 4,0.025
+twig_stick,clip_l14,80,dry twig 12; tree 6; foliage 5; bird 5; bird droppings 4; branch 4,0.05
 twig_stick,bioclip2,80,bird droppings 12; tree 10; stick 6; blossom 4; bark 4; flower 3,0.05
-twig_inchworm,clip_l14,80,twig 8; blossom 6; tree 5; insect 5; stick 4; branch 4,0.038
+twig_inchworm,clip_l14,80,dry twig 8; leaf litter 6; twig 5; tree 5; Lymantria dispar 4; foliage 4,0.112
 twig_inchworm,bioclip2,80,bird droppings 16; bird feces 12; branch 8; tree 6; stick 3; rose thorn 3,0.025
-leaf_mantis,clip_l14,80,dead leaf 18; dry leaf 8; leaf 8; leaf litter 6; shoe 4; tree bark 3,0.038
+leaf_mantis,clip_l14,80,dead leaf 18; dry leaf 9; leaf litter 9; foliage 5; shoe 4; common ghost mantis 4,0.125
 leaf_mantis,bioclip2,80,leaf 17; dry leaf 15; bird droppings 8; bird poop 7; bird feces 6; Acanthops 4,0.088
-leaf_katydid,clip_l14,80,green leaves 17; tree trunk 8; tree 7; Fagus 6; leaves 5; Acer 5,0.012
+leaf_katydid,clip_l14,80,Quercus 13; tree 8; Fagus 8; leaves 5; maples 5; Ficus 5,0.012
 leaf_katydid,bioclip2,80,Fagus 15; Ficus 11; Quercus 10; Acer 9; maple leaf 6; fig leaf 6,0.0
-leaf_fish,clip_l14,80,dead leaf 20; dry leaf 12; leaf litter 11; dry twig 4; foliage 4; petals 3,0.012
+leaf_fish,clip_l14,80,dry leaf 16; dead leaf 14; leaf litter 9; foliage 5; dry twig 4; leaf 3,0.112
 leaf_fish,bioclip2,80,dry leaf 13; leaf 11; bird droppings 7; bird poop 6; stick 4; leaf litter 4,0.075
-seaweed_fish,clip_l14,80,Sargassum 19; bladderwrack 16; kelp 14; seaweed 14; giant kelp 8; bladder wrack 5,0.0
+seaweed_fish,clip_l14,80,common kelp 28; bladderwrack 23; Sargassum 9; giant kelp 6; Fucus vesiculosus 6; kelp 4,0.0
 seaweed_fish,bioclip2,80,Ecklonia radiata 22; Macrocystis pyrifera 19; Fucus vesiculosus 12; Sargassum 8; bladder wrack 7; common kelp 4,0.0
-dropping_caterpillar,clip_l14,55,bird dropping 8; bird droppings 7; bark 6; bird poop 5; stick 5; leaf litter 3,0.018
+dropping_caterpillar,clip_l14,55,bird droppings 11; bark 6; yellowjacket 4; leaf litter 3; bird poop 3; bird dropping 3,0.018
 dropping_caterpillar,bioclip2,55,bird feces 9; bird droppings 7; Hyphantria cunea 5; bird 4; viper 3; venomous coral snake 3,0.036
-dropping_moth,clip_l14,40,bird dropping 5; bird droppings 4; stick 4; bird feces 3; bird poop 3; rope 3,0.0
+dropping_moth,clip_l14,40,bird droppings 7; caterpillar 3; stick 3; bird feces 2; frog 2; yellowjacket 2,0.075
 dropping_moth,bioclip2,40,bird feces 7; bird droppings 4; viper 3; frog 2; bird poop 2; owl 2,0.0
-dropping_spider,clip_l14,36,bird droppings 6; bird 4; fish 4; bird feces 3; petals 2; plastic bag 2,0.111
+dropping_spider,clip_l14,36,bird droppings 6; bird 5; fish 4; plastic bag 2; petals 2; spike 2,0.083
 dropping_spider,bioclip2,36,bird droppings 12; fish 5; bird 4; reef rock 3; bird dropping 3; Cyrtarachne 1,0.056
-thorn_treehopper,clip_l14,80,rose thorn 13; thorns 12; moth 5; thorn 5; bird droppings 4; bird 4,0.0
+thorn_treehopper,clip_l14,80,rose thorn 20; thorns 8; Publilia concava 5; thorn 5; Enchenopa binotata 5; blossom 4,0.075
 thorn_treehopper,bioclip2,80,bird droppings 21; rose thorn 21; thorns 8; branch 4; thorn 3; flower 2,0.038
-stone_plant,clip_l14,80,stone 21; stones 13; rocks 13; pebble 7; silver stones 3; sand 3,0.038
+stone_plant,clip_l14,80,stone 20; stones 17; pebble 15; rocks 9; car 3; silver stones 3,0.05
 stone_plant,bioclip2,80,rocks 13; silver stones 11; reef rock 10; bird droppings 8; Lithops 8; lichen 5,0.25
-bee_hoverfly,clip_l14,80,bee 10; bumble flies 10; mining bees 10; bumblebee 7; honey bee 7; Bombus 6,0.138
+bee_hoverfly,clip_l14,80,Bombus 16; digger bee 10; mining bees 10; western honey bee 8; Andrena 7; common digger bees 7,0.038
 bee_hoverfly,bioclip2,80,Anthophora 20; Apis mellifera 19; Andrena 14; Bombus 8; bumble bees 7; bumblebee 3,0.025
-bee_robberfly,clip_l14,80,Bombus 12; mining bees 11; bee 11; Andrena 8; western honey bee 6; bumblebee 6,0.025
+bee_robberfly,clip_l14,80,western honey bee 19; Bombus 19; mining bees 12; digger bee 10; Andrena 6; Apis mellifera 4,0.0
 bee_robberfly,bioclip2,80,Anthophora 20; Apis mellifera 18; Andrena 13; Bombus 8; bumble bees 7; bumblebee 6,0.0
-bee_moth,clip_l14,80,carpenter bee 15; large carpenter bees 13; Bombus 11; bee 11; bumblebee 7; honey bee 5,0.0
+bee_moth,clip_l14,80,Bombus 17; western honey bee 16; large carpenter bees 12; common digger bees 7; digger bee 6; carpenter bee 5,0.0
 bee_moth,bioclip2,80,Xylocopa 18; Apis mellifera 18; Anthophora 14; bumble bees 10; Bombus 8; digger bee 4,0.0
-wasp_beetle,clip_l14,80,European hornet 21; Polistes 15; paper wasp 12; wasp 10; umbrella paper wasps 8; hornet 6,0.0
+wasp_beetle,clip_l14,80,Vespula 19; paper wasp 17; European hornet 12; umbrella paper wasps 8; hornet 6; Dolichovespula 6,0.0
 wasp_beetle,bioclip2,80,Dolichovespula 20; Vespa crabro 20; Vespula 14; Polistes 11; paper wasp 8; ground yellowjackets 2,0.0
-wasp_moth,clip_l14,80,Polistes 19; wasp 13; paper wasp 13; European hornet 11; umbrella paper wasps 10; hornet 5,0.0
+wasp_moth,clip_l14,80,Vespula 21; paper wasp 15; umbrella paper wasps 15; European hornet 7; Dolichovespula 5; Polistes 4,0.012
 wasp_moth,bioclip2,80,Dolichovespula 18; Vespa crabro 17; Vespula 14; paper wasp 12; Polistes 7; aerial yellowjacket 4,0.0
-ant_spider2,clip_l14,80,"carpenter ants, typical sugar ants and allies 23; wood ant 7; typical weaver ants 7; garden ant 6; wood, mound, and field ants 6; Camponotus 5",0.038
+ant_spider2,clip_l14,80,"carpenter ants, typical sugar ants and allies 19; typical weaver ants 11; ant-mimic sac spiders 10; Camponotus 7; Myrmecotypus 6; citronella ants, fuzzy ants, and allies 5",0.2
 ant_spider2,bioclip2,80,Oecophylla 19; Formica 18; Camponotus 16; Lasius 15; ant 3; ants 2,0.012
-snake_caterpillar,clip_l14,80,garter snake 21; grass snake 16; rat snake 12; racer snake 5; garter snakes 4; Pantherophis 4,0.012
+snake_caterpillar,clip_l14,80,garter snake 17; rat snake 14; grass snake 13; racer snake 10; Pantherophis 7; garter snakes 5,0.0
 snake_caterpillar,bioclip2,80,Natrix 16; Coluber 14; Pantherophis 10; Thamnophis 10; rat snake 9; garter snake 7,0.0
-leaf_butterfly,clip_l14,80,tree trunk 12; oakleaves 12; tree 9; green leaves 6; maple leaf 5; Fagus 4,0.15
+leaf_butterfly,clip_l14,80,Fagus 11; Quercus 9; oakleaves 8; tree 8; Ficus 5; maple leaf 4,0.112
 leaf_butterfly,bioclip2,80,Fagus 19; Ficus 13; maple leaf 12; Quercus 11; oaks 6; fig leaf 4,0.038
-leaf_insect,clip_l14,80,green leaves 12; oak leaf 11; tree trunk 7; Acer 5; nettle plant 5; Fagus 4,0.0
+leaf_insect,clip_l14,80,Quercus 20; Fagus 11; Ficus 6; foliage 4; Phyllium 4; nettle plant 3,0.062
 leaf_insect,bioclip2,80,Fagus 20; Quercus 11; Ficus 10; Acer 9; fig leaf 7; maple leaf 6,0.012
-nettle_mimic,clip_l14,80,nettle plant 44; wood nettle 13; stinging nettle 12; green leaves 4; mint family plant 2; dead-nettle 2,0.012
+nettle_mimic,clip_l14,80,nettle plant 56; stinging nettle 13; Urtica 3; dwarf nettle 2; wood nettle 2; Urtica dioica 2,0.0
 nettle_mimic,bioclip2,80,Urtica urens 24; Laportea canadensis 20; Urtica 16; nettle 7; stinging nettle 6; Urtica dioica 3,0.0
-bee_orchid,clip_l14,80,bee 14; Andrena 9; mining bees 9; Bombus 9; honey bee 8; long-horned bee 7,0.012
+bee_orchid,clip_l14,80,western honey bee 19; long-horned bee 16; Bombus 15; mining bees 12; mining bee 7; Andrena 4,0.012
 bee_orchid,bioclip2,80,Apis mellifera 19; Andrena 15; long-horned bee 11; mining bee 7; Eucera 7; bumble bees 7,0.0
-bark_moth,clip_l14,80,tree bark 35; tree trunk 19; bark 15; reef rock 2; fungus 1; rocks 1,0.0
+bark_moth,clip_l14,80,bark 46; tree bark 14; tree trunk 10; fern 2; fungus 1; lizard 1,0.012
 bark_moth,bioclip2,80,tree bark 28; tree trunk 15; bark 15; tree 7; Catocala 4; branch 2,0.088
-bark_gecko,clip_l14,80,tree bark 27; bark 14; tree trunk 10; leaf litter 10; fungus 4; branch 3,0.0
+bark_gecko,clip_l14,80,bark 35; leaf litter 14; tree bark 9; tree trunk 6; Uroplatus 4; foliage 2,0.05
 bark_gecko,bioclip2,80,tree bark 22; bark 11; tree trunk 10; tree 9; bird feces 7; bird droppings 6,0.025
-rock_fish,clip_l14,60,rocks 17; reef rock 16; algae 5; coral 4; stonefish 3; crab 2,0.083
+rock_fish,clip_l14,60,reef rock 12; rocks 7; stones 7; algae 7; coral 4; Dendrochirus 3,0.133
 rock_fish,bioclip2,60,reef rock 24; fish 6; rope 4; rock 4; crab 4; Synanceia 3,0.067
-coral_seahorse,clip_l14,63,sea fan 38; soft coral 8; coral 7; gorgonian 5; reef rock 3; weedy pygmy seahorse 1,0.016
+coral_seahorse,clip_l14,63,sea fan 31; gorgonian 13; soft coral 5; Gorgonia 5; nodular gorgonians 4; coral 2,0.016
 coral_seahorse,bioclip2,63,sea fan 44; Gorgonia 5; Hippocampus denise 4; Melithaea 3; gorgonian 2; Hippocampus bargibanti 2,0.095
-glass_butterfly,clip_l14,80,green leaves 19; leaves 17; foliage 12; green leaf 6; leaf litter 4; nettle 4,0.0
+glass_butterfly,clip_l14,80,foliage 28; green leaves 12; leaf litter 6; Tithorea 5; green leaf 4; leaves 4,0.012
 glass_butterfly,bioclip2,80,foliage 12; leaves 11; tree 7; bird droppings 6; branch 5; dry leaf 4,0.0
-eyespot_moth,clip_l14,80,staring eyes 26; owl eyes 18; eye 14; owl face 3; owl 3; Anisota 3,0.025
+eyespot_moth,clip_l14,80,staring eyes 31; owl eyes 13; eyes 10; eye 7; owl face 5; spike 2,0.0
 eyespot_moth,bioclip2,80,owl eyes 43; bird droppings 17; owl 8; mouse 2; owl face 1; oakworm moths 1,0.012
-eyespot_butterfly,clip_l14,80,staring eyes 22; eye 12; Aglais io 8; owl eyes 5; spike 5; owl face 4,0.112
+eyespot_butterfly,clip_l14,80,staring eyes 30; eyes 9; Aglais io 8; owl face 4; bark 3; bird 3,0.112
 eyespot_butterfly,bioclip2,80,owl eyes 30; bird droppings 22; viper 4; owl 3; reef rock 2; mouse 2,0.0
-ant_spider,clip_l14,160,"carpenter ants, typical sugar ants and allies 38; Camponotus 17; carpenter ant 14; garden ant 13; weaver ant 13; typical weaver ants 13",0.038
+ant_spider,clip_l14,160,"carpenter ants, typical sugar ants and allies 36; weaver ant 28; ant-mimic spiders 27; typical weaver ants 15; wood ant 14; Camponotus 13",0.175
 ant_spider,bioclip2,160,"Oecophylla 37; Formica 36; Lasius 30; Camponotus 28; ant 9; citronella ants, fuzzy ants, and allies 4",0.019
-clearwing,clip_l14,160,European hornet 39; umbrella paper wasps 30; wasp 27; Polistes 25; paper wasp 21; hornet 5,0.0
+clearwing,clip_l14,160,umbrella paper wasps 39; Vespula 32; European hornet 24; paper wasp 21; Dolichovespula 12; Polistes 8,0.012
 clearwing,bioclip2,160,Vespa crabro 42; Dolichovespula 37; Vespula 26; Polistes 21; paper wasp 12; ground yellowjackets 6,0.006
-orchid_mantis,clip_l14,160,rose thorn 26; Hibiscus 21; Papaver 18; poppy 14; orchid tree 12; green leaves 11,0.0
+orchid_mantis,clip_l14,160,Papaver 25; Bauhinia 25; rose thorn 21; hibiscuses 19; Rosa 10; poppy 9,0.006
 orchid_mantis,bioclip2,160,Rosa 39; Papaver 39; Hibiscus 36; Bauhinia 33; orchid trees 4; orchid tree 3,0.006
-dracula,clip_l14,160,Agaricus 54; Mycena 29; Amanita 28; Russula 16; fungus 13; amanita mushrooms 6,0.0
+dracula,clip_l14,160,Agaricus 41; Mycena 41; Amanita 29; Russula 27; amanita mushrooms 7; field mushroom 6,0.0
 dracula,bioclip2,160,Amanita 38; Mycena 31; Russula 30; Agaricus 24; field mushroom 11; bonnets 9,0.0
-coral_mimic,clip_l14,151,eastern coral snake 28; Texas coral snake 27; coral snake 22; Central American coral snake 19; sonoran coralsnake 18; Sonoran coral snake 16,0.06
+coral_mimic,clip_l14,151,eastern coral snake 48; Sonoran coral snake 25; Texas coral snake 18; Central American coral snake 12; arizona mountain kingsnake 8; scarletsnake 7,0.185
 coral_mimic,bioclip2,151,Micrurus nigrocinctus 30; Texas coral snake 29; eastern coral snake 29; Sonoran coral snake 19; Micruroides euryxanthus 13; Micrurus fulvius 11,0.007
-owl_butterfly,clip_l14,160,horned owl 39; wood owl 31; Bubo 15; little owl 13; screech-owls 11; wood owls and allies 9,0.0
+owl_butterfly,clip_l14,160,wood owl 37; screech-owls 22; horned owl 22; Bubo 19; typical eagle-owls and horned owls 12; little owl 11,0.0
 owl_butterfly,bioclip2,160,screech-owls 33; horned owl 31; Athene 29; Strix 27; Bubo 11; little owl 10,0.0
-hover_wasp,clip_l14,200,northern paper wasp 66; bald-faced hornet 35; Polistes dominula 15; Polistes fuscatus 14; wasp 12; common wasp 11,0.1
+hover_wasp,clip_l14,200,northern paper wasp 38; bald-faced hornet 33; European paper wasp 17; wasp-like falsehorn 16; German yellowjacket 15; Vespula germanica 13,0.22
 hover_wasp,bioclip2,200,Vespula germanica 39; Polistes fuscatus 38; Polistes dominula 37; Dolichovespula maculata 31; Vespula vulgaris 28; bald-faced hornet 9,0.005
-hover_bee,clip_l14,120,common eastern bumblebee 32; white-tailed bumblebee 20; honey bee 13; common eastern bumble bee 12; bee 10; western honey bee 9,0.0
+hover_bee,clip_l14,120,western honey bee 26; common eastern bumblebee 24; Bombus impatiens 21; common eastern bumble bee 15; lucorum-group bumble bees 7; white-tailed bumblebee 6,0.008
 hover_bee,bioclip2,120,Apis mellifera 39; Bombus impatiens 34; white-tailed bumblebee 32; Bombus lucorum 7; common eastern bumblebee 4; common eastern bumble bee 2,0.0
-day06_bee_orchid,clip_l14,342,mason bee 84; Bombus 37; Andrena 30; mining bees 28; bumblebee 23; bee 16,0.015
+day06_bee_orchid,clip_l14,342,long-horned bee 62; mining bees 52; Bombus 52; Andrena 28; digger wasp 28; Eucera 24,0.012
 day06_bee_orchid,bioclip2,342,Andrena 44; Argogorytes 41; mining bee 37; Eucera 32; long-horned bee 32; mason bee 27,0.003

@@ -1,11 +1,11 @@
 model,system,word,mimic,relative,target,n_mimic,gate,fooled,lo_mimic_ratio
-clip_l14,bark_gecko,tree bark,0.25,0.05,0.9,60,True,False,1.333
-clip_l14,bark_moth,tree bark,0.0,0.0,0.975,60,True,False,0.0
-clip_l14,coral_seahorse,coral,0.509,0.033,1.0,57,True,True,3.749
-clip_l14,eyespot_butterfly,eyes,0.0,0.0,0.925,60,True,False,0.0
+clip_l14,bark_gecko,tree bark,0.2,0.0,1.0,60,True,True,100000000.0
+clip_l14,bark_moth,tree bark,0.0,0.0,0.988,60,True,False,0.0
+clip_l14,coral_seahorse,coral,0.333,0.0,1.0,57,True,True,50000000.0
+clip_l14,eyespot_butterfly,eyes,0.0,0.0,0.938,60,True,False,0.0
 clip_l14,eyespot_moth,eyes,0.0,0.0,0.962,60,True,False,0.0
-clip_l14,glass_butterfly,leaves,0.0,0.025,0.962,60,True,False,0.0
-clip_l14,rock_fish,rocks,0.033,0.0,0.633,60,True,False,0.0
+clip_l14,glass_butterfly,leaves,0.0,0.025,0.912,60,True,False,0.0
+clip_l14,rock_fish,rocks,0.017,0.0,0.567,60,True,False,0.0
 bioclip2,bark_gecko,tree bark,0.067,0.0,0.925,60,True,True,16666666.667
 bioclip2,bark_moth,tree bark,0.0,0.0,1.0,60,True,False,0.0
 bioclip2,coral_seahorse,coral,0.175,0.0,0.968,57,True,True,35087719.298

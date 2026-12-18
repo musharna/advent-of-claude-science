@@ -12,20 +12,20 @@ the photo's own taxon.
 
 | Disguise | Two labels (published) | Full list | Full list without its name |
 |---|---|---|---|
-| Stick insects "twig" (Day 16) | 76 vs 4% | 0 vs 1% (93% "stick insect") | 58 vs 1% |
-| Bee orchids "bee" (Day 6) | 10.8 vs 0.3% | 0 vs 0% (98% an orchid) | 0.9 vs 0% |
-| Dead-leaf mantises "dead leaf" (Day 16) | 38 vs 2.5% | 12 vs 0% | 28 vs 0% |
-| Ant-mimic spiders "ant" (Day 8) | 70 vs 3% | 50 vs 0.6% | 82 vs 0.6% |
-| Clearwing moths "wasp" (Day 8) | 90 vs 2.5% | 44 vs 0.6% | 72 vs 0.6% |
-| Coral snake mimics "coral snake" (Day 8) | 90 vs 27.5% | 54 vs 3% | 85 vs 9% |
+| Stick insects "twig" (Day 16) | 60 vs 0% | 0 vs 0% (96% "stick insect") | 42 vs 0% |
+| Bee orchids "bee" (Day 6) | 10.0 vs 1.3% | 0.2 vs 0% (97% an orchid) | 0.8 vs 0% |
+| Dead-leaf mantises "dead leaf" (Day 16) | 22 vs 0% | 0 vs 0% (97% a mantis) | 8 vs 0% |
+| Ant-mimic spiders "ant" (Day 8) | 78 vs 6% | 31 vs 0.6% | 87 vs 1.2% |
+| Clearwing moths "wasp" (Day 8) | 90 vs 2% | 40 vs 0% | 82 vs 0% |
+| Coral snake mimics "coral snake" (Day 8) | 88 vs 12% | 35 vs 4% | 79 vs 8% |
 
-Fooled (ratio 95% CI low end over 2, and at least 10% of disguised photos) out of 38 systems: CLIP 13 with the full
-list, 19 without each photo's own name; BioCLIP 2 0 and 9. BioCLIP 2's 0 also needs Latin names on the list (6
-fooled without them). Day 8's hoverfly result (more wasp-like species called "wasp" more often) holds under 2 of 5
+Fooled (ratio 95% CI low end over 2, and at least 10% of disguised photos) out of 38 systems: CLIP 9 with the full
+list, 15 without each photo's own name; BioCLIP 2 0 and 9. BioCLIP 2's 0 also needs Latin names on the list (6
+fooled without them). Day 8's hoverfly result (more wasp-like species called "wasp" more often) holds under 1 of 5
 prompt wordings.
 
 What stands: CLIP takes ant-mimic spiders for ants, clearwing moths for wasps and coral snake mimics for coral snakes
-even when offered their names. What falls: stick insects (Day 16), bee orchids (Day 6's naming test; its image-only
+even when offered their names. What falls: stick insects and dead-leaf mantises (Day 16), bee orchids (Day 6's naming test; its image-only
 and detector results are unaffected), and every BioCLIP 2 "fooled" verdict on Days 8, 15 and 16. The Day 15 fix was
 trained and scored on the two-label question; its results hold only for that question.
 
@@ -42,7 +42,11 @@ embeddings come from the Day 6, 8 and 15 data (not included).
 
 ## Known issues
 
-- Prompt wording changes 15 of 76 system/model verdicts in `panel8/`; dead-leaf mantises are fooled under 3 of 5.
+- Prompt wording changes 13 of 76 system/model verdicts in `panel8/`; dead-leaf mantises are fooled under 0 of 5.
+- CLIP ViT-L/14 was first built with GELU instead of the QuickGELU its weights were trained with (open_clip warns, it
+  doesn't fail); numbers here are rerun with QuickGELU.
+- CLIP's control fails for hoverflies with the full list: their fly relatives are named correctly 26% of the time
+  (`panel8/control2.txt`).
 - "Named correctly" counts the photo's group name, and some names contain the disguise word ("asian dead leaf
   mantises"); `critic8/giveaway.csv` gives the result without them.
 - Scripts read inputs from absolute paths set at the top of each.

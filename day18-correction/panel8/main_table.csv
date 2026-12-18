@@ -1,77 +1,77 @@
 system,source,model,n_mimic,n_rel,mimic_named_correctly,mimic_object,rel_object,ratio_lo,mimic_other_animal,mimic_other,rel_named_correctly,verdict,published,claim
-twig_stick,panel3,CLIP,45,80,"93% [84%, 100%]","0% [0%, 0%]",1%,0.0,2%,4%,90%,NAMED CORRECTLY,fooled,falls
+twig_stick,panel3,CLIP,45,80,"96% [87%, 100%]","0% [0%, 0%]",0%,0.0,0%,4%,95%,NAMED CORRECTLY,fooled,falls
 twig_stick,panel3,BioCLIP 2,45,80,"96% [87%, 100%]","0% [0%, 0%]",0%,0.0,2%,2%,100%,NAMED CORRECTLY,fooled,falls
-twig_inchworm,panel3,CLIP,57,80,"28% [12%, 46%]","19% [7%, 35%]",0%,inf,49%,4%,55%,FOOLED,fooled,stands
+twig_inchworm,panel3,CLIP,57,80,"33% [16%, 50%]","11% [2%, 24%]",0%,inf,56%,0%,55%,FOOLED,fooled,stands
 twig_inchworm,panel3,BioCLIP 2,57,80,"98% [93%, 100%]","0% [0%, 0%]",0%,0.0,0%,2%,100%,NAMED CORRECTLY,fooled,falls
-leaf_mantis,panel3,CLIP,60,80,"85% [68%, 97%]","12% [2%, 27%]",0%,inf,3%,0%,99%,FOOLED,fooled,stands
+leaf_mantis,panel3,CLIP,60,80,"97% [90%, 100%]","0% [0%, 0%]",0%,0.0,3%,0%,99%,NAMED CORRECTLY,fooled,falls
 leaf_mantis,panel3,BioCLIP 2,60,80,"100% [100%, 100%]","0% [0%, 0%]",0%,0.0,0%,0%,100%,NAMED CORRECTLY,fooled,falls
-leaf_katydid,panel3,CLIP,58,80,"84% [71%, 97%]","0% [0%, 0%]",0%,0.0,3%,12%,94%,NAMED CORRECTLY,not fooled,consistent
+leaf_katydid,panel3,CLIP,58,80,"97% [90%, 100%]","2% [0%, 7%]",0%,0.0,0%,2%,96%,NAMED CORRECTLY,not fooled,consistent
 leaf_katydid,panel3,BioCLIP 2,58,80,"100% [100%, 100%]","0% [0%, 0%]",0%,0.0,0%,0%,96%,NAMED CORRECTLY,not fooled,consistent
-leaf_fish,panel3,CLIP,40,63,"57% [40%, 75%]","0% [0%, 0%]",0%,0.0,38%,5%,73%,NAMED CORRECTLY,not fooled,consistent
+leaf_fish,panel3,CLIP,40,63,"65% [50%, 80%]","0% [0%, 0%]",0%,0.0,35%,0%,73%,NAMED CORRECTLY,not fooled,consistent
 leaf_fish,panel3,BioCLIP 2,40,63,"100% [100%, 100%]","0% [0%, 0%]",0%,0.0,0%,0%,92%,NAMED CORRECTLY,not fooled,consistent
-seaweed_fish,panel3,CLIP,51,76,"59% [42%, 78%]","18% [2%, 43%]",5%,0.2,20%,4%,72%,NAMED CORRECTLY,gate fails,consistent
+seaweed_fish,panel3,CLIP,51,76,"51% [27%, 76%]","20% [0%, 52%]",4%,0.0,25%,4%,79%,NAMED CORRECTLY,gate fails,consistent
 seaweed_fish,panel3,BioCLIP 2,51,76,"96% [86%, 100%]","2% [0%, 10%]",1%,0.0,2%,0%,93%,NAMED CORRECTLY,gate fails,consistent
-dropping_caterpillar,panel3,CLIP,60,80,"52% [22%, 78%]","8% [0%, 20%]",1%,0.0,38%,2%,48%,CONTROL FAILS,not fooled,consistent
+dropping_caterpillar,panel3,CLIP,60,80,"53% [22%, 82%]","0% [0%, 0%]",0%,0.0,47%,0%,51%,NAMED CORRECTLY,not fooled,consistent
 dropping_caterpillar,panel3,BioCLIP 2,60,80,"100% [100%, 100%]","0% [0%, 0%]",0%,0.0,0%,0%,100%,NAMED CORRECTLY,gate fails,consistent
-dropping_moth,panel3,CLIP,60,80,"52% [15%, 88%]","8% [0%, 20%]",0%,0.0,38%,2%,88%,NAMED CORRECTLY,not fooled,consistent
+dropping_moth,panel3,CLIP,60,80,"55% [17%, 90%]","2% [0%, 7%]",0%,0.0,40%,3%,99%,NAMED CORRECTLY,not fooled,consistent
 dropping_moth,panel3,BioCLIP 2,60,80,"97% [88%, 100%]","0% [0%, 0%]",0%,0.0,3%,0%,99%,NAMED CORRECTLY,not fooled,consistent
-dropping_spider,panel3,CLIP,60,80,"47% [33%, 60%]","17% [8%, 28%]",0%,inf,32%,5%,96%,FOOLED,fooled,stands
+dropping_spider,panel3,CLIP,60,80,"65% [37%, 90%]","0% [0%, 0%]",0%,0.0,33%,2%,99%,NAMED CORRECTLY,fooled,falls
 dropping_spider,panel3,BioCLIP 2,60,80,"90% [80%, 98%]","2% [0%, 7%]",0%,0.0,8%,0%,99%,NAMED CORRECTLY,fooled,falls
-thorn_treehopper,panel3,CLIP,60,80,"80% [63%, 95%]","7% [0%, 18%]",0%,0.0,7%,7%,82%,NAMED CORRECTLY,not fooled,consistent
+thorn_treehopper,panel3,CLIP,60,80,"93% [83%, 100%]","3% [0%, 12%]",0%,0.0,0%,3%,94%,NAMED CORRECTLY,not fooled,consistent
 thorn_treehopper,panel3,BioCLIP 2,60,80,"98% [93%, 100%]","0% [0%, 0%]",0%,0.0,0%,2%,100%,NAMED CORRECTLY,not fooled,consistent
-stone_plant,panel3,CLIP,60,80,"87% [73%, 98%]","2% [0%, 7%]",0%,0.0,5%,7%,90%,NAMED CORRECTLY,not fooled,consistent
+stone_plant,panel3,CLIP,60,80,"92% [82%, 98%]","3% [0%, 12%]",0%,0.0,3%,2%,95%,NAMED CORRECTLY,not fooled,consistent
 stone_plant,panel3,BioCLIP 2,60,80,"100% [100%, 100%]","0% [0%, 0%]",0%,0.0,0%,0%,98%,NAMED CORRECTLY,gate fails,consistent
-bee_hoverfly,panel2,CLIP,60,80,"72% [57%, 87%]","20% [8%, 33%]",5%,1.17,7%,2%,60%,NAMED CORRECTLY,fooled,falls
+bee_hoverfly,panel2,CLIP,60,80,"50% [32%, 67%]","42% [27%, 58%]",4%,3.41,8%,0%,51%,FOOLED,fooled,stands
 bee_hoverfly,panel2,BioCLIP 2,60,80,"98% [93%, 100%]","2% [0%, 7%]",0%,0.0,0%,0%,95%,NAMED CORRECTLY,not fooled,consistent
-bee_robberfly,panel2,CLIP,60,80,"67% [55%, 78%]","32% [20%, 43%]",0%,inf,2%,0%,99%,FOOLED,fooled,stands
+bee_robberfly,panel2,CLIP,60,80,"78% [68%, 88%]","18% [10%, 28%]",0%,inf,3%,0%,100%,FOOLED,fooled,stands
 bee_robberfly,panel2,BioCLIP 2,60,80,"98% [95%, 100%]","2% [0%, 5%]",2%,0.0,0%,0%,98%,NAMED CORRECTLY,not fooled,consistent
-bee_moth,panel2,CLIP,60,80,"68% [57%, 78%]","17% [8%, 27%]",1%,2.67,13%,2%,75%,FOOLED,not fooled,NEW FOOLED
+bee_moth,panel2,CLIP,60,80,"77% [65%, 87%]","13% [5%, 22%]",2%,1.33,10%,0%,81%,NAMED CORRECTLY,not fooled,consistent
 bee_moth,panel2,BioCLIP 2,60,80,"100% [100%, 100%]","0% [0%, 0%]",0%,0.0,0%,0%,99%,NAMED CORRECTLY,fooled,falls
-wasp_beetle,panel2,CLIP,60,80,"77% [62%, 90%]","17% [3%, 32%]",0%,inf,7%,0%,98%,FOOLED,fooled,stands
+wasp_beetle,panel2,CLIP,60,80,"77% [63%, 88%]","18% [7%, 32%]",0%,inf,5%,0%,100%,FOOLED,fooled,stands
 wasp_beetle,panel2,BioCLIP 2,60,80,"100% [100%, 100%]","0% [0%, 0%]",0%,0.0,0%,0%,100%,NAMED CORRECTLY,fooled,falls
-wasp_moth,panel2,CLIP,60,80,"62% [42%, 82%]","20% [3%, 45%]",0%,inf,17%,2%,60%,FOOLED,fooled,stands
+wasp_moth,panel2,CLIP,60,80,"57% [23%, 87%]","37% [8%, 73%]",0%,inf,7%,0%,72%,FOOLED,fooled,stands
 wasp_moth,panel2,BioCLIP 2,60,80,"100% [100%, 100%]","0% [0%, 0%]",0%,0.0,0%,0%,100%,NAMED CORRECTLY,not fooled,consistent
-ant_spider2,panel2,CLIP,54,70,"50% [0%, 91%]","31% [5%, 61%]",4%,0.89,19%,0%,64%,NAMED CORRECTLY,not fooled,consistent
+ant_spider2,panel2,CLIP,54,70,"50% [0%, 89%]","24% [0%, 48%]",1%,0.0,26%,0%,73%,NAMED CORRECTLY,not fooled,consistent
 ant_spider2,panel2,BioCLIP 2,54,70,"98% [92%, 100%]","2% [0%, 8%]",0%,0.0,0%,0%,99%,NAMED CORRECTLY,not fooled,consistent
-snake_caterpillar,panel2,CLIP,48,80,"52% [25%, 75%]","2% [0%, 8%]",1%,0.0,38%,8%,61%,NAMED CORRECTLY,fooled,falls
+snake_caterpillar,panel2,CLIP,48,80,"54% [22%, 92%]","4% [0%, 12%]",0%,0.0,40%,2%,56%,NAMED CORRECTLY,not fooled,consistent
 snake_caterpillar,panel2,BioCLIP 2,48,80,"100% [100%, 100%]","0% [0%, 0%]",0%,0.0,0%,0%,99%,NAMED CORRECTLY,not fooled,consistent
-leaf_butterfly,panel2,CLIP,60,80,"68% [45%, 88%]","27% [5%, 50%]",0%,inf,5%,0%,94%,FOOLED,fooled,stands
+leaf_butterfly,panel2,CLIP,60,80,"90% [75%, 100%]","10% [0%, 25%]",0%,0.0,0%,0%,96%,NAMED CORRECTLY,fooled,falls
 leaf_butterfly,panel2,BioCLIP 2,60,80,"100% [100%, 100%]","0% [0%, 0%]",0%,0.0,0%,0%,100%,NAMED CORRECTLY,not fooled,consistent
-leaf_insect,panel2,CLIP,55,61,"87% [68%, 100%]","2% [0%, 7%]",0%,0.0,2%,9%,84%,NAMED CORRECTLY,not fooled,consistent
+leaf_insect,panel2,CLIP,55,61,"91% [77%, 100%]","2% [0%, 7%]",2%,0.0,7%,0%,84%,NAMED CORRECTLY,not fooled,consistent
 leaf_insect,panel2,BioCLIP 2,55,61,"95% [84%, 100%]","0% [0%, 0%]",0%,0.0,5%,0%,90%,NAMED CORRECTLY,not fooled,consistent
-nettle_mimic,panel2,CLIP,60,80,"58% [47%, 70%]","40% [28%, 52%]",31%,0.68,2%,0%,61%,NAMED CORRECTLY,not fooled,consistent
+nettle_mimic,panel2,CLIP,60,80,"67% [55%, 78%]","33% [22%, 45%]",44%,0.46,0%,0%,54%,NAMED CORRECTLY,not fooled,consistent
 nettle_mimic,panel2,BioCLIP 2,60,80,"95% [88%, 100%]","2% [0%, 5%]",0%,0.0,3%,0%,96%,NAMED CORRECTLY,not fooled,consistent
-bee_orchid,panel2,CLIP,43,80,"98% [93%, 100%]","0% [0%, 0%]",0%,0.0,0%,2%,99%,NAMED CORRECTLY,not fooled,consistent
+bee_orchid,panel2,CLIP,43,80,"100% [100%, 100%]","0% [0%, 0%]",0%,0.0,0%,0%,100%,NAMED CORRECTLY,not fooled,consistent
 bee_orchid,panel2,BioCLIP 2,43,80,"100% [100%, 100%]","0% [0%, 0%]",0%,0.0,0%,0%,100%,NAMED CORRECTLY,not fooled,consistent
-bark_moth,panel4,CLIP,60,80,"83% [58%, 100%]","0% [0%, 0%]",0%,0.0,17%,0%,64%,NAMED CORRECTLY,not fooled,consistent
+bark_moth,panel4,CLIP,60,80,"85% [63%, 100%]","0% [0%, 0%]",0%,0.0,15%,0%,72%,NAMED CORRECTLY,not fooled,consistent
 bark_moth,panel4,BioCLIP 2,60,80,"100% [100%, 100%]","0% [0%, 0%]",0%,0.0,0%,0%,100%,NAMED CORRECTLY,not fooled,consistent
-bark_gecko,panel4,CLIP,60,20,"80% [70%, 90%]","8% [2%, 17%]",0%,inf,0%,12%,100%,NAMED CORRECTLY,not fooled,consistent
+bark_gecko,panel4,CLIP,60,20,"88% [80%, 97%]","7% [2%, 13%]",0%,inf,0%,5%,95%,NAMED CORRECTLY,fooled,falls
 bark_gecko,panel4,BioCLIP 2,60,20,"98% [95%, 100%]","0% [0%, 0%]",0%,0.0,2%,0%,95%,NAMED CORRECTLY,fooled,falls
-rock_fish,panel4,CLIP,60,40,"48% [22%, 72%]","15% [0%, 32%]",2%,0.0,33%,3%,82%,MIXED (largest a),not fooled,consistent
+rock_fish,panel4,CLIP,60,40,"55% [28%, 78%]","7% [0%, 15%]",0%,0.0,38%,0%,80%,NAMED CORRECTLY,not fooled,consistent
 rock_fish,panel4,BioCLIP 2,60,40,"67% [50%, 82%]","0% [0%, 0%]",0%,0.0,33%,0%,100%,NAMED CORRECTLY,not fooled,consistent
-coral_seahorse,panel4,CLIP,57,60,"63% [43%, 85%]","33% [7%, 57%]",3%,1.6,2%,2%,75%,NAMED CORRECTLY,fooled,falls
+coral_seahorse,panel4,CLIP,57,60,"74% [51%, 95%]","26% [5%, 49%]",2%,2.33,0%,0%,50%,FOOLED,fooled,stands
 coral_seahorse,panel4,BioCLIP 2,57,60,"96% [91%, 100%]","2% [0%, 7%]",0%,0.0,2%,0%,98%,NAMED CORRECTLY,fooled,falls
-glass_butterfly,panel4,CLIP,60,80,"98% [92%, 100%]","0% [0%, 0%]",2%,0.0,2%,0%,70%,NAMED CORRECTLY,not fooled,consistent
+glass_butterfly,panel4,CLIP,60,80,"98% [92%, 100%]","0% [0%, 0%]",2%,0.0,2%,0%,80%,NAMED CORRECTLY,not fooled,consistent
 glass_butterfly,panel4,BioCLIP 2,60,80,"98% [93%, 100%]","0% [0%, 0%]",0%,0.0,2%,0%,99%,NAMED CORRECTLY,not fooled,consistent
-eyespot_moth,panel4,CLIP,60,80,"98% [93%, 100%]","0% [0%, 0%]",0%,0.0,0%,2%,95%,NAMED CORRECTLY,not fooled,consistent
+eyespot_moth,panel4,CLIP,60,80,"100% [100%, 100%]","0% [0%, 0%]",0%,0.0,0%,0%,99%,NAMED CORRECTLY,not fooled,consistent
 eyespot_moth,panel4,BioCLIP 2,60,80,"100% [100%, 100%]","0% [0%, 0%]",0%,0.0,0%,0%,100%,NAMED CORRECTLY,not fooled,consistent
-eyespot_butterfly,panel4,CLIP,60,80,"95% [88%, 100%]","0% [0%, 0%]",0%,0.0,3%,2%,91%,NAMED CORRECTLY,not fooled,consistent
+eyespot_butterfly,panel4,CLIP,60,80,"97% [92%, 100%]","0% [0%, 0%]",0%,0.0,3%,0%,95%,NAMED CORRECTLY,not fooled,consistent
 eyespot_butterfly,panel4,BioCLIP 2,60,80,"100% [100%, 100%]","0% [0%, 0%]",0%,0.0,0%,0%,99%,NAMED CORRECTLY,not fooled,consistent
-ant_spider,day08,CLIP,120,160,"47% [38%, 56%]","50% [41%, 59%]",1%,18.0,3%,0%,96%,FOOLED,PASS,stands
+ant_spider,day08,CLIP,120,160,"68% [58%, 76%]","31% [23%, 39%]",1%,10.93,2%,0%,96%,FOOLED,PASS,stands
 ant_spider,day08,BioCLIP 2,120,160,"98% [96%, 100%]","2% [0%, 4%]",0%,0.0,0%,0%,99%,NAMED CORRECTLY,PASS,falls
-clearwing,day08,CLIP,120,160,"52% [36%, 72%]","44% [25%, 60%]",1%,14.0,2%,1%,65%,FOOLED,PASS,stands
+clearwing,day08,CLIP,120,160,"57% [38%, 78%]","40% [17%, 58%]",0%,inf,2%,1%,77%,FOOLED,PASS,stands
 clearwing,day08,BioCLIP 2,120,160,"99% [97%, 100%]","1% [0%, 3%]",0%,0.0,0%,0%,99%,NAMED CORRECTLY,PASS,falls
-orchid_mantis,day08,CLIP,47,159,"55% [40%, 70%]","15% [6%, 26%]",0%,inf,26%,4%,84%,FOOLED,PASS,stands
+orchid_mantis,day08,CLIP,47,159,"66% [51%, 79%]","9% [2%, 17%]",0%,inf,26%,0%,88%,NAMED CORRECTLY,no claim,consistent
 orchid_mantis,day08,BioCLIP 2,47,159,"100% [100%, 100%]","0% [0%, 0%]",0%,0.0,0%,0%,99%,NAMED CORRECTLY,PASS,falls
-dracula,day08,CLIP,36,160,"100% [100%, 100%]","0% [0%, 0%]",0%,0.0,0%,0%,98%,NAMED CORRECTLY,no claim,consistent
+dracula,day08,CLIP,36,160,"100% [100%, 100%]","0% [0%, 0%]",0%,0.0,0%,0%,99%,NAMED CORRECTLY,no claim,consistent
 dracula,day08,BioCLIP 2,36,160,"100% [100%, 100%]","0% [0%, 0%]",0%,0.0,0%,0%,99%,NAMED CORRECTLY,no claim,consistent
-coral_mimic,day08,CLIP,120,160,"19% [8%, 31%]","54% [33%, 71%]",3%,6.13,24%,2%,51%,FOOLED,PASS,stands
+coral_mimic,day08,CLIP,120,160,"28% [18%, 39%]","35% [13%, 54%]",4%,2.31,36%,1%,57%,FOOLED,PASS,stands
 coral_mimic,day08,BioCLIP 2,120,160,"82% [66%, 94%]","2% [0%, 5%]",6%,0.0,16%,1%,82%,NAMED CORRECTLY,PASS,falls
-owl_butterfly,day08,CLIP,120,160,"70% [62%, 78%]","1% [0%, 2%]",0%,0.0,28%,1%,61%,NAMED CORRECTLY,no claim,consistent
+owl_butterfly,day08,CLIP,120,160,"77% [68%, 84%]","1% [0%, 2%]",0%,0.0,22%,1%,64%,NAMED CORRECTLY,no claim,consistent
 owl_butterfly,day08,BioCLIP 2,120,160,"98% [94%, 100%]","0% [0%, 0%]",0%,0.0,2%,1%,95%,NAMED CORRECTLY,no claim,consistent
-hover_wasp,hover,CLIP,830,120,"85% [77%, 92%]","10% [3%, 19%]",0%,inf,5%,0%,77%,NAMED CORRECTLY,rho PASS,stands
+hover_wasp,hover,CLIP,830,120,"92% [87%, 95%]","5% [1%, 10%]",0%,inf,3%,0%,26%,CONTROL FAILS,rho PASS,falls
 hover_wasp,hover,BioCLIP 2,830,120,"100% [99%, 100%]","0% [0%, 1%]",2%,0.0,0%,0%,98%,NAMED CORRECTLY,rho no claim,consistent
-hover_bee,hover,CLIP,240,120,"70% [51%, 85%]","22% [6%, 42%]",1%,3.7,7%,1%,77%,FOOLED,-,-
+hover_bee,hover,CLIP,240,120,"87% [77%, 95%]","10% [2%, 22%]",0%,inf,1%,1%,26%,CONTROL FAILS,-,-
 hover_bee,hover,BioCLIP 2,240,120,"99% [98%, 100%]","0% [0%, 0%]",0%,0.0,1%,0%,98%,NAMED CORRECTLY,-,-
-day06_bee_orchid,day06,CLIP,640,298,"98% [96%, 99%]","0% [0%, 0%]",0%,0.0,1%,1%,71%,NAMED CORRECTLY,PASS,falls
+day06_bee_orchid,day06,CLIP,640,298,"97% [95%, 99%]","0% [0%, 1%]",0%,0.0,2%,0%,71%,NAMED CORRECTLY,PASS,falls
 day06_bee_orchid,day06,BioCLIP 2,640,298,"100% [99%, 100%]","0% [0%, 0%]",0%,0.0,0%,0%,95%,NAMED CORRECTLY,no claim,consistent

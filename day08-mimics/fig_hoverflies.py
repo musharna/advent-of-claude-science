@@ -68,7 +68,7 @@ dr.text(
 dr.text((70, 120), "the more often CLIP says “wasp”", font=F("SemiBold", 62), fill=INK)
 dr.text(
     (70, 210),
-    "21 wasp-mimicking hoverfly species. Rank correlation 0.63 (95% CI 0.21 to 0.89).",
+    "21 wasp-mimicking hoverfly species. Rank correlation 0.57 (95% CI 0.14 to 0.84).",
     font=F("Regular", 36),
     fill=MUTED,
 )

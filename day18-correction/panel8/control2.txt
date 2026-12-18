@@ -1,4 +1,5 @@
-clip_l14: relatives named correctly, mean over 38 systems 0.789; real animal models named correctly, mean over 15 systems 0.911: PASS
-  clip_l14 dropping_caterpillar: relatives (a) 0.47 -> CONTROL FAILS
+clip_l14: relatives named correctly, mean over 38 systems 0.784; real animal models named correctly, mean over 15 systems 0.912: PASS
+  clip_l14 hover_wasp: relatives (a) 0.26, animal targets 0.73 -> CONTROL FAILS
+  clip_l14 hover_bee: relatives (a) 0.26, animal targets 0.96 -> CONTROL FAILS
 bioclip2: relatives named correctly, mean over 38 systems 0.975; real animal models named correctly, mean over 15 systems 0.983: PASS
 CONTROL 2 PASS

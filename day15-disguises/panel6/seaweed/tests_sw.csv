@@ -1,13 +1,13 @@
 model,test,point,lo,passes,scored
-clip_l14,gate: target/R1,10.537,4.0,True,
-clip_l14,gate: target/R2,6.01,3.81,True,
-clip_l14,fooled: mimic/R1,1.778,0.165,False,True
-clip_l14,fooled: mimic/R2,1.014,0.095,False,True
-clip_l14,cause a: R1 old/new,5.487,2.571,True,
-clip_l14,cause b: R2/R0,164281250.0,75000000.0,True,
-clip_l14,cause c: R1/R2,0.57,0.0,False,
-clip_l14,old-rule gate: target/R1,1.92,1.358,False,
-clip_l14,old-rule fooled: mimic/R1,1.276,0.698,False,
+clip_l14,gate: target/R1,72.807,19.0,True,
+clip_l14,gate: target/R2,7.183,4.439,True,
+clip_l14,fooled: mimic/R1,6.288,0.0,False,True
+clip_l14,fooled: mimic/R2,0.62,0.0,False,True
+clip_l14,cause a: R1 old/new,18.332,3.0,True,
+clip_l14,cause b: R2/R0,139218750.0,62500000.0,True,
+clip_l14,cause c: R1/R2,0.099,0.0,False,
+clip_l14,old-rule gate: target/R1,3.972,2.0,False,
+clip_l14,old-rule fooled: mimic/R1,2.076,0.72,False,
 bioclip2,gate: target/R1,987618750.0,950000000.0,True,
 bioclip2,gate: target/R2,6.614,2.963,True,
 bioclip2,fooled: mimic/R1,90750455.182,0.0,False,True

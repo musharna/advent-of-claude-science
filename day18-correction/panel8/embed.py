@@ -19,7 +19,7 @@ W += ["bee", "wasp", "fly", "flower", "fish", "seahorse", "pipefish", "frogfish"
 W = list(dict.fromkeys(W))
 TPL = {"T1": lambda w: f"a photo of {a(w)}", "T2": lambda w: f"a close-up photo of {a(w)}",
        "T3": lambda w: f"{a(w)} in the wild", "T4": lambda w: w}
-name, pre = {"clip_l14": ("ViT-L-14", "openai"), "bioclip2": ("hf-hub:imageomics/bioclip-2", None)}[tag]
+name, pre = {"clip_l14": ("ViT-L-14-quickgelu", "openai"), "bioclip2": ("hf-hub:imageomics/bioclip-2", None)}[tag]
 model, _, _ = open_clip.create_model_and_transforms(name, pretrained=pre); model.eval(); tok = open_clip.get_tokenizer(name)
 def enc(pr):
     out = []

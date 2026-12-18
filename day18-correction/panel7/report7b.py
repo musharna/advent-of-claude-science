@@ -2,7 +2,7 @@
 import pandas as pd
 S = pd.read_csv("A2_summary.csv"); A = pd.read_csv("A_summary.csv"); A = A[A.design == "panel"]; st = pd.read_csv("A2_stick.csv")
 o = ["", "A2/A3 rerun (unplanned, PREREG addendum 2026-12-16 22:05): one truth name per photo (A2); max over k on both sides (A3m k matched, A3f all).",
-     "  A2 positive control: original level + panel word reproduces screen.csv rates and verdicts, 58 of 58 rows."]
+     "  A2 positive control: original level + panel word reproduces screen.csv rates in 58 of 58 rows and verdicts in 57 (clip_l14 seaweed_fish: gate CI low 2.06 under these draws, below 2 in screen.csv)."]
 for tag in ("clip_l14", "bioclip2"):
     a, s = A[A.model == tag], S[S.model == tag]; f = s.published == "fooled"; fa = a.published == "fooled"
     line = f"  {tag}: published 'fooled' robust: A {a[fa].robust.sum()}/{fa.sum()}"

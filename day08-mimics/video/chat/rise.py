@@ -11,7 +11,7 @@ signal.signal(signal.SIGALRM, lambda *_: (sys.stderr.write("aborting: walltime g
 dev = "cuda"
 D = os.path.join(HERE, "..", "..", "panel")
 X = pd.read_csv(f"{D}/examples.csv").set_index(["mimic", "role"])
-JOBS = [("clip_l14", "ViT-L-14", "openai", "clearwing", ("a wasp", "a moth")),
+JOBS = [("clip_l14", "ViT-L-14-quickgelu", "openai", "clearwing", ("a wasp", "a moth")),
         ("bioclip2", "hf-hub:imageomics/bioclip-2", None, "coral_mimic", ("a coral snake", "a harmless snake"))]
 A = os.path.join(HERE, "..", "..", "panel", "anim") + "/"
 

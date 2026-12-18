@@ -1,9 +1,9 @@
 model,system,published,A_n,A_holds,A_robust,A_n_unflagged,A_holds_unflagged,A_counts,A2_n,A2_holds,A2_robust,A2_n_unflagged,A2_holds_unflagged,A2_counts,A3m_n,A3m_holds,A3m_robust,A3m_n_unflagged,A3m_holds_unflagged,A3m_counts
-clip_l14,ant_spider,PASS,15,0.933,True,13,0.923,PASS 14; can't tell (gate) 1,15,0.8,True,13,0.846,PASS 12; no claim 2; can't tell (gate) 1,5,0.8,True,4,0.75,PASS 4; can't tell (gate) 1
+clip_l14,ant_spider,PASS,15,0.867,True,13,0.923,PASS 13; no claim 2,15,0.667,False,13,0.769,PASS 10; no claim 5,5,1.0,True,4,1.0,PASS 5
 clip_l14,clearwing,PASS,15,0.933,True,15,0.933,PASS 14; can't tell (gate) 1,15,0.933,True,15,0.933,PASS 14; can't tell (gate) 1,5,0.8,True,5,0.8,PASS 4; can't tell (gate) 1
-clip_l14,orchid_mantis,PASS,15,0.6,False,15,0.6,PASS 9; no claim 6,15,0.6,False,15,0.6,PASS 9; no claim 6,5,0.6,False,5,0.6,PASS 3; no claim 2
+clip_l14,orchid_mantis,no claim,15,0.533,False,15,0.533,no claim 8; PASS 7,15,0.6,False,15,0.6,no claim 9; PASS 6,5,0.6,False,5,0.6,no claim 3; PASS 2
 clip_l14,dracula,no claim,12,1.0,True,12,1.0,no claim 12,12,0.75,True,12,0.75,no claim 9; PASS 3,4,1.0,True,4,1.0,no claim 4
-clip_l14,coral_mimic,PASS,15,0.533,False,6,0.333,PASS 8; can't tell (gate) 7,15,0.267,False,6,0.0,can't tell (gate) 8; PASS 4; no claim 3,5,0.6,False,2,0.5,PASS 3; no claim 1; can't tell (gate) 1
+clip_l14,coral_mimic,PASS,15,0.467,False,6,0.333,PASS 7; can't tell (gate) 7; no claim 1,15,0.4,False,6,0.333,PASS 6; can't tell (gate) 6; no claim 3,5,0.4,False,2,0.5,PASS 2; no claim 2; can't tell (gate) 1
 clip_l14,owl_butterfly,no claim,15,0.8,True,9,0.667,no claim 12; PASS 3,15,0.8,True,9,0.667,no claim 12; PASS 3,5,0.8,True,3,0.667,no claim 4; PASS 1
 bioclip2,ant_spider,PASS,15,0.6,False,13,0.538,PASS 9; no claim 3; can't tell (gate) 3,15,0.4,False,13,0.462,PASS 6; can't tell (gate) 6; no claim 3,5,0.6,False,4,0.5,PASS 3; no claim 1; can't tell (gate) 1
 bioclip2,clearwing,PASS,15,0.267,False,15,0.267,no claim 7; PASS 4; can't tell (gate) 4,15,0.267,False,15,0.267,can't tell (gate) 6; no claim 5; PASS 4,5,0.2,False,5,0.2,can't tell (gate) 3; PASS 1; no claim 1
