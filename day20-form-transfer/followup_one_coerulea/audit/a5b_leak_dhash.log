@@ -1,0 +1,4 @@
+dhash bits 64
+Flickr pairs dHash<=6: 298, cosine quantiles 5/50/95% [0.553 0.723 1.   ]
+AOS->Flickr top-5 NN dHash Hamming: min over all 8 ; count with any <=10: 4
+1st-2nd NN cosine gap quantiles 50/99/max [0.0029 0.0205 0.0356]

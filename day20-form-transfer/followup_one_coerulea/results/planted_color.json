@@ -1,0 +1,129 @@
+{
+ "mode": "planted_color",
+ "sources": [
+  "Cattleya anceps",
+  "Cattleya gaskelliana",
+  "Cattleya guttata",
+  "Cattleya labiata",
+  "Cattleya lueddemanniana",
+  "Cattleya maxima",
+  "Cattleya mossiae",
+  "Cattleya percivaliana",
+  "Cattleya trianae",
+  "Cattleya walkeriana",
+  "Cattleya warneri",
+  "Cattleya warscewiczii",
+  "Phalaenopsis bellina",
+  "Phalaenopsis violacea"
+ ],
+ "n_train": {
+  "Cattleya anceps": [
+   90,
+   133
+  ],
+  "Cattleya gaskelliana": [
+   64,
+   97
+  ],
+  "Cattleya guttata": [
+   43,
+   24
+  ],
+  "Cattleya labiata": [
+   78,
+   199
+  ],
+  "Cattleya lueddemanniana": [
+   128,
+   105
+  ],
+  "Cattleya maxima": [
+   69,
+   136
+  ],
+  "Cattleya mossiae": [
+   110,
+   164
+  ],
+  "Cattleya percivaliana": [
+   44,
+   170
+  ],
+  "Cattleya trianae": [
+   56,
+   134
+  ],
+  "Cattleya walkeriana": [
+   170,
+   255
+  ],
+  "Cattleya warneri": [
+   46,
+   98
+  ],
+  "Cattleya warscewiczii": [
+   30,
+   56
+  ],
+  "Phalaenopsis bellina": [
+   50,
+   35
+  ],
+  "Phalaenopsis violacea": [
+   142,
+   99
+  ]
+ },
+ "targets": {
+  "Cattleya gaskelliana": {
+   "coerulea": 5,
+   "light": 5
+  },
+  "Cattleya lueddemanniana": {
+   "coerulea": 26,
+   "light": 9
+  },
+  "Cattleya maxima": {
+   "coerulea": 11,
+   "light": 13
+  },
+  "Cattleya mossiae": {
+   "coerulea": 15,
+   "light": 37
+  },
+  "Cattleya walkeriana": {
+   "coerulea": 17,
+   "light": 26
+  },
+  "Cattleya warscewiczii": {
+   "coerulea": 11,
+   "light": 6
+  },
+  "Phalaenopsis bellina": {
+   "coerulea": 14,
+   "light": 5
+  },
+  "Phalaenopsis violacea": {
+   "coerulea": 9,
+   "light": 20
+  }
+ },
+ "result": {
+  "A": {
+   "orchidclip": 0.7429089630560219,
+   "flower_hist": 0.7659722566604614,
+   "blue_violet": 0.9927884340286255,
+   "less_red_magenta": 0.37196898460388184
+  },
+  "A_ci": [
+   0.6597618815835727,
+   0.8219532042050425
+  ],
+  "delta": -0.24987947097260355,
+  "delta_ci": [
+   -0.3324596854226712,
+   -0.16999192576059385
+  ],
+  "verdict": "COLOR BETTER"
+ }
+}

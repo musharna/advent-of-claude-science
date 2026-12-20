@@ -1,0 +1,215 @@
+{
+ "mode": "real",
+ "sources": [
+  "Cattleya anceps",
+  "Cattleya gaskelliana",
+  "Cattleya guttata",
+  "Cattleya labiata",
+  "Cattleya lueddemanniana",
+  "Cattleya maxima",
+  "Cattleya mossiae",
+  "Cattleya percivaliana",
+  "Cattleya trianae",
+  "Cattleya walkeriana",
+  "Cattleya warneri",
+  "Cattleya warscewiczii",
+  "Phalaenopsis bellina",
+  "Phalaenopsis violacea"
+ ],
+ "n_train": {
+  "Cattleya anceps": [
+   90,
+   133
+  ],
+  "Cattleya gaskelliana": [
+   64,
+   97
+  ],
+  "Cattleya guttata": [
+   43,
+   24
+  ],
+  "Cattleya labiata": [
+   78,
+   199
+  ],
+  "Cattleya lueddemanniana": [
+   128,
+   105
+  ],
+  "Cattleya maxima": [
+   69,
+   136
+  ],
+  "Cattleya mossiae": [
+   110,
+   164
+  ],
+  "Cattleya percivaliana": [
+   44,
+   170
+  ],
+  "Cattleya trianae": [
+   56,
+   134
+  ],
+  "Cattleya walkeriana": [
+   170,
+   255
+  ],
+  "Cattleya warneri": [
+   46,
+   98
+  ],
+  "Cattleya warscewiczii": [
+   30,
+   56
+  ],
+  "Phalaenopsis bellina": [
+   50,
+   35
+  ],
+  "Phalaenopsis violacea": [
+   142,
+   99
+  ]
+ },
+ "targets": {
+  "Cattleya gaskelliana": {
+   "coerulea": 5,
+   "light": 5
+  },
+  "Cattleya lueddemanniana": {
+   "coerulea": 26,
+   "light": 9
+  },
+  "Cattleya maxima": {
+   "coerulea": 11,
+   "light": 13
+  },
+  "Cattleya mossiae": {
+   "coerulea": 15,
+   "light": 37
+  },
+  "Cattleya walkeriana": {
+   "coerulea": 17,
+   "light": 26
+  },
+  "Cattleya warscewiczii": {
+   "coerulea": 11,
+   "light": 6
+  },
+  "Phalaenopsis bellina": {
+   "coerulea": 14,
+   "light": 5
+  },
+  "Phalaenopsis violacea": {
+   "coerulea": 9,
+   "light": 20
+  }
+ },
+ "result": {
+  "A": {
+   "orchidclip": 0.9747184916302563,
+   "flower_hist": 0.8735177516937256,
+   "blue_violet": 0.7520915269851685,
+   "less_red_magenta": 0.2405339479446411
+  },
+  "A_ci": [
+   0.951936192285457,
+   0.9901355196208137
+  ],
+  "delta": 0.10120073993653067,
+  "delta_ci": [
+   0.039109047626284206,
+   0.16516161214221614
+  ],
+  "verdict": "BEYOND COLOR"
+ },
+ "per_species": {
+  "Cattleya gaskelliana": {
+   "orchidclip": 1.0,
+   "flower_hist": 1.0,
+   "blue_violet": 0.5799999833106995,
+   "less_red_magenta": 0.14000000059604645,
+   "orchidclip_own": 1.0
+  },
+  "Cattleya lueddemanniana": {
+   "orchidclip": 1.0,
+   "flower_hist": 0.8846153616905212,
+   "blue_violet": 0.7692307829856873,
+   "less_red_magenta": 0.19871795177459717,
+   "orchidclip_own": 1.0
+  },
+  "Cattleya maxima": {
+   "orchidclip": 1.0,
+   "flower_hist": 0.9230769276618958,
+   "blue_violet": 0.8846153616905212,
+   "less_red_magenta": 0.24125874042510986,
+   "orchidclip_own": 1.0
+  },
+  "Cattleya mossiae": {
+   "orchidclip": 0.8522522522522522,
+   "flower_hist": 0.8306306600570679,
+   "blue_violet": 0.7720720767974854,
+   "less_red_magenta": 0.3315315246582031,
+   "orchidclip_own": 1.0
+  },
+  "Cattleya walkeriana": {
+   "orchidclip": 0.9909502262443439,
+   "flower_hist": 0.9524886608123779,
+   "blue_violet": 0.6606335043907166,
+   "less_red_magenta": 0.3031674325466156,
+   "orchidclip_own": 1.0
+  },
+  "Cattleya warscewiczii": {
+   "orchidclip": 0.9545454545454546,
+   "flower_hist": 0.6060606241226196,
+   "blue_violet": 0.5378788113594055,
+   "less_red_magenta": 0.6818181872367859,
+   "orchidclip_own": 1.0
+  },
+  "Phalaenopsis bellina": {
+   "orchidclip": 1.0,
+   "flower_hist": 0.8857142925262451,
+   "blue_violet": 0.8928571343421936,
+   "less_red_magenta": 0.0,
+   "orchidclip_own": 1.0
+  },
+  "Phalaenopsis violacea": {
+   "orchidclip": 1.0,
+   "flower_hist": 0.9055555462837219,
+   "blue_violet": 0.9194444417953491,
+   "less_red_magenta": 0.02777777798473835,
+   "orchidclip_own": 1.0
+  }
+ },
+ "own_vs_shared": {
+  "targets": [
+   "Cattleya gaskelliana",
+   "Cattleya lueddemanniana",
+   "Cattleya maxima",
+   "Cattleya mossiae",
+   "Cattleya walkeriana",
+   "Cattleya warscewiczii",
+   "Phalaenopsis bellina",
+   "Phalaenopsis violacea"
+  ],
+  "orchidclip": 0.9747184916302563,
+  "orchidclip_own": 1.0
+ },
+ "type": {
+  "white_median": {
+   "Cattleya gaskelliana": 0.6588159203529358,
+   "Cattleya lueddemanniana": 0.5768073797225952,
+   "Cattleya maxima": 0.4262661933898926,
+   "Cattleya mossiae": 0.5618703961372375,
+   "Cattleya walkeriana": 0.5045058131217957,
+   "Cattleya warscewiczii": 0.6158139705657959,
+   "Phalaenopsis bellina": 0.1990291327238083,
+   "Phalaenopsis violacea": 0.23625540733337402
+  },
+  "pale": 0.966291322173675,
+  "hue": 1.0
+ }
+}

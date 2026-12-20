@@ -1,0 +1,26 @@
+Does metadata/style alone separate coerulea from light? (mean within-species AUC, either direction is a confound)
+  year         0.593  per-species 0.84 0.57 0.77 0.48 0.58 0.53 0.34 0.63
+  n_photos     0.579  per-species 0.60 0.54 0.71 0.49 0.66 0.62 0.51 0.50
+  n_awards     0.495  per-species 0.50 0.54 0.55 0.47 0.50 0.50 0.50 0.40
+  w            0.542  per-species 0.78 0.54 0.58 0.47 0.62 0.41 0.23 0.70
+  aspect       0.493  per-species 0.68 0.69 0.21 0.51 0.52 0.43 0.28 0.62
+  border_v     0.480  per-species 0.28 0.53 0.48 0.63 0.65 0.32 0.46 0.49
+  border_s     0.553  per-species 0.56 0.75 0.55 0.72 0.63 0.18 0.43 0.60
+  border_dark  0.498  per-species 0.56 0.50 0.54 0.35 0.38 0.68 0.47 0.50
+Country / award type / year by class:
+  country coer: [('US', 63), ('ZZZ', 20), ('CR', 10), ('VE', 4), ('CA', 3), ('BR', 2)]
+  country light: [('US', 69), ('CR', 27), ('ZZZ', 14), ('VE', 7), ('CO', 1), ('CA', 1)]
+  award coer: [('AM', 52), ('HCC', 25), ('BM', 12), ('CCM', 5), ('SM', 5), ('FCC', 3)]
+  award light: [('AM', 61), ('HCC', 37), ('CCM', 7), ('BM', 6), ('AQ', 3), ('SBM', 3)]
+OrchidCLIP score within strata:
+  US only                    n=132 mean A 0.947  1.00 1.00 1.00 0.68 0.99 0.90 1.00 1.00
+  year>=2015                 n= 94 mean A 0.963  nan 1.00 1.00 0.80 0.99 0.95 1.00 1.00
+  year<2015                  n=135 mean A 0.989  1.00 1.00 1.00 0.91 1.00 1.00 1.00 1.00
+  dark border (border_v<.3)  n=216 mean A 0.977  1.00 1.00 1.00 0.86 1.00 0.95 1.00 1.00
+  light border (>=.3)        n= 13 mean A 1.000  nan nan nan nan nan nan 1.00 nan
+  1 photo/plant              n=176 mean A 0.975  1.00 1.00 1.00 0.85 1.00 0.95 1.00 1.00
+  within species x class Spearman(score, border_v) median -0.08
+  within species x class Spearman(score, border_s) median +0.05
+  within species x class Spearman(score, year) median +0.06
+  within species x class Spearman(score, w) median +0.12
+cultivar keys mapping to >1 plant: {('Cattleya lueddemanniana', ''): ['Cattleya lueddemanniana|award106419', 'Cattleya lueddemanniana|1830'], ('Phalaenopsis bellina', 'hf'): ['Phalaenopsis bellina|hf2141023', 'Phalaenopsis bellina|hf21416', 'Phalaenopsis bellina|hf21422']}

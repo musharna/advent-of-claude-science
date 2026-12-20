@@ -299,7 +299,7 @@ def s5(c, t):
         sans(c, "OrchidCLIP arrow", 98, ly, 26, MINT)
     with fade(T(t, 3.0)):
         c.drawCircle(372, ly - 9, 9, paint(TAN))
-        sans(c, "the flower’s colors alone", 392, ly, 26, TAN)
+        sans(c, "flower pixel colors", 392, ly, 26, TAN)
     with fade(T(t, 4.4)):
         c.drawLine(76, ly + 22, 76, ly + 58, paint(CREAM, 0.9, 3))
         sans(c, "bar: what shuffled labels reach (top 5%)", 98, ly + 50, 26, CREAM)
@@ -314,12 +314,15 @@ def s6(c, t):
     with fade(T(t, 0.15)):
         title(c, "Three color forms carry over.", 380, 60)
     with fade(T(t, 0.7)):
-        sans(c, "Coerulea (blue) gains the most over", 60, 470, 34)
-        sans(c, "the flower’s colors alone; alba (white) a little.", 60, 515, 34)
+        sans(c, "Coerulea (blue) beats flower pixel colors most;", 60, 470, 34)
+        sans(c, "alba (white) a little; rubra (red) not clearly.", 60, 515, 34)
     with fade(T(t, 2.6)):
-        sans(c, "Rubra (red): no clear gain over color.", 60, 605, 34)
+        sans(c, "Follow-up, blue vs white or pale lips on judged", 60, 605, 34)
+        sans(c, "award plants: in grayscale the model falls to", 60, 650, 34)
+        sans(c, "or below color-only models.", 60, 695, 34)
+        sans(c, "For blue, it reads color better; not more than color.", 60, 755, 30, CREAM, tf=SANS_SB)
     with fade(T(t, 4.4)):
-        sans(c, "Semi-alba, suave, vinicolor: unclear or no.", 60, 740, 30, DIMT)
+        sans(c, "Semi-alba, suave, vinicolor: unclear or no.", 60, 845, 30, DIMT)
 
 
 def morph_row(c, t, form, y, t0):

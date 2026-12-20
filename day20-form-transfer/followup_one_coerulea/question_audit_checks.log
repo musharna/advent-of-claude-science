@@ -1,0 +1,139 @@
+coerulea species (>=30 embedded): 18 [np.str_('Cattleya anceps'), np.str_('Cattleya gaskelliana'), np.str_('Cattleya guttata'), np.str_('Cattleya labiata'), np.str_('Cattleya lobata'), np.str_('Cattleya lueddemanniana'), np.str_('Cattleya maxima'), np.str_('Cattleya mossiae'), np.str_('Cattleya percivaliana'), np.str_('Cattleya schilleriana'), np.str_('Cattleya sincorana'), np.str_('Cattleya trianae'), np.str_('Cattleya walkeriana'), np.str_('Cattleya warneri'), np.str_('Cattleya warscewiczii'), np.str_('Phalaenopsis bellina'), np.str_('Phalaenopsis pulcherrima'), np.str_('Phalaenopsis violacea')]
+
+1. flower-pixel scalars, median per class; hue = atan2(Ssin,Scos) deg
+species                    cls   n  hue   S    V   white bluev redmag | AUC(coer vs plain) by -redmag, +bluev, -S
+Cattleya anceps            plain 200  299 0.35 0.70 0.09 0.05  0.31 
+Cattleya anceps            coeru 111   39 0.15 0.66 0.62 0.02  0.07 | 0.80 0.39 0.84
+Cattleya anceps            semia  73   53 0.13 0.66 0.66 0.00  0.01 
+Cattleya anceps            alba   87   54 0.13 0.70 0.68 0.00  0.00 
+Cattleya gaskelliana       plain 200  291 0.29 0.70 0.16 0.04  0.21 
+Cattleya gaskelliana       coeru  96   44 0.14 0.69 0.66 0.01  0.02 | 0.79 0.44 0.83
+Cattleya gaskelliana       semia  32   48 0.16 0.71 0.70 0.00  0.03 
+Cattleya gaskelliana       alba   91   54 0.15 0.72 0.70 0.00  0.00 
+Cattleya guttata           plain 200   39 0.47 0.58 0.09 0.00  0.18 
+Cattleya guttata           coeru  55   43 0.47 0.56 0.10 0.02  0.07 | 0.71 0.60 0.47
+Cattleya guttata           alba   16   59 0.39 0.65 0.23 0.00  0.00 
+Cattleya labiata           plain 200  303 0.39 0.69 0.04 0.01  0.55 
+Cattleya labiata           coeru 111  287 0.15 0.67 0.54 0.01  0.05 | 0.77 0.51 0.81
+Cattleya labiata           semia 178   48 0.15 0.70 0.68 0.00  0.08 
+Cattleya labiata           alba  101   53 0.10 0.72 0.75 0.00  0.00 
+Cattleya lobata            plain 200  298 0.37 0.68 0.06 0.04  0.32 
+Cattleya lobata            coeru  44  299 0.30 0.69 0.09 0.28  0.33 | 0.49 0.69 0.59
+Cattleya lobata            semia  12  310 0.11 0.72 0.75 0.01  0.12 
+Cattleya lobata            alba  102   58 0.10 0.70 0.73 0.00  0.00 
+Cattleya lueddemanniana    plain 200  304 0.41 0.71 0.02 0.01  0.69 
+Cattleya lueddemanniana    coeru 167  269 0.14 0.67 0.58 0.01  0.07 | 0.84 0.47 0.87
+Cattleya lueddemanniana    semia  94  230 0.15 0.69 0.66 0.00  0.08 
+Cattleya lueddemanniana    alba   72   62 0.10 0.71 0.71 0.00  0.00 
+Cattleya maxima            plain 200  302 0.38 0.66 0.06 0.03  0.54 
+Cattleya maxima            coeru  86  193 0.15 0.64 0.43 0.02  0.02 | 0.91 0.45 0.91
+Cattleya maxima            semia  88  253 0.15 0.70 0.57 0.00  0.11 
+Cattleya maxima            alba   78   55 0.12 0.71 0.68 0.00  0.00 
+Cattleya mossiae           plain 200  306 0.32 0.70 0.09 0.03  0.28 
+Cattleya mossiae           coeru 137   43 0.18 0.70 0.56 0.01  0.05 | 0.78 0.41 0.74
+Cattleya mossiae           semia 130   41 0.15 0.71 0.70 0.00  0.05 
+Cattleya mossiae           alba  109   52 0.14 0.70 0.68 0.00  0.00 
+Cattleya percivaliana      plain 200  303 0.38 0.71 0.01 0.09  0.39 
+Cattleya percivaliana      coeru  59   35 0.20 0.69 0.59 0.00  0.03 | 0.85 0.33 0.79
+Cattleya percivaliana      semia 103   41 0.16 0.71 0.64 0.00  0.05 
+Cattleya percivaliana      alba  125   43 0.19 0.70 0.63 0.00  0.00 
+Cattleya schilleriana      plain 200  324 0.47 0.55 0.06 0.00  0.60 
+Cattleya schilleriana      coeru  83   42 0.48 0.53 0.12 0.03  0.06 | 0.94 0.63 0.52
+Cattleya schilleriana      alba   10   57 0.36 0.64 0.38 0.00  0.00 
+Cattleya sincorana         plain 200  303 0.47 0.71 0.03 0.01  0.72 
+Cattleya sincorana         coeru  71  254 0.15 0.71 0.61 0.03  0.05 | 0.87 0.52 0.91
+Cattleya trianae           plain 200  299 0.29 0.71 0.12 0.01  0.25 
+Cattleya trianae           coeru  99   66 0.14 0.68 0.65 0.00  0.06 | 0.79 0.39 0.80
+Cattleya trianae           semia 106   59 0.18 0.69 0.64 0.00  0.07 
+Cattleya trianae           alba  101   54 0.13 0.71 0.70 0.00  0.00 
+Cattleya walkeriana        plain 200  292 0.41 0.71 0.03 0.02  0.41 
+Cattleya walkeriana        coeru 210  256 0.15 0.67 0.50 0.03  0.03 | 0.80 0.52 0.89
+Cattleya walkeriana        semia 224   56 0.12 0.70 0.71 0.00  0.06 
+Cattleya walkeriana        alba  121   52 0.10 0.69 0.72 0.00  0.00 
+Cattleya warneri           plain 194  299 0.36 0.69 0.05 0.03  0.48 
+Cattleya warneri           coeru  66  279 0.16 0.68 0.57 0.04  0.04 | 0.81 0.52 0.82
+Cattleya warneri           semia  51   47 0.14 0.73 0.69 0.00  0.03 
+Cattleya warneri           alba   88   52 0.11 0.73 0.72 0.00  0.00 
+Cattleya warscewiczii      plain 200  305 0.35 0.69 0.08 0.05  0.41 
+Cattleya warscewiczii      coeru  37  314 0.17 0.66 0.62 0.01  0.12 | 0.78 0.39 0.90
+Cattleya warscewiczii      semia  58  178 0.21 0.72 0.67 0.00  0.14 
+Cattleya warscewiczii      alba   16   49 0.11 0.72 0.72 0.00  0.00 
+Phalaenopsis bellina       plain 200  315 0.40 0.68 0.17 0.00  0.39 
+Phalaenopsis bellina       coeru  69  304 0.37 0.61 0.20 0.11  0.31 | 0.63 0.71 0.57
+Phalaenopsis bellina       alba   45   55 0.21 0.69 0.35 0.00  0.00 
+Phalaenopsis pulcherrima   plain 151  289 0.30 0.68 0.11 0.02  0.25 
+Phalaenopsis pulcherrima   coeru  31  298 0.34 0.59 0.09 0.22  0.29 | 0.46 0.77 0.46
+Phalaenopsis pulcherrima   alba   31   44 0.18 0.68 0.56 0.00  0.00 
+Phalaenopsis violacea      plain 200  307 0.42 0.66 0.08 0.00  0.48 
+Phalaenopsis violacea      coeru 188  272 0.23 0.62 0.24 0.08  0.13 | 0.75 0.67 0.74
+Phalaenopsis violacea      alba  115   53 0.21 0.68 0.31 0.00  0.00 
+mean over 18 species: AUC -redmag 0.765, +blueviolet 0.523, -S 0.748
+species where blue-violet fraction AUC > .60: 5 / 18
+
+2. cosine between directions (mean over ordered pairs s!=t)
+coer-coer 0.413 (n=306); coer-alba(other sp) 0.168 (n=289); coer-semialba(other sp) 0.266 (n=204); alba-alba 0.667 (n=272); coer-alba same sp 0.224 (n=17)
+
+3. cross-species transfer, target = coerulea vs plain of t; mean A over ordered pairs
+coerulea                                      mean 0.838  n_pairs 306  frac>.5 0.98
+alba                                          mean 0.719  n_pairs 289  frac>.5 0.90
+semialba                                      mean 0.720  n_pairs 204  frac>.5 0.89
+coerulea_exclsrcowners                        mean 0.828  n_pairs 303  frac>.5 0.96
+fair_coer_vs_semialba+alba                    mean 0.606  n_pairs 306  frac>.5 0.68
+alba_dir_on_coer_vs_semialba+alba             mean 0.186  n_pairs 289  frac>.5 0.06
+alba_dir_on_coer_vs_plain__pairs_with_alba    mean 0.719  n_pairs 289  frac>.5 0.90
+coer_dir_on_coer_vs_plain__pairs_with_alba    mean 0.835  n_pairs 289  frac>.5 0.98
+coer_perp_alba_on_coer_vs_plain               mean 0.845  n_pairs 289  frac>.5 1.00
+coer_perp_alba_on_coer_vs_light               mean 0.767  n_pairs 289  frac>.5 0.92
+scalar on coer vs semialba+alba: -redmag 0.242, +blueviolet 0.777 (species with light forms: 18)
+
+4. photographer overlap
+coerulea photos (18 sp): 1720, owners 286; photos by owners with coerulea in >=2 species: 1339 (78%); owners with >=2 sp: 108; max sp per owner 16
+  owner 95453157@N02: coerulea in 16 species, 68 photos
+  owner 60972191@N00: coerulea in 14 species, 117 photos
+  owner 128515359@N08: coerulea in 13 species, 44 photos
+  owner 54364143@N07: coerulea in 11 species, 78 photos
+  owner 54514129@N08: coerulea in 11 species, 94 photos
+plain photos (18 sp): 3545; by owners with plain in >=2 of the 18 sp: 76%
+mean share of target coerulea photos whose owner also posted coerulea in source: 0.322; pairs with share >.25: 191/306
+
+5. tiers / confounds
+  cross-genus        n_pairs 118 mean A 0.810
+  Catt-Catt other    n_pairs 126 mean A 0.839
+  labiata-labiata    n_pairs  56 mean A 0.890
+  Phal-Phal          n_pairs   6 mean A 0.865
+  species per group: Counter({'labiata': 8, 'Catt': 6, 'Phal': 3, 'Laelia': 1})
+  spearman incoming-A vs plain blue-violet frac: +0.01; outgoing-A vs it: -0.10
+  spearman incoming-A vs n coerulea photos: +0.38; outgoing-A vs it: +0.20
+  spearman incoming-A vs n coerulea owners: +0.43; outgoing-A vs it: +0.22
+  Phalaenopsis pulcherrima   in 0.709 out 0.673 plain-bluev 0.02 n 31 owners 11
+  Cattleya lobata            in 0.752 out 0.625 plain-bluev 0.04 n 44 owners 15
+  Cattleya warscewiczii      in 0.781 out 0.886 plain-bluev 0.05 n 37 owners 11
+  Cattleya guttata           in 0.785 out 0.852 plain-bluev 0.00 n 55 owners 21
+  Cattleya trianae           in 0.786 out 0.853 plain-bluev 0.01 n 99 owners 23
+  Phalaenopsis violacea      in 0.814 out 0.867 plain-bluev 0.00 n 188 owners 61
+  Cattleya mossiae           in 0.816 out 0.849 plain-bluev 0.03 n 137 owners 43
+  Cattleya maxima            in 0.824 out 0.814 plain-bluev 0.03 n 86 owners 28
+  Phalaenopsis bellina       in 0.848 out 0.847 plain-bluev 0.00 n 69 owners 30
+  Cattleya lueddemanniana    in 0.849 out 0.839 plain-bluev 0.01 n 167 owners 56
+  Cattleya gaskelliana       in 0.860 out 0.876 plain-bluev 0.04 n 96 owners 27
+  Cattleya warneri           in 0.876 out 0.900 plain-bluev 0.03 n 66 owners 27
+  Cattleya labiata           in 0.877 out 0.895 plain-bluev 0.01 n 111 owners 38
+  Cattleya walkeriana        in 0.879 out 0.874 plain-bluev 0.02 n 210 owners 70
+  Cattleya percivaliana      in 0.880 out 0.811 plain-bluev 0.09 n 59 owners 17
+  Cattleya anceps            in 0.890 out 0.854 plain-bluev 0.05 n 111 owners 45
+  Cattleya sincorana         in 0.920 out 0.883 plain-bluev 0.01 n 71 owners 35
+  Cattleya schilleriana      in 0.931 out 0.879 plain-bluev 0.00 n 83 owners 22
+
+6. near-duplicates within species (cos > .95), pairs per photo
+  coerulea: 981 pairs over 1720 photos
+  plain: 1323 pairs over 3545 photos
+
+7. phenotype type vs tier
+  pale-type: 12 hue-type: [np.str_('Cattleya guttata'), np.str_('Cattleya lobata'), np.str_('Cattleya schilleriana'), np.str_('Phalaenopsis bellina'), np.str_('Phalaenopsis pulcherrima'), np.str_('Phalaenopsis violacea')]
+  pale->pale                     n_pairs 132 mean A 0.898
+  pale->pale, not both labiata   n_pairs  76 mean A 0.904
+  mixed                          n_pairs 144 mean A 0.782
+  pale->pale, both labiata       n_pairs  56 mean A 0.890
+  hue->hue                       n_pairs  30 mean A 0.838
+  labiata-labiata minus other pairs, all 18 (8 labiata of 18): +0.065, species-permutation p = 0.074
+  labiata-labiata minus other pairs, pale-type only (8 labiata of 12): -0.013, species-permutation p = 0.801
