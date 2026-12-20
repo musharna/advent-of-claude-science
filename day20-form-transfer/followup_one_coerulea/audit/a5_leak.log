@@ -1,0 +1,17 @@
+norms [0.99999996 1.         1.        ] [1.00000003 1.00000002 1.        ]
+AOS test photos: 336  max cos to any Flickr photo: quantiles [0.941 0.955 0.964 0.965]
+  >0.9: 306 photos
+  >0.93: 226 photos
+  >0.95: 82 photos
+  0.965 AOS ../color-forms/aos/103887_1 Cattleya walkeriana semialba -> Flickr transfer/27109680341 Cattleya walkeriana plain owner 95662634@N03
+  0.965 AOS ../color-forms/aos/89696_1 Phalaenopsis bellina coerulea -> Flickr transfer/30152031643 Phalaenopsis bellina coerulea owner 128006215@N02
+  0.965 AOS ../color-forms/aos/117157_1 Cattleya mossiae semialba -> Flickr transfer/47632533902 Cattleya mossiae semialba owner 33326918@N07
+  0.964 AOS ../color-forms/aos/81835_1 Phalaenopsis bellina coerulea -> Flickr transfer/53930918011 Phalaenopsis bellina coerulea owner 141769499@N07
+  0.964 AOS ../color-forms/aos/117157_2 Cattleya mossiae semialba -> Flickr transfer/47632533902 Cattleya mossiae semialba owner 33326918@N07
+  0.963 AOS ../color-forms/aos/85517_1 Cattleya warscewiczii semialba -> Flickr transfer/9294824430 Cattleya warscewiczii plain owner 98756635@N04
+  0.962 AOS ../color-forms/aos/79774_1 Phalaenopsis bellina coerulea -> Flickr transfer/50444764428 Phalaenopsis bellina coerulea owner 23629727@N02
+  0.962 AOS ../color-forms/aos/81788_1 Phalaenopsis bellina coerulea -> Flickr transfer/50150595937 Phalaenopsis bellina plain owner 23374899@N03
+max cos to w_t training photos: quantiles [0.917 0.944 0.952 0.96 ]  >0.9: 220
+max cos to same-species Flickr photos: quantiles [0.939 0.954 0.964 0.965]  >0.9: 303
+drop plants with a photo >.90 to Flickr (306 photos): mean A 1.000 [nan nan nan nan  1. nan  1.  1.]
+Flickr walkeriana NN cosine across photographers, median 0.936

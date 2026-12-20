@@ -22,6 +22,7 @@ other species whose posters named the same form. Colors alone and shuffled label
 | `results/harness_{planted,null}.json` | The scorer on a planted answer and on labels shuffled within species |
 | `nearest_form_posthoc.py` → `results/nearest_form_posthoc.json` | Which direction each form photo moves along most (exploratory) |
 | `RESULTS_transfer.md` | Results tables |
+| `followup_one_coerulea/` | Follow-up test (below): prereg, scorer, harness and real results, question audit, result audit |
 | `audit/` | Checks run after the results: flower-color control (`fg_extract.py`, `audit.py` → `audit_results.json`), photographer overlap and centering (`audit2.py`, `axis_mean.py`, `sens.py`, `checks.py`) |
 | `fig/photo_scores.py` → `photo_scores.csv`, `photo_scores_purpurata.csv` | Per-photo score on each direction; posters named only for openly licensed photos |
 | `fig/video/` | `day20.py` + `data.py` + `style.py` → `day20.mp4`; `REPLY=1` → `reply_s7/s8/s9.png` (skia-python, ffmpeg) |
@@ -59,10 +60,29 @@ morphs: diffusers 0.30.3, torch 2.11.0.
 | suave | 6 | .596 | .507-.642 | .777 | .591 | .854 | | unclear |
 | vinicolor | 3 | .507 | .446-.586 | .644 | .505 | .521 | | does not |
 
-All three carry over. Over flower color alone, coerulea gains the most, alba a little, and rubra's gain is within
-noise (its CI crosses 0). Petal
-forms (flammea, striata) have no verdict: on the planted answer every shuffled petal direction also scored A = 1.0,
-so the test cannot pass them (`harness_planted.json`).
+All three carry over. Over the flower-pixel color features, coerulea gains the most, alba a little, and rubra's gain
+is within noise (its CI crosses 0). The follow-up below suggests that, for coerulea, this is better color reading. Petal forms
+(flammea, striata) have no verdict: on the planted answer every shuffled petal direction also scored A = 1.0, so the
+test cannot pass them (`harness_planted.json`).
+
+## Follow-up: one coerulea or many? (`followup_one_coerulea/`)
+
+Coerulea vs the same species' alba and semialba, the contrast that separates blue from pale. Directions learned on
+Flickr photos of 14 species; each target scored only with the other species' directions; tested once on Day 19's
+held-out AOS award plants (8 species, 108 coerulea, 121 alba/semialba). Preregistered (`PREREG.md`, hashes in
+`PREREG.sha256`); harness in `results/`.
+
+| Input | All 8 species | vs alba (7) | vs semialba (3) |
+|---|---|---|---|
+| OrchidCLIP direction | .975 | 1.000 | .922 |
+| Same, photos in grayscale | .822 | .904 | .717 |
+| Best color model (trained on Flickr; fit on AOS) | .886-.900; .919 | .920; .943 | .906 |
+
+One coerulea direction works across species, including *Cattleya* to *Phalaenopsis*. The preregistered verdict is
+BEYOND COLOR (+.101 [.039, .165] over the prereg color bar), but the post-hoc audit (`audit/findings.md`) weakens it:
+the gain is against alba only, and in grayscale the direction falls to or below color-only models. Stock BioCLIP 2
+scores .976, so this is not specific to OrchidCLIP. It reads color better than the pixel
+features; it does not see something beyond color.
 
 ## Known issues
 

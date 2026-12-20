@@ -1,0 +1,37 @@
+# Prior art: "one coerulea or many?" (checked 2026-12-18)
+
+Every DOI below was resolved live this session (OpenAlex get_work / batch_resolve); the one-line claims come from abstracts or full text read this session. Nothing supersedes the already-known set. Cohen, Fetaya & Rosenfeld 2026 (10.3390/ai7040132) is the journal version of arXiv 2511.19200, so treat the two as one paper.
+
+## A. Cross-taxon transfer of trait directions vs phylogeny
+
+No paper found that learns a within-species morph or trait contrast in each of several taxa, tests every direction on every other taxon, and regresses transfer on phylogenetic distance (checked: OpenAlex 4 queries on phylogenetic signal in embeddings, plumage/dichromatism, Heliconius, Cattleya color; WebSearch 6 queries on transfer vs phylogenetic distance, shared trait/morph directions, BioCLIP follow-ups, cross-class attribute vectors). The closest work asks whether embedding *distances between taxa* carry phylogenetic signal. That is a different question from whether a *within-taxon contrast* transfers.
+- Hoyal Cuthill et al. 2019, 10.1126/sciadv.aaw4967. Triplet-net embeddings of 38 Heliconius subspecies: co-mimics from different species converge, and phenotypic trees carry phylogenetic signal. Mimicry is a known confound: convergence beats phylogeny.
+- Lawrence et al. 2026 (bioRxiv preprint), 10.64898/2026.03.02.709095. 56 Heliconius subspecies, embeddings plus predator-vision models; similarity is "weakly structured by phylogeny". Possible advergence. Read at abstract level only.
+- Hoyal Cuthill et al. 2024, 10.1038/s42003-024-06376-2. Birdwing butterflies, more than 16k images. Embedding distances reconstruct phenotypic evolution, and male vs female disparity differs. This is the nearest analog of a sex contrast compared across species, but it compares disparity, not direction transfer.
+- Elhamod et al. 2023 KDD (Phylo-NN), 10.1145/3580305.3599808. Fish images encoded into codes tied to tree nodes. The tree is used as supervision, not as a test of transfer.
+- Hunt et al. 2025, 10.1093/sysbio/syae072. Traits from deep learning carry phylogenetic signal but underperform molecular data when used alone.
+- Sawmya et al. 2025 (arXiv), 10.48550/arxiv.2503.06196. Connectomics segmentation transfer across organisms is predicted by MMD between image distributions. This is the only "transfer tracks relatedness" result found, but it concerns whole-model transfer, not a trait direction.
+- Fircă et al. 2025 (arXiv), 10.48550/arxiv.2509.06998. Attribute prediction breaks down as categories become less related. It is generic ML with no phylogeny.
+- Gu et al. 2025 (BioCLIP 2), 10.52202/085713-3436. This is the NeurIPS version of the already-known arXiv paper. Nothing newer found.
+
+## B. Biology: is one coerulea expected?
+
+No primary study of coerulea pigment chemistry or genetics was found for any Cattleya, Laelia or Phalaenopsis species (checked: OpenAlex "coerulea orchid", "Cattleya anthocyanin", "alba orchid mutation"; WebSearch on Cattleya/walkeriana/P. violacea coerulea and Tatsuzawa Laeliinae pigments). Grower claims that coerulea is recessive come only from forums (unverified). What the literature does show:
+- Liang et al. 2020, 10.1186/s12870-020-02402-7. Violet-blue Phalaenopsis has **no delphinidin**. The bluer color comes from cyanidin plus higher vacuolar pH and more Al/Ca/Fe ions. The native F3'5'H is nonfunctional. So "blue" in Phalaenopsis comes from shifting the cyanidin color, not from a pathway branch.
+- Li et al. 2020, 10.1038/s42003-020-0821-8. In the Cattleya-alliance hybrid Rlc. 'KOVA', only cyanidin-based anthocyanins were found in any segment.
+- Matsui & Nakamura 1988, 10.2503/jjshs.57.222. Pigment layer distribution in 68 Laeliinae species. Most purple Cattleya flowers carry anthocyanin in parenchyma. No pigment-type analysis of the forms.
+- John et al. 2026 (bioRxiv), 10.64898/2026.10.20.760294. True blue (delphinidin) in Caladeniinae evolved repeatedly through a **duplicated CYP75B plus a D-type DFR**, not through F3'5'H. Blue orchids reached blue by a lineage-specific route.
+- White (alba) has different molecular causes in each orchid studied: a DFR insertion in Arundina (Li et al. 2025, 10.3390/plants14111680); ANS expression differences in Gymnadenia rhellicani (Kellenberger et al. 2019, 10.1038/s41467-018-07936-x); R2R3-MYBs (PeMYB2/11/12) controlling where pigment forms in Phalaenopsis (Hsu et al. 2015, 10.1104/pp.114.254599).
+- Picolo et al. 2016, 10.5897/ajb2016.15586. In C. walkeriana, coerulea clones group together by RAPD markers, so the stock is inbred. Coerulea-vs-type is therefore partly confounded with clonal lineage in photos.
+
+Implication: biology predicts **convergent phenotype, divergent genes**. Alba should transfer trivially, because losing pigment at any pathway step produces the same white. Coerulea is likely cyanidin with a shifted pH, copigment or metal environment in Cattleya and Phalaenopsis. That is plausibly similar in pixels, but nothing shows one genetic cause. A positive transfer result supports a shared *visual* form, not a shared mutation. Write it up that way.
+
+## C. Phylogeny usable for the distance test
+
+- van den Berg et al. 2009, 10.1093/aob/mcp101 (ITS + trnL-F + matK). Its appendix has 23 Cattleya species: walkeriana, labiata, lueddemanniana, purpurata, intermedia, forbesii, dowiana, maxima, aclandiae, violacea and others. Laelia anceps is also included. **Absent:** mossiae, trianae, gaskelliana, percivaliana, warneri, jenmanii, warscewiczii, mendelii, schroederae, loddigesii, lobata, nobilior. ITS and plastid trees conflict (maxima, lueddemanniana). No TreeBASE ID appeared in the first 100k characters of the PMC text.
+- van den Berg 2014, 10.11646/phytotaxa.186.2.2. Classification of all 114 Cattleya species into subgenus, section and series, built from the conflicting trees. **This is the only source covering every proposed Cattleya tip**, giving an ordinal (rank-based) distance.
+- Open Tree of Life (live API, synth 16.1). 26 tips checked: 24 Cattleya, L. anceps and P. violacea. Only 10 are placed by a phylogeny (9 Cattleya plus L. anceps), all through Zanne et al. 2014 (10.1038/nature12872), a GenBank megatree. C. labiata is also placed by Zuntini et al. 2024 (10.1038/s41586-024-07324-0). Every other tip, including the whole labiata group and P. violacea, sits in a taxonomy-only polytomy.
+- GenBank (live esearch): at least 1 ITS record for each of the 29 names checked, a subset of queries.txt. Most species have 1 ITS and at most 1 matK. **No plastome exists for any target species**; Cattleya has 2 total (C. liliputana, C. crispata; control: P. equestris = 2). Single ITS reads cannot resolve the labiata group.
+- Pérez-Escobar et al. 2024, 10.1111/nph.19580 (1,921 orchid species). Its Cattleya tip coverage and tree file location were NOT checked: Wiley returned 403 and no data DOI was found.
+
+Design consequence: Phalaenopsis is in Vandeae, a different tribe from Laeliinae, so distances form roughly 3 tiers (within a Cattleya section, Cattleya vs Laelia, Laeliinae vs Phalaenopsis). The labiata-group species (trianae, mossiae, gaskelliana, percivaliana, warneri, jenmanii, ...) are unresolved among themselves. A continuous distance-decay regression would be underpowered and would rest on ties. Use the 2014 rank tiers as the distance, and pre-register a tier contrast rather than a slope.

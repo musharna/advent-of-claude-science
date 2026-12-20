@@ -1,0 +1,3 @@
+bioclip2   dir_all 0.976  dir_alba 0.998  dir_semi 0.932  lr_all 0.993  lr_alba 0.988  lr_semi 0.992
+hsv_global dir_all 0.861  dir_alba 0.922  dir_semi 0.768  lr_all 0.900  lr_alba 0.918  lr_semi 0.891
+hsv_grid   dir_all 0.858  dir_alba 0.912  dir_semi 0.773  lr_all 0.871  lr_alba 0.907  lr_semi 0.817

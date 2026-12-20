@@ -1,0 +1,7 @@
+545c4a2be6801a44ec2bc94d07134fd0b798cba3d406bec9715614d151ef3a2e  PREREG.md
+46b8ead90189a8bdcf875b318789fb25c746e80ff5c9ac9981a79d63ec95f595  score_one_coerulea.py
+8f9b426f0ae1e9364e1691e30c787bea28cf0e220713ff3dee87e33962e12121  fg_aos.py
+18ab82e57670bd47b45cd15be51933a845433419386a09c49a41a2e0c7340d2c  fg_aos.npz
+57018451b8b3fef06dccf8ee7522a0409e1a81c2655a964095f574edd9d0b8aa  ../data/manifest.csv
+# score_one_coerulea.py: first real run crashed writing JSON (float32 in per_species, unseen); cast to float, rerun. Hash below is the fixed file.
+e81a6e36c160d7d883921dac17184b6168d42f6fa17df685bb569eea4daa08f2  score_one_coerulea.py

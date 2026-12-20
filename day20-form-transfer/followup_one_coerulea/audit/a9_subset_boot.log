@@ -1,0 +1,7 @@
+orig variant vs emb_family cos min: 0.9999997944317786
+[all] species 8, coerulea 108, light 121; orchidclip 0.975 flower_hist 0.874 blue_violet 0.752 less_red_magenta 0.241 lr_color_flickr 0.886 oc_gray 0.822 oc_blur 0.908
+   Δ vs prereg bar CI [0.039 0.165];  Δ vs bar+LR CI [0.031 0.134]
+[alba] species 7, coerulea 97, light 66; orchidclip 1.000 flower_hist 0.920 blue_violet 0.778 less_red_magenta 0.130 lr_color_flickr 0.900 oc_gray 0.904 oc_blur 0.962
+   Δ vs prereg bar CI [0.034 0.132];  Δ vs bar+LR CI [0.034 0.125]
+[semialba] species 3, coerulea 43, light 55; orchidclip 0.922 flower_hist 0.788 blue_violet 0.664 less_red_magenta 0.480 lr_color_flickr 0.906 oc_gray 0.717 oc_blur 0.790
+   Δ vs prereg bar CI [-0.002  0.26 ];  Δ vs bar+LR CI [-0.067  0.103]

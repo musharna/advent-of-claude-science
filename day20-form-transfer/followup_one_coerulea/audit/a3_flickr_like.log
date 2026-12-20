@@ -1,0 +1,23 @@
+== Flickr photos, all 14 source species (each held out): n species 14; coerulea 1120, alba 913, semialba 792
+  all       orchidclip 0.911 (n=14)  flower_hist 0.853 (n=14)  blue_violet 0.742 (n=14)
+  alba      orchidclip 0.994 (n=14)  flower_hist 0.900 (n=14)  blue_violet 0.787 (n=14)
+  semialba  orchidclip 0.795 (n=12)  flower_hist 0.781 (n=12)  blue_violet 0.686 (n=12)
+    Cattleya anceps            oc 0.974 hist 0.780
+    Cattleya gaskelliana       oc 0.989 hist 0.823
+    Cattleya guttata           oc 0.844 hist 0.767
+    Cattleya labiata           oc 0.960 hist 0.913
+    Cattleya lueddemanniana    oc 0.916 hist 0.857
+    Cattleya maxima            oc 0.670 hist 0.822
+    Cattleya mossiae           oc 0.854 hist 0.878
+    Cattleya percivaliana      oc 0.830 hist 0.872
+    Cattleya trianae           oc 0.943 hist 0.792
+    Cattleya walkeriana        oc 0.930 hist 0.850
+    Cattleya warneri           oc 0.988 hist 0.898
+    Cattleya warscewiczii      oc 0.883 hist 0.847
+    Phalaenopsis bellina       oc 0.978 hist 0.904
+    Phalaenopsis violacea      oc 0.998 hist 0.939
+== Flickr photos, the 8 AOS target species: n species 8; coerulea 763, alba 515, semialba 432
+  all       orchidclip 0.902 (n=8)  flower_hist 0.865 (n=8)  blue_violet 0.751 (n=8)
+  alba      orchidclip 0.994 (n=8)  flower_hist 0.914 (n=8)  blue_violet 0.806 (n=8)
+  semialba  orchidclip 0.769 (n=6)  flower_hist 0.790 (n=6)  blue_violet 0.676 (n=6)
+AOS per-photo mean A: {'orchidclip': 0.968, 'blue_violet': 0.735} photos/plant: 1.47

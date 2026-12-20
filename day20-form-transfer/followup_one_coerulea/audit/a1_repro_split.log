@@ -1,0 +1,21 @@
+Cattleya gaske c 5 a 5 s 0 | all:1.00 1.00 0.58 0.14 | alba:1.00 1.00 0.58 0.14 | semialba:nan nan nan nan
+Cattleya luedd c26 a 9 s 0 | all:1.00 0.88 0.77 0.20 | alba:1.00 0.88 0.77 0.20 | semialba:nan nan nan nan
+Cattleya maxim c11 a13 s 0 | all:1.00 0.92 0.88 0.24 | alba:1.00 0.92 0.88 0.24 | semialba:nan nan nan nan
+Cattleya mossi c15 a 6 s31 | all:0.85 0.83 0.77 0.33 | alba:1.00 0.84 0.79 0.23 | semialba:0.82 0.83 0.77 0.35
+Cattleya walke c17 a 8 s18 | all:0.99 0.95 0.66 0.30 | alba:1.00 1.00 0.60 0.07 | semialba:0.99 0.93 0.69 0.41
+Cattleya warsc c11 a 0 s 6 | all:0.95 0.61 0.54 0.68 | alba:nan nan nan nan | semialba:0.95 0.61 0.54 0.68
+Phalaenopsis b c14 a 5 s 0 | all:1.00 0.89 0.89 0.00 | alba:1.00 0.89 0.89 0.00 | semialba:nan nan nan nan
+Phalaenopsis v c 9 a20 s 0 | all:1.00 0.91 0.92 0.03 | alba:1.00 0.91 0.92 0.03 | semialba:nan nan nan nan
+reproduced real.json per-species A: OK
+all       orchidclip        mean A over 8 species = 0.975
+all       flower_hist       mean A over 8 species = 0.874
+all       blue_violet       mean A over 8 species = 0.752
+all       less_red_magenta  mean A over 8 species = 0.241
+alba      orchidclip        mean A over 7 species = 1.000
+alba      flower_hist       mean A over 7 species = 0.920
+alba      blue_violet       mean A over 7 species = 0.778
+alba      less_red_magenta  mean A over 7 species = 0.130
+semialba  orchidclip        mean A over 3 species = 0.922
+semialba  flower_hist       mean A over 3 species = 0.788
+semialba  blue_violet       mean A over 3 species = 0.664
+semialba  less_red_magenta  mean A over 3 species = 0.480
