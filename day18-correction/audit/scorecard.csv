@@ -1,13 +1,13 @@
 day,headline,status,note
 1,Code redoes hand-restored Lobelia silhouettes,weaker,"Bent plants: 0 of 6 held-out on its own; 2 of 4 given the hand's fold angle"
 2,An orchid ID model finds white forms in 118 species,weaker,About 63 of the 118 are white
-3,"From 45 photos, brightness predicts UV better than a trained model",holds,Plain color beats both
+3,"From 45 photos, brightness predicts UV better than a trained model",holds,Plain color does as well as brightness or better
 4,One photo ranks tree heights well,holds,"Tall trees read short and small ones tall, more than posted"
 5,A flower's spectrum predicts UV better than a camera,weaker,"A better camera fit reaches 0.62 (spectrum 0.64); the extra filter adds little"
 6,SAM 3 sees insects in bee orchids,holds,"2 of 6 models pass, not 3; two side tests also pass on non-insects"
 7,"A ""white"" direction from squirrels finds white birds",holds,"Slightly lower against a fairer comparison (0.86, not 0.91)"
 8,"AI falls for ant, wasp and coral snake mimics",weaker,"3 of 6 models, not 4; the hoverfly result holds under 1 of 5 wordings"
-9,BioCLIP 2 names white animals right less often,holds,"With a fairer name list, white hawks 52%, not 43% (normal 78%)"
+9,BioCLIP 2 names white animals right less often,holds,"With a fairer name list, white hawks 52%, not 43% (normal 81%)"
 10,Linnaeus's early flowers are photographed earlier,weaker,"Misidentified photos removed: 0.68 to 0.63, and a control fails"
 11,A model learns growers' orchid form names,weaker,"Beats a color-only model on 2 of 4 form types, not 4"
 13,4.5% of moth orchid samples carry another species' chloroplast,weaker,"13 of the 16 come from one submitter; 0.9% without them"
