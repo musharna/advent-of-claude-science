@@ -1,4 +1,4 @@
-# Day 18: a correction to Days 6, 8, 15 and 16
+# Day 18: a correction to Days 6, 8, 15 and 16, and an audit of days 1-17
 
 Those days asked image models to choose between two labels, e.g. "a photo of a twig" or "a photo of an insect", and
 called a disguise convincing when the disguised animal got the object label far more often than its relatives. The
@@ -29,6 +29,22 @@ even when offered their names. What falls: stick insects and dead-leaf mantises 
 and detector results are unaffected), and every BioCLIP 2 "fooled" verdict on Days 8, 15 and 16. The Day 15 fix was
 trained and scored on the two-label question; its results hold only for that question.
 
+## Audit of days 1-17
+
+Every day but Day 12 was then audited (`figures/audit.png`, `audit/scorecard.csv`): 6 headlines hold, 8 hold in a
+weaker form, 2 fail (Days 15 and 16). Each day's Known issues lists what changed.
+
+| Check | What it does |
+|---|---|
+| Question audits | Claude, Codex and DeepSeek each look for the fairest test that could sink each headline; Codex and DeepSeek read the READMEs without their Known issues |
+| Model builds | Each model compared with its reference build: activation, loaded weights, image preprocessing |
+| Planted answers | A known answer and a shuffled null run through each day's headline test |
+| Photos and labels | Duplicates, train/test overlap, wrong species; photos an AI judge flagged were checked by eye |
+
+The question audits found none of three setup bugs: CLIP ViT-L/14 built with GELU instead of QuickGELU (Days 6, 8,
+15-17), OWLv2 images padded black instead of gray, and Grounding DINO's box head loaded untrained under transformers
+5.17 (Days 6, 8). Those days are rerun with the fixed builds.
+
 ## Files
 
 | Path | What it is |
@@ -36,6 +52,8 @@ trained and scored on the two-label question; its results hold only for that que
 | `panel7/` | Two-label rescoring with other words for the animal and the object (`results.txt`, `A2_*.csv`); `day06/`, `day08/` the same for those days |
 | `panel8/` | Full-list test: `main_table.csv` per system and model, `results.txt`, `test1_rows.csv` per photo, `hover_rho.csv` |
 | `critic8/` | Independent check: equal-size label groups (`fair.csv`), own names removed (`giveaway.csv`) |
+| `audit/scorecard.csv` | Per audited day: headline, status (holds, weaker, fails), what changed |
+| `fig_audit.py` | Draws `figures/audit.png` from the scorecard (`fonts/`: Inter, OFL) |
 
 Each folder's `PREREG.md` holds the word lists, fixed before scoring. Text embeddings: open_clip 3.3.0 on CPU; image
 embeddings come from the Day 6, 8 and 15 data (not included).
