@@ -68,7 +68,8 @@ flowers (r 0.78, 0.73). Per flower: `figures/model_vs_brightness.png`.
 - Planted rule (UV = brightness, with a dark center on yellow flowers): the U-Net does not learn it
   from 45 photos (r 0.84 vs brightness 0.89); kNN and ridge models that predict each flower's
   center-to-rim UV profile from its colors do (0.99). On the real UV they add nothing beyond
-  brightness (partial r 0.02 in A and B), the same as with the colors shuffled.
+  brightness (partial r: ridge 0.02 in A and B, kNN −0.07 in A and 0.01 in B), the same as with the colors
+  shuffled.
 - Beyond brightness (partial r, brightness regressed out of prediction and UV): U-Net +0.12 in B
   (above 0 on 33 of 45), +0.06 in A (9 of 13).
 
@@ -86,6 +87,11 @@ flowers (r 0.78, 0.73). Per flower: `figures/model_vs_brightness.png`.
 - "Does not" is the answer for this U-Net trained on 45 pairs, not for models in general: the gap to brightness
   narrows with more training photos, and a model trained on more pairs, tested on a matching UV band, is untested
   (`audit/`).
+- The Color only column fits raw R, G and B pooled over photos. Standardized within each photo first, the same
+  linear fit scores median r 0.58 in A (brightness 0.38; better on 10 of 13) and 0.51 in B (brightness 0.50), so
+  color alone beats brightness in A and the model trails both.
+- The U-Net's partial r beyond brightness (+0.12 in B, +0.06 in A) falls to 0.05 in B (above 0 on 30 of 45) and
+  0.00 in A when per-pixel color, blurred brightness and edges are also regressed out.
 
 ## Run
 

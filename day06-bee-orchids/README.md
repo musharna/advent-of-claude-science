@@ -59,7 +59,8 @@ This checks whether general image models, asked for an insect, also pick out the
 5. Crop check: orchids cropped to SAM 3's largest "flower" (box plus 15% a side); orchid photos with
    an "insect" on the flower dropped.
 
-transformers 5.17.0 (SAM 3, OWLv2, Grounding DINO, Qwen2.5-VL), open_clip 3.3.0, torch 2.10 / 2.7,
+transformers 5.17.0 (SAM 3, Qwen2.5-VL) and 5.27.1 (OWLv2 on gray-padded images, Grounding DINO), open_clip 3.3.0,
+torch 2.10 / 2.7,
 pandas 2.2.3, scipy 1.17.1.
 
 ## Results
@@ -68,16 +69,16 @@ pandas 2.2.3, scipy 1.17.1.
 |---|---|---|---|---|
 | SAM 3, "insect" | 49% (316/640) | 12% (35/298) | 4.2 (2.7-7.1) | yes |
 | BioCLIP 2 | 41% | 12% | 3.4 (1.6-11) | no |
-| Grounding DINO | 38% | 53% | 0.7 (0.6-0.9) | no |
+| Grounding DINO | 36% | 48% | 0.75 (0.59-0.96) | no |
 | CLIP ViT-L/14 | 10% | 1.3% | 7.5 (2.5-) | yes |
 | Qwen2.5-VL-3B | 7% | 3% | 2.6 (1.3-5.5) | no |
-| OWLv2 | 4% | 0.3% | 13 (2.9-) | yes |
+| OWLv2 | 4% | 0.3% | 13 (2.8-) | yes |
 
 SAM 3 "bee": 27% vs 9%, ratio 2.8 (1.8-4.8). SAM 3 hit rate per species with 12 or more photos:
 14% (*O. fusca*) to 100% (*O. cretica*). Blind check: no real insect in 60 of 60 (95% upper bound
 about 5%). First-set embedding AUC, bee orchid vs other orchid: CLIP 0.83 (0.79-0.86), crops 0.82;
 BioCLIP 2 0.77 (0.65-0.87), crops 0.74 (0.56-0.86). Pollinator test: p 0.0004 (BioCLIP 2), 0.014
-(CLIP).
+(CLIP), but sets of random photos also pass 15-29% of the time (Known issues).
 
 ![six models on the held-out photos](figures/models.png)
 
@@ -85,17 +86,27 @@ BioCLIP 2 0.77 (0.65-0.87), crops 0.74 (0.56-0.86). Pollinator test: p 0.0004 (B
 
 - The CLIP and BioCLIP 2 naming test sets "bee", "wasp" and "fly" against "flower". Against "orchid" or the photo's
   own genus, CLIP calls 0.5-3% of bee orchids an insect, no more than other orchids; with a full list of names it names
-  97% as orchids and 0% as insects (`../day18-correction/panel7/day06/`, `panel8/`). The embedding AUC and the
-  detector results do not weigh one word against another and are unaffected.
+  97% as orchids and 0% as insects (`../day18-correction/panel7/day06/`, `panel8/`). The detector results do not
+  weigh one word against another and are unaffected.
 - CLIP ViT-L/14 was first built with GELU instead of the QuickGELU its weights were trained with (open_clip warns, it
-  doesn't fail); numbers here are rerun with QuickGELU; the posted video `video/models.mp4` shows the old numbers: CLIP
-  11% vs 0.3%.
+  doesn't fail); numbers here are rerun with QuickGELU; the posted clip shows the old numbers: CLIP 11% vs 0.3%.
+- OWLv2 and Grounding DINO first ran under transformers 5.17.0, which pads OWLv2 images with black (its weights
+  were trained on gray padding) and loads Grounding DINO's decoder box head untrained without a warning
+  (`_detectors.py` now checks it). Numbers here are rerun; transformers 4.49 gives the same verdicts. The posted
+  clip shows Grounding DINO 38% vs 53%.
 - No upper CI bound for CLIP and OWLv2: some resamples have no other-orchid hits.
 - *Andrena*- and *Eucera*-pollinated species fall mostly in different *Ophrys* clades, so the
   pollinator test does not separate pollinator from relatedness.
 - The crop check's insect filter removed 44% of bee orchid photos against 10% of other orchids, and
   most of those removed were the lip called an insect; `summary_crop.txt` scores the photos left.
 - Wasp-pollinated species with photos: 2, too few to test.
+- The embedding AUC (0.83, 0.77) reads how unlike other orchids a photo is, not how like an insect: orchid photos
+  blended toward snake photos pass it too (CLIP at a 20% blend, BioCLIP 2 at 50%). Cosine to the insect photos alone
+  gives AUC 0.76 (CLIP) and 0.47 (BioCLIP 2).
+- The pollinator test passes (p < 0.05) in 15% (CLIP) and 29% (BioCLIP 2) of draws with two random sets of 30
+  non-*Ophrys* photos in place of the bee genera. Its p is a shift between the two groups, not species sitting nearer
+  their own pollinator: with CLIP, 0 of 11 *Andrena*-pollinated species are nearer *Andrena* than *Eucera*; with
+  BioCLIP 2, 4 of 11 *Eucera*-pollinated species are nearer *Eucera*.
 
 ## Run
 

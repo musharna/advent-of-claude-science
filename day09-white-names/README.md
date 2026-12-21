@@ -37,7 +37,7 @@ Share named right. White hawks are most often called Hawaiian Hawk (10 of 46), w
   Pooled gain +.085 (95% CI .051 to .123), just under the +.10 set in advance; normal photos .809 → .811.
 - General fix: one linear adapter trained on other species, needing no white photos of the test species.
   Pooled gain +.101 (.046 to .157); normal photos .809 → .744 (710 newly wrong, 299 newly right).
-- Do wrong answers lean toward white species? Not on average (+3.7 percentile points, CI −2.5 to 10.0).
+- Do wrong answers lean toward white species? Unclear (+3.7 percentile points, CI −2.5 to 10.0; bar +10).
 
 Details: `RESULTS_D.md` (normal vs white), `RESULTS_I.md` (general fix), `RESULTS_P.md` (wrong answers),
 `RESULTS_Q.md` (same-species reference), each with its plan written before the run (`PREREG_*.md`).
@@ -67,9 +67,12 @@ Details: `RESULTS_D.md` (normal vs white), `RESULTS_I.md` (general fix), `RESULT
   hawks (`audit/`).
 - The general fix's +.101 rests on those labels: over that limited label set it gains +.075, under the +.10 bar,
   mostly from hawk and crow (+.20 each), with a similar cost to normal photos (.852 → .777) (`audit/`).
-- Wrong answers on white photos: the CI (−2.5 to 10.0) reaches the +10 lean-white bar, so read "unclear on
-  average" (the verdict in `RESULTS_P.md`), not "not on average"; the tail of wrong answers leans white (+17, 7 to
-  27) (`audit/`).
+- Wrong answers on white photos: weighting each species equally, the lean is +10.6 (4.5 to 16.6) and meets the +10
+  bar, but that weighting was chosen after the result and squirrel and robin have only 5 and 4 wrong answers. The
+  tail of wrong answers leans white (+17, 7 to 27) (`audit/`).
+- The general fix's white gain sits on its +.10 bar. Of the 206 photos it uses that were checked by eye, 79 failed
+  (2 of 14 white, 77 of 192 normal); without them the gain is +.099 (.045 to .150), under the bar, and with the 16
+  unsure photos also dropped it is +.109 (.053 to .164). The cost to normal photos holds (.811 → .750).
 
 Jaret Arnold. Code and analysis written by Claude (Anthropic) in Claude Code, directed and checked by
 Jaret Arnold.

@@ -65,6 +65,9 @@ A black direction b built the same way tells black from white (0.926), and w tel
 - The melanistic squirrels (0.840) are also flagged photos scored against random ones, and flagged normal-looking
   photos score above random ones too (0.65), so whether w responds to black coats is untested; white vs black
   (0.969) is not affected (`audit/`).
+- Most of w comes without labels: the first principal component of the build photos (63% white), its sign set to
+  match w, scores 0.843 pooled on the test set. Directions built from shuffled squirrel labels score 0.80 or more in
+  11% of 1,000 draws; w beats 99.8% of them.
 
 Jaret Arnold. Code and analysis written by Claude (Anthropic) in Claude Code, directed and checked by
 Jaret Arnold.

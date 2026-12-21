@@ -9,7 +9,8 @@ Video: [`../day15-disguises/video/2_falsehead.mp4`](../day15-disguises/video/2_f
 - SAM 3 puts the head at the tail end in 28% of false-head photos and 5% of relatives (CI +6 to +40 points), short of
   the planned bar (CI low over 10 points).
 - Qwen2.5-VL, unplanned rerun: 40 vs 7% on the 56% of photos whose answer flips with a mirror image.
-- CLIP and BioCLIP 2 can't find butterfly heads (gate fails).
+- CLIP and BioCLIP 2 fail the gate: on relatives they put the head on the wrong side 39% and 31% of the time (bar
+  25% or less).
 
 Data, scripts and methods: `../day15-disguises/panel5/` and its [README](../day15-disguises/README.md).
 

@@ -80,6 +80,10 @@ read photos, embeddings and model weights from local paths.
   *intermedia* color is not beyond color, and petal pattern is unclear (`audit/`).
 - With that color model as the bar, the planned rule gives unclear for both species, not the confirmed in
   `RESULTS_confirm.md` (`audit/`).
+- The color histogram's guessing level is below the model's, because it calls many test photos forms that are not
+  scored (54% for *intermedia* color, 21% for pattern), so the Gain column starts ahead. With each model's
+  label-blind score subtracted, the gains are +.36, +.15, +.34 and +.37; with test labels shuffled, the *intermedia*
+  rows pass the planned rule in 11% (color) and 23% (pattern) of 200 draws.
 
 Photo credits: `media/credits.txt`.
 

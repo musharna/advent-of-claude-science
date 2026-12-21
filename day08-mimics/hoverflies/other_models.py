@@ -7,6 +7,7 @@ import sys
 
 import torch
 from PIL import Image
+from _detectors import check_box_head, gray_square
 from transformers import (
     AutoModelForZeroShotObjectDetection,
     AutoProcessor,
@@ -23,8 +24,7 @@ signal.alarm(3 * 3600)
 rows = list(csv.DictReader(open("photos.csv")))
 ims = lambda: ((r, Image.open(r["file"]).convert("RGB")) for r in rows)
 out = {
-    r["file"]: dict(file=r["file"], group=r["group"], taxon=r["taxon"])
-    for r in rows
+    r["file"]: dict(file=r["file"], group=r["group"], taxon=r["taxon"]) for r in rows
 }
 
 op = Owlv2Processor.from_pretrained("google/owlv2-base-patch16-ensemble")
@@ -35,7 +35,12 @@ om = (
 )
 with torch.no_grad():
     for r, im in ims():
-        x = op(text=[["a wasp"]], images=im, return_tensors="pt").to("cuda")
+        x = op(
+            text=[["a wasp"]],
+            images=gray_square(im),
+            do_rescale=False,
+            return_tensors="pt",
+        ).to("cuda")
         out[r["file"]]["owl"] = round(float(om(**x).logits.sigmoid().max()), 4)
 del om
 torch.cuda.empty_cache()
@@ -44,6 +49,7 @@ print("owl done", flush=True)
 gid = "IDEA-Research/grounding-dino-base"
 gp = AutoProcessor.from_pretrained(gid)
 gm = AutoModelForZeroShotObjectDetection.from_pretrained(gid).cuda().eval()
+check_box_head(gm, gid)
 with torch.no_grad():
     for r, im in ims():
         x = gp(images=im, text="a wasp.", return_tensors="pt").to("cuda")

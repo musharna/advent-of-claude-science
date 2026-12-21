@@ -69,6 +69,10 @@ the working directory.
   project (PRJNA1320963, all *aphrodite* group, no mismatches) supplies 173 of the 355; without it the rate is 16
   of 182 (8.8%, 5.5-13.8%). 287 of the 355 are labeled within the *aphrodite* group, where swaps can't be seen,
   so a high match rate is partly built in (`audit/`).
+- The BLAST database holds the 21 panel genomes the calls are made against, so the gene check is not independent of
+  the call.
+- The two *aphrodite* projects (13 of the 16 mismatches) have one submitter (`CenterName` in `data/runinfo.csv`);
+  without it the rate is 3 of 342 (0.9%).
 
 Photo, music and font credits: `media/credits.txt`.
 

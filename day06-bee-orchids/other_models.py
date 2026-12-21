@@ -7,6 +7,7 @@ import sys
 
 import torch
 from PIL import Image
+from _detectors import check_box_head, gray_square
 from transformers import (
     AutoModelForZeroShotObjectDetection,
     AutoProcessor,
@@ -40,7 +41,12 @@ om = (
 )
 with torch.no_grad():
     for r, im in ims():
-        x = op(text=[["an insect"]], images=im, return_tensors="pt").to("cuda")
+        x = op(
+            text=[["an insect"]],
+            images=gray_square(im),
+            do_rescale=False,
+            return_tensors="pt",
+        ).to("cuda")
         out[r["file"]]["owl"] = round(float(om(**x).logits.sigmoid().max()), 4)
 del om
 torch.cuda.empty_cache()
@@ -49,6 +55,7 @@ print("owl done", flush=True)
 gid = "IDEA-Research/grounding-dino-base"
 gp = AutoProcessor.from_pretrained(gid)
 gm = AutoModelForZeroShotObjectDetection.from_pretrained(gid).cuda().eval()
+check_box_head(gm, gid)
 with torch.no_grad():
     for r, im in ims():
         x = gp(images=im, text="an insect.", return_tensors="pt").to("cuda")

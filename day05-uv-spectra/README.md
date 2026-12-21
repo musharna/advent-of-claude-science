@@ -72,6 +72,10 @@ Coetzee 103, Dalrymple 70, Shrestha 2016 11).
 - The filter's 55% and 97% of the gap are against that linear fit. Over the best of linear, cubic and boosted-tree
   camera models the filter adds a median +0.036 r; on the new sets it closes 15% of the gap between cubic XYZ and
   the best spectrum model. The 97% has a 95% interval of 37 to 190% (`audit/`).
+- The second filter's median 0.02 depends on how it is picked. `band2_fit.py` picks it by family folds over the
+  pooled training sets (gains 0.006, 0.010, 0.034, 0.063); picked by holding out each training set in turn, as the
+  first filter is tested, it adds 0.006, 0.055, 0.028 and 0.063 (median 0.04, over the 0.03 bar). On the new Dryad
+  sets a second filter adds nothing (−0.001 to −0.027).
 
 ## Run
 

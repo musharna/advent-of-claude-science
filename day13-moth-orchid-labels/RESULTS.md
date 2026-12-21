@@ -18,7 +18,7 @@ under the rules in PREREG.md (Amendment 1, Note 2). Analysis and text by Claude 
 - Mislabel rate 16 / 355 = 4.5% (Wilson 95% CI 2.8–7.2%).
 - BioProjects with at least one MISMATCH: 3 of 42 with a callable sample.
 - Independent check per sample (consensus over *matK*, *rbcL*, *ycf1*, BLAST): 2 of 16 CONFIRMED, 14 NOT_CONFIRMED.
-  None returned the label's class as top hit. The 14 failed for low gene coverage (12 RNA-seq runs with no
+  Two (SRR3606718, SRR3606742) had *P. equestris*, the label's class, among tied top *rbcL* hits. The 14 failed for low gene coverage (12 RNA-seq runs with no
   gene ≥ 50% covered) or *rbcL* ties across many species (2).
 
 | BioProject | label | plastid | samples |

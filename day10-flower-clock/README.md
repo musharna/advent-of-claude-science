@@ -24,7 +24,7 @@ Video: [`media/flower_clock.mp4`](media/flower_clock.mp4).
 | Test | Question | Spearman (95% CI) | Species | Verdict |
 |---|---|---|---|---|
 | A | open-window midpoint vs mean shift, all photos | .39 (−.10, .70) | 23 | unclear |
-| B | same, flowering photos only | .64 (.05, .90) | 15 | holds, narrowly |
+| B | same, flowering photos only | .64 (.05, .90) | 15 | holds narrowly; unclear without other species (Known issues) |
 | C | opening hour vs early edge, new photos | .68 (.33, .85) | 26 | holds |
 
 - C uses 4,717 photos of the 26 species. Of 8 species Linnaeus lists as opening at 3-5 am, 6 have early
@@ -63,6 +63,11 @@ Run everything from this folder. Python 3.11 with numpy 2.4; R 4.5 with ggplot2;
 - Against each species' own neighbors (its places and months) rather than the pooled null, 5 of the 8 early
   openers have edges 1.2-2.9 h early, not 6 at 0.9-2.6 h; *Convolvulus*, dandelion and *Leontodon* are 0.2-0.7 h
   early. The 10 am openers are unchanged (`audit/`).
+- Several photo sets hold other species by current iNaturalist identification: in C, *Lactuca sativa* 174 of 175
+  photos are *L. serriola*, *Tragopogon pratensis* 188 of 212 are other *Tragopogon*, *Nymphaea alba* 176 of 292
+  are other *Nymphaea*. Without them B's *Tragopogon* control fails and B is .52 (−.10, .87), 14 species. C is .66
+  (.28, .83) keeping *T. orientalis* as *T. pratensis*, and .63 (.25, .84) without it, where the *Tragopogon*
+  control also fails.
 
 Photo credits: `media/credits.txt`. Related work: Idec et al. 2025, PLOS ONE,
 doi:10.1371/journal.pone.0335856, used iNaturalist times for butterfly daily activity.

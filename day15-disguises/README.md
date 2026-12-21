@@ -103,5 +103,11 @@ Birds also take twig-like caterpillars for twigs: Skelhorn et al., Science 327: 
   caterpillars (`fixed/fixed_v4.py`); it was not retrained.
 - Scripts read inputs from absolute paths set at the top of each, and call SAM 3 through a local wrapper (`_sam3.py`,
   not included); edit them to rerun. `video/post34_anim.py` run on its own writes earlier versions of videos 3 and 4.
+- "Not in training" is not quite true: 51 of the 200 wasps and 30 of the 600 *Limenitis*-set photos (19 monarchs, 4
+  viceroys, 7 other *Limenitis*) are byte-identical to photos the fix was trained on. Without them, CLIP's wasps go
+  97 → 85% and viceroys called "monarch" 46 → 66%; hoverflies are unchanged.
+- "Separate routes" resamples taxa within each system. Resampling the 5 masquerade systems instead, the mimic-trained
+  fix gives 1.07 (0.84 to 1.23), unclear under the same bar (CI low over 0.9); the reverse stays separate (1.00, 0.92
+  to 1.06).
 
 Code and analysis written by Claude (Anthropic) in Claude Code, directed and checked by Jaret Arnold.
