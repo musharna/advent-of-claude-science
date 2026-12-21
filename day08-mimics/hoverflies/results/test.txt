@@ -1,15 +1,15 @@
 species with >= 15 photos: bee 3, bee_mimic 6, fly 3, wasp 5, wasp_mimic 21
-owl threshold 0.1646 (finds a wasp in 90% of real wasp photos)
-gdino threshold 0.4680 (finds a wasp in 90% of real wasp photos)
+owl threshold 0.1725 (finds a wasp in 90% of real wasp photos)
+gdino threshold 0.4202 (finds a wasp in 90% of real wasp photos)
 sam3: rho +0.02 [-0.42, +0.44] over 21 wasp-mimic species  UNINFORMATIVE (gate failed)
   gate wasp 0.915 vs fly 0.850, ratio 1.08 [0.88, 1.31]
   pooled wasp mimics 0.981 vs fly 0.850, ratio 1.15 [0.98, 1.40]
 owl: rho -0.23 [-0.54, +0.11] over 21 wasp-mimic species  UNINFORMATIVE (gate failed)
-  gate wasp 0.900 vs fly 0.992, ratio 0.91 [0.77, 0.99]
+  gate wasp 0.900 vs fly 0.992, ratio 0.91 [0.78, 0.98]
   pooled wasp mimics 0.993 vs fly 0.992, ratio 1.00 [0.99, 1.02]
-gdino: rho -0.11 [-0.52, +0.36] over 21 wasp-mimic species  UNINFORMATIVE (gate failed)
-  gate wasp 0.900 vs fly 0.958, ratio 0.94 [0.92, 0.96]
-  pooled wasp mimics 0.965 vs fly 0.958, ratio 1.01 [0.99, 1.03]
+gdino: rho -0.21 [-0.63, +0.28] over 21 wasp-mimic species  UNINFORMATIVE (gate failed)
+  gate wasp 0.900 vs fly 1.000, ratio 0.90 [0.87, 0.93]
+  pooled wasp mimics 0.978 vs fly 1.000, ratio 0.98 [0.97, 0.99]
 qwen: rho +0.22 [-0.32, +0.63] over 21 wasp-mimic species  no claim
   gate wasp 0.920 vs fly 0.000, ratio inf [inf, inf]
   pooled wasp mimics 0.151 vs fly 0.000, ratio inf [inf, inf]

@@ -9,6 +9,7 @@ import sys
 
 import torch
 from PIL import Image
+from _detectors import check_box_head, gray_square
 from transformers import (
     AutoModelForZeroShotObjectDetection,
     AutoProcessor,
@@ -37,7 +38,12 @@ def owl():
         .eval()
     )
     for r, im in ims():
-        x = op(text=[[word(r)]], images=im, return_tensors="pt").to("cuda")
+        x = op(
+            text=[[word(r)]],
+            images=gray_square(im),
+            do_rescale=False,
+            return_tensors="pt",
+        ).to("cuda")
         yield r["file"], round(float(om(**x).logits.sigmoid().max()), 4)
 
 
@@ -45,6 +51,7 @@ def gdino():
     gid = "IDEA-Research/grounding-dino-base"
     gp = AutoProcessor.from_pretrained(gid)
     gm = AutoModelForZeroShotObjectDetection.from_pretrained(gid).cuda().eval()
+    check_box_head(gm, gid)
     for r, im in ims():
         x = gp(images=im, text=word(r) + ".", return_tensors="pt").to("cuda")
         n = int(x["attention_mask"].sum())

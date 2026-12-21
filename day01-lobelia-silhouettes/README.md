@@ -35,8 +35,9 @@ the plants that were folded to fit the sheet?
    (scikit-image 0.26.0). A change of direction of 60 degrees or more between 3 cm stretches of that line is a fold.
 4. Everything past a fold is rotated so the stem continues straight. Each leaf moves whole with the stem
    it attaches to. Leaves fully detached from the plant are left off.
-5. Score: boundary F1 at 1.5 mm tolerance after the best rotation, scale and shift onto the hand
-   silhouette. A plant counts as reproduced at 0.85 or more.
+5. Score: F1 over filled pixels at 1.5 mm tolerance (precision counts only cutout pixels within 1 cm of the
+   silhouette), after the best rotation, scale and shift onto the hand silhouette. A plant counts as reproduced
+   at 0.85 or more.
 
 Python 3.12.3, numpy 2.5.5, opencv 5.1.0, scipy 1.18.1.
 

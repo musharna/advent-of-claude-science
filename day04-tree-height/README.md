@@ -63,19 +63,22 @@ ggplot2 4.0.2.
 | Springfield, OR | 132 | 0.74 (0.62-0.84) | 0.72 | 29% | 29% |
 | Portland, OR | 180 | 0.80 (0.70-0.88) | 0.73 | 33% | 30% |
 
-Typical error = exp(median absolute log error) - 1. Trees under 5 m read 1.43 to 1.88 times their
-LiDAR height (n 20-49 per city) and trees over 20 m 0.72 to 0.77 times (n 10, 11, 39). Against the
-inventories' field heights the pattern holds but is weaker: slope 0.80 to 0.92, under 5 m 1.25 to
-1.40 times, over 20 m 0.70 to 0.82 times. A calibration fit on the other two cities made Blacksburg
-(25% to 34%) and Portland (33% to 38%) worse and left Springfield the same. Twenty reference trees
-won in 85 to 100% of draws. 12 to 24% of the tallest third of trees had a usable photo, against 29 to
-44% of the shortest third.
+Typical error = exp(median absolute log error) - 1. Trees under 5 m read 1.43 to 1.88 times their LiDAR
+height (n 20-49 per city) and trees over 20 m 0.72 to 0.77 times (n 10, 11, 39). Against the
+inventories' field heights the pattern holds but is weaker: slope 0.80 to 0.92, under 5 m 1.25 to 1.40
+times, over 20 m 0.70 to 0.82 times. A calibration fit on the other two cities made Blacksburg (25% to
+34%) and Portland (33% to 38%) worse and left Springfield the same. Twenty reference trees beat a guess
+of their median height in 85 to 100% of draws but missed the bar set for them (typical error 22% or less
+and 90% of draws won, in every city): only Blacksburg meets the error bar (22%; 29%, 30%), and
+Springfield wins 85%. 12 to 24% of the tallest third of trees had a usable photo, against 29 to 44% of
+the shortest third.
 
 Other depth models, same masks and trees: Depth Pro 2 H+ (Apple; research-only weights) with the plane
 height ranked trees better than MoGe-2 in all three cities (0.93 vs 0.86, 0.81 vs 0.74, 0.83 vs 0.80;
 paired CIs exclude 0) with no clear change in typical error (21 vs 25%, 22 vs 29%, 35 vs 33%; CIs
-include 0). Top-to-base heights from Depth Pro 2 and Depth Anything 3 metric were worse (sky bleeds
-into the crown edge).
+include 0). Top to base, Depth Anything 3 metric ranked trees far worse (0.03, 0.17, 0.33; sky bleeds
+into the crown edge); Depth Pro 2 ranked them worse in Blacksburg (0.61 vs 0.86), about the same in
+Springfield (0.76 vs 0.74) and better in Portland (0.83 vs 0.80, paired CI +0.01 to +0.05).
 
 ## Example: Sycamore Gap, England
 
@@ -106,7 +109,10 @@ value within 3 m of the stem minus the median ground: 13.8 m; the photo reads 16
   though worse in Springfield (47% vs 29%) (`audit/`).
 - The Depth Pro 2 comparison sets its plane height against MoGe-2 top to base. With the plane height for both,
   Depth Pro 2 ranks better by +0.06 (0.03-0.10), +0.04 (0.00-0.08) and +0.04 (0.02-0.06), so the Springfield CI
-  touches 0; with top to base for both it ranks worse in Blacksburg (-0.25) (`audit/`).
+  touches 0 (`audit/`).
+- The sky and ground check (Methods 1) and the factor-of-2 rule (Methods 4) were chosen while looking at Blacksburg
+  and Springfield; Springfield's rank correlation was 0.59 before the factor-of-2 rule. Portland, measured after both
+  were fixed, is the test of them. A fourth city, Newport News VA (94 trees with LiDAR), was measured and is not shown.
 
 ## Run
 

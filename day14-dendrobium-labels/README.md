@@ -61,7 +61,10 @@ the working directory.
 
 - Not shipped: `data/table.json` (227 MB, panel bases per site; rebuilt by `build_table.py` from the GenBank
   records in `results/panel_clean.tsv`), read alignments and per-run counts.
-- The rate is a floor: mismatches between very close species land in Uncertain.
+- The rate is a floor. Samples with under 3,000 covered sites (618 of the 1,753; 334 of the 926 *officinale*)
+  cannot be called Mismatch: planted swaps are caught 0 of 109 times at 500-1,000 sites and 13% at 1,000-3,000.
+  Over samples with 3,000 or more sites the rate is 24 of 1,135 (2.1%), *officinale* 2 of 592. Swaps between very
+  close species land in Uncertain: against the nearest species, 27 of 60 held-out swaps are caught.
 - The BLAST database holds the panel genomes, so the gene check is not independent of the call;
   `scripts/confirm.py` and RESULTS.md call it "independent".
 - PREREG and RESULTS name scripts without `scripts/`.

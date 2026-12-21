@@ -62,7 +62,8 @@ Video, as a group chat with the four models: [`video/day08_chat.mp4`](video/day0
    SAM 3 and 40 random CLIP "wasp" calls on mimics, for a real wasp (78 photos).
 5. Bars fixed before any photo was fetched.
 
-transformers 5.17.0 (SAM 3, OWLv2, Grounding DINO, Qwen2.5-VL), open_clip 3.3.0, torch 2.10 / 2.7,
+transformers 5.17.0 (SAM 3, Qwen2.5-VL) and 5.27.1 (OWLv2 on gray-padded images, Grounding DINO), open_clip 3.3.0,
+torch 2.10 / 2.7,
 pandas 2.2.3, scipy 1.17.1.
 
 ## Results
@@ -78,10 +79,11 @@ Panel, share of mimic photos called the thing imitated, vs relatives (pass = ora
 | *Dracula* orchids → mushroom | 6 vs 1% | 3 vs 0% | 0 vs 0% | 0 vs 0% |
 | Owl butterflies (*Caligo*) → owl | 4 vs 0%, pass | 0 vs 0% | 1 vs 0% | 1 vs 0% |
 
-Every model calls photos of the real thing 80 to 100%. OWLv2 and Grounding DINO call the relatives
-as often as the real thing for every mimic but two: OWLv2 passes for *Dracula* (28 vs 4%) and owl
-butterflies (11 vs 1%). Blind check: a real flower in 1 or 2 of 22 orchid mantis calls but 10 to 12
-of 23 calls on other mantises; no real ant, wasp, coral snake, mushroom or owl in any other call.
+Every model calls photos of the real thing 80 to 100%. OWLv2 and Grounding DINO call the relatives as
+often as the real thing for every mimic but two: OWLv2 passes for owl butterflies (12 vs 1%) and calls
+*Dracula* "mushroom" 28 vs 6% (ratio 4.9, 95% CI 1.9 to 24), short of the bar. Blind check: a real
+flower in 1 or 2 of 22 orchid mantis calls but 10 to 12 of 23 calls on other mantises; no real ant,
+wasp, coral snake, mushroom or owl in any other call.
 
 Hoverflies: CLIP passes, rank correlation 0.57 (95% CI 0.14 to 0.84); real wasps 97%, wasp mimics
 31%, non-mimic flies 0%. BioCLIP 2 0.21 (-0.29 to 0.65) and Qwen2.5-VL 0.22 (-0.32 to 0.63): no
@@ -107,6 +109,10 @@ no real wasp in 78; 4 too small to be sure.
   doesn't fail); numbers here are rerun with QuickGELU; the videos `video/mimics.mp4` and `video/day08_chat.mp4` show
   the old numbers: CLIP ant-mimic spiders 70%, coral snake mimics 90 vs 28%, orchid mantises 26% (a pass), and the
   chat's CLIP heat map and pair odds. The blind checks looked at the old CLIP calls.
+- OWLv2 and Grounding DINO first ran under transformers 5.17.0, which pads OWLv2 images with black (its weights
+  were trained on gray padding) and loads Grounding DINO's decoder box head untrained without a warning
+  (`_detectors.py` now checks it). Numbers here are rerun; transformers 4.49 gives the same verdicts. OWLv2 had
+  passed for *Dracula* (28 vs 4%, ratio 7.4).
 
 ## Run
 
