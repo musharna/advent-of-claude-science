@@ -1,4 +1,8 @@
-# Day 16: animals that pretend to be objects fool AI that names photos
+# Day 16: do animals that pretend to be objects fool AI that names photos?
+
+**Correction ([day 18](../day18-correction/)):** the posted claim that they do does not hold. It came from offering only
+two labels, the object or a broad word like "insect". With the animal's own name on the list, only CLIP on inchworms is
+still fooled (11% vs 0%).
 
 Part 2 of [day 15](../day15-disguises/): a closer look at masquerade, animals that look like twigs, dead leaves and
 bird droppings. CLIP ViT-L/14 and BioCLIP 2 were asked "a photo of <object>" vs "a photo of <animal>", on disguised
@@ -13,7 +17,7 @@ Video: [`../day15-disguises/video/1_masquerade.mp4`](../day15-disguises/video/1_
 | Dead-leaf mantises → "dead leaf" | 22 vs 0% | 67 vs 0% |
 | Bird-dropping spiders → "bird droppings" | 25 vs 0% | 10 vs 0% |
 
-Disguised vs relatives; all fooled. Data, scripts, methods and the other 7 masquerades: `../day15-disguises/panel3/`
+Disguised vs relatives, two-label question; all fooled on that question only. Data, scripts, methods and the other 7 masquerades: `../day15-disguises/panel3/`
 and its [README](../day15-disguises/README.md).
 
 ## Known issues

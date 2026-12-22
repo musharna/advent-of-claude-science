@@ -1,5 +1,9 @@
 # Day 15: the other ways animals disguise, and can AI learn to see through them?
 
+**Correction ([day 18](../day18-correction/)):** the masquerade headline does not hold. Offered the animal's own name,
+CLIP still calls inchworms and pygmy seahorses the object, and BioCLIP 2 is fooled by none. The fix was trained and
+tested only without those names.
+
 Day 8 found that image models fall for mimics of dangerous animals. This tests three other disguises (looking like an
 object, blending in, a fake head), then trains a small fix and asks what it fixes. Video: `video/3_fieldguide.mp4`.
 Closer looks: masquerade ([day 16](../day16-masquerade/)), false heads ([day 17](../day17-false-heads/)), a correction
