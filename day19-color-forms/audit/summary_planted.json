@@ -1,0 +1,1771 @@
+{
+ "round 1 named (9)": {
+  "best": "flower|svm10",
+  "means": {
+   "orchidclip": 0.9676476334402854,
+   "bioclip2": 0.936557828466041,
+   "hist_global": 0.8360638365199133,
+   "A": 1.0,
+   "B": 0.9258658723046594,
+   "C": 1.0
+  },
+  "orchidclip-hist_global": {
+   "gain": 0.13158379692037206,
+   "ci": [
+    0.088442911637828,
+    0.1809683438950587
+   ],
+   "win": 8,
+   "tie": 0,
+   "ge10": 7,
+   "own_ci_above0": 5,
+   "own_ci_below0": 0,
+   "n": 9,
+   "species": {
+    "Cattleya gaskelliana": [
+     1.0,
+     0.9
+    ],
+    "Cattleya lueddemanniana": [
+     0.9615384615384616,
+     0.8006993006993006
+    ],
+    "Cattleya maxima": [
+     0.9615384615384616,
+     0.6875
+    ],
+    "Cattleya mossiae": [
+     0.9752097635392829,
+     0.7595982710399186
+    ],
+    "Cattleya trianae": [
+     0.9375,
+     0.9545454545454546
+    ],
+    "Cattleya walkeriana": [
+     0.8947811447811447,
+     0.7873526936026936
+    ],
+    "Cattleya warscewiczii": [
+     0.9782608695652174,
+     0.9347826086956521
+    ],
+    "Phalaenopsis bellina": [
+     1.0,
+     0.8257575757575758
+    ],
+    "Phalaenopsis violacea": [
+     1.0,
+     0.8743386243386243
+    ]
+   }
+  },
+  "orchidclip-A": {
+   "gain": -0.03235236655971466,
+   "ci": [
+    -0.05384069705363117,
+    -0.016701246882564705
+   ],
+   "win": 0,
+   "tie": 3,
+   "ge10": 0,
+   "own_ci_above0": 0,
+   "own_ci_below0": 1,
+   "n": 9,
+   "species": {
+    "Cattleya gaskelliana": [
+     1.0,
+     1.0
+    ],
+    "Cattleya lueddemanniana": [
+     0.9615384615384616,
+     1.0
+    ],
+    "Cattleya maxima": [
+     0.9615384615384616,
+     1.0
+    ],
+    "Cattleya mossiae": [
+     0.9752097635392829,
+     1.0
+    ],
+    "Cattleya trianae": [
+     0.9375,
+     1.0
+    ],
+    "Cattleya walkeriana": [
+     0.8947811447811447,
+     1.0
+    ],
+    "Cattleya warscewiczii": [
+     0.9782608695652174,
+     1.0
+    ],
+    "Phalaenopsis bellina": [
+     1.0,
+     1.0
+    ],
+    "Phalaenopsis violacea": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "orchidclip-B": {
+   "gain": 0.04178176113562585,
+   "ci": [
+    0.011420939751639358,
+    0.06803318609321486
+   ],
+   "win": 6,
+   "tie": 0,
+   "ge10": 2,
+   "own_ci_above0": 2,
+   "own_ci_below0": 0,
+   "n": 9,
+   "species": {
+    "Cattleya gaskelliana": [
+     1.0,
+     0.9285714285714286
+    ],
+    "Cattleya lueddemanniana": [
+     0.9615384615384616,
+     0.9743589743589743
+    ],
+    "Cattleya maxima": [
+     0.9615384615384616,
+     0.8028846153846154
+    ],
+    "Cattleya mossiae": [
+     0.9752097635392829,
+     0.9607170099160945
+    ],
+    "Cattleya trianae": [
+     0.9375,
+     1.0
+    ],
+    "Cattleya walkeriana": [
+     0.8947811447811447,
+     0.7604166666666666
+    ],
+    "Cattleya warscewiczii": [
+     0.9782608695652174,
+     1.0
+    ],
+    "Phalaenopsis bellina": [
+     1.0,
+     0.9772727272727273
+    ],
+    "Phalaenopsis violacea": [
+     1.0,
+     0.9285714285714286
+    ]
+   }
+  },
+  "orchidclip-C": {
+   "gain": -0.03235236655971466,
+   "ci": [
+    -0.05384069705363117,
+    -0.016701246882564705
+   ],
+   "win": 0,
+   "tie": 3,
+   "ge10": 0,
+   "own_ci_above0": 0,
+   "own_ci_below0": 1,
+   "n": 9,
+   "species": {
+    "Cattleya gaskelliana": [
+     1.0,
+     1.0
+    ],
+    "Cattleya lueddemanniana": [
+     0.9615384615384616,
+     1.0
+    ],
+    "Cattleya maxima": [
+     0.9615384615384616,
+     1.0
+    ],
+    "Cattleya mossiae": [
+     0.9752097635392829,
+     1.0
+    ],
+    "Cattleya trianae": [
+     0.9375,
+     1.0
+    ],
+    "Cattleya walkeriana": [
+     0.8947811447811447,
+     1.0
+    ],
+    "Cattleya warscewiczii": [
+     0.9782608695652174,
+     1.0
+    ],
+    "Phalaenopsis bellina": [
+     1.0,
+     1.0
+    ],
+    "Phalaenopsis violacea": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "bioclip2-hist_global": {
+   "gain": 0.10049399194612774,
+   "ci": [
+    0.05496886818779916,
+    0.15120882524560078
+   ],
+   "win": 8,
+   "tie": 0,
+   "ge10": 5,
+   "own_ci_above0": 3,
+   "own_ci_below0": 0,
+   "n": 9,
+   "species": {
+    "Cattleya gaskelliana": [
+     1.0,
+     0.9
+    ],
+    "Cattleya lueddemanniana": [
+     0.9487179487179487,
+     0.8006993006993006
+    ],
+    "Cattleya maxima": [
+     1.0,
+     0.6875
+    ],
+    "Cattleya mossiae": [
+     0.9855072463768115,
+     0.7595982710399186
+    ],
+    "Cattleya trianae": [
+     0.7840909090909092,
+     0.9545454545454546
+    ],
+    "Cattleya walkeriana": [
+     0.872053872053872,
+     0.7873526936026936
+    ],
+    "Cattleya warscewiczii": [
+     0.9782608695652174,
+     0.9347826086956521
+    ],
+    "Phalaenopsis bellina": [
+     0.9318181818181819,
+     0.8257575757575758
+    ],
+    "Phalaenopsis violacea": [
+     0.9285714285714286,
+     0.8743386243386243
+    ]
+   }
+  },
+  "bioclip2-A": {
+   "gain": -0.06344217153395898,
+   "ci": [
+    -0.09412602324683393,
+    -0.03865943277548548
+   ],
+   "win": 0,
+   "tie": 2,
+   "ge10": 0,
+   "own_ci_above0": 0,
+   "own_ci_below0": 3,
+   "n": 9,
+   "species": {
+    "Cattleya gaskelliana": [
+     1.0,
+     1.0
+    ],
+    "Cattleya lueddemanniana": [
+     0.9487179487179487,
+     1.0
+    ],
+    "Cattleya maxima": [
+     1.0,
+     1.0
+    ],
+    "Cattleya mossiae": [
+     0.9855072463768115,
+     1.0
+    ],
+    "Cattleya trianae": [
+     0.7840909090909092,
+     1.0
+    ],
+    "Cattleya walkeriana": [
+     0.872053872053872,
+     1.0
+    ],
+    "Cattleya warscewiczii": [
+     0.9782608695652174,
+     1.0
+    ],
+    "Phalaenopsis bellina": [
+     0.9318181818181819,
+     1.0
+    ],
+    "Phalaenopsis violacea": [
+     0.9285714285714286,
+     1.0
+    ]
+   }
+  },
+  "bioclip2-B": {
+   "gain": 0.010691956161381534,
+   "ci": [
+    -0.021206473379928835,
+    0.038519344510775974
+   ],
+   "win": 4,
+   "tie": 1,
+   "ge10": 2,
+   "own_ci_above0": 2,
+   "own_ci_below0": 1,
+   "n": 9,
+   "species": {
+    "Cattleya gaskelliana": [
+     1.0,
+     0.9285714285714286
+    ],
+    "Cattleya lueddemanniana": [
+     0.9487179487179487,
+     0.9743589743589743
+    ],
+    "Cattleya maxima": [
+     1.0,
+     0.8028846153846154
+    ],
+    "Cattleya mossiae": [
+     0.9855072463768115,
+     0.9607170099160945
+    ],
+    "Cattleya trianae": [
+     0.7840909090909092,
+     1.0
+    ],
+    "Cattleya walkeriana": [
+     0.872053872053872,
+     0.7604166666666666
+    ],
+    "Cattleya warscewiczii": [
+     0.9782608695652174,
+     1.0
+    ],
+    "Phalaenopsis bellina": [
+     0.9318181818181819,
+     0.9772727272727273
+    ],
+    "Phalaenopsis violacea": [
+     0.9285714285714286,
+     0.9285714285714286
+    ]
+   }
+  },
+  "bioclip2-C": {
+   "gain": -0.06344217153395898,
+   "ci": [
+    -0.09412602324683393,
+    -0.03865943277548548
+   ],
+   "win": 0,
+   "tie": 2,
+   "ge10": 0,
+   "own_ci_above0": 0,
+   "own_ci_below0": 3,
+   "n": 9,
+   "species": {
+    "Cattleya gaskelliana": [
+     1.0,
+     1.0
+    ],
+    "Cattleya lueddemanniana": [
+     0.9487179487179487,
+     1.0
+    ],
+    "Cattleya maxima": [
+     1.0,
+     1.0
+    ],
+    "Cattleya mossiae": [
+     0.9855072463768115,
+     1.0
+    ],
+    "Cattleya trianae": [
+     0.7840909090909092,
+     1.0
+    ],
+    "Cattleya walkeriana": [
+     0.872053872053872,
+     1.0
+    ],
+    "Cattleya warscewiczii": [
+     0.9782608695652174,
+     1.0
+    ],
+    "Phalaenopsis bellina": [
+     0.9318181818181819,
+     1.0
+    ],
+    "Phalaenopsis violacea": [
+     0.9285714285714286,
+     1.0
+    ]
+   }
+  }
+ },
+ "round 2 named (4)": {
+  "best": "flower|svm100",
+  "means": {
+   "orchidclip": 0.9407074061924808,
+   "bioclip2": 0.9070159732473165,
+   "hist_global": 0.916055881307747,
+   "A": 0.996268656716418,
+   "B": 0.9062035860076906,
+   "C": 1.0
+  },
+  "orchidclip-hist_global": {
+   "gain": 0.02465152488473385,
+   "ci": [
+    -0.0444507063882064,
+    0.08842239357864341
+   ],
+   "win": 2,
+   "tie": 1,
+   "ge10": 1,
+   "own_ci_above0": 1,
+   "own_ci_below0": 0,
+   "n": 4,
+   "species": {
+    "Cattleya intermedia": [
+     0.8846244965647951,
+     0.7267235252309879
+    ],
+    "Cattleya warneri": [
+     1.0,
+     1.0
+    ],
+    "Paphiopedilum delenatii": [
+     1.0,
+     0.9375
+    ],
+    "Phalaenopsis equestris": [
+     0.8782051282051282,
+     1.0
+    ]
+   }
+  },
+  "orchidclip-A": {
+   "gain": -0.055561250523937095,
+   "ci": [
+    -0.10909557587104678,
+    -0.02025997830396892
+   ],
+   "win": 0,
+   "tie": 2,
+   "ge10": 0,
+   "own_ci_above0": 0,
+   "own_ci_below0": 1,
+   "n": 4,
+   "species": {
+    "Cattleya intermedia": [
+     0.8846244965647951,
+     0.9850746268656717
+    ],
+    "Cattleya warneri": [
+     1.0,
+     1.0
+    ],
+    "Paphiopedilum delenatii": [
+     1.0,
+     1.0
+    ],
+    "Phalaenopsis equestris": [
+     0.8782051282051282,
+     1.0
+    ]
+   }
+  },
+  "orchidclip-B": {
+   "gain": 0.03450382018479031,
+   "ci": [
+    -0.031026965679788507,
+    0.09517364221028012
+   ],
+   "win": 2,
+   "tie": 1,
+   "ge10": 1,
+   "own_ci_above0": 1,
+   "own_ci_below0": 0,
+   "n": 4,
+   "species": {
+    "Cattleya intermedia": [
+     0.8846244965647951,
+     0.7257758824923005
+    ],
+    "Cattleya warneri": [
+     1.0,
+     1.0
+    ],
+    "Paphiopedilum delenatii": [
+     1.0,
+     0.9375
+    ],
+    "Phalaenopsis equestris": [
+     0.8782051282051282,
+     0.9615384615384616
+    ]
+   }
+  },
+  "orchidclip-C": {
+   "gain": -0.05929259380751917,
+   "ci": [
+    -0.11212509018759022,
+    -0.023687740275893283
+   ],
+   "win": 0,
+   "tie": 2,
+   "ge10": 0,
+   "own_ci_above0": 0,
+   "own_ci_below0": 1,
+   "n": 4,
+   "species": {
+    "Cattleya intermedia": [
+     0.8846244965647951,
+     1.0
+    ],
+    "Cattleya warneri": [
+     1.0,
+     1.0
+    ],
+    "Paphiopedilum delenatii": [
+     1.0,
+     1.0
+    ],
+    "Phalaenopsis equestris": [
+     0.8782051282051282,
+     1.0
+    ]
+   }
+  },
+  "bioclip2-hist_global": {
+   "gain": -0.009039908060430452,
+   "ci": [
+    -0.08665183993427826,
+    0.06245791807277555
+   ],
+   "win": 2,
+   "tie": 1,
+   "ge10": 0,
+   "own_ci_above0": 0,
+   "own_ci_below0": 0,
+   "n": 4,
+   "species": {
+    "Cattleya intermedia": [
+     0.7883203032456764,
+     0.7267235252309879
+    ],
+    "Cattleya warneri": [
+     1.0,
+     1.0
+    ],
+    "Paphiopedilum delenatii": [
+     1.0,
+     0.9375
+    ],
+    "Phalaenopsis equestris": [
+     0.8397435897435898,
+     1.0
+    ]
+   }
+  },
+  "bioclip2-A": {
+   "gain": -0.0892526834691014,
+   "ci": [
+    -0.15319768642866471,
+    -0.041243799108291
+   ],
+   "win": 0,
+   "tie": 2,
+   "ge10": 0,
+   "own_ci_above0": 0,
+   "own_ci_below0": 1,
+   "n": 4,
+   "species": {
+    "Cattleya intermedia": [
+     0.7883203032456764,
+     0.9850746268656717
+    ],
+    "Cattleya warneri": [
+     1.0,
+     1.0
+    ],
+    "Paphiopedilum delenatii": [
+     1.0,
+     1.0
+    ],
+    "Phalaenopsis equestris": [
+     0.8397435897435898,
+     1.0
+    ]
+   }
+  },
+  "bioclip2-B": {
+   "gain": 0.0008123872396260112,
+   "ci": [
+    -0.07217763479761041,
+    0.07014627444314943
+   ],
+   "win": 2,
+   "tie": 1,
+   "ge10": 0,
+   "own_ci_above0": 0,
+   "own_ci_below0": 0,
+   "n": 4,
+   "species": {
+    "Cattleya intermedia": [
+     0.7883203032456764,
+     0.7257758824923005
+    ],
+    "Cattleya warneri": [
+     1.0,
+     1.0
+    ],
+    "Paphiopedilum delenatii": [
+     1.0,
+     0.9375
+    ],
+    "Phalaenopsis equestris": [
+     0.8397435897435898,
+     0.9615384615384616
+    ]
+   }
+  },
+  "bioclip2-C": {
+   "gain": -0.09298402675268347,
+   "ci": [
+    -0.15720740762860333,
+    -0.04494387763977318
+   ],
+   "win": 0,
+   "tie": 2,
+   "ge10": 0,
+   "own_ci_above0": 0,
+   "own_ci_below0": 1,
+   "n": 4,
+   "species": {
+    "Cattleya intermedia": [
+     0.7883203032456764,
+     1.0
+    ],
+    "Cattleya warneri": [
+     1.0,
+     1.0
+    ],
+    "Paphiopedilum delenatii": [
+     1.0,
+     1.0
+    ],
+    "Phalaenopsis equestris": [
+     0.8397435897435898,
+     1.0
+    ]
+   }
+  }
+ },
+ "form vs typical (30)": {
+  "best": "flower|svm100",
+  "means": {
+   "orchidclip": 0.9354348249896114,
+   "bioclip2": 0.9280370491028658,
+   "hist_global": 0.8922525270509502,
+   "A": 0.9907469620962459,
+   "B": 0.922447264998249,
+   "C": 1.0
+  },
+  "orchidclip-hist_global": {
+   "gain": 0.04318229793866107,
+   "ci": [
+    0.023541355818229318,
+    0.06443715017418157
+   ],
+   "win": 17,
+   "tie": 7,
+   "ge10": 7,
+   "own_ci_above0": 2,
+   "own_ci_below0": 0,
+   "n": 30,
+   "species": {
+    "Bifrenaria harrisoniae": [
+     0.9583333333333333,
+     1.0
+    ],
+    "Cattleya coccinea": [
+     0.8277310924369747,
+     0.8991596638655461
+    ],
+    "Cattleya intermedia": [
+     0.7415933724235964,
+     0.654417643923241
+    ],
+    "Cattleya jenmanii": [
+     1.0,
+     1.0
+    ],
+    "Cattleya jongheana": [
+     1.0,
+     0.9097222222222222
+    ],
+    "Cattleya labiata": [
+     0.8846153846153846,
+     0.7307692307692308
+    ],
+    "Cattleya tenebrosa": [
+     0.8854166666666667,
+     0.8541666666666667
+    ],
+    "Cattleya warneri": [
+     0.9629629629629629,
+     1.0
+    ],
+    "Dendrobium anosmum": [
+     1.0,
+     0.8869047619047619
+    ],
+    "Dendrobium bracteosum": [
+     0.8819444444444444,
+     0.9722222222222222
+    ],
+    "Encyclia cordigera": [
+     0.8712121212121212,
+     0.6590909090909092
+    ],
+    "Encyclia tampensis": [
+     0.9473684210526316,
+     0.8301435406698565
+    ],
+    "Epidendrum stamfordianum": [
+     1.0,
+     0.9473684210526316
+    ],
+    "Guarianthe skinneri": [
+     0.9444444444444444,
+     0.9444444444444444
+    ],
+    "Laelia anceps": [
+     0.7395833333333333,
+     0.7083333333333333
+    ],
+    "Laelia rubescens": [
+     1.0,
+     0.9375
+    ],
+    "Lycaste virginalis": [
+     1.0,
+     0.8782051282051282
+    ],
+    "Masdevallia coccinea": [
+     0.9090909090909092,
+     0.9090909090909092
+    ],
+    "Paphiopedilum delenatii": [
+     0.9090909090909092,
+     0.9280303030303031
+    ],
+    "Paphiopedilum haynaldianum": [
+     1.0,
+     1.0
+    ],
+    "Paphiopedilum philippinense": [
+     1.0,
+     0.9444444444444444
+    ],
+    "Paphiopedilum venustum": [
+     0.9705882352941176,
+     0.89390756302521
+    ],
+    "Phalaenopsis cornu-cervi": [
+     1.0,
+     1.0
+    ],
+    "Phalaenopsis equestris": [
+     0.8632478632478633,
+     0.8888888888888888
+    ],
+    "Phalaenopsis hieroglyphica": [
+     1.0,
+     0.9722222222222222
+    ],
+    "Phragmipedium besseae": [
+     1.0,
+     1.0
+    ],
+    "Rhynchostylis gigantea": [
+     0.8630434782608696,
+     0.7347826086956522
+    ],
+    "Stanhopea tigrina": [
+     1.0,
+     0.9615384615384616
+    ],
+    "Vanda sanderiana": [
+     1.0,
+     1.0
+    ],
+    "Vanda tricolor": [
+     0.9027777777777777,
+     0.7222222222222222
+    ]
+   }
+  },
+  "orchidclip-A": {
+   "gain": -0.05531213710663455,
+   "ci": [
+    -0.07132316997778433,
+    -0.03987556071559849
+   ],
+   "win": 0,
+   "tie": 14,
+   "ge10": 0,
+   "own_ci_above0": 0,
+   "own_ci_below0": 4,
+   "n": 30,
+   "species": {
+    "Bifrenaria harrisoniae": [
+     0.9583333333333333,
+     0.9583333333333333
+    ],
+    "Cattleya coccinea": [
+     0.8277310924369747,
+     0.9705882352941176
+    ],
+    "Cattleya intermedia": [
+     0.7415933724235964,
+     0.9419309701492538
+    ],
+    "Cattleya jenmanii": [
+     1.0,
+     1.0
+    ],
+    "Cattleya jongheana": [
+     1.0,
+     1.0
+    ],
+    "Cattleya labiata": [
+     0.8846153846153846,
+     1.0
+    ],
+    "Cattleya tenebrosa": [
+     0.8854166666666667,
+     1.0
+    ],
+    "Cattleya warneri": [
+     0.9629629629629629,
+     1.0
+    ],
+    "Dendrobium anosmum": [
+     1.0,
+     1.0
+    ],
+    "Dendrobium bracteosum": [
+     0.8819444444444444,
+     1.0
+    ],
+    "Encyclia cordigera": [
+     0.8712121212121212,
+     1.0
+    ],
+    "Encyclia tampensis": [
+     0.9473684210526316,
+     1.0
+    ],
+    "Epidendrum stamfordianum": [
+     1.0,
+     1.0
+    ],
+    "Guarianthe skinneri": [
+     0.9444444444444444,
+     1.0
+    ],
+    "Laelia anceps": [
+     0.7395833333333333,
+     0.96875
+    ],
+    "Laelia rubescens": [
+     1.0,
+     1.0
+    ],
+    "Lycaste virginalis": [
+     1.0,
+     1.0
+    ],
+    "Masdevallia coccinea": [
+     0.9090909090909092,
+     0.9545454545454546
+    ],
+    "Paphiopedilum delenatii": [
+     0.9090909090909092,
+     1.0
+    ],
+    "Paphiopedilum haynaldianum": [
+     1.0,
+     1.0
+    ],
+    "Paphiopedilum philippinense": [
+     1.0,
+     1.0
+    ],
+    "Paphiopedilum venustum": [
+     0.9705882352941176,
+     1.0
+    ],
+    "Phalaenopsis cornu-cervi": [
+     1.0,
+     1.0
+    ],
+    "Phalaenopsis equestris": [
+     0.8632478632478633,
+     1.0
+    ],
+    "Phalaenopsis hieroglyphica": [
+     1.0,
+     1.0
+    ],
+    "Phragmipedium besseae": [
+     1.0,
+     1.0
+    ],
+    "Rhynchostylis gigantea": [
+     0.8630434782608696,
+     0.9282608695652175
+    ],
+    "Stanhopea tigrina": [
+     1.0,
+     1.0
+    ],
+    "Vanda sanderiana": [
+     1.0,
+     1.0
+    ],
+    "Vanda tricolor": [
+     0.9027777777777777,
+     1.0
+    ]
+   }
+  },
+  "orchidclip-B": {
+   "gain": 0.01298755999136223,
+   "ci": [
+    -0.0049756418477072085,
+    0.032263639048236786
+   ],
+   "win": 10,
+   "tie": 11,
+   "ge10": 5,
+   "own_ci_above0": 2,
+   "own_ci_below0": 1,
+   "n": 30,
+   "species": {
+    "Bifrenaria harrisoniae": [
+     0.9583333333333333,
+     0.9583333333333333
+    ],
+    "Cattleya coccinea": [
+     0.8277310924369747,
+     0.8991596638655461
+    ],
+    "Cattleya intermedia": [
+     0.7415933724235964,
+     0.6224569118692254
+    ],
+    "Cattleya jenmanii": [
+     1.0,
+     1.0
+    ],
+    "Cattleya jongheana": [
+     1.0,
+     0.9722222222222222
+    ],
+    "Cattleya labiata": [
+     0.8846153846153846,
+     0.9615384615384616
+    ],
+    "Cattleya tenebrosa": [
+     0.8854166666666667,
+     1.0
+    ],
+    "Cattleya warneri": [
+     0.9629629629629629,
+     1.0
+    ],
+    "Dendrobium anosmum": [
+     1.0,
+     1.0
+    ],
+    "Dendrobium bracteosum": [
+     0.8819444444444444,
+     0.7430555555555556
+    ],
+    "Encyclia cordigera": [
+     0.8712121212121212,
+     0.7146464646464648
+    ],
+    "Encyclia tampensis": [
+     0.9473684210526316,
+     0.8492822966507176
+    ],
+    "Epidendrum stamfordianum": [
+     1.0,
+     0.8640350877192983
+    ],
+    "Guarianthe skinneri": [
+     0.9444444444444444,
+     0.9444444444444444
+    ],
+    "Laelia anceps": [
+     0.7395833333333333,
+     0.96875
+    ],
+    "Laelia rubescens": [
+     1.0,
+     1.0
+    ],
+    "Lycaste virginalis": [
+     1.0,
+     0.9166666666666667
+    ],
+    "Masdevallia coccinea": [
+     0.9090909090909092,
+     0.9545454545454546
+    ],
+    "Paphiopedilum delenatii": [
+     0.9090909090909092,
+     0.9280303030303031
+    ],
+    "Paphiopedilum haynaldianum": [
+     1.0,
+     1.0
+    ],
+    "Paphiopedilum philippinense": [
+     1.0,
+     1.0
+    ],
+    "Paphiopedilum venustum": [
+     0.9705882352941176,
+     1.0
+    ],
+    "Phalaenopsis cornu-cervi": [
+     1.0,
+     1.0
+    ],
+    "Phalaenopsis equestris": [
+     0.8632478632478633,
+     0.9002849002849004
+    ],
+    "Phalaenopsis hieroglyphica": [
+     1.0,
+     0.9722222222222222
+    ],
+    "Phragmipedium besseae": [
+     1.0,
+     1.0
+    ],
+    "Rhynchostylis gigantea": [
+     0.8630434782608696,
+     0.7815217391304348
+    ],
+    "Stanhopea tigrina": [
+     1.0,
+     1.0
+    ],
+    "Vanda sanderiana": [
+     1.0,
+     1.0
+    ],
+    "Vanda tricolor": [
+     0.9027777777777777,
+     0.7222222222222222
+    ]
+   }
+  },
+  "orchidclip-C": {
+   "gain": -0.06456517501038866,
+   "ci": [
+    -0.08185858379082,
+    -0.048668640564892715
+   ],
+   "win": 0,
+   "tie": 13,
+   "ge10": 0,
+   "own_ci_above0": 0,
+   "own_ci_below0": 5,
+   "n": 30,
+   "species": {
+    "Bifrenaria harrisoniae": [
+     0.9583333333333333,
+     1.0
+    ],
+    "Cattleya coccinea": [
+     0.8277310924369747,
+     1.0
+    ],
+    "Cattleya intermedia": [
+     0.7415933724235964,
+     1.0
+    ],
+    "Cattleya jenmanii": [
+     1.0,
+     1.0
+    ],
+    "Cattleya jongheana": [
+     1.0,
+     1.0
+    ],
+    "Cattleya labiata": [
+     0.8846153846153846,
+     1.0
+    ],
+    "Cattleya tenebrosa": [
+     0.8854166666666667,
+     1.0
+    ],
+    "Cattleya warneri": [
+     0.9629629629629629,
+     1.0
+    ],
+    "Dendrobium anosmum": [
+     1.0,
+     1.0
+    ],
+    "Dendrobium bracteosum": [
+     0.8819444444444444,
+     1.0
+    ],
+    "Encyclia cordigera": [
+     0.8712121212121212,
+     1.0
+    ],
+    "Encyclia tampensis": [
+     0.9473684210526316,
+     1.0
+    ],
+    "Epidendrum stamfordianum": [
+     1.0,
+     1.0
+    ],
+    "Guarianthe skinneri": [
+     0.9444444444444444,
+     1.0
+    ],
+    "Laelia anceps": [
+     0.7395833333333333,
+     1.0
+    ],
+    "Laelia rubescens": [
+     1.0,
+     1.0
+    ],
+    "Lycaste virginalis": [
+     1.0,
+     1.0
+    ],
+    "Masdevallia coccinea": [
+     0.9090909090909092,
+     1.0
+    ],
+    "Paphiopedilum delenatii": [
+     0.9090909090909092,
+     1.0
+    ],
+    "Paphiopedilum haynaldianum": [
+     1.0,
+     1.0
+    ],
+    "Paphiopedilum philippinense": [
+     1.0,
+     1.0
+    ],
+    "Paphiopedilum venustum": [
+     0.9705882352941176,
+     1.0
+    ],
+    "Phalaenopsis cornu-cervi": [
+     1.0,
+     1.0
+    ],
+    "Phalaenopsis equestris": [
+     0.8632478632478633,
+     1.0
+    ],
+    "Phalaenopsis hieroglyphica": [
+     1.0,
+     1.0
+    ],
+    "Phragmipedium besseae": [
+     1.0,
+     1.0
+    ],
+    "Rhynchostylis gigantea": [
+     0.8630434782608696,
+     1.0
+    ],
+    "Stanhopea tigrina": [
+     1.0,
+     1.0
+    ],
+    "Vanda sanderiana": [
+     1.0,
+     1.0
+    ],
+    "Vanda tricolor": [
+     0.9027777777777777,
+     1.0
+    ]
+   }
+  },
+  "bioclip2-hist_global": {
+   "gain": 0.035784522051915554,
+   "ci": [
+    0.014406196876523893,
+    0.0566356556526705
+   ],
+   "win": 16,
+   "tie": 7,
+   "ge10": 6,
+   "own_ci_above0": 2,
+   "own_ci_below0": 0,
+   "n": 30,
+   "species": {
+    "Bifrenaria harrisoniae": [
+     0.9583333333333333,
+     1.0
+    ],
+    "Cattleya coccinea": [
+     0.8277310924369747,
+     0.8991596638655461
+    ],
+    "Cattleya intermedia": [
+     0.6693652274342573,
+     0.654417643923241
+    ],
+    "Cattleya jenmanii": [
+     1.0,
+     1.0
+    ],
+    "Cattleya jongheana": [
+     1.0,
+     0.9097222222222222
+    ],
+    "Cattleya labiata": [
+     0.9230769230769231,
+     0.7307692307692308
+    ],
+    "Cattleya tenebrosa": [
+     0.8854166666666667,
+     0.8541666666666667
+    ],
+    "Cattleya warneri": [
+     0.9629629629629629,
+     1.0
+    ],
+    "Dendrobium anosmum": [
+     1.0,
+     0.8869047619047619
+    ],
+    "Dendrobium bracteosum": [
+     0.8541666666666667,
+     0.9722222222222222
+    ],
+    "Encyclia cordigera": [
+     0.7878787878787878,
+     0.6590909090909092
+    ],
+    "Encyclia tampensis": [
+     0.9210526315789473,
+     0.8301435406698565
+    ],
+    "Epidendrum stamfordianum": [
+     0.9166666666666667,
+     0.9473684210526316
+    ],
+    "Guarianthe skinneri": [
+     0.9444444444444444,
+     0.9444444444444444
+    ],
+    "Laelia anceps": [
+     0.7395833333333333,
+     0.7083333333333333
+    ],
+    "Laelia rubescens": [
+     1.0,
+     0.9375
+    ],
+    "Lycaste virginalis": [
+     1.0,
+     0.8782051282051282
+    ],
+    "Masdevallia coccinea": [
+     0.9090909090909092,
+     0.9090909090909092
+    ],
+    "Paphiopedilum delenatii": [
+     1.0,
+     0.9280303030303031
+    ],
+    "Paphiopedilum haynaldianum": [
+     1.0,
+     1.0
+    ],
+    "Paphiopedilum philippinense": [
+     1.0,
+     0.9444444444444444
+    ],
+    "Paphiopedilum venustum": [
+     0.9705882352941176,
+     0.89390756302521
+    ],
+    "Phalaenopsis cornu-cervi": [
+     1.0,
+     1.0
+    ],
+    "Phalaenopsis equestris": [
+     0.8746438746438746,
+     0.8888888888888888
+    ],
+    "Phalaenopsis hieroglyphica": [
+     1.0,
+     0.9722222222222222
+    ],
+    "Phragmipedium besseae": [
+     1.0,
+     1.0
+    ],
+    "Rhynchostylis gigantea": [
+     0.8630434782608696,
+     0.7347826086956522
+    ],
+    "Stanhopea tigrina": [
+     0.9302884615384616,
+     0.9615384615384616
+    ],
+    "Vanda sanderiana": [
+     1.0,
+     1.0
+    ],
+    "Vanda tricolor": [
+     0.9027777777777777,
+     0.7222222222222222
+    ]
+   }
+  },
+  "bioclip2-A": {
+   "gain": -0.06270991299338008,
+   "ci": [
+    -0.0813085902046944,
+    -0.04571355252685178
+   ],
+   "win": 0,
+   "tie": 13,
+   "ge10": 0,
+   "own_ci_above0": 0,
+   "own_ci_below0": 5,
+   "n": 30,
+   "species": {
+    "Bifrenaria harrisoniae": [
+     0.9583333333333333,
+     0.9583333333333333
+    ],
+    "Cattleya coccinea": [
+     0.8277310924369747,
+     0.9705882352941176
+    ],
+    "Cattleya intermedia": [
+     0.6693652274342573,
+     0.9419309701492538
+    ],
+    "Cattleya jenmanii": [
+     1.0,
+     1.0
+    ],
+    "Cattleya jongheana": [
+     1.0,
+     1.0
+    ],
+    "Cattleya labiata": [
+     0.9230769230769231,
+     1.0
+    ],
+    "Cattleya tenebrosa": [
+     0.8854166666666667,
+     1.0
+    ],
+    "Cattleya warneri": [
+     0.9629629629629629,
+     1.0
+    ],
+    "Dendrobium anosmum": [
+     1.0,
+     1.0
+    ],
+    "Dendrobium bracteosum": [
+     0.8541666666666667,
+     1.0
+    ],
+    "Encyclia cordigera": [
+     0.7878787878787878,
+     1.0
+    ],
+    "Encyclia tampensis": [
+     0.9210526315789473,
+     1.0
+    ],
+    "Epidendrum stamfordianum": [
+     0.9166666666666667,
+     1.0
+    ],
+    "Guarianthe skinneri": [
+     0.9444444444444444,
+     1.0
+    ],
+    "Laelia anceps": [
+     0.7395833333333333,
+     0.96875
+    ],
+    "Laelia rubescens": [
+     1.0,
+     1.0
+    ],
+    "Lycaste virginalis": [
+     1.0,
+     1.0
+    ],
+    "Masdevallia coccinea": [
+     0.9090909090909092,
+     0.9545454545454546
+    ],
+    "Paphiopedilum delenatii": [
+     1.0,
+     1.0
+    ],
+    "Paphiopedilum haynaldianum": [
+     1.0,
+     1.0
+    ],
+    "Paphiopedilum philippinense": [
+     1.0,
+     1.0
+    ],
+    "Paphiopedilum venustum": [
+     0.9705882352941176,
+     1.0
+    ],
+    "Phalaenopsis cornu-cervi": [
+     1.0,
+     1.0
+    ],
+    "Phalaenopsis equestris": [
+     0.8746438746438746,
+     1.0
+    ],
+    "Phalaenopsis hieroglyphica": [
+     1.0,
+     1.0
+    ],
+    "Phragmipedium besseae": [
+     1.0,
+     1.0
+    ],
+    "Rhynchostylis gigantea": [
+     0.8630434782608696,
+     0.9282608695652175
+    ],
+    "Stanhopea tigrina": [
+     0.9302884615384616,
+     1.0
+    ],
+    "Vanda sanderiana": [
+     1.0,
+     1.0
+    ],
+    "Vanda tricolor": [
+     0.9027777777777777,
+     1.0
+    ]
+   }
+  },
+  "bioclip2-B": {
+   "gain": 0.005589784104616717,
+   "ci": [
+    -0.012942936177638333,
+    0.02380278303294027
+   ],
+   "win": 11,
+   "tie": 10,
+   "ge10": 2,
+   "own_ci_above0": 1,
+   "own_ci_below0": 1,
+   "n": 30,
+   "species": {
+    "Bifrenaria harrisoniae": [
+     0.9583333333333333,
+     0.9583333333333333
+    ],
+    "Cattleya coccinea": [
+     0.8277310924369747,
+     0.8991596638655461
+    ],
+    "Cattleya intermedia": [
+     0.6693652274342573,
+     0.6224569118692254
+    ],
+    "Cattleya jenmanii": [
+     1.0,
+     1.0
+    ],
+    "Cattleya jongheana": [
+     1.0,
+     0.9722222222222222
+    ],
+    "Cattleya labiata": [
+     0.9230769230769231,
+     0.9615384615384616
+    ],
+    "Cattleya tenebrosa": [
+     0.8854166666666667,
+     1.0
+    ],
+    "Cattleya warneri": [
+     0.9629629629629629,
+     1.0
+    ],
+    "Dendrobium anosmum": [
+     1.0,
+     1.0
+    ],
+    "Dendrobium bracteosum": [
+     0.8541666666666667,
+     0.7430555555555556
+    ],
+    "Encyclia cordigera": [
+     0.7878787878787878,
+     0.7146464646464648
+    ],
+    "Encyclia tampensis": [
+     0.9210526315789473,
+     0.8492822966507176
+    ],
+    "Epidendrum stamfordianum": [
+     0.9166666666666667,
+     0.8640350877192983
+    ],
+    "Guarianthe skinneri": [
+     0.9444444444444444,
+     0.9444444444444444
+    ],
+    "Laelia anceps": [
+     0.7395833333333333,
+     0.96875
+    ],
+    "Laelia rubescens": [
+     1.0,
+     1.0
+    ],
+    "Lycaste virginalis": [
+     1.0,
+     0.9166666666666667
+    ],
+    "Masdevallia coccinea": [
+     0.9090909090909092,
+     0.9545454545454546
+    ],
+    "Paphiopedilum delenatii": [
+     1.0,
+     0.9280303030303031
+    ],
+    "Paphiopedilum haynaldianum": [
+     1.0,
+     1.0
+    ],
+    "Paphiopedilum philippinense": [
+     1.0,
+     1.0
+    ],
+    "Paphiopedilum venustum": [
+     0.9705882352941176,
+     1.0
+    ],
+    "Phalaenopsis cornu-cervi": [
+     1.0,
+     1.0
+    ],
+    "Phalaenopsis equestris": [
+     0.8746438746438746,
+     0.9002849002849004
+    ],
+    "Phalaenopsis hieroglyphica": [
+     1.0,
+     0.9722222222222222
+    ],
+    "Phragmipedium besseae": [
+     1.0,
+     1.0
+    ],
+    "Rhynchostylis gigantea": [
+     0.8630434782608696,
+     0.7815217391304348
+    ],
+    "Stanhopea tigrina": [
+     0.9302884615384616,
+     1.0
+    ],
+    "Vanda sanderiana": [
+     1.0,
+     1.0
+    ],
+    "Vanda tricolor": [
+     0.9027777777777777,
+     0.7222222222222222
+    ]
+   }
+  },
+  "bioclip2-C": {
+   "gain": -0.07196295089713418,
+   "ci": [
+    -0.09147515213086321,
+    -0.0542850724204488
+   ],
+   "win": 0,
+   "tie": 12,
+   "ge10": 0,
+   "own_ci_above0": 0,
+   "own_ci_below0": 6,
+   "n": 30,
+   "species": {
+    "Bifrenaria harrisoniae": [
+     0.9583333333333333,
+     1.0
+    ],
+    "Cattleya coccinea": [
+     0.8277310924369747,
+     1.0
+    ],
+    "Cattleya intermedia": [
+     0.6693652274342573,
+     1.0
+    ],
+    "Cattleya jenmanii": [
+     1.0,
+     1.0
+    ],
+    "Cattleya jongheana": [
+     1.0,
+     1.0
+    ],
+    "Cattleya labiata": [
+     0.9230769230769231,
+     1.0
+    ],
+    "Cattleya tenebrosa": [
+     0.8854166666666667,
+     1.0
+    ],
+    "Cattleya warneri": [
+     0.9629629629629629,
+     1.0
+    ],
+    "Dendrobium anosmum": [
+     1.0,
+     1.0
+    ],
+    "Dendrobium bracteosum": [
+     0.8541666666666667,
+     1.0
+    ],
+    "Encyclia cordigera": [
+     0.7878787878787878,
+     1.0
+    ],
+    "Encyclia tampensis": [
+     0.9210526315789473,
+     1.0
+    ],
+    "Epidendrum stamfordianum": [
+     0.9166666666666667,
+     1.0
+    ],
+    "Guarianthe skinneri": [
+     0.9444444444444444,
+     1.0
+    ],
+    "Laelia anceps": [
+     0.7395833333333333,
+     1.0
+    ],
+    "Laelia rubescens": [
+     1.0,
+     1.0
+    ],
+    "Lycaste virginalis": [
+     1.0,
+     1.0
+    ],
+    "Masdevallia coccinea": [
+     0.9090909090909092,
+     1.0
+    ],
+    "Paphiopedilum delenatii": [
+     1.0,
+     1.0
+    ],
+    "Paphiopedilum haynaldianum": [
+     1.0,
+     1.0
+    ],
+    "Paphiopedilum philippinense": [
+     1.0,
+     1.0
+    ],
+    "Paphiopedilum venustum": [
+     0.9705882352941176,
+     1.0
+    ],
+    "Phalaenopsis cornu-cervi": [
+     1.0,
+     1.0
+    ],
+    "Phalaenopsis equestris": [
+     0.8746438746438746,
+     1.0
+    ],
+    "Phalaenopsis hieroglyphica": [
+     1.0,
+     1.0
+    ],
+    "Phragmipedium besseae": [
+     1.0,
+     1.0
+    ],
+    "Rhynchostylis gigantea": [
+     0.8630434782608696,
+     1.0
+    ],
+    "Stanhopea tigrina": [
+     0.9302884615384616,
+     1.0
+    ],
+    "Vanda sanderiana": [
+     1.0,
+     1.0
+    ],
+    "Vanda tricolor": [
+     0.9027777777777777,
+     1.0
+    ]
+   }
+  }
+ }
+}
