@@ -299,7 +299,7 @@ def s5(c, t):
         sans(c, "OrchidCLIP arrow", 98, ly, 26, MINT)
     with fade(T(t, 3.0)):
         c.drawCircle(372, ly - 9, 9, paint(TAN))
-        sans(c, "flower pixel colors", 392, ly, 26, TAN)
+        sans(c, "color alone (best of 4 color models)", 392, ly, 26, TAN)
     with fade(T(t, 4.4)):
         c.drawLine(76, ly + 22, 76, ly + 58, paint(CREAM, 0.9, 3))
         sans(c, "bar: what shuffled labels reach (top 5%)", 98, ly + 50, 26, CREAM)
@@ -314,13 +314,13 @@ def s6(c, t):
     with fade(T(t, 0.15)):
         title(c, "Three color forms carry over.", 380, 60)
     with fade(T(t, 0.7)):
-        sans(c, "Coerulea (blue) beats flower pixel colors most;", 60, 470, 34)
-        sans(c, "alba (white) a little; rubra (red) not clearly.", 60, 515, 34)
+        sans(c, f"Coerulea (blue) beats color alone: {B.PERM['A']:.0%} vs {B.COLOR['coerulea']:.0%}.", 60, 470, 34)
+        sans(c, "Alba (white) and rubra (red): no clear lead.", 60, 515, 34)
     with fade(T(t, 2.6)):
-        sans(c, "Follow-up, blue vs white or pale lips on judged", 60, 605, 34)
-        sans(c, "award plants: in grayscale the model falls to", 60, 650, 34)
-        sans(c, "or below color-only models.", 60, 695, 34)
-        sans(c, "For blue, it reads color better; not more than color.", 60, 755, 30, CREAM, tf=SANS_SB)
+        sans(c, "Follow-up, blue vs white or semi-alba flowers on", 60, 605, 34)
+        sans(c, "judged award plants: in grayscale the model falls", 60, 650, 34)
+        sans(c, "to or below the best color-only models.", 60, 695, 34)
+        sans(c, "For blue, the lead looks like better color reading.", 60, 755, 30, CREAM, tf=SANS_SB)
     with fade(T(t, 4.4)):
         sans(c, "Semi-alba, suave, vinicolor: unclear or no.", 60, 845, 30, DIMT)
 
@@ -401,7 +401,8 @@ def s10(c, t):
         title(c, "Code, data and full credits", 520, 54)
     with fade(T(t, 0.5)):
         sans(c, "github.com/musharna/advent-of-claude-science", 60, 600, 32, MINT, tf=SANS_SB)
-        sans(c, "Video and images: CC BY-SA 4.0.", 60, 680, 28, DIMT)
+        sans(c, "Model: OrchidCLIP, fine-tuned from BioCLIP 2 and 2.5.", 60, 680, 28, DIMT)
+        sans(c, "Video and images: CC BY-SA 4.0.", 60, 725, 28, DIMT)
 
 
 # (scene, time its last element finishes appearing)
@@ -447,7 +448,7 @@ def draw(c, t):
         a = START[j] - (0.0 if j == 0 or fn in MID else PRE)
         if t < a or (j < last and t >= START[j + 1]):
             continue
-        tau = t - START[j] + (LEAD if j else 1.0)  # scene 1 is already titled on frame 0
+        tau = t - START[j] + (LEAD if j else 2.0)  # scene 1 already shows its title and photos on frame 0
         if j < last:
             e = t - START[j + 1]  # < 0 before this scene's end
             body, TA[0] = 1 - E(e, -XF, 0), 1 - E(e, -XF, -XF + 0.2)

@@ -124,16 +124,20 @@ assert (round(PERM["perm_mean"], 2), round(PERM["perm_q95"], 2), round(PERM["A"]
 N_SP = len({r["species"] for r in TEST})
 assert N_SP == 36
 
-# fairer color control (audit/): the best of three flower-pixel color measures, same direction rule
+# color alone (audit/): the best of four color models, three with the same direction rule and one trained classifier
 FG_ALL = json.load(open(f"{DAY}/audit/audit_results.json"))["1_fair_color"]
-FG = {f: max(FG_ALL[f][k] for k in ("fg_raw", "fg_sqrt", "fg_scal")) for f in FG_ALL}
-assert (FG["alba"], FG["coerulea"], FG["rubra"]) == (0.934, 0.806, 0.784)
+TRAINED = json.load(open(f"{DAY}/audit/trained_color.json"))
 LIP = ["alba", "coerulea", "rubra", "semialba", "suave", "vinicolor"]
+COLOR = {f: max([FG_ALL[f][k] for k in ("fg_raw", "fg_sqrt", "fg_scal")] + [TRAINED[f]["A"]["trained_color"][0]]) for f in LIP}
+assert (COLOR["alba"], COLOR["coerulea"], COLOR["rubra"]) == (0.9546, 0.806, 0.784)
+# scene 6: only coerulea's lead over every color model has a 95% CI above 0
+LEAD_LOW = {f: min([FG_ALL[f][f"delta_{k}"][1] for k in ("fg_raw", "fg_sqrt", "fg_scal")] + [TRAINED[f]["delta"]["trained_color"][1]]) for f in LIP}
+assert [f for f in LIP if LEAD_LOW[f] > 0] == ["coerulea"]
 PETAL = ["flammea", "striata"]  # the planted check failed for these, so no verdict
 PLANTED = json.load(open(f"{DAY}/results/harness_planted.json"))["forms"]
 assert all(PLANTED[f]["verdict"] != "TRANSFERS" for f in PETAL)
 assert all(PLANTED[f]["verdict"] == "TRANSFERS" for f in LIP)
 ROWS2 = [
-    (f, REF[f]["n_units"], REF[f]["orchidclip"]["A"], REF[f]["orchidclip"]["perm_q95"], FG[f], REF[f]["verdict"])
+    (f, REF[f]["n_units"], REF[f]["orchidclip"]["A"], REF[f]["orchidclip"]["perm_q95"], COLOR[f], REF[f]["verdict"])
     for f in LIP
 ]

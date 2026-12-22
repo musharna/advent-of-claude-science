@@ -20,11 +20,11 @@ flammea and striata UNCLEAR (every shuffled petal direction also scores A = 1.0)
 
 Overall: SIGNAL (3 lip forms transfer). The shuffle null is high (mean .48-.79) because the species mean includes the
 pigmented petal-labeled photos, so every lip direction carries a "paler flower" component (`audit/axis_mean.py`).
-Against flower-pixel color with the same rule (`audit/audit_results.json`), the gain is coerulea +.049 [.030, .074],
-alba +.024 [.006, .036], rubra +.025 [−.014, .062].
+Against the best of four color models (`audit/audit_results.json`, `audit/trained_color.json`), the gain is coerulea
++.049 [.030, .074], alba +.004 [−.008, .012], rubra +.025 [−.014, .062].
 A follow-up (`followup_one_coerulea/`; coerulea vs alba/semialba on held-out AOS plants, a different contrast) found
-that in grayscale the coerulea direction falls to or below color-only models (post-hoc audit). For coerulea, the gain
-over pixel features is better color reading; this was not tested on the contrast above.
+that in grayscale the coerulea direction falls to or below the best color-only models (post-hoc audit). For coerulea, the lead
+over color models looks like better color reading; this was not tested on the contrast above.
 
 ## Post hoc (not pre-registered): nearest form
 For each form-labeled photo, which of the 8 directions it moves furthest along (centered on its species' plain
