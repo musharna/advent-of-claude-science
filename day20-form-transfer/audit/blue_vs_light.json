@@ -1,0 +1,311 @@
+{
+ "coerulea_vs_light": {
+  "orchidclip": [
+   0.822,
+   0.799,
+   0.851
+  ],
+  "bioclip2": [
+   0.718,
+   0.686,
+   0.749
+  ],
+  "fg_raw": [
+   0.337,
+   0.305,
+   0.367
+  ],
+  "fg_sqrt": [
+   0.491,
+   0.452,
+   0.521
+  ],
+  "fg_scal": [
+   0.456,
+   0.419,
+   0.486
+  ],
+  "hist_global": [
+   0.417,
+   0.383,
+   0.446
+  ],
+  "blueviolet_scalar": [
+   0.783,
+   0.75,
+   0.804
+  ],
+  "shuffled_mean_q95": [
+   0.302,
+   0.464
+  ],
+  "delta_vs": {
+   "fg_raw": [
+    0.485,
+    0.451,
+    0.525
+   ],
+   "fg_sqrt": [
+    0.331,
+    0.301,
+    0.376
+   ],
+   "fg_scal": [
+    0.366,
+    0.334,
+    0.412
+   ],
+   "hist_global": [
+    0.405,
+    0.373,
+    0.449
+   ],
+   "blueviolet_scalar": [
+    0.039,
+    0.011,
+    0.082
+   ]
+  },
+  "n": [
+   31,
+   1928,
+   3216
+  ],
+  "per_species": {
+   "Cattleya aclandiae": 0.543,
+   "Cattleya amethystoglossa": 0.559,
+   "Cattleya anceps": 0.657,
+   "Cattleya bicolor": 0.956,
+   "Cattleya gaskelliana": 0.905,
+   "Cattleya guttata": 0.702,
+   "Cattleya harrisoniana": 0.738,
+   "Cattleya jenmanii": 0.898,
+   "Cattleya labiata": 0.885,
+   "Cattleya leopoldii": 0.737,
+   "Cattleya lobata": 0.895,
+   "Cattleya loddigesii": 0.973,
+   "Cattleya lueddemanniana": 0.706,
+   "Cattleya maxima": 0.862,
+   "Cattleya mendelii": 0.866,
+   "Cattleya mossiae": 0.887,
+   "Cattleya nobilior": 0.793,
+   "Cattleya percivaliana": 0.938,
+   "Cattleya perrinii": 0.939,
+   "Cattleya quadricolor": 0.923,
+   "Cattleya schilleriana": 0.869,
+   "Cattleya sincorana": 0.836,
+   "Cattleya trianae": 0.534,
+   "Cattleya violacea": 0.816,
+   "Cattleya walkeriana": 0.95,
+   "Cattleya warneri": 0.884,
+   "Cattleya warscewiczii": 0.704,
+   "Phalaenopsis bellina": 0.941,
+   "Phalaenopsis equestris": 0.699,
+   "Phalaenopsis pulcherrima": 0.948,
+   "Phalaenopsis violacea": 0.952
+  }
+ },
+ "coerulea_vs_alba": {
+  "orchidclip": [
+   0.792,
+   0.765,
+   0.821
+  ],
+  "bioclip2": [
+   0.659,
+   0.623,
+   0.693
+  ],
+  "fg_raw": [
+   0.296,
+   0.262,
+   0.324
+  ],
+  "fg_sqrt": [
+   0.422,
+   0.382,
+   0.454
+  ],
+  "fg_scal": [
+   0.38,
+   0.34,
+   0.407
+  ],
+  "hist_global": [
+   0.404,
+   0.363,
+   0.434
+  ],
+  "blueviolet_scalar": [
+   0.821,
+   0.793,
+   0.843
+  ],
+  "shuffled_mean_q95": [
+   0.195,
+   0.456
+  ],
+  "delta_vs": {
+   "fg_raw": [
+    0.496,
+    0.462,
+    0.539
+   ],
+   "fg_sqrt": [
+    0.37,
+    0.335,
+    0.417
+   ],
+   "fg_scal": [
+    0.412,
+    0.377,
+    0.462
+   ],
+   "hist_global": [
+    0.388,
+    0.354,
+    0.434
+   ],
+   "blueviolet_scalar": [
+    -0.029,
+    -0.059,
+    0.012
+   ]
+  },
+  "n": [
+   31,
+   1928,
+   1800
+  ],
+  "per_species": {
+   "Cattleya aclandiae": 0.543,
+   "Cattleya amethystoglossa": 0.524,
+   "Cattleya anceps": 0.537,
+   "Cattleya bicolor": 0.915,
+   "Cattleya gaskelliana": 0.896,
+   "Cattleya guttata": 0.651,
+   "Cattleya harrisoniana": 0.738,
+   "Cattleya jenmanii": 0.927,
+   "Cattleya labiata": 0.881,
+   "Cattleya leopoldii": 0.661,
+   "Cattleya lobata": 0.893,
+   "Cattleya loddigesii": 0.973,
+   "Cattleya lueddemanniana": 0.743,
+   "Cattleya maxima": 0.958,
+   "Cattleya mendelii": 0.782,
+   "Cattleya mossiae": 0.914,
+   "Cattleya nobilior": 0.75,
+   "Cattleya percivaliana": 0.926,
+   "Cattleya perrinii": 0.964,
+   "Cattleya quadricolor": 0.9,
+   "Cattleya schilleriana": 0.869,
+   "Cattleya sincorana": 0.836,
+   "Cattleya trianae": 0.309,
+   "Cattleya violacea": 0.562,
+   "Cattleya walkeriana": 0.931,
+   "Cattleya warneri": 0.845,
+   "Cattleya warscewiczii": 0.573,
+   "Phalaenopsis bellina": 0.941,
+   "Phalaenopsis equestris": 0.699,
+   "Phalaenopsis pulcherrima": 0.948,
+   "Phalaenopsis violacea": 0.952
+  }
+ },
+ "coerulea_vs_semialba": {
+  "orchidclip": [
+   0.862,
+   0.827,
+   0.894
+  ],
+  "bioclip2": [
+   0.792,
+   0.762,
+   0.833
+  ],
+  "fg_raw": [
+   0.414,
+   0.373,
+   0.456
+  ],
+  "fg_sqrt": [
+   0.604,
+   0.551,
+   0.641
+  ],
+  "fg_scal": [
+   0.576,
+   0.522,
+   0.61
+  ],
+  "hist_global": [
+   0.425,
+   0.385,
+   0.46
+  ],
+  "blueviolet_scalar": [
+   0.716,
+   0.664,
+   0.745
+  ],
+  "shuffled_mean_q95": [
+   0.511,
+   0.736
+  ],
+  "delta_vs": {
+   "fg_raw": [
+    0.448,
+    0.404,
+    0.494
+   ],
+   "fg_sqrt": [
+    0.258,
+    0.226,
+    0.305
+   ],
+   "fg_scal": [
+    0.286,
+    0.256,
+    0.332
+   ],
+   "hist_global": [
+    0.437,
+    0.384,
+    0.491
+   ],
+   "blueviolet_scalar": [
+    0.146,
+    0.104,
+    0.214
+   ]
+  },
+  "n": [
+   22,
+   1440,
+   1416
+  ],
+  "per_species": {
+   "Cattleya amethystoglossa": 0.62,
+   "Cattleya anceps": 0.799,
+   "Cattleya bicolor": 1.0,
+   "Cattleya gaskelliana": 0.93,
+   "Cattleya guttata": 0.802,
+   "Cattleya jenmanii": 0.88,
+   "Cattleya labiata": 0.887,
+   "Cattleya leopoldii": 0.955,
+   "Cattleya lobata": 0.919,
+   "Cattleya lueddemanniana": 0.679,
+   "Cattleya maxima": 0.777,
+   "Cattleya mendelii": 0.912,
+   "Cattleya mossiae": 0.864,
+   "Cattleya nobilior": 0.818,
+   "Cattleya percivaliana": 0.953,
+   "Cattleya perrinii": 0.891,
+   "Cattleya quadricolor": 0.931,
+   "Cattleya trianae": 0.748,
+   "Cattleya violacea": 0.955,
+   "Cattleya walkeriana": 0.959,
+   "Cattleya warneri": 0.952,
+   "Cattleya warscewiczii": 0.74
+  }
+ }
+}
