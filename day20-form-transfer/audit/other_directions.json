@@ -1,0 +1,210 @@
+{
+ "plain": {
+  "n_species": 31,
+  "coerulea": {
+   "A": 0.855,
+   "coerulea_lead_ci_species": [
+    0.0,
+    0.0
+   ]
+  },
+  "alba": {
+   "A": 0.602,
+   "coerulea_lead_ci_species": [
+    0.188,
+    0.318
+   ]
+  },
+  "semialba": {
+   "A": 0.507,
+   "coerulea_lead_ci_species": [
+    0.278,
+    0.419
+   ]
+  },
+  "rubra": {
+   "A": 0.205,
+   "coerulea_lead_ci_species": [
+    0.6,
+    0.7
+   ]
+  },
+  "suave": {
+   "A": 0.615,
+   "coerulea_lead_ci_species": [
+    0.18,
+    0.298
+   ]
+  },
+  "flammea": {
+   "A": 0.237,
+   "coerulea_lead_ci_species": [
+    0.562,
+    0.673
+   ]
+  },
+  "striata": {
+   "A": 0.501,
+   "coerulea_lead_ci_species": [
+    0.289,
+    0.417
+   ]
+  }
+ },
+ "alba+semialba": {
+  "n_species": 31,
+  "coerulea": {
+   "A": 0.822,
+   "coerulea_lead_ci_species": [
+    0.0,
+    0.0
+   ]
+  },
+  "alba": {
+   "A": 0.276,
+   "coerulea_lead_ci_species": [
+    0.461,
+    0.631
+   ]
+  },
+  "semialba": {
+   "A": 0.544,
+   "coerulea_lead_ci_species": [
+    0.171,
+    0.39
+   ]
+  },
+  "rubra": {
+   "A": 0.808,
+   "coerulea_lead_ci_species": [
+    -0.049,
+    0.082
+   ]
+  },
+  "suave": {
+   "A": 0.332,
+   "coerulea_lead_ci_species": [
+    0.403,
+    0.581
+   ]
+  },
+  "flammea": {
+   "A": 0.844,
+   "coerulea_lead_ci_species": [
+    -0.086,
+    0.044
+   ]
+  },
+  "striata": {
+   "A": 0.889,
+   "coerulea_lead_ci_species": [
+    -0.124,
+    -0.009
+   ]
+  }
+ },
+ "alba": {
+  "n_species": 31,
+  "coerulea": {
+   "A": 0.792,
+   "coerulea_lead_ci_species": [
+    0.0,
+    0.0
+   ]
+  },
+  "alba": {
+   "A": 0.035,
+   "coerulea_lead_ci_species": [
+    0.691,
+    0.817
+   ]
+  },
+  "semialba": {
+   "A": 0.73,
+   "coerulea_lead_ci_species": [
+    -0.067,
+    0.196
+   ]
+  },
+  "rubra": {
+   "A": 0.858,
+   "coerulea_lead_ci_species": [
+    -0.138,
+    0.005
+   ]
+  },
+  "suave": {
+   "A": 0.095,
+   "coerulea_lead_ci_species": [
+    0.618,
+    0.769
+   ]
+  },
+  "flammea": {
+   "A": 0.934,
+   "coerulea_lead_ci_species": [
+    -0.209,
+    -0.079
+   ]
+  },
+  "striata": {
+   "A": 0.981,
+   "coerulea_lead_ci_species": [
+    -0.254,
+    -0.131
+   ]
+  }
+ },
+ "semialba": {
+  "n_species": 22,
+  "coerulea": {
+   "A": 0.862,
+   "coerulea_lead_ci_species": [
+    0.0,
+    0.0
+   ]
+  },
+  "alba": {
+   "A": 0.706,
+   "coerulea_lead_ci_species": [
+    0.07,
+    0.248
+   ]
+  },
+  "semialba": {
+   "A": 0.227,
+   "coerulea_lead_ci_species": [
+    0.525,
+    0.733
+   ]
+  },
+  "rubra": {
+   "A": 0.691,
+   "coerulea_lead_ci_species": [
+    0.07,
+    0.28
+   ]
+  },
+  "suave": {
+   "A": 0.737,
+   "coerulea_lead_ci_species": [
+    0.04,
+    0.213
+   ]
+  },
+  "flammea": {
+   "A": 0.675,
+   "coerulea_lead_ci_species": [
+    0.093,
+    0.285
+   ]
+  },
+  "striata": {
+   "A": 0.731,
+   "coerulea_lead_ci_species": [
+    0.064,
+    0.203
+   ]
+  }
+ }
+}
