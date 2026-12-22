@@ -1,5 +1,5 @@
 """Day 19 video in a dark patch-grid look: what each model gets (patch grid vs color histogram), the 39
-species as patch tiles (the image model's lead per species), then the model that never saw the species as patch bars.
+species as patch tiles (the image model's lead per species, colors after dropping leaf greens and dark pixels), then the shared model with each species left out as patch bars.
 Inputs ../species.csv, ../shared_by_name.csv, one CC BY photo. Output day19.mp4 (1080x1350, 30 fps).
 Usage: ~/advent-work/.venv-video/bin/python -I day19.py [t ...]  (times = stills)"""
 
@@ -90,9 +90,18 @@ ARR = np.asarray(IM)
 PHOTO_SK = S.sk(np.dstack([ARR, np.full((PW, PW), 255, np.uint8)]))
 HSV = np.asarray(IM.convert("HSV")).astype(int)
 G = PW / 16
-# the colors-alone feature: a joint histogram of 12 hues x 4 saturation x 4 brightness levels
-HB, SB, VB = HSV[..., 0] * 12 // 256, HSV[..., 1] * 4 // 256, HSV[..., 2] * 4 // 256
+# the colors-alone feature (audit/): dark and leaf-green pixels removed, then 18 hues x 4 saturation x 4 brightness levels
+def kept(h):
+    deg = h[..., 0] * 360 / 256
+    return (h[..., 2] >= 46) & ~((deg >= 65) & (deg <= 170) & (h[..., 1] >= 51))
+
+
+KEEP = kept(HSV)
+MASK_SK = S.sk(np.dstack([np.full((PW, PW, 3), BG, np.uint8) * (~KEEP)[..., None], np.where(KEEP, 0, 255).astype(np.uint8)]))
+NH = 18
+HB, SB, VB = HSV[..., 0] * NH // 256, HSV[..., 1] * 4 // 256, HSV[..., 2] * 4 // 256
 def crop224(im):  # the model's input: short side to 224, center crop (purpurata-forms/scripts/embed.py)
+    im.thumbnail((384, 384), Image.Resampling.BILINEAR)
     s = 224 / min(im.size)
     im = im.resize((max(224, round(im.width * s)), max(224, round(im.height * s))), Image.Resampling.BICUBIC)
     l, t = (im.width - 224) // 2, (im.height - 224) // 2
@@ -100,12 +109,13 @@ def crop224(im):  # the model's input: short side to 224, center crop (purpurata
 
 
 _h = np.asarray(crop224(Image.open(PHOTO).convert("RGB")).convert("HSV")).astype(int)
-JOINT = np.bincount(((_h[..., 0] * 12 // 256) * 16 + (_h[..., 1] * 4 // 256) * 4 + _h[..., 2] * 4 // 256).ravel(), minlength=192).reshape(12, 4, 4) / (224 * 224)
+_k = kept(_h)
+JOINT = np.bincount(((_h[..., 0] * NH // 256) * 16 + (_h[..., 1] * 4 // 256) * 4 + _h[..., 2] * 4 // 256)[_k], minlength=NH * 16).reshape(NH, 4, 4) / _k.sum()
 PB = JOINT.sum((1, 2))
 HX0, HCW, HGAP, HY, HMAX = (
     420,
-    38,
-    12,
+    25,
+    8,
     1190,
     330,
 )  # histogram: left x, column width, gap, baseline, tallest bar
@@ -113,27 +123,27 @@ BAND_ORDER = [
     (s, v) for s in range(4) for v in range(3, -1, -1)
 ]  # pale at the bottom, saturated on top
 BAND_SEG = {}  # (b, s, v) -> (bottom, top) height above the baseline
-for b in range(12):
+for b in range(NH):
     h0 = 0.0
     for s, v in BAND_ORDER:
         h1 = h0 + HMAX * JOINT[b, s, v] / PB.max()
         BAND_SEG[b, s, v] = (h0, h1)
         h0 = h1
 BAND_RGB = {
-    (b, s, v): hsv_rgb((b + 0.5) / 12 * 256, (s + 0.5) * 64, (v + 0.5) * 64)
+    (b, s, v): hsv_rgb((b + 0.5) / NH * 256, (s + 0.5) * 64, (v + 0.5) * 64)
     for b, s, v in BAND_SEG
 }
-HUE_RGB = [hsv_rgb((b + 0.5) / 12 * 256, 200, 225) for b in range(12)]
+HUE_RGB = [hsv_rgb((b + 0.5) / NH * 256, 200, 225) for b in range(NH)]
 
 
 def col_x(b):
     return HX0 + b * (HCW + HGAP)
 
 
-# what the three big bars hold in this photo; white and gray pixels still fall in a hue bin
-TAGS = ((2, "leaves"), (1, "white"), (10, "flower"))
-assert [round(100 * PB[b]) for b, _ in TAGS] == [33, 22, 29] and JOINT[1, 0].sum() > 0.7 * PB[1]
-T_TAGS = 9.0
+# what the two big bars hold in this photo; white and gray pixels still fall in a hue bin
+TAGS = ((2, "mostly white"), (15, "magenta"))
+assert [round(100 * PB[b]) for b, _ in TAGS] == [28, 28] and JOINT[2, 0].sum() > 0.7 * PB[2]
+T_MASK, T_TAGS = 5.0, 10.9
 
 
 # patches the scan bracket visits: the cells with the most flower (pink-purple) pixels, in reading order
@@ -153,29 +163,31 @@ rng = np.random.default_rng(3)
 PART = []
 for sy in range(7, PW, 15):
     for sx in range(7, PW, 15):
+        if not KEEP[sy, sx]:
+            continue
         b, s, v = HB[sy, sx], SB[sy, sx], VB[sy, sx]
         h0, h1 = BAND_SEG[b, s, v]
         tx = col_x(b) + rng.uniform(4, HCW - 4)
         ty = HY - (rng.uniform(h0, h1) if h1 > h0 + 1 else h1)
         x0, y0 = PX + sx, PY + sy
         ctrl = (x0 + rng.uniform(-40, 40), ty + rng.uniform(-60, 20))
-        t0 = 4.0 + 1.7 * sy / PW + rng.uniform(0, 0.3)
+        t0 = 5.9 + 1.7 * sy / PW + rng.uniform(0, 0.3)
         PART.append((x0, y0, tx, ty, ctrl, t0, tuple(int(q) for q in ARR[sy, sx])))
-T_PETALS, T_A_OUT = 6.9, 14.0
+T_PETALS, T_A_OUT = 8.8, 15.9
 
 
 def color_hist(c, a, grow, t):
+    sa = a * E(t, 5.7, 6.2)
     for k in range(1, 5):  # faint guides at quarters of the tallest bar
         y = HY - HMAX * k / 4
-        c.drawLine(HX0 - 10, y, col_x(11) + HCW + 10, y, paint(MINT, 0.07 * a, 1))
-    c.drawLine(HX0 - 10, HY, col_x(11) + HCW + 10, HY, paint(MINT, 0.4 * a, 1.5))
-    sa = a * E(t, 3.8, 4.3)
-    for b in range(12):  # hue strip: the x axis
+        c.drawLine(HX0 - 10, y, col_x(NH - 1) + HCW + 10, y, paint(MINT, 0.07 * sa, 1))
+    c.drawLine(HX0 - 10, HY, col_x(NH - 1) + HCW + 10, HY, paint(MINT, 0.4 * sa, 1.5))
+    for b in range(NH):  # hue strip: the x axis
         c.drawRect(skia.Rect.MakeXYWH(col_x(b), HY + 8, HCW, 10), paint(HUE_RGB[b], 0.9 * sa))
     mono(c, "hue →", HX0 - 14, HY + 20, 24, DIMT, sa, "right")
     if grow <= 0:
         return
-    for b in range(12):
+    for b in range(NH):
         for s, v in BAND_ORDER:
             h0, h1 = BAND_SEG[b, s, v]
             if h1 - h0 < 0.5:
@@ -186,7 +198,7 @@ def color_hist(c, a, grow, t):
                 ),
                 paint(BAND_RGB[b, s, v], 0.95 * a),
             )
-        if PB[b] >= 0.05:
+        if b in dict(TAGS):
             mono(
                 c,
                 f"{PB[b]:.0%}",
@@ -212,7 +224,7 @@ def scene_a(c, t):
     text(c, "Color forms in 39 orchid species", 60, 132, 52, SERIF_I, CREAM, a)
     text(
         c,
-        "alba, semialba, coerulea, yellow… or the typical flower",
+        "alba = white · semialba = white, colored lip · coerulea = blue",
         60,
         176,
         26,
@@ -221,6 +233,8 @@ def scene_a(c, t):
         a,
     )
     c.drawImage(PHOTO_SK, PX, PY, skia.SamplingOptions(), paint(MINT, a))
+    mk = E(t, T_MASK, T_MASK + 0.7)
+    c.drawImage(MASK_SK, PX, PY, skia.SamplingOptions(), paint(MINT, 0.9 * mk * a))
     brackets(c, PX - 12, PY - 12, PW + 24, PW + 24, a=0.9 * a)
     # image model: patch grid sweeps in, then a bracket hops across flower patches
     k = E(t, 0.4, 1.8)
@@ -244,8 +258,8 @@ def scene_a(c, t):
     for n, (i, j) in enumerate(VISIT):
         if t >= t_hop + n * hop:
             rect = skia.Rect.MakeXYWH(PX + i * G, PY + j * G, G, G)
-            c.drawRect(rect, paint(MINT, 0.25 * a))
-            c.drawRect(rect, paint(MINT, 0.95 * a, 3.5))
+            c.drawRect(rect, paint(MINT, 0.25 * a * (1 - mk)))
+            c.drawRect(rect, paint(MINT, 0.95 * a * (1 - 0.75 * mk), 3.5))
     if t_hop <= t < t_hop + len(VISIT) * hop + 0.6:
         i, j = VISIT[min(int((t - t_hop) / hop), len(VISIT) - 1)]
         brackets(c, PX + i * G - 7, PY + j * G - 7, G + 14, G + 14, a=a, k=8)
@@ -272,8 +286,10 @@ def scene_a(c, t):
             x = (1 - u) ** 2 * x0 + 2 * (1 - u) * u * qx + u * u * tx
             y = (1 - u) ** 2 * y0 + 2 * (1 - u) * u * qy + u * u * ty
             c.drawRect(skia.Rect.MakeXYWH(x - 3.5, y - 3.5, 7, 7), paint(col, pa))
-    mono(c, "Rhynchostylis gigantea, typical", PX, PY + PW + 40, 24, DIMT, a)  # on top of the flying pixels
-    la = a * E(t, 7.2, 7.7)  # after the pixels land, so they never cross this text
+    mono(c, "Rhynchostylis gigantea, typical", PX, PY + PW + 40, 24, DIMT, a * (1 - E(t, 5.6, 5.9) + E(t, 9.2, 9.6)))  # away while pixels fly
+    for q, s in enumerate(("colors alone: leaf greens", "and dark pixels go first")):
+        mono(c, s, 560, 634 + 34 * q, 26, TAN, a * mk)
+    la = a * E(t, 9.1, 9.6)  # after the pixels land, so they never cross this text
     mono(c, "colors alone", 60, 812, 28, TAN, la)
     for q, s in enumerate(
         (
@@ -282,14 +298,14 @@ def scene_a(c, t):
             "brightness.",
             "One bar per hue,",
             "height = its share",
-            "of the photo.",
+            "of what is left.",
         )
     ):
         mono(c, s, 60, 858 + 34 * q, 26, CREAM, la)
     for q, s in enumerate(
-        ("Both trained on Flickr posts,", "scored on AOS-judged plants.")
+        ("Both trained on Flickr posts,", "scored on orchid award photos.")
     ):
-        text(c, s, 560, 540 + 38 * q, 28, SANS_SB, CREAM, a * E(t, 8.4, 8.9))
+        text(c, s, 560, 540 + 38 * q, 28, SANS_SB, CREAM, a * E(t, 10.3, 10.8))
     mono(
         c,
         "Photo: Motohiro Sunouchi, Flickr, CC BY 2.0 (cropped)",
@@ -304,34 +320,37 @@ def scene_a(c, t):
 # ---------------------------------------------------------------- scene B: one patch per species
 D = list(csv.DictReader(open(os.path.join(DATA, "species.csv"))))
 for r in D:
-    r["clip"], r["hist"] = float(r["clip"]), float(r["hist"])
+    r["clip"], r["hist"] = float(r["clip"]), float(r["flower"])
     r["lead"] = round(
         100 * (r["clip"] - r["hist"])
-    )  # points; C. jenmanii is exactly 10.0
+    )  # points
 R1 = [r for r in D if r["round"] == "1"]
 R2 = [r for r in D if r["round"] == "2"]
 SP = sorted(D, key=lambda r: r["hist"] - r["clip"])  # biggest image-model lead first
-EXC = [r for r in SP if r["hist"] > r["clip"]]
+LIGHT = {"alba", "yellow", "semialba"}
+NOLIGHT = [r for r in SP if r["round"] == "2" and not LIGHT & set(r["classes"].split("/"))]
+WITHLIGHT = [r for r in R2 if r not in NOLIGHT]
 
 
 def avg(rows, k):
     return round(100 * sum(r[k] for r in rows) / len(rows))
 
 
-assert len(SP) == 39 and len(EXC) == 3 and SP[-3:] == EXC, "exceptions must sit last"
+assert len(SP) == 39 and (len(WITHLIGHT), len(NOLIGHT)) == (25, 5)
+assert [avg(g, k) for g in (WITHLIGHT, NOLIGHT) for k in ("clip", "hist")] == [90, 78, 51, 53]
 assert (avg(R1, "clip"), avg(R1, "hist"), avg(R2, "clip"), avg(R2, "hist")) == (
     89,
-    55,
+    70,
     84,
-    68,
+    74,
 )
-assert sum(r["lead"] >= 10 for r in SP) == 28 and sum(r["lead"] > 0 for r in SP) == 36
+assert sum(r["lead"] >= 10 for r in SP) == 21 and sum(r["lead"] > 0 for r in SP) == 32
 TCOLS, TS, TG, TX0, TY0 = 8, 104, 116, 76, 250
 FB = (TX0 + (TCOLS * TG - (TG - TS)) / 2, TY0 + (5 * TG - (TG - TS)) / 2)  # grid center
 CUT = max(
     i for i, r in enumerate(SP) if r["lead"] >= 10
 )  # last tile at 10 points or more
-assert CUT == 27 and SP[CUT + 1]["lead"] < 10
+assert CUT == 20 and SP[CUT + 1]["lead"] < 10
 T_B_IN = T_A_OUT
 T_SW, T_FIRST, T_STEP = (
     T_B_IN + 0.7,
@@ -340,12 +359,7 @@ T_SW, T_FIRST, T_STEP = (
 )  # the first tile is slowed down and explained
 T_FILLED = T_SW + T_FIRST + 38 * T_STEP + 0.4
 T_EX = T_FILLED + 2.4
-T_B_OUT = T_EX + 13.2
-GROWER = {
-    "Encyclia cordigera": "var. rosea",
-    "Stanhopea tigrina": "var. nigroviolacea",
-    "Vanda tricolor": "var. suavis",
-}
+T_B_OUT = T_EX + 9.0
 
 
 def tile_xy(i):
@@ -397,7 +411,7 @@ def scene_b(c, t):
         if t < (tile_t(i + 1) if i < 38 else ti + T_STEP):
             cur = (i, x, y)
         d = r["lead"]
-        exc = r in EXC
+        exc = r in NOLIGHT
         k = fa * (1 - 0.35 * dim_k * (not exc))
         fill = skia.Rect.MakeXYWH(x, y + TS * (1 - u), TS, TS * u)
         shown = round(d * u)
@@ -410,13 +424,12 @@ def scene_b(c, t):
             mono(c, f"+{shown}", x + TS / 2, y + TS / 2 + 10, 30, col, k, "center")
             ahead += u >= 1
             big += u >= 1 and d >= 10
+        elif d == 0:
+            c.drawRect(skia.Rect.MakeXYWH(x, y, TS, TS), paint(CREAM, 0.5 * k * u, 2))
+            mono(c, "0", x + TS / 2, y + TS / 2 + 10, 30, CREAM, k * u, "center")
         else:
-            pulse = (
-                2.5
-                + 2.0 * E(t, T_EX + 1.0, T_EX + 1.5) * math.sin((t - T_EX) * 3.0) ** 2
-            )
             c.drawRect(fill, paint(TAN, 0.25 * k))
-            c.drawRect(skia.Rect.MakeXYWH(x, y, TS, TS), paint(TAN, k * u, pulse))
+            c.drawRect(skia.Rect.MakeXYWH(x, y, TS, TS), paint(TAN, k * u, 2.5))
             mono(c, f"−{-shown}", x + TS / 2, y + TS / 2 + 10, 30, TAN, k, "center")
         if r["round"] == "1":
             c.drawCircle(x + 15, y + 15, 8, paint(CREAM, k))
@@ -432,11 +445,10 @@ def scene_b(c, t):
     if cur and t < T_FILLED:
         brackets(c, cur[1] - 8, cur[2] - 8, TS + 16, TS + 16, CREAM, fa, 12)
     ea = a * E(t, T_EX + 0.4, T_EX + 0.9)
-    for n, r in enumerate(EXC):  # number badges match the list below
+    for r in NOLIGHT:  # outline the five species with no light form
         x, y = tile_xy(SP.index(r))
-        c.drawCircle(x + TS - 6, y + 6, 18, paint(BG, ea))
-        c.drawCircle(x + TS - 6, y + 6, 18, paint(CREAM, ea, 2))
-        mono(c, str(n + 1), x + TS - 6, y + 14, 24, CREAM, ea, "center")
+        pulse = 4 + 2 * math.sin((t - T_EX) * 3.0) ** 2
+        c.drawRect(skia.Rect.MakeXYWH(x - 3, y - 3, TS + 6, TS + 6), paint(CREAM, ea * shrink, pulse))
     c.restore()
     # a worked example on the first tile, then the legend; a name ticker follows the scan bracket
     r0 = SP[0]
@@ -450,24 +462,16 @@ def scene_b(c, t):
     la = a * E(t, T_SW + 5.0, T_SW + 5.4)
     c.drawCircle(70, 868, 8, paint(CREAM, la))
     text(c, "the 9 “which named form?” species", 88, 876, 24, SANS, CREAM, la)
-    if cur and cur[0] > 0 and t < T_FILLED + 0.4:
-        g, sp = SP[cur[0]]["species"].split(" ", 1)
-        mono(
-            c,
-            f"{S.GA[g]} {sp}",
-            1020,
-            876,
-            22,
-            DIMT,
-            a * (1 - E(t, T_FILLED, T_FILLED + 0.4)),
-            "right",
-        )
+    oa = a * E(t, T_FILLED + 0.4, T_FILLED + 0.8)
+    c.drawRect(skia.Rect.MakeXYWH(560, 858, 18, 18), paint(TAN, oa, 2.5))
+    text(c, "colors alone ahead", 590, 876, 24, SANS, CREAM, oa)
     w = mono(c, "image model ahead: ", 60, 940, 26, CREAM, a)
     mono(c, f"{ahead} / 39", 60 + w, 940, 26, MINT, a)
     w = mono(c, "by 10 points or more: ", 560, 940, 26, CREAM, a)
     mono(c, f"{big}", 560 + w, 940, 26, MINT, a)
     ra0 = a * E(t, T_FILLED, T_FILLED + 0.4)
-    mono(c, "average hit rate per form", 60, 990, 24, DIMT, ra0)
+    mono(c, "average hit rate per form (one answer for all: 45-47%)", 60, 990, 24, DIMT, ra0)
+    mono(c, "a color model tuned per species: 68% and 78%", 60, 1100, 24, DIMT, a * E(t, T_FILLED + 0.9, T_FILLED + 1.3))
     for k, (rows, label) in enumerate(
         (
             (R1, "9 species: which named form?"),
@@ -482,16 +486,19 @@ def scene_b(c, t):
         mono(c, f"{avg(rows, 'clip')}%", 1020 - w, y, 26, MINT, ra, "right")
     if ea <= 0:
         return
-    text(c, "Colors alone scored higher on 3:", 60, 1122, 28, SANS_SB, CREAM, ea)
-    for n, r in enumerate(EXC):
-        x = 60 + 340 * n
-        ca = a * E(t, T_EX + 0.9 + 0.4 * n, T_EX + 1.3 + 0.4 * n)
-        g, sp = r["species"].split(" ", 1)
-        text(c, f"{n + 1}  {S.GA[g]} {sp}", x, 1160, 24, SANS_SB, CREAM, ca)
-        text(c, f"    {GROWER[r['species']]}", x, 1190, 24, SANS, CREAM, ca)
-        w = mono(c, f"    {round(100 * r['clip'])}%", x, 1222, 24, MINT, ca)
-        w += mono(c, " vs ", x + w, 1222, 20, DIMT, ca)
-        mono(c, f"{round(100 * r['hist'])}%", x + w, 1222, 24, TAN, ca)
+    text(c, "Of the 30, the lead is in species with a light form:", 60, 1156, 28, SANS_SB, CREAM, ea)
+    for n, (rows, label) in enumerate(
+        (
+            (WITHLIGHT, "25 with a white, yellow or semialba form"),
+            (NOLIGHT, "5 without one (outlined): no lead on average"),
+        )
+    ):
+        y = 1200 + 40 * n
+        ca = a * E(t, T_EX + 1.0 + 0.8 * n, T_EX + 1.5 + 0.8 * n)
+        text(c, label, 60, y, 26, SANS, CREAM, ca)
+        w = mono(c, f"{avg(rows, 'hist')}%", 1020, y, 26, TAN, ca, "right")
+        w += mono(c, " vs ", 1020 - w, y, 22, DIMT, ca, "right")
+        mono(c, f"{avg(rows, 'clip')}%", 1020 - w, y, 26, MINT, ca, "right")
 
 
 # ---------------------------------------------------------------- scene C: never saw the species
@@ -516,12 +523,9 @@ T_STOP = T_END + 2.4 + 6.5
 NSQ, SQ, GAP, BX = 25, 14, 3, 562
 TOP, RH = 300, 68
 for r in SH:
-    assert (
-        S.width(
-            f"taught by {r['taught']} other species · {r['n']} test photos", 24, SANS
-        )
-        < BX - 70
-    )
+    k = sum(r["name"] in q["classes"].split("/") for q in R2)  # test species with this form
+    r["note"] = f"taught by {r['taught']}, tested on {k} species"
+    assert S.width(r["note"], 24, SANS) < BX - 70, r["note"]
 
 
 def tiles(c, t):
@@ -547,18 +551,18 @@ def tiles(c, t):
         if i == held:
             x, y = lerp(x, 920, k), lerp(y, 460, k)
             c.drawRect(
-                skia.Rect.MakeXYWH(x, y, s, s), paint(mix(MINT, CREAM, k), 0.9 * a)
+                skia.Rect.MakeXYWH(x, y, s, s), paint(mix(MINT, CREAM, k), lerp(0.55, 0.9, k) * a * out**2)
             )
         elif i < 30:
-            c.drawRect(skia.Rect.MakeXYWH(x, y, s, s), paint(MINT, 0.55 * a))
+            c.drawRect(skia.Rect.MakeXYWH(x, y, s, s), paint(MINT, 0.55 * a * out**2))
         else:
-            c.drawRect(skia.Rect.MakeXYWH(x, y, s, s), paint(MINT, 0.7 * a, 1.5))
+            c.drawRect(skia.Rect.MakeXYWH(x, y, s, s), paint(MINT, 0.7 * a * out**2, 1.5))
     la = a * E(t, T_C_IN + 0.9, T_C_IN + 1.3)
     yl = y0 + 6 * g + 40
     c.drawRect(skia.Rect.MakeXYWH(60, yl - 18, 18, 18), paint(MINT, 0.55 * la))
     text(c, "30 form-or-typical species (judged)", 88, yl, 26, SANS, CREAM, la)
     c.drawRect(skia.Rect.MakeXYWH(60, yl + 22, 18, 18), paint(MINT, 0.7 * la, 1.5))
-    text(c, "14 more with Flickr photos only", 88, yl + 40, 26, SANS, CREAM, la)
+    text(c, "14 more, training only", 88, yl + 40, 26, SANS, CREAM, la)
     ta = a * E(t, t1 + 0.3, t1 + 0.7)
     mono(c, "train: the other 43", 60, yl + 96, 26, MINT, ta)
     mono(c, "test", 960, 580, 26, CREAM, a * max(0.0, k - 0.8) / 0.2, "center")
@@ -571,7 +575,7 @@ def scene_c(c, t):
     ta = E(t, T_C_IN + 0.4, T_C_IN + 0.8)  # after scene B's title has gone
     if ta <= 0:
         return
-    text(c, "One model, species it never saw", 60, 132, 52, SERIF_I, CREAM, ta)
+    text(c, "One model, species left out", 60, 132, 52, SERIF_I, CREAM, ta)
     text(
         c,
         "each form-or-typical species takes a turn as the test",
@@ -588,7 +592,7 @@ def scene_c(c, t):
     c.drawRect(skia.Rect.MakeXYWH(60, 212, 18, 18), paint(MINT, a))
     text(
         c,
-        "named right by the model that never saw the species",
+        "named right by the model not taught that species' forms",
         88,
         229,
         24,
@@ -605,7 +609,7 @@ def scene_c(c, t):
         text(c, WORD.get(r["name"], r["name"]), 60, y, 28, SANS_SB, CREAM, la)
         text(
             c,
-            f"taught by {r['taught']} other species · {r['n']} test photos",
+            r["note"],
             60,
             y + 30,
             24,
@@ -654,7 +658,7 @@ def scene_c(c, t):
                 la * E(t, t0 + 1.0, t0 + 1.4),
             )
     ba = a * E(t, T_END, T_END + 0.5) * (0.75 + 0.25 * math.sin((t - T_END) * 2.2))
-    brackets(c, 40, TOP - 16, 1015, 4 * RH + 8, a=ba)
+    brackets(c, 40, TOP - 16, 1015, 4 * RH + 12, a=ba)
     yb = TOP + 11 * RH + 40
     lines = (
         ("Named alba, semialba, yellow and coerulea,", T_END + 0.4),
@@ -675,6 +679,6 @@ def draw(c, t):
 
 if __name__ == "__main__":
     print(
-        f"A out {T_A_OUT}, B {T_B_IN}-{T_B_OUT}, exceptions {T_EX}, C rows {T_ROWS}, end {T_END}, stop {T_STOP}"
+        f"A out {T_A_OUT}, B {T_B_IN}-{T_B_OUT}, where the lead comes from {T_EX}, C rows {T_ROWS}, end {T_END}, stop {T_STOP}"
     )
     S.write(draw, T_STOP, "day19.mp4", [float(x) for x in sys.argv[1:]] or None)
