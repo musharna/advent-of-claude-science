@@ -29,6 +29,8 @@ Each day has its own folder with the code, the checks and their results, and the
 | [20](day20-form-transfer/) | Do *Cattleya purpurata* color form names carry over to other orchids? | Three do: a direction learned on *C. purpurata* only ranks blue (coerulea) photos above plain ones of the same species 85% of the time (31 species), white (alba) 96% (36), red (rubra) 81% (11). Color alone comes close (81%, 95%, 78%); only blue's lead is beyond noise, and it looks like better color reading |
 | [21](day21-white-flowers/) | What is different inside a white flower? | In 9 of 19 species, the white flower had at least 4 times less RNA than the colored one for DFR or ANS, two late steps in making the pigment; in 7, neither gene was even 2 times lower; 3 were unclear. Less RNA is not proof of the cause |
 | [22](day22-pressed-lobelia/) | How much of a living plant is left in its pressed outline? | In one *Lobelia* picked in 1933: the stem, most leaf shapes and rough flower positions. In the 3D rebuild, colors, roots, flower shape and how the leaves sat are guesses |
+| [23](day23-lobelia-relatives/) | Do related Lobelias look alike? | Unclear by shape: the closest relative by DNA is on average the 8th most similar outline of 23 (chance 12; 24 species), p = 0.025, but short of the bar set in advance. Height on the same sheets follows the DNA more clearly (p = 0.006), though heights in a 1943 flora do not confirm it (p = 0.10) |
+| [24](day24-wrap-up/) | What did 24 days come to? | Of the 16 headlines checked again on [Day 18](day18-correction/), 6 held, 8 got weaker and 2 fell; Days 12 and 18 to 23 have had no such second check |
 
 Jaret Arnold. Code and analysis written by Claude (Anthropic) in Claude Code, directed and checked by
 Jaret Arnold.
