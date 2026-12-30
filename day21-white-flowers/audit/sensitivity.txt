@@ -1,0 +1,48 @@
+cut 2x: with separation rule 11, mean only 12 extra by mean only: ['Cornus_florida']
+cut 2.5x: with separation rule 11, mean only 12 extra by mean only: ['Cornus_florida']
+cut 3x: with separation rule 11, mean only 12 extra by mean only: ['Cornus_florida']
+cut 3.5x: with separation rule 10, mean only 11 extra by mean only: ['Cornus_florida']
+cut 3.9x: with separation rule 10, mean only 11 extra by mean only: ['Cornus_florida']
+cut 4x: with separation rule 9, mean only 10 extra by mean only: ['Cornus_florida']
+cut 5x: with separation rule 9, mean only 9 extra by mean only: []
+cut 6x: with separation rule 9, mean only 9 extra by mean only: []
+cut 8x: with separation rule 8, mean only 8 extra by mean only: []
+species                     gene  x less (mean)  median closest pair separated  reads
+Chrysanthemum_morifolium    DFR           33.19   33.70        29.17      True   1538
+Chrysanthemum_morifolium    ANS           43.58   56.73        29.29      True    621
+Cornus_florida              DFR            0.70    0.70         0.42     False     33
+Cornus_florida              ANS            4.29    4.49         0.15     False     45
+Glossodia_major             DFR           16.46   16.74        14.47      True   1209
+Glossodia_major             ANS            0.91    0.67         0.59     False   2386
+Gossypium_hirsutum          DFR            1.03    1.12         0.64     False    330
+Gossypium_hirsutum          ANS            0.97    1.12         0.74     False    323
+Iris_bulleyana              DFR            1.05    1.20         0.64     False    160
+Iris_bulleyana              ANS            1.84    2.31         0.79     False    200
+Macadamia_integrifolia      DFR            0.35    0.38         0.29     False    207
+Macadamia_integrifolia      ANS            0.34    0.31         0.29     False    529
+Nelumbo_nucifera            DFR            1.27    1.21         0.92     False     23
+Nelumbo_nucifera            ANS            3.95    4.47         3.16      True    249
+Nicotiana_alata             DFR           21.81   20.98        16.61      True   2379
+Nicotiana_alata             ANS            2.34    2.62         1.64      True   2463
+Onobrychis_viciifolia       DFR           14.14   14.69        11.17      True     93
+Onobrychis_viciifolia       ANS          192.95  321.93       101.28      True    616
+Orychophragmus_violaceus    DFR            1.53    1.78         0.93     False   2861
+Orychophragmus_violaceus    ANS           10.77    9.06         8.76      True   2204
+Platycodon_grandiflorus     DFR            1.48    1.50         0.88     False     28
+Platycodon_grandiflorus     ANS            7.74    8.58         1.69      True     34
+Prunus_mume                 DFR            0.29    0.33         0.17     False     26
+Prunus_mume                 ANS            0.38    0.34         0.32     False     62
+Raphanus_sativus            DFR           12.48   12.06         4.06      True   7636
+Raphanus_sativus            ANS            6.27    4.52         0.99     False   1857
+Rhododendron_dauricum       DFR            0.83    0.80         0.63     False     53
+Rhododendron_dauricum       ANS            1.37    1.42         1.27      True    669
+Rhododendron_x_pulchrum     DFR            0.69    0.64         0.57     False    718
+Rhododendron_x_pulchrum     ANS            1.13    1.15         0.84     False    947
+Rosa_rugosa                 DFR            1.14    0.97         0.76     False     26
+Rosa_rugosa                 ANS            0.50    0.85         0.18     False     16
+Scutellaria_baicalensis     DFR            3.21    3.22         2.38      True    107
+Scutellaria_baicalensis     ANS            0.91    0.95         0.79     False    792
+Solanum_tuberosum           DFR            3.85    3.94         2.89      True     64
+Solanum_tuberosum           ANS           12.50   13.54        11.94      True     76
+Verbena_stricta             DFR          105.46  187.48        68.27      True    229
+Verbena_stricta             ANS           13.78   11.98         7.73      True   1321

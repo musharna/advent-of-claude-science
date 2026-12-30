@@ -1,0 +1,96 @@
+Aquilegia_coerulea
+   DFR white ['0(0)', '0(0)', '0(0)'] colored ['0(0)', '0(0)']
+   ANS white ['0(0)', '0(0)', '0(0)'] colored ['0(0)', '0(0)']
+   call cannot tell {'DFR': (0.27, False), 'ANS': (0.27, False), 'F3pH': (0.27, False)} bg [0, 5]
+Brassica_napus
+   DFR white ['0(0)', '0(0)', '0(0)'] colored ['3(2)', '0(0)', '2(1)']
+   ANS white ['0(0)', '0(0)', '0(0)'] colored ['0(0)', '0(0)', '0(0)']
+   call cannot tell {'DFR': (-1.44, False), 'ANS': (0.13, False), 'F3pH': (2.28, False)} bg [193, 6897]
+Chrysanthemum_morifolium
+   DFR white ['102(46)', '111(49)', '95(42)'] colored ['3237(1452)', '3646(1627)', '3452(1536)']
+   ANS white ['22(10)', '45(20)', '25(11)'] colored ['1436(644)', '1327(592)', '1407(626)']
+   call both {'DFR': (-5.05, True), 'ANS': (-5.45, True), 'F3pH': (-1.04, False)} bg [5, 6913]
+Clitoria_ternatea
+   DFR white ['424(190)', '559(221)', '551(240)'] colored ['583(261)', '559(223)', '430(181)']
+   ANS white ['0(0)', '0(0)', '2(1)'] colored ['0(0)', '0(0)', '0(0)']
+   call cannot tell {'DFR': (-0.04, False), 'ANS': (0.71, False), 'F3pH': (-0.51, False)} bg [2, 6315]
+Cornus_florida
+   DFR white ['106(30)', '135(41)', '208(63)'] colored ['88(27)', '95(26)', '132(45)']
+   ANS white ['39(11)', '36(11)', '30(9)'] colored ['163(50)', '299(82)', '6(2)']
+   call neither {'DFR': (0.51, False), 'ANS': (-2.1, False), 'F3pH': (-0.17, False)} bg [94, 5500]
+Cymbidium_ensifolium
+   DFR white ['80(36)', '37(17)', '50(23)'] colored ['49(21)', '78(33)', '72(30)']
+   ANS white ['0(0)', '0(0)', '0(0)'] colored ['5(2)', '2(1)', '5(2)']
+   call cannot tell {'DFR': (-0.25, False), 'ANS': (-2.23, False), 'F3pH': (2.02, False)} bg [273, 6301]
+Euphorbia_pulcherrima
+   DFR white ['26(2)', '69(4)', '27(2)'] colored ['9(1)', '12(1)', '54(3)']
+   ANS white ['562(43)', '260(15)', '594(44)'] colored ['247(27)', '221(19)', '161(9)']
+   call cannot tell {'DFR': (0.62, False), 'ANS': (1.15, False), 'F3pH': (0.18, False)} bg [0, 740]
+Glossodia_major
+   DFR white ['135(63)', '163(42)'] colored ['2354(923)', '2577(1376)', '2493(1328)']
+   ANS white ['5589(2606)', '5894(1521)'] colored ['8280(3246)', '3488(1862)', '3851(2051)']
+   call DFR {'DFR': (-4.04, True), 'ANS': (0.14, False), 'F3pH': (-0.88, False)} bg [41, 5978]
+Gossypium_hirsutum
+   DFR white ['403(229)', '490(274)', '836(466)'] colored ['693(392)', '532(295)', '550(304)']
+   ANS white ['527(299)', '527(295)', '730(407)'] colored ['592(335)', '539(299)', '604(334)']
+   call neither {'DFR': (-0.04, False), 'ANS': (0.04, False), 'F3pH': (0.02, False)} bg [0, 7171]
+Iris_bulleyana
+   DFR white ['292(135)', '326(158)', '392(189)'] colored ['391(181)', '249(96)', '416(202)']
+   ANS white ['130(60)', '165(80)', '427(206)'] colored ['615(285)', '337(130)', '381(185)']
+   call neither {'DFR': (-0.06, False), 'ANS': (-0.88, False), 'F3pH': (-0.88, False)} bg [29, 5926]
+Macadamia_integrifolia
+   DFR white ['1360(641)', '1130(535)', '1149(545)'] colored ['434(212)', '396(193)', '441(215)']
+   ANS white ['3086(1455)', '3255(1541)', '3130(1485)'] colored ['972(475)', '954(465)', '1330(648)']
+   call neither {'DFR': (1.51, False), 'ANS': (1.54, False), 'F3pH': (0.99, False)} bg [56, 7061]
+Nelumbo_nucifera
+   DFR white ['42(20)', '41(19)', '29(14)'] colored ['49(24)', '39(19)', '54(26)']
+   ANS white ['156(74)', '116(54)', '117(57)'] colored ['494(240)', '523(255)', '527(253)']
+   call neither {'DFR': (-0.34, False), 'ANS': (-1.98, False), 'F3pH': (-2.71, True)} bg [48, 6327]
+Nicotiana_alata
+   DFR white ['232(91)', '351(131)', '316(128)'] colored ['7220(2611)', '6631(2326)', '5826(2200)']
+   ANS white ['3232(1269)', '2826(1055)', '2583(1046)'] colored ['7400(2676)', '5308(1862)', '7547(2850)']
+   call DFR {'DFR': (-4.45, True), 'ANS': (-1.23, False), 'F3pH': (1.74, False)} bg [18, 5156]
+Onobrychis_viciifolia
+   DFR white ['11(6)', '13(7)', '9(5)'] colored ['165(89)', '203(109)', '149(80)']
+   ANS white ['2(1)', '4(2)', '9(5)'] colored ['944(508)', '1267(682)', '1229(659)']
+   call both {'DFR': (-3.82, True), 'ANS': (-7.59, True), 'F3pH': (0.58, False)} bg [69, 6409]
+Orychophragmus_violaceus
+   DFR white ['1878(1242)', '4128(2741)', '2484(1643)'] colored ['4423(2946)', '4714(3156)', '3819(2482)']
+   ANS white ['210(139)', '355(236)', '360(238)'] colored ['3151(2099)', '3618(2422)', '3219(2092)']
+   call ANS {'DFR': (-0.61, False), 'ANS': (-3.43, True), 'F3pH': (0.37, False)} bg [26, 7827]
+Platycodon_grandiflorus
+   DFR white ['30(12)', '65(27)'] colored ['84(34)', '58(23)']
+   ANS white ['0(0)', '19(8)'] colored ['133(54)', '33(13)']
+   call ANS {'DFR': (-0.57, False), 'ANS': (-2.95, True), 'F3pH': (-0.57, False)} bg [9, 6582]
+Prunus_mume
+   DFR white ['196(99)', '172(87)', '168(84)'] colored ['62(31)', '57(29)', '33(17)']
+   ANS white ['337(170)', '348(176)', '285(143)'] colored ['113(57)', '110(56)', '140(72)']
+   call neither {'DFR': (1.8, False), 'ANS': (1.41, False), 'F3pH': (0.18, False)} bg [175, 5786]
+Raphanus_sativus
+   DFR white ['1254(786)', '1420(909)', '422(253)'] colored ['17765(10585)', '5765(3377)', '15124(8945)']
+   ANS white ['689(432)', '759(486)', '47(28)'] colored ['5522(3290)', '751(440)', '3114(1842)']
+   call DFR {'DFR': (-3.64, True), 'ANS': (-2.65, False), 'F3pH': (-8.7, True)} bg [148, 6393]
+Rhododendron_dauricum
+   DFR white ['150(72)', '90(46)', '131(67)'] colored ['107(56)', '105(55)', '94(49)']
+   ANS white ['981(472)', '901(459)', '915(467)'] colored ['1299(680)', '1243(652)', '1300(675)']
+   call neither {'DFR': (0.28, False), 'ANS': (-0.46, False), 'F3pH': (-1.11, False)} bg [56, 5672]
+Rhododendron_x_pulchrum
+   DFR white ['2559(1112)', '1714(706)', '2481(1066)'] colored ['1453(670)', '1579(724)', '1633(759)']
+   ANS white ['2154(936)', '1430(589)', '1841(791)'] colored ['1815(837)', '2115(970)', '2225(1034)']
+   call neither {'DFR': (0.53, False), 'ANS': (-0.18, False), 'F3pH': (-0.37, False)} bg [13, 6536]
+Rosa_rugosa
+   DFR white ['47(24)', '59(27)', '36(15)'] colored ['46(23)', '72(35)', '45(21)']
+   ANS white ['130(66)', '37(17)', '29(12)'] colored ['32(16)', '41(20)', '24(11)']
+   call neither {'DFR': (-0.19, False), 'ANS': (1.0, False), 'F3pH': (-0.51, False)} bg [44, 4585]
+Scutellaria_baicalensis
+   DFR white ['67(34)', '52(26)', '77(39)'] colored ['183(92)', '217(110)', '235(119)']
+   ANS white ['1717(867)', '1789(902)', '1654(838)'] colored ['1625(818)', '1411(715)', '1664(842)']
+   call neither {'DFR': (-1.68, False), 'ANS': (0.13, False), 'F3pH': (-0.0, False)} bg [27, 5876]
+Solanum_tuberosum
+   DFR white ['37(14)', '47(18)'] colored ['197(75)', '136(53)']
+   ANS white ['16(6)', '13(5)'] colored ['191(73)', '203(79)']
+   call ANS {'DFR': (-1.94, False), 'ANS': (-3.64, True), 'F3pH': (-0.97, False)} bg [7, 6192]
+Verbena_stricta
+   DFR white ['0(0)', '3(1)', '5(2)'] colored ['907(313)', '570(252)', '362(121)']
+   ANS white ['126(10)', '332(109)', '300(113)'] colored ['4402(1519)', '3594(1588)', '2564(856)']
+   call both {'DFR': (-6.72, True), 'ANS': (-3.78, True), 'F3pH': (-0.05, False)} bg [217, 5443]
