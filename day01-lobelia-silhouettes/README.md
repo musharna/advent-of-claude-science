@@ -9,8 +9,9 @@ the plants that were folded to fit the sheet?
 
 - 39 true-scale silhouettes of 27 *Lobelia* species, made by hand in Photoshop in 2018 (Jaret Arnold)
   from photographs of 27 herbarium sheets.
-- Neither the sheet photographs nor the silhouette files are in this repository; the sheets belong to
-  the herbaria that hold them. The figures here show masks only.
+- Neither the sheet photographs nor the silhouette files are in this folder. The silhouettes are on
+  [Zenodo](https://doi.org/10.5281/zenodo.21764522); the sheets belong to the herbaria that hold them.
+  The figures here show masks only.
 
 ## Files
 

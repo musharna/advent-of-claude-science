@@ -1,0 +1,47 @@
+{
+ "first": {
+  "vegetative": 0.8528435763233152,
+  "spike": 0.4655567506898003,
+  "whole": 0.7661414437522902,
+  "spike_model_cm2": 16.375555555555554,
+  "spike_silhouette_cm2": 18.444444444444443,
+  "uncovered_cm2": 11.565555555555555,
+  "overshoot_cm2": 6.377777777777778
+ },
+ "restored": {
+  "vegetative": 0.8861819258621154,
+  "spike": 0.46909402634903447,
+  "whole": 0.7903439839100956,
+  "spike_model_cm2": 17.734444444444446,
+  "spike_silhouette_cm2": 18.444444444444443,
+  "uncovered_cm2": 8.274444444444445,
+  "overshoot_cm2": 7.2811111111111115
+ },
+ "mirrored": {
+  "vegetative": 0.8820644746362247,
+  "spike": 0.3132628485120627,
+  "whole": 0.7415036668650573,
+  "spike_model_cm2": 17.301111111111112,
+  "spike_silhouette_cm2": 18.444444444444443,
+  "uncovered_cm2": 11.591111111111111,
+  "overshoot_cm2": 10.447777777777778
+ },
+ "pressed_leaves_identical": [
+  12,
+  12
+ ],
+ "living_leaves_identical": [
+  12,
+  12
+ ],
+ "other_seed_identical": [
+  0,
+  12
+ ],
+ "checks": {
+  "measured leaves unchanged": true,
+  "other tooth seed changes them": true,
+  "completed model fits no worse than the first": true,
+  "mirrored spike fits worse": true
+ }
+}
