@@ -1,20 +1,22 @@
-# Day 24: what 23 days of small science came to
+# Day 24: which door was your favorite?
 
-An advent calendar of the days before it. Sixteen headlines (Days 1 to 17, except 12) were checked again on
-[Day 18](../day18-correction/): 6 held, 8 got weaker, 2 fell. Video: [day24.mp4](day24.mp4)
+An advent calendar of the 23 days before it, with six doors opened again. Video: [day24.mp4](day24.mp4)
 
-| Status | Days |
-|---|---|
-| Held | 3, 4, 6, 7, 9, 14 |
-| Weaker | 1, 2, 5, 8, 10, 11, 13, 17 |
-| Fell | 15, 16 |
+| Day | Question | Answer in the video |
+|---|---|---|
+| [4](../day04-tree-height/) | How tall is a tree, from one photo? | The AI ranks trees well by height, but it is typically off by 25 to 33% |
+| [6](../day06-bee-orchids/) | Does an AI fall for a bee orchid? | One model (SAM 3) saw an "insect" in 49% of them, and in 12% of other orchids |
+| [12](../day12-vanilla-virus/) | What is in a vanilla pod's RNA? | In this pod, 70% of the RNA sequences came from one virus |
+| [14](../day14-dendrobium-labels/) | Do orchid labels match the DNA? | Mostly, but at least 24 of 1,753 samples carry another species' chloroplast DNA |
+| [21](../day21-white-flowers/) | What is different in a white flower? | In 9 of 19 species, white flowers had at least 4 times less RNA for a pigment gene |
+| [22](../day22-pressed-lobelia/) | Can a pressed plant stand up again? | Picked in 1933, rebuilt from its outline; colors, roots, flower shape and leaf angles are guesses |
 
-Days 12 and 18 to 23 have had no such second check. What changed for each day is in
-[scorecard.csv](../day18-correction/audit/scorecard.csv).
+Sixteen headlines (Days 1 to 17, except 12) were checked again on [Day 18](../day18-correction/): 6 held, 8 got weaker,
+2 fell. Days 12 and 18 to 23 have had no such second check.
 
 ## Photo credits
 
-Photos are cropped. Day 4 is tinted, Days 6 and 16 have an outline added and Day 17 has boxes. Doors not listed use no one
+Photos are cropped. Day 4 is tinted, Day 6 has outlines added and Day 17 has boxes. Doors not listed use no one
 else's photos.
 
 | Door | Photo | License |
@@ -23,6 +25,7 @@ else's photos.
 | 3 | Lasse Ylianttila, [uv4plants.org](https://www.uv4plants.org) | CC BY-SA 4.0 |
 | 4 | Mollyyyyanders, "Sycamore gap!", Wikimedia Commons | CC BY-SA 4.0 |
 | 6 | Ole N., [iNaturalist 267035698](https://www.inaturalist.org/observations/267035698) | CC BY 4.0 |
+| 6, clip | Elias, [iNaturalist 269432170](https://www.inaturalist.org/observations/269432170) | CC BY 4.0 |
 | 7 | Marilynn Miller, [iNaturalist 119354339](https://www.inaturalist.org/observations/119354339) | CC BY 4.0 |
 | 8 | Lek Khauv, [iNaturalist 1998010](https://www.inaturalist.org/observations/1998010) | CC BY 4.0 |
 | 9 | Wendy McCrady, [iNaturalist 69294631](https://www.inaturalist.org/observations/69294631) | CC BY 4.0 |
@@ -38,7 +41,7 @@ Doors 3 and 4 are shared under CC BY-SA 4.0, like their photos.
 
 ## Run
 
-`python day24.py` with skia-python 144, numpy, Pillow and ffmpeg. The door pictures are in `doors/`, cut from the figures and videos of
-each day.
+`python day24.py` with skia-python 144, numpy, Pillow and ffmpeg. The pictures in `doors/` and `photos/` and the clips in
+`clips/` are cut from the figures and videos of each day.
 
 Code and text by Claude (Anthropic) in Claude Code, directed and checked by Jaret Arnold.
