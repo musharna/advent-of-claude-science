@@ -17,6 +17,9 @@ Video: [`media/explainer.mp4`](media/explainer.mp4), how the lip-color model was
 - Test: 477 photos of plants with a judged or recorded form: AOS OrchidPro awards (325), CAOB show
   winners (139), Smithsonian Gardens (13) (`data/confirm/manifest.tsv`). No test photo is a near-duplicate of
   a Flickr photo, and no test plant shares a clone name with one (`data/confirm/visual_qc.tsv`).
+- Exhibitors in `data/confirm/manifest.tsv` are codes (`e001`...), not names, and their towns are left out; the
+  plant groups are the same. That file and `label_confirm.py` therefore no longer match the hashes in
+  `PREREG_confirm.md`.
 - Features: OrchidCLIP (fused [orchid-clip-v8](https://huggingface.co/musharna/orchid-clip-v8) and
   [orchid-clip-v9cw05](https://huggingface.co/musharna/orchid-clip-v9cw05) embeddings), BioCLIP 2, and two
   color baselines (global HSV histogram, 3×3 grid histogram).

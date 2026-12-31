@@ -6,6 +6,8 @@ embedding, also rank white robins, hawks, sparrows and crows above normal ones?
 
 ![Five species, a normal and a white animal each, and how often the white one ranks higher](figures/cover.png)
 
+Rechecked on [Day 18](../day18-correction/): holds, a little lower against a fairer comparison (0.86, not 0.91; Known issues).
+
 ## Data
 
 - Model: [BioCLIP 2](https://huggingface.co/imageomics/bioclip-2) image embeddings, no training.
@@ -48,12 +50,11 @@ A black direction b built the same way tells black from white (0.926), and w tel
 | `data/emb*.npz` | BioCLIP 2 embeddings by photo id |
 | `results*.json` | All numbers in the RESULTS files |
 | `display/` | Photo choice for the figures (`pick_photos.py`, `bbox.py`, `choose2.py`, eye exclusions in `data/exclude.json`), live license check (`credits.py`), video (`coats.py`) and cover (`cover.py`) |
-| `figures/`, `video/` | Cover, stills and the 37 s video; photo credits are on each |
+| `figures/`, `video/` | Cover, stills and the 37 s video; photos listed in `figures/credits.txt` |
 
 ## Known issues
 
-- w is not purely "white": it also ranks melanistic squirrels high and, uncentered, naturally white species
-  (egrets, swans). Scores are centered on each species' normal median.
+- w is not purely "white": uncentered, it also ranks naturally white species high (egrets, swans). Scores are centered on each species' normal median.
 - The test set keeps only visibly white animals; with the pilot's minor leucism included, AUCs are
   lower (crow 0.73).
 - On these visibly white animals w does not beat a SAM 3 whiteness measure (0.903 vs 0.883, difference

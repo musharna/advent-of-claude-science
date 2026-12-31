@@ -1,9 +1,14 @@
-# Day 2: white orchid forms, found by a model never told about color
+# Day 2: white orchid forms, found by a model fine-tuned without color labels
 
-Does an orchid ID model trained only on photos paired with species names set the rare white (alba) form
+Does an orchid ID model fine-tuned only on photos paired with species names set the rare white (alba) form
 apart from the usual pink, and can that find albas in other species?
 
-![11 of the albas found, 118 species in all](figures/day2_reply_3_wall.png)
+![11 of the forms found, 118 species in all](figures/day2_reply_3_wall.png)
+
+Eleven of the 118 forms found, one per species. About 63 of the 118 are white or near-white; the rest are mostly
+yellow, orange or green.
+
+Rechecked on [Day 18](../day18-correction/): holds in a weaker form, for that reason.
 
 ## Data
 
@@ -24,9 +29,9 @@ apart from the usual pink, and can that find albas in other species?
 | `hunt/step4_color.py` | SAM 3 flower masks and pigment on the top-ranked photos |
 | `hunt/spec_*.py`, `review_chooser.py`, `export_forms.py` | Review pages for the candidates |
 | `hunt/confirmed_forms.py`, `answers.txt` | Review verdicts to the confirmed list |
-| `results/confirmed_forms.csv` | One alba per species: 118 species, 37 genera |
+| `results/confirmed_forms.csv` | One form low in pink-purple pigment per species: 118 species, 37 genera |
 | `video/` | Scores, maps, credits, the video renderer (`render/explainer_day2f.py`) and narration |
-| `figures/` | Stills from the video, with photo credits |
+| `figures/` | Stills from the video; photo links in `figures/credits.txt` |
 
 ## Methods
 
@@ -56,5 +61,5 @@ Python 3.12.3, numpy 2.5.5, torch 2.10.0. Narration: ElevenLabs (elevenlabs.io),
   pale pink or lilac (one is *C. acaule* itself). Read the list as forms low in pink-purple pigment, of any color,
   called by one reviewer (`audit/`).
 
-Photos in `figures/`: iNaturalist, CC BY or CC0, photographers named on each image. Code and analysis
+Photos in `figures/`: iNaturalist, CC BY or CC0, listed with links in `figures/credits.txt`. Code and analysis
 written by Claude (Anthropic) in Claude Code, directed and checked by Jaret Arnold.

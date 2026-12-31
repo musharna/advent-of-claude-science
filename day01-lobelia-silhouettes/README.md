@@ -5,6 +5,9 @@ the plants that were folded to fit the sheet?
 
 ![all 39 silhouettes, by hand and by code](figures/all39_hand_and_code.png)
 
+Rechecked on [Day 18](../day18-correction/): holds in a weaker form. On its own the code unfolds 0 of 6 bent plants it was not
+developed on; given the fold angle from the hand silhouette, 2 of 4.
+
 ## Data
 
 - 39 true-scale silhouettes of 27 *Lobelia* species, made by hand in Photoshop in 2018 (Jaret Arnold)
@@ -25,7 +28,7 @@ the plants that were folded to fit the sheet?
 | `unfold/run_all.py`, `lineup_fig.py` | Runs every plant and draws the figure above |
 | `results/all39.csv` | One row per silhouette: score at the code's own fold angle, and with the angle left free |
 | `results/planted_fold_controls.txt` | Scores of the planted-fold controls |
-| `results/bent_plants.csv` | The seven bent plants: background remover alone, own angle, angle left free |
+| `results/bent_plants.csv` | Six of the seven bent plants run: background remover alone, own angle, angle left free. The seventh, Siphilitica1, is in `all39.csv` |
 
 ## Methods
 
@@ -46,7 +49,7 @@ Python 3.12.3, numpy 2.5.5, opencv 5.1.0, scipy 1.18.1.
 
 | | Reproduced (F1 at or over 0.85) |
 |---|---|
-| Background remover alone | 25 of 39; all 14 misses are bent on the sheet |
+| Background remover alone | 24 of 39, plus 1 bent plant that passes without being unfolded; all 14 misses are bent on the sheet |
 | Pipeline, plants straight on the sheet | 22 of 24 |
 | Pipeline, bent plants, code's own fold angle | 1 of 7 |
 | Pipeline, bent plants, fold angle left free | 5 of 7 |
@@ -62,8 +65,8 @@ Python 3.12.3, numpy 2.5.5, opencv 5.1.0, scipy 1.18.1.
   degrees on six plants. `f1_angle_free` removes that difference; `f1_own_angle` includes it.
 - Folds are found on two plants that are straight (`folds_found` above 0 with `on_sheet` = straight).
 - Stems one or two pixels wide break up in the cutout; those plants score low.
-- The background remover alone reproduces 24 of 39, not 25: Siphilitica1 (61 cm, bent) passes at 0.874 without
-  being unfolded, so it is not a true match (`audit/`).
+- The bent plant that passes on the background remover alone is Siphilitica1 (61 cm, 0.874 without being unfolded),
+  so it is not a true match (`audit/`).
 - Plants count as straight when the background remover alone reproduces them, so it scores 24 of 24 on them; the
   pipeline's 22 of 24 is lower only because of the false folds on Berlandieri1 and Nuttalli3 (`audit/`).
 - The one bent plant reproduced at the code's own angle is Siphilitica1, the plant the pipeline was developed on,

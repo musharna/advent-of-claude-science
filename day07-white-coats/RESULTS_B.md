@@ -16,6 +16,8 @@ Secondary: on photos with a SAM 3 mask (n 838), centered AUC w 0.903 vs mask-whi
 
 Melanistic: off-project black squirrels (Y 75) vs normals, AUC w 0.840. w ranks atypical coats in both directions, so it reads as "unusual coat for the species", not "white".
 
+Correction (Day 18 audit): normal-looking animals from the same text search also score above the random normals (pooled AUC 0.65), so whether w responds to black coats is untested.
+
 Known issues: labels keep only visibly white animals, so AUCs here are higher than the pilot's, which included minor leucism. The labeler flagged 3–4 likely repeat animals (2 hawks, 1 sparrow) and 3 possible wrong-species squirrels (marked N); all were kept per the plan.
 
-Files: `PREREG_B.md`, `results_b.json`, `scripts/11–13`, `data/manifest_b.json`, `labels_b_sheets/`.
+Files: `PREREG_B.md`, `results_b.json`, `scripts/11–13`, `data/manifest_b.json`. The contact sheets are not included.

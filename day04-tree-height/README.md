@@ -5,6 +5,9 @@ tree gives its height. This checks those heights for city trees against airborne
 
 ![photo height vs LiDAR height in three cities](figures/photo_vs_lidar.png)
 
+Rechecked on [Day 18](../day18-correction/): holds. Tall trees read short and small ones tall, more than first posted (Known
+issues).
+
 ## Data
 
 - Photos and inventory heights: public tree inventories with photo attachments (ArcGIS feature
@@ -87,7 +90,8 @@ Springfield (0.76 vs 0.74) and better in Portland (0.83 vs 0.80, paired CI +0.01
 Photo "Sycamore gap!" by Mollyyyyanders, May 2023, CC BY-SA 4.0 (Wikimedia Commons); felled
 September 2023. LiDAR: Environment Agency 1 m composite first-return surface and ground models
 (survey of January 2018, Open Government Licence), read point by point by WMS. Height = highest surface
-value within 3 m of the stem minus the median ground: 13.8 m; the photo reads 16.1 m.
+value within 3 m of the stem minus the median ground: 13.8 m; the photo reads 16.1 m. The figure contains the photo and
+is CC BY-SA 4.0 too.
 
 ## Known issues
 

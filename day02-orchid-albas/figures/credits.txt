@@ -1,0 +1,24 @@
+Photos in figures/ (iNaturalist, cropped).
+
+day2_reply_1_pca.png (all Cypripedium acaule)
+pink flower: Christine Young, CC BY, https://www.inaturalist.org/observations/341409236
+white flower: Tom Armstrong, CC BY, https://www.inaturalist.org/observations/121274014
+white flower: CC0, https://www.inaturalist.org/observations/50203470
+white flower: Clay Gibbons, CC BY, https://www.inaturalist.org/observations/223249650
+
+day2_reply_2_disa.png (Disa racemosa)
+usual color: Morten Ross, CC BY, https://www.inaturalist.org/observations/261877811
+white form: Justin Ponder, CC BY, https://www.inaturalist.org/observations/105954567
+
+day2_reply_3_wall.png
+Caladenia quadrifaria: Daniel Stephan, CC BY, https://www.inaturalist.org/observations/238402627
+Calopogon tuberosus: Lauren McLaurin, CC BY, https://www.inaturalist.org/observations/293843466
+Disa gladioliflora: Ren Hoekstra, CC BY, https://www.inaturalist.org/observations/148203427
+Disa oreophila: Sunčana Bradley, CC BY, https://www.inaturalist.org/observations/260053145
+Disa racemosa: Justin Ponder, CC BY, https://www.inaturalist.org/observations/105954567
+Epidendrum calanthum: Jhon A. Yuca-Palomino, CC BY, https://www.inaturalist.org/observations/328123005
+Eulophia hians: CC0, https://www.inaturalist.org/observations/34624209
+Orchis sitiaca: Elias, CC BY, https://www.inaturalist.org/observations/208337128
+Pleurothallis deflexa: Daniel Mesa, CC BY, https://www.inaturalist.org/observations/150932862
+Serapias cordigera: CC0, https://www.inaturalist.org/observations/292569993
+Serapias lingua: Mehdi Chetibi, CC BY, https://www.inaturalist.org/observations/67566458

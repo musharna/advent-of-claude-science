@@ -5,6 +5,8 @@ This checks whether general image models, asked for an insect, also pick out the
 
 ![SAM 3 "insect" outlines on bee orchids, and hit rates](figures/sam_insect.png)
 
+Rechecked on [Day 18](../day18-correction/): the SAM 3 result holds; CLIP's pass in the naming test does not (Known issues).
+
 ## Data
 
 - Photos: research-grade iNaturalist observations with CC0 or CC BY photos, one photo per
@@ -28,7 +30,7 @@ This checks whether general image models, asked for an insect, also pick out the
 | `embed.py`, `analyze.py` | BioCLIP 2 and CLIP embeddings (GPU); embedding scores and the pollinator test |
 | `crop.py`, `make_crop_csv.py`, `overlay.py` | Crop check (GPU); contact sheet of what SAM 3 called an insect |
 | `fig_candidates.py`, `fig_main.py`, `fig_models.py` | Figures |
-| `anim_masks.py`, `anim_sam.py`, `anim_models.py` | Clips `video/sam_insect.mp4` and `video/models.mp4` |
+| `anim_masks.py`, `anim_sam.py`, `anim_models.py` | Clips `video/sam_insect.mp4` and `video/models.mp4`; the photos in the first one's grid are listed in `video/credits.txt` |
 | `fonts/` | Inter (SIL Open Font License, `OFL.txt`) |
 | `heldout_sam.csv` | One row per held-out photo: `n_insect`, `n_bee` (SAM 3 instances with score 0.5 or more), `s_insect`, `s_bee` (best score) |
 | `other_scores.csv` | `set` (`first`: bee and wasp photos, for thresholds; `heldout`), `owl`, `gdino` (best box score), `qwen` (answer) |

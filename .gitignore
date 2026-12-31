@@ -4,10 +4,12 @@ archive
 # derived from the sheet photographs
 masks
 out/
-!cutout/out/
-cutout/out/*
-!cutout/out/scores.csv
+!day01-lobelia-silhouettes/cutout/out/
+day01-lobelia-silhouettes/cutout/out/*
+!day01-lobelia-silhouettes/cutout/out/scores.csv
 *_private.*
+# contact sheet of photos with mixed licenses, written by day07-white-coats/scripts/07_analyze.py
+day07-white-coats/contact_top_w.jpg
 # photos downloaded by day03-bee-uv/fetch_photos.py, and pairs made from them
 day03-bee-uv/raw/
 day03-bee-uv/pairs/

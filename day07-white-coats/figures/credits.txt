@@ -1,0 +1,28 @@
+Photos in figures/ and video/coats.mp4 (iNaturalist, cropped), by species, left to right in coats_birds.png.
+coats_black.png repeats three of the gray squirrels and adds the two black ones.
+
+Gray squirrel, normal: Katja Schulz, CC BY, https://www.inaturalist.org/observations/73452285
+Gray squirrel, normal: Katja Schulz, CC BY, https://www.inaturalist.org/observations/73452281
+Gray squirrel, white: Kell Drinkwater, CC0, https://www.inaturalist.org/observations/18681493
+Gray squirrel, white: Mark, CC BY, https://www.inaturalist.org/observations/278537889
+Gray squirrel, white: Marilynn Miller, CC BY, https://www.inaturalist.org/observations/119354339
+American robin, normal: Ken Clark, CC BY, https://www.inaturalist.org/observations/336321137
+American robin, normal: Stan Rullman, CC BY, https://www.inaturalist.org/observations/157875329
+American robin, white: Kevin Anderson, CC BY, https://www.inaturalist.org/observations/259340397
+American robin, white: borrower5109, CC0, https://www.inaturalist.org/observations/267978705
+Red-tailed hawk, normal: Annette Herz, CC BY, https://www.inaturalist.org/observations/302131554
+Red-tailed hawk, normal: mai, CC0, https://www.inaturalist.org/observations/237140223
+Red-tailed hawk, normal: joy4birds, CC0, https://www.inaturalist.org/observations/264370467
+Red-tailed hawk, white: Lauren McLaurin, CC BY, https://www.inaturalist.org/observations/20069622
+Red-tailed hawk, white: Wendy McCrady, CC BY, https://www.inaturalist.org/observations/69294631
+House sparrow, normal: Stephanie Tran, CC BY, https://www.inaturalist.org/observations/195323263
+House sparrow, white: gpete, CC BY, https://www.inaturalist.org/observations/102508714
+House sparrow, white: Lauren McLaurin, CC BY, https://www.inaturalist.org/observations/198949995
+American crow, normal: Ben, CC0, https://www.inaturalist.org/observations/355610500
+American crow, normal: Irina Mitine, CC BY, https://www.inaturalist.org/observations/357738579
+American crow, normal: P Holroyd, CC BY, https://www.inaturalist.org/observations/154206570
+American crow, white: Justin Flint, CC BY, https://www.inaturalist.org/observations/142258728
+American crow, white: Justin Flint, CC BY, https://www.inaturalist.org/observations/149953690
+American crow, white: Justin Flint, CC BY, https://www.inaturalist.org/observations/268784930
+Gray squirrel, black: Andrew Durso, CC BY, https://www.inaturalist.org/observations/104136938
+Gray squirrel, black: Joseph Rojas, CC BY, https://www.inaturalist.org/observations/339793432

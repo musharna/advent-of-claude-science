@@ -6,6 +6,9 @@ and asks whether it can draw the UV pattern of flowers it has not seen.
 
 ![flowers as we see them, their real UV and the model's guess](figures/answer.png)
 
+Rechecked on [Day 18](../day18-correction/): holds, for this model trained on 45 photos. Plain color does as well as brightness or
+better.
+
 ## Data
 
 - 48 visible/UV/IR comparisons by Dave Kennard, Wikimedia Commons, Category:Ultraviolet images of

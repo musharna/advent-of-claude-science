@@ -7,6 +7,11 @@ filter would help most.
 
 ![pairs that match to us but not to a bee](figures/card1_pairs.png) ![one extra filter](figures/card2_filter.png)
 
+The filter's 55% is measured against a simple linear fit of the camera's three colors. Against the best camera
+model tried, the filter adds little (a median 0.036 to r; Known issues).
+
+Rechecked on [Day 18](../day18-correction/): holds in a weaker form, for that reason.
+
 ## Data
 
 | Set | Spectra | Source | How to get it |
@@ -15,7 +20,7 @@ filter would help most.
 | FReD | 1,946 | Arnold et al. 2010, doi 10.1371/journal.pone.0014287 | `fred_fetch.py` (3 s per request) |
 | Ishii 2025 | 676 | figshare item 25303339 | `DataSheet.xlsx` to `raw/extra/ishii2025/` |
 | Dorin 2024 + Shrestha 2022 | 294 | doi 10.5061/dryad.fn2z34v2c; figshare item 21081025 | Unzipped to `raw/extra/dorin2024/`, `raw/extra/shrestha2022/` |
-| New test: 6 Dryad sets | 8,559 | doi 10.5061/dryad.{8fh42, v41ns1rtq, 1k09d, 4pn6413, 6djh9w1gz, c47vc} | `dryad_fetch.sh` (Dryad API key in `~/.config/secrets.env`) |
+| New test: 6 Dryad sets | 8,559 | doi 10.5061/dryad.{8fh42, v41ns1rtq, 1k09d, 4pn6413, 6djh9w1gz, c47vc} | `dryad_fetch.sh` (needs a Dryad API key) |
 
 Counts are after filtering: flower parts only, 300-700 nm, a GBIF family for the genus. In the new
 test, species already in the other sets are left out (Ohashi 7,766, LeCroy 451, Kemp & Ellis 158,
@@ -49,8 +54,8 @@ Coetzee 103, Dalrymple 70, Shrestha 2016 11).
 |---|---|---|---|
 | Savanna | 0.24 | 0.36 | 0.40 |
 | FReD | 0.20 | 0.39 | 0.50 |
-| Ishii 2025 | 0.44 | 0.53 | 0.63 |
-| Dorin + Shrestha | 0.41 | 0.52 | 0.64 |
+| Ishii 2025 | 0.43 | 0.53 | 0.63 |
+| Dorin + Shrestha | 0.41 | 0.51 | 0.64 |
 | New Dryad sets (pooled) | 0.51 | 0.63 | 0.64 |
 
 - The filter picked was 480-490 nm (10 nm wide) in 3 of 4 held-out sets, and 480 nm when picked on all
