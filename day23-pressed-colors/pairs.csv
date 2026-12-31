@@ -1,0 +1,159 @@
+sheet,observation,species,genus,family,herbarium,date,same_collector,living_photos,kept,pressed_L,pressed_a,pressed_b,living_L,living_a,living_b,guess_L,guess_a,guess_b,named
+1891618490,4120973590,Melampyrum pratense,Melampyrum,Orobanchaceae,MNHNL,2023-05-19,1,1,0,18.02,1.45,7.47,83.61,-19.73,78.5,,,,
+2907919837,3039486302,Iris sibirica,Iris,Iridaceae,Moscow State University,2019-06-06,0,1,1,32.2,17.88,-25.05,42.14,56.64,-78.47,52.6,45.7,-27.6,
+2989553377,2802546678,Geranium sylvaticum,Geranium,Geraniaceae,YSU,2020-05-24,0,2,1,58.78,10.31,-7.19,67.3,43.79,-39.315,69.9,29.3,-27.6,
+3064135398,2597744423,Claytonia virginica,Claytonia,Montiaceae,CM,2020-04-05,0,1,1,74.49,3.48,10.17,98.16,0.5,0.0,78.1,12.5,-4.7,white
+3331194121,2609207436,Erythronium albidum,Erythronium,Liliaceae,MVSC,2020-04-19,1,2,1,90.81,-1.08,15.94,90.36,-1.405,-5.975,84.4,4.3,2.3,white
+3395269398,3415896635,Chelidonium majus,Chelidonium,Papaveraceae,CHRB,2021-05-24,0,3,1,73.4,8.09,61.89,87.92,-5.25,77.19,80.6,-2.9,63.8,yellow
+3460935339,3385005331,Calochortus gunnisonii,Calochortus,Liliaceae,ASC,2021-07-10,0,1,1,97.12,-5.5,17.27,86.79,1.05,-10.05,87.8,0.6,7.0,white
+3470021801,2518009636,Gentiana saponaria,Gentiana,Gentianaceae,LSU,2019-12-11,0,1,1,42.36,8.61,6.83,49.9,35.7,-62.7,62.2,27.0,-2.1,
+3503182524,2596232682,Dodecatheon clevelandii,Dodecatheon,Primulaceae,IRVC,2020-03-22,1,2,1,56.62,0.72,6.84,86.655,6.9,1.3,70.9,13.0,-7.0,
+3503182760,2576414733,Calochortus catalinae,Calochortus,Liliaceae,IRVC,2020-03-01,1,1,1,57.78,1.36,28.52,75.49,-3.31,10.75,74.3,6.5,24.6,white
+3503204884,3039140577,Pelargonium hortorum,Pelargonium,Geraniaceae,IRVC,2020-07-16,1,1,1,18.5,18.89,-2.61,58.03,56.44,22.89,47.2,47.0,-1.8,
+3503205123,2634397765,Calochortus albus,Calochortus,Liliaceae,IRVC,2020-05-31,1,3,1,84.07,-2.31,23.34,76.64,-10.66,24.56,84.0,1.4,14.1,white
+3503205292,2610984650,Pelargonium grossularioides,Pelargonium,Geraniaceae,IRVC,2020-04-23,1,1,0,51.84,7.78,20.5,54.97,61.59,-14.72,,,,
+3897611352,3772992974,Erythranthe guttata,Erythranthe,Phrymaceae,OBI,2022-05-05,1,2,1,57.03,6.55,50.77,77.38,-8.13,74.405,75.7,3.6,54.4,yellow
+3897611406,3760392682,Diplacus calycinus,Diplacus,Phrymaceae,OBI,2022-04-20,1,3,1,49.44,8.95,32.52,80.37,-0.38,60.94,69.2,16.3,33.1,yellow
+3897611578,4510059665,Gilia brecciarum,Gilia,Polemoniaceae,OBI,2022-05-04,1,2,0,55.52,1.93,17.01,67.04,25.48,-30.275,,,,
+3921061313,3859666594,Collomia grandiflora,Collomia,Polemoniaceae,DAV,2022-05-29,1,1,1,88.74,0.16,22.66,91.24,3.0,8.0,83.6,3.3,11.0,white
+3968557620,2814441759,Calochortus invenustus,Calochortus,Liliaceae,RSA,2020-06-15,0,2,1,80.19,-4.36,16.73,90.755,0.025,-1.01,83.5,2.1,7.0,white
+3969725437,3302114770,Sabatia campestris,Sabatia,Gentianaceae,BRIT,2021-06-02,0,3,1,64.06,29.14,1.41,65.34,53.53,-16.11,66.2,48.3,9.0,
+3979563574,2236897325,Herbertia lahue,Herbertia,Iridaceae,TLU,2019-04-16,0,3,0,22.73,5.56,4.39,82.13,12.52,-19.55,,,,
+3982605532,3802801354,Viola arvensis,Viola,Violaceae,Tula State Lev Tolstoy Pedagogical University,2022-05-23,0,1,1,85.01,-1.47,21.81,54.99,2.69,0.03,83.5,2.5,11.5,white
+3982605534,3994146463,Viola arvensis,Viola,Violaceae,Tula State Lev Tolstoy Pedagogical University,2022-06-02,0,2,1,79.11,-0.66,23.33,97.545,-1.475,-0.32,81.8,3.1,14.2,white
+3991563826,3320908455,Triodanis holzingeri,Triodanis,Campanulaceae,BRIT,2021-05-17,0,2,1,58.41,3.56,-9.38,66.085,30.945,-33.47,69.9,20.2,-29.1,
+4020851464,3772658105,Primula veris,Primula,Primulaceae,Tula State Lev Tolstoy Pedagogical University,2022-04-30,0,1,1,50.89,0.5,30.53,89.09,-14.39,43.61,71.2,6.5,27.7,yellow
+4022959339,4028965323,Calandrinia ciliata,Calandrinia,Montiaceae,IRVC,2023-01-26,1,2,0,61.61,3.22,29.62,67.19,35.435,-19.6,,,,
+4027269306,3759639956,Lysimachia arvensis,Lysimachia,Primulaceae,TEX,2022-04-14,0,1,1,80.76,4.33,12.08,71.15,28.38,53.23,80.7,11.3,-4.5,orange-red
+4070519410,3903083426,Gentianopsis holopetala,Gentianopsis,Gentianaceae,RSA,2021-08-07,1,1,1,35.68,10.41,-25.03,26.17,35.64,-49.72,56.3,36.2,-41.2,
+4093557259,2802912292,Iris aphylla,Iris,Iridaceae,GBS RAN - Glavny Botanichesky Sad Rossijskoj Akademii Nauk,2019-05-21,0,1,1,80.49,10.08,13.83,36.68,43.7,-42.66,81.1,16.8,1.5,
+4095566441,4111583462,Cryptantha muricata,Cryptantha,Boraginaceae,IRVC,2023-04-14,1,3,1,75.59,-4.89,16.14,97.79,-1.42,1.34,80.4,2.2,6.3,white
+4125834476,2814286075,Montia chamissoi,Montia,Montiaceae,RSA,2020-06-17,1,3,0,62.66,6.12,30.86,87.85,-1.2,2.39,,,,
+4134425338,4126721245,Viola eriocarpa,Viola,Violaceae,CM,2023-04-16,0,3,1,75.79,-6.31,76.06,92.33,-22.02,74.98,81.6,-14.9,75.1,yellow
+4154101322,4102801730,Dendromecon rigida,Dendromecon,Papaveraceae,OBI,2023-04-28,1,2,1,68.48,8.98,57.67,88.12,-10.1,77.23,79.0,1.0,61.0,yellow
+4178928310,2850997108,Lobelia inflata,Lobelia,Campanulaceae,UF,2020-08-03,1,1,1,72.91,0.62,9.65,98.47,0.0,0.44,77.9,10.0,-4.9,
+4419087310,4103225952,Prosartes lanuginosa,Prosartes,Liliaceae,CM,2023-04-23,0,1,1,63.57,-10.19,46.18,84.38,-17.98,44.5,78.5,-7.8,46.8,yellow
+4421592898,4134058510,Sphaeralcea coccinea,Sphaeralcea,Malvaceae,DBG,2023-06-06,0,2,1,54.27,12.11,10.15,69.725,17.51,28.785,67.5,32.8,-8.2,
+4421592979,4133835642,Penstemon albidus,Penstemon,Plantaginaceae,DBG,2023-06-07,0,2,1,75.18,0.59,28.7,87.195,0.9,1.57,81.7,1.3,25.4,white
+4433386388,4130178367,Iris missouriensis,Iris,Iridaceae,DAV,2023-06-02,1,1,1,82.28,-0.59,12.91,77.21,4.62,-10.58,82.6,5.9,-0.0,purple-blue
+4441064470,3772739296,Primula elatior,Primula,Primulaceae,GBS RAN - Glavny Botanichesky Sad Rossijskoj Akademii Nauk,2022-05-07,0,2,1,72.38,3.7,48.78,83.1,-13.77,32.95,80.2,-1.1,49.7,yellow
+4443701332,4507564137,Gilia clokeyi,Gilia,Polemoniaceae,DBG,2022-05-19,0,1,0,84.14,-7.03,30.89,95.51,-0.03,5.86,,,,
+4454742979,4054855567,Patersonia sericea,Patersonia,Iridaceae,MACB,2023-01-17,0,3,0,12.98,6.14,6.11,47.96,40.55,-46.81,,,,
+4513508701,4067271925,Anemone berlandieri,Anemone,Ranunculaceae,BRIT,2023-03-15,0,2,1,92.4,0.22,10.05,90.84,-0.375,0.56,84.2,7.2,-5.8,white
+4513512692,4075909385,Erodium cicutarium,Erodium,Geraniaceae,BRIT,2023-03-24,0,2,1,72.23,3.23,21.06,91.605,6.66,-2.69,78.1,8.8,11.1,pink
+4513513681,4076162536,Lithospermum incisum,Lithospermum,Boraginaceae,BRIT,2023-04-02,0,3,1,83.72,-0.8,49.66,86.22,-16.93,77.39,83.3,-5.9,45.7,yellow
+4514254328,4976525392,Centaurium pulchellum,Centaurium,Gentianaceae,Moscow State University,2021-08-07,0,3,0,81.4,-3.31,24.08,85.88,-2.09,4.91,,,,
+4514263264,3759193587,Fumaria schleicheri,Fumaria,Papaveraceae,Moscow State University,2021-06-09,0,1,1,37.05,3.58,-3.31,53.08,15.92,-0.5,60.0,23.7,-20.7,
+4514265362,4015362371,Viola wittrockiana,Viola,Violaceae,Moscow State University,2022-07-03,0,2,1,32.59,5.25,-7.75,47.02,38.57,-31.36,56.2,26.8,-23.5,
+4514266388,3760115352,Gentiana cruciata,Gentiana,Gentianaceae,Moscow State University,2021-07-20,0,1,1,30.38,0.41,-1.7,71.55,-2.38,-12.22,56.1,21.3,-15.9,
+4514267444,4438702163,Campanula persicifolia,Campanula,Campanulaceae,Moscow State University,2022-08-18,0,2,1,63.68,1.0,10.77,64.88,25.11,-44.12,75.1,10.7,-1.4,purple-blue
+4517017737,4516620242,Oenothera lavandulifolia,Oenothera,Onagraceae,DBG,2023-05-17,0,1,0,84.43,1.02,31.36,39.29,18.81,16.62,,,,
+4520747190,3355253521,Fumaria capreolata,Fumaria,Papaveraceae,NMNZ,2021-09-01,0,1,1,71.33,3.16,22.39,95.84,-0.42,1.69,78.1,8.6,13.0,white
+4520747214,3355642035,Fumaria muralis,Fumaria,Papaveraceae,NMNZ,2021-09-05,0,1,1,61.48,8.73,10.27,90.28,1.25,1.59,71.6,22.0,-2.3,
+4520753781,3355560747,Erodium cicutarium,Erodium,Geraniaceae,NMNZ,2021-09-03,0,1,1,64.73,9.78,-7.73,89.31,13.66,-7.61,70.1,27.9,-27.4,
+4520756036,3455805387,Ranunculus flammula,Ranunculus,Ranunculaceae,NMNZ,2022-01-16,0,2,1,85.6,-3.19,80.89,93.97,-13.555,56.185,82.1,-15.4,73.5,yellow
+4520757138,3355563615,Fumaria muralis,Fumaria,Papaveraceae,NMNZ,2021-09-02,1,2,1,80.5,6.07,3.8,71.27,20.235,-25.03,79.3,16.7,-14.0,
+4520775869,3415798788,Pelargonium domesticum,Pelargonium,Geraniaceae,NMNZ,2021-11-19,1,2,1,64.66,14.7,25.98,67.175,27.33,-16.765,73.5,22.9,24.2,pink
+4596630635,4442400657,Triphysaria eriantha,Triphysaria,Orobanchaceae,OSC,2023-05-16,1,2,1,75.1,4.06,22.19,88.395,-19.865,66.16,79.2,9.3,11.1,yellow
+4851205627,4506484398,Phlox viscida,Phlox,Polemoniaceae,WS,2023-06-18,1,1,1,95.33,-4.31,15.0,93.83,6.73,-6.08,84.7,1.6,4.5,pink
+4851217391,4138186747,Penstemon pennellianus,Penstemon,Plantaginaceae,WS,2023-06-18,1,3,1,74.5,-1.16,34.31,46.58,38.09,-38.83,82.2,-2.4,33.7,purple-blue
+4851309796,4138079661,Penstemon pennellianus,Penstemon,Plantaginaceae,WS,2023-06-17,1,1,1,77.42,-1.36,37.91,62.87,15.81,-48.73,83.2,-4.1,38.0,purple-blue
+4872870797,4138054051,Penstemon pennellianus,Penstemon,Plantaginaceae,WS,2023-06-18,1,3,1,81.81,-2.2,30.41,44.27,44.11,-39.59,84.1,-2.3,26.8,purple-blue
+4873174816,4081005422,Corydalis aurea,Corydalis,Papaveraceae,UNM,2023-04-09,1,3,1,74.61,-5.5,52.22,77.53,-5.39,68.56,82.1,-9.6,51.8,yellow
+4873176786,4973890592,Salvia henryi,Salvia,Lamiaceae,UNM,2023-04-30,1,3,1,25.04,25.8,3.02,50.3,64.97,20.12,54.4,52.2,10.6,
+4904466886,4851902190,Fumaria vaillantii,Fumaria,Papaveraceae,DBG,2024-04-24,0,1,1,49.19,5.34,-0.84,39.43,23.2,3.66,65.9,23.2,-17.9,
+4904467162,4516928069,Linaria dalmatica,Linaria,Plantaginaceae,DBG,2023-06-28,1,2,1,84.94,-10.66,72.7,79.885,-12.495,65.26,82.1,-14.4,68.4,yellow
+4911601380,4872363538,Iris pseudacorus,Iris,Iridaceae,DBG,2024-05-17,0,3,1,88.46,-4.8,35.22,97.72,-10.73,39.94,84.1,-3.9,28.5,yellow
+4912105844,3759320623,Beckwithia andersonii,Beckwithia,Ranunculaceae,BRY,2022-03-31,0,2,1,78.36,0.33,29.36,83.07,0.93,-5.17,80.5,1.4,21.9,white
+4912115851,4096706476,Beckwithia andersonii,Beckwithia,Ranunculaceae,BRY,2023-04-20,0,3,1,15.67,7.11,7.8,77.94,3.12,4.89,39.8,34.3,-4.1,
+4912157327,4138429738,Penstemon confusus,Penstemon,Plantaginaceae,BRY,2023-06-14,0,3,1,43.43,13.02,24.86,61.08,43.91,-44.64,65.3,25.2,29.9,purple-blue
+4912271282,3124727188,Lewisia rediviva,Lewisia,Montiaceae,BRY,2021-05-20,0,1,1,73.99,-0.02,34.78,83.64,-1.23,2.78,80.5,0.1,30.8,white
+4912271286,3859809272,Castilleja hispida,Castilleja,Orobanchaceae,BRY,2022-06-18,0,2,1,33.22,4.75,25.18,56.3,47.06,38.115,63.4,12.7,21.0,orange-red
+4924450828,4852781873,Phlox divaricata,Phlox,Polemoniaceae,CM,2024-04-18,0,1,1,79.6,2.28,6.22,92.69,5.58,-6.83,79.8,11.4,-9.7,
+4929352510,4597330035,Trifolium dubium,Trifolium,Fabaceae,DAV,2024-03-11,1,1,1,80.17,-0.64,25.06,84.19,-15.98,82.58,82.1,2.7,14.7,yellow
+4948314361,4607658420,Eschscholzia californica,Eschscholzia,Papaveraceae,DAV,2024-04-08,1,2,1,67.47,10.53,53.52,77.035,4.15,78.15,78.7,4.1,56.0,yellow
+4974429622,5133072753,Lotus ornithopodioides,Lotus,Fabaceae,Moscow State University,2024-04-06,0,1,1,77.97,-0.7,15.3,89.36,-7.69,87.48,80.8,6.0,1.7,yellow
+4974429917,4846899960,Fritillaria meleagris,Fritillaria,Liliaceae,Moscow State University,2024-04-14,0,1,1,31.0,2.77,2.95,49.0,21.94,-8.8,57.9,21.7,-10.1,
+4974430635,5133069345,Ononis viscosa,Ononis,Fabaceae,Moscow State University,2024-04-12,0,1,1,75.49,-4.02,26.55,72.55,-14.86,73.02,81.3,-0.2,18.5,yellow
+4974430638,5133068489,Trifolium spumosum,Trifolium,Fabaceae,Moscow State University,2024-04-12,0,1,1,53.88,3.86,16.91,72.71,5.67,-2.94,70.7,14.5,7.5,pink
+4974431656,4852702049,Trifolium campestre,Trifolium,Fabaceae,Moscow State University,2024-04-06,0,3,1,71.74,-1.3,51.7,54.47,8.3,59.69,81.8,-6.8,51.7,yellow
+4974432678,4855481932,Vicia sativa,Vicia,Fabaceae,Moscow State University,2024-04-06,0,3,1,45.2,1.75,10.94,75.56,30.94,-30.11,65.8,14.7,0.9,purple-blue
+4974433052,4006519144,Ficaria calthifolia,Ficaria,Ranunculaceae,Moscow State University,2022-04-11,0,3,1,81.9,-3.47,26.06,85.77,-9.88,84.38,82.8,-0.1,16.6,yellow
+4974433691,4926178038,Hippocrepis emerus,Hippocrepis,Fabaceae,Moscow State University,2024-04-12,0,2,1,82.24,-1.56,13.44,90.445,-4.745,20.1,82.1,5.3,0.1,yellow
+4974433765,4854829960,Echium angustifolium,Echium,Boraginaceae,Moscow State University,2024-04-07,0,1,1,42.58,1.16,5.36,57.73,50.75,-16.36,64.4,15.3,-7.7,
+4974434649,5133070590,Cephalanthera kurdica,Cephalanthera,Orchidaceae,Moscow State University,2024-04-12,0,1,1,48.36,11.09,-1.12,66.36,23.61,-22.14,63.4,31.5,-14.2,
+4974434695,4867624027,Cercis siliquastrum,Cercis,Fabaceae,Moscow State University,2024-04-12,0,3,1,66.6,4.75,8.62,72.61,23.75,-20.95,74.9,15.6,-5.6,
+4974435715,4978222362,Trifolium nigrescens,Trifolium,Fabaceae,Moscow State University,2024-04-06,0,1,1,75.79,0.06,15.64,80.69,1.88,13.53,80.1,7.0,2.6,white
+4974436092,4103263525,Pulsatilla patens,Pulsatilla,Ranunculaceae,Moscow State University,2023-04-29,0,3,1,67.03,0.3,25.58,64.7,4.44,-2.02,77.6,4.7,19.1,white
+4974436105,4111637094,Adonis volgensis,Adonis,Ranunculaceae,Moscow State University,2023-04-28,0,1,1,86.63,-2.81,16.98,85.17,-10.98,59.36,84.2,2.6,3.9,yellow
+4974437103,4112098064,Pulsatilla patens,Pulsatilla,Ranunculaceae,Moscow State University,2023-04-28,0,3,1,59.32,1.0,9.95,87.97,1.75,-2.31,72.8,12.2,-2.6,white
+4974437685,5133067680,Gladiolus italicus,Gladiolus,Iridaceae,Moscow State University,2024-04-12,0,1,1,28.5,9.34,-12.69,50.67,65.23,-28.23,52.2,33.3,-26.6,
+4974437813,4867742673,Bellardia trixago,Bellardia,Orobanchaceae,Moscow State University,2024-04-12,0,3,0,25.13,-0.61,4.8,90.97,-0.53,3.72,,,,
+4974438705,5133067742,Orchis anatolica,Orchis,Orchidaceae,Moscow State University,2024-04-12,0,1,1,34.43,11.7,-10.17,74.35,24.47,-21.11,54.7,37.5,-21.9,
+4974439139,4993861723,Ranunculus monophyllus,Ranunculus,Ranunculaceae,Moscow State University,2023-04-30,0,2,1,78.83,-4.3,50.8,68.77,-7.715,70.275,82.5,-8.6,48.5,yellow
+4986952072,3384059068,Capnoides sempervirens,Capnoides,Papaveraceae,UdeM,2021-05-17,0,2,1,40.43,2.11,17.05,58.115,15.695,9.22,65.0,14.5,9.4,pink
+4988981310,4919612253,Linaria vulgaris,Linaria,Plantaginaceae,DBG,2024-07-25,0,2,1,77.98,-13.0,53.08,94.045,-11.215,43.68,80.9,-11.1,52.5,yellow
+4988981355,4919686412,Nepeta cataria,Nepeta,Lamiaceae,DBG,2024-07-25,0,1,1,90.28,-4.47,25.12,88.17,-2.27,2.56,84.6,-0.9,16.1,white
+4988981369,4945945161,Lobelia siphilitica,Lobelia,Campanulaceae,DBG,2024-09-03,0,3,1,39.2,13.59,-26.56,70.29,12.28,-23.92,54.1,42.3,-42.6,
+5003485576,6131338012,Herissantia tiubae,Herissantia,Malvaceae,HACAM,2023-01-18,0,1,0,61.84,2.42,38.19,84.45,-2.41,-2.25,,,,
+5004379173,4901237943,Scutellaria galericulata,Scutellaria,Lamiaceae,GJO,2024-06-23,0,2,1,31.49,9.4,-18.41,72.78,18.25,-24.38,52.7,35.2,-32.9,
+5052307531,4091628174,Glechoma hederacea,Glechoma,Lamiaceae,MSC,2023-04-15,1,2,1,40.83,8.98,-10.7,64.205,26.89,-42.785,58.8,31.9,-26.6,
+5052308207,4851874963,Erythronium americanum,Erythronium,Liliaceae,MSC,2024-04-21,0,3,1,78.24,0.03,64.08,81.98,-2.14,67.75,83.2,-10.9,63.2,yellow
+5057997361,3860438632,Castilleja chromosa,Castilleja,Orobanchaceae,RSA,2022-06-05,1,2,1,42.11,15.44,11.67,49.51,52.42,29.295,62.0,33.6,6.6,
+5057999362,3859569440,Castilleja chromosa,Castilleja,Orobanchaceae,RSA,2022-06-04,1,1,1,52.82,2.48,18.98,54.77,49.38,30.39,71.5,9.6,9.9,orange-red
+5060981445,5007766065,Erythronium grandiflorum,Erythronium,Liliaceae,WS,2024-05-19,1,1,1,89.9,-10.3,55.39,72.01,-4.19,72.5,84.9,-11.3,48.5,yellow
+5060982455,5007613636,Claytonia rubra,Claytonia,Montiaceae,WS,2024-05-19,1,2,0,68.05,9.0,32.88,98.385,-1.52,2.4,,,,
+5068717313,4130205904,Aliciella hutchinsifolia,Aliciella,Polemoniaceae,RENO,2023-05-30,0,3,1,76.5,0.52,27.59,81.02,1.04,-9.2,80.9,2.5,20.6,white
+5068720311,4126953139,Aliciella latifolia,Aliciella,Polemoniaceae,RENO,2023-05-25,0,1,1,80.36,-0.67,22.3,71.81,35.89,-19.78,82.0,2.8,13.1,pink
+5069229321,4976321934,Sphaeralcea coccinea,Sphaeralcea,Malvaceae,DBG,2024-10-13,0,1,1,71.96,12.28,11.8,74.16,22.34,17.55,72.7,27.9,-14.3,
+5070723024,3873546315,Dicentra cucullaria,Dicentra,Papaveraceae,IND,2018-03-25,1,1,1,86.36,0.47,14.58,93.5,2.97,-6.0,82.8,6.3,0.8,white
+5074122333,4855465302,Calochortus ambiguus,Calochortus,Liliaceae,UNM,2024-04-27,1,3,1,77.26,-4.83,3.28,74.99,0.91,-0.25,82.7,5.6,-9.7,
+5081494364,5167896494,Scutellaria integrifolia,Scutellaria,Lamiaceae,LSU,2023-04-29,0,1,1,55.51,4.72,-6.75,50.85,54.52,-65.88,68.6,21.5,-23.9,
+5082872332,5063199836,Lupinus polyphyllus,Lupinus,Fabaceae,NMNZ,2025-01-20,0,1,1,19.77,6.64,-18.11,25.35,17.5,-33.97,49.9,34.0,-33.0,
+5082873323,5007582107,Bellardia viscosa,Bellardia,Orobanchaceae,NMNZ,2025-01-06,0,1,1,64.51,1.89,40.88,89.81,-17.84,65.91,77.7,1.1,40.2,yellow
+5101135387,4177370555,Oenothera rhombipetala,Oenothera,Onagraceae,TEX,2023-07-02,1,3,1,75.86,-0.12,21.67,83.33,-7.27,78.81,80.3,4.6,11.3,yellow
+5101526320,5064016998,Lilium lancifolium,Lilium,Liliaceae,NMNZ,2025-02-08,0,1,0,57.31,32.11,49.97,98.68,-0.75,4.88,,,,
+5101527326,6131047978,Fumaria officinalis,Fumaria,Papaveraceae,NMNZ,2024-08-30,1,3,1,54.32,6.14,2.45,72.95,24.53,5.47,68.4,22.4,-13.6,
+5102792579,4891978366,Calochortus macrocarpus,Calochortus,Liliaceae,WS,2024-06-06,0,2,1,82.35,-3.27,9.19,48.53,10.96,-15.345,84.0,4.9,-3.4,
+5102910364,4909089456,Calochortus gunnisonii,Calochortus,Liliaceae,UNM,2024-07-09,0,2,1,24.76,6.84,-19.25,43.68,44.585,-26.17,50.7,31.1,-36.2,
+5105789505,4405232260,Ranunculus repens,Ranunculus,Ranunculaceae,NSW,2023-08-26,0,1,1,89.64,-8.7,64.78,82.73,-9.53,78.48,83.0,-12.6,57.9,yellow
+5105792108,4936578362,Ranunculus muricatus,Ranunculus,Ranunculaceae,NSW,2023-10-07,0,3,1,74.1,3.34,47.66,74.21,-14.61,69.19,80.6,-1.7,46.6,yellow
+5105799407,4405105544,Malvaviscus penduliflorus,Malvaviscus,Malvaceae,NSW,2023-07-30,0,1,1,31.85,24.0,9.67,49.66,67.44,46.47,56.4,47.9,16.4,
+5107303312,5087674205,Linaria purpurea,Linaria,Plantaginaceae,NMNZ,2025-03-11,0,2,1,80.24,2.08,23.17,87.41,7.62,-9.025,81.3,5.6,12.9,pink
+5107303314,5087900764,Ranunculus acris,Ranunculus,Ranunculaceae,NMNZ,2025-03-12,0,1,1,80.16,4.31,78.02,90.82,-13.38,82.28,81.8,-12.2,75.5,yellow
+5107303354,5076950241,Cytisus proliferus,Cytisus,Fabaceae,NMNZ,2025-02-22,1,1,1,75.54,2.26,25.86,96.44,-8.23,25.34,79.9,5.6,17.2,white
+5107304311,5087679336,Epilobium hirsutum,Epilobium,Onagraceae,NMNZ,2025-03-09,0,1,1,30.7,20.38,-8.41,70.7,34.27,-21.84,51.4,50.1,-7.7,
+5107304312,5087832176,Erythranthe guttata,Erythranthe,Phrymaceae,NMNZ,2025-03-11,0,1,1,61.79,4.8,28.73,86.93,-7.66,81.19,74.8,9.9,22.7,yellow
+5135406309,5133322432,Hesperantha coccinea,Hesperantha,Iridaceae,NMNZ,2025-04-12,0,2,1,27.55,20.52,5.44,53.365,65.875,56.695,53.3,45.8,6.9,
+5139261818,3773375731,Diplacus bigelovii,Diplacus,Phrymaceae,RSA,2022-05-05,1,3,1,37.55,13.47,7.2,66.08,36.01,-9.77,58.5,35.2,1.9,
+5139261819,4442601139,Diplacus bigelovii,Diplacus,Phrymaceae,RSA,2022-05-15,1,3,1,38.79,14.73,2.48,56.26,37.38,-15.17,58.1,38.1,-3.7,
+5139315301,5069813817,Trifolium dubium,Trifolium,Fabaceae,UNCC,2025-02-12,0,2,1,64.13,1.84,55.09,84.255,-11.0,74.095,79.9,-5.0,58.4,yellow
+5168743341,5134752622,Orchis anatolica,Orchis,Orchidaceae,HUJ,2025-03-15,1,3,1,20.93,17.28,-4.14,39.7,38.81,-31.89,48.8,46.7,-2.7,
+5171659422,4854802009,Calochortus luteus,Calochortus,Liliaceae,CHSC,2024-04-30,1,2,1,57.32,16.86,63.11,82.96,-9.155,75.72,74.3,13.2,72.4,yellow
+5194993395,4952673901,Scutellaria brittonii,Scutellaria,Lamiaceae,DBG,2024-06-04,0,3,1,43.94,13.58,-22.39,50.73,32.16,-52.25,58.4,39.1,-36.0,
+5207782317,3961408638,Palmerella debilis,Palmerella,Campanulaceae,SBBG,2022-11-01,1,1,1,83.57,8.14,30.52,50.14,43.91,-73.25,82.8,7.1,26.1,purple-blue
+5208856380,6567462814,Phlox longifolia,Phlox,Polemoniaceae,WS,2025-05-04,1,1,1,93.02,-6.78,22.09,90.14,0.72,-9.86,84.5,-1.7,14.5,white
+5208857381,5167205097,Scutellaria angustifolia,Scutellaria,Lamiaceae,WS,2025-05-17,1,1,1,63.74,-1.61,-4.81,73.55,18.77,-32.09,74.7,11.3,-20.5,
+5208858393,5217178687,Geranium pusillum,Geranium,Geraniaceae,WS,2025-05-26,1,1,0,86.18,-7.15,38.91,94.56,6.83,-5.28,,,,
+5208861393,5167166365,Tonella floribunda,Tonella,Plantaginaceae,WS,2025-05-26,1,1,1,80.62,-2.72,30.06,89.11,9.39,-7.67,82.4,-1.2,23.6,white
+5208864391,5168457210,Polemonium pectinatum,Polemonium,Polemoniaceae,WS,2025-05-22,0,2,1,80.57,-3.67,22.78,71.085,9.335,-11.73,82.6,0.4,14.4,purple-blue
+5208866404,6481241543,Aphyllon franciscanum,Aphyllon,Orobanchaceae,WS,2025-05-26,1,1,1,59.55,2.14,30.86,77.76,2.94,40.91,75.0,5.8,27.3,yellow
+5208871393,5167480292,Oenothera cespitosa,Oenothera,Onagraceae,WS,2025-05-26,1,3,1,88.04,-5.75,27.53,90.33,0.19,0.55,84.1,-2.3,19.3,white
+5210323349,5062991948,Aristea ecklonii,Aristea,Iridaceae,NSW,2025-01-14,0,2,1,48.01,7.02,-15.67,71.095,15.82,-35.165,62.4,29.0,-35.5,
+5291600307,4872102534,Fritillaria pudica,Fritillaria,Liliaceae,CHSC,2024-05-16,1,3,1,45.4,10.25,46.09,66.96,8.2,60.16,71.0,12.2,53.9,yellow
+5833126618,4116050080,Allophyllum glutinosum,Allophyllum,Polemoniaceae,SBBG,2023-05-10,1,2,1,88.2,3.03,10.83,79.69,7.685,-5.725,83.0,9.8,-5.3,purple-blue
+5887269752,4416674374,Geranium oxonianum,Geranium,Geraniaceae,WTU,2018-07-05,1,1,0,30.43,15.27,-15.41,92.96,9.41,-7.11,,,,
+5887274134,5133096961,Dodecatheon pulchellum,Dodecatheon,Primulaceae,WTU,2025-04-10,1,3,1,70.7,5.89,6.34,85.74,15.58,-15.88,75.7,16.7,-9.2,
+5887551621,3859913976,Dodecatheon pulchellum,Dodecatheon,Primulaceae,WTU,2022-04-30,1,2,1,66.79,5.75,-0.38,69.775,41.28,-31.11,73.5,19.2,-17.8,
+5900682382,4954699873,Collinsia greenei,Collinsia,Plantaginaceae,CHSC,2024-06-18,1,3,1,15.7,6.52,6.31,12.55,26.05,-20.39,53.6,28.8,0.8,
+5938779305,5892706607,Lobelia pedunculata,Lobelia,Campanulaceae,NMNZ,2025-11-06,1,1,1,77.81,0.02,-0.25,89.51,2.69,-6.72,79.0,11.8,-18.2,
+6158966389,5176363750,Castilleja indivisa,Castilleja,Orobanchaceae,TEX,2025-05-29,1,2,1,43.05,23.92,3.98,64.16,47.79,28.86,59.4,48.3,5.2,
+6158968342,5167259409,Salvia coccinea,Salvia,Lamiaceae,TEX,2025-05-22,1,2,1,36.4,29.11,-3.0,45.455,59.81,40.74,58.4,54.5,3.6,
+6158968357,5070030014,Lamium amplexicaule,Lamium,Lamiaceae,TEX,2025-02-15,1,2,1,52.33,19.14,-22.71,76.24,27.93,-30.405,59.7,46.5,-34.0,
+6158968983,5154614636,Penstemon laxiflorus,Penstemon,Plantaginaceae,TEX,2025-05-01,1,1,1,85.23,-0.38,9.69,86.87,2.77,-2.31,83.5,6.3,-3.5,
+6158969521,4875082571,Teucrium canadense,Teucrium,Lamiaceae,TEX,2024-05-30,1,2,1,75.78,0.59,16.8,93.51,-0.375,1.165,79.8,6.9,5.1,white
+6158969569,4872477047,Monarda punctata,Monarda,Lamiaceae,TEX,2024-05-23,1,3,1,73.63,-2.05,24.34,84.02,-1.92,9.38,80.2,2.1,16.5,white
+6232168315,6130086150,Corallorhiza striata,Corallorhiza,Orchidaceae,UNM,2025-08-05,1,2,1,79.83,-8.13,61.09,72.76,-5.03,43.055,83.6,-12.9,61.2,yellow
+6490985311,5217564104,Chamaenerion angustifolium,Chamaenerion,Onagraceae,WS,2025-07-06,1,1,1,44.1,14.12,-18.77,52.88,51.39,-33.27,58.9,38.9,-33.3,
+6490989588,5282283982,Papaver dubium,Papaver,Papaveraceae,WS,2025-07-04,1,3,1,86.32,3.84,15.89,78.56,24.45,27.34,82.4,8.7,0.4,orange-red
+6957080363,4903944203,Erythronium grandiflorum,Erythronium,Liliaceae,WTU,2024-06-22,1,3,1,71.84,0.59,37.2,85.0,-12.19,77.89,80.1,-0.1,33.1,yellow

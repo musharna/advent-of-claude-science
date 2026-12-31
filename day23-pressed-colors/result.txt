@@ -1,0 +1,20 @@
+
+All pairs (main test): 158 pairs, 88 genera
+mean error: filter 18.0, best single color 23.2, pressed color as is 23.5, average color 25.9
+23% below the best other guess; closer than the pressed color for 118 of 158
+p: best single 0.0001, average 0.0001, pressed 0.0001
+color group right 0.54, always the most common 0.33, p 0.0001
+control, pairs shuffled: 26.1 (25.7 to 26.2)
+
+Without the 16 bad pairs (used in the video): 142 pairs, 79 genera
+mean error: filter 16.8, best single color 23.7, pressed color as is 21.8, average color 26.3
+23% below the best other guess; closer than the pressed color for 107 of 142
+p: best single 0.0001, pressed 0.0001
+  orange-red: 12 flowers, pressed 21.6, filter 19.1
+  pink: 16 flowers, pressed 26.4, filter 14.8
+  purple-blue: 32 flowers, pressed 29.6, filter 22.8
+  white: 43 flowers, pressed 20.3, filter 15.4
+  yellow: 39 flowers, pressed 15.2, filter 13.4
+pressed tan or pale yellow: 62 flowers; alive: 27 white, 14 yellow, 10 purple-blue, 7 pink, 4 orange-red
+  white 30 to 58%, yellow 13 to 34% (95%, genera resampled)
+pressed bright yellow: 24 flowers; alive: 24 yellow
