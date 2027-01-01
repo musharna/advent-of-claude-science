@@ -34,3 +34,5 @@ Each day has its own folder with the code, the checks and their results, and the
 
 Jaret Arnold. Code and analysis written by Claude (Anthropic) in Claude Code, directed and checked by
 Jaret Arnold.
+
+Code: [MIT License](LICENSE). Photos, fonts and data from others keep their own licenses, named in each day's folder.

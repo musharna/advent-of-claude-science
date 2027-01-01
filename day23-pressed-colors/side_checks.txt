@@ -1,0 +1,8 @@
+straight line, 158 pairs: mean error 18.0
+species with another plant in the set, 31 pairs: that plant's color 15.9, filter 19.8
+two photos of one record, 177 photo pairs: mean 9.7, median 6.5
+bright yellow from chroma 30: 29 of 35 had been yellow; of 51 paler ones, 25 white and 9 yellow
+bright yellow from chroma 35: 26 of 27 had been yellow; of 59 paler ones, 27 white and 12 yellow
+bright yellow from chroma 40: 24 of 24 had been yellow; of 62 paler ones, 27 white and 14 yellow
+bright yellow from chroma 45: 23 of 23 had been yellow; of 63 paler ones, 27 white and 15 yellow
+bright yellow from chroma 50: 18 of 18 had been yellow; of 68 paler ones, 27 white and 20 yellow

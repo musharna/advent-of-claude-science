@@ -1,7 +1,8 @@
 # Day 22: how much of a living plant is left in its pressed outline?
 
 A great blue lobelia (*Lobelia siphilitica*, 61 cm) was picked in Indiana in 1933, folded to fit its herbarium sheet
-and pressed. This rebuilds it in 3D from its outline alone and marks what had to be guessed.
+and pressed. This rebuilds it in 3D: sizes and positions from its outline, the rest from descriptions of the species or
+guessed.
 Video: [video/day22.mp4](video/day22.mp4)
 
 ## Data
@@ -39,11 +40,13 @@ height on the stem and under 2% in length.
 | `measure/score_restored.py`, `generic.py`, `test_extract.py` | The overlaps and tests above; needs `score.py` run before `generic.py` |
 | `species/` | Flowers, leaf surface, colors and light, from descriptions of the species. Light: Meadow 2, Poly Haven, CC0 |
 | `anim/pose.py`, `scene.py` | From pressed to standing, and the Blender frames |
-| `anim/fold_pieces.py`, `prep.py` | Unfolding of the outline, from the Day 1 code and masks |
+| `anim/fold_pieces.py`, `prep.py` | Unfolding of the outline, from the Day 1 code and masks. The masks are not shared; the output is (`anim/fold.npz`, `video/pieces/`) |
 | `video/day22.py` | Puts the video together |
 
 ## Known issues
 
+- The video says "using only this outline": no photo of the plant was used, but flower shape, leaf surface and colors
+  follow descriptions of the species.
 - The overlap compares the model with the outline it was built from. Nothing here tests the standing plant.
 - The lowest 19 cm of stem is bare on the sheet, and the model leaves it bare; the living plant may have had leaves there.
 - The four plants with different leaf directions are random picks on the side each leaf was pressed to.

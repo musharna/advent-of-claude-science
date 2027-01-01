@@ -23,7 +23,7 @@
 | One best color for every flower | 23.7 | 23.2 |
 
 The filter's error is 23% lower than the better of the other two guesses (p = 0.0001). It was closer than the pressed
-color for 107 of 142 flowers. Two photos of the same living plant differ by 9.7 on average.
+color for 107 of 142 flowers. Two photos in the same iNaturalist record differ by 9.7 on average (177 photo pairs).
 
 ## Methods
 
@@ -38,12 +38,16 @@ pressed to living color (Lab); every flower is guessed by a filter that never sa
 | `pairs.csv` | One row per pair: GBIF ids, both colors, the filter's guess, the color name given by an AI reader |
 | `picture_checks.csv` | The 902 pictures checked and which were kept |
 | `analyze.py`, `result.txt` | The test and its output |
+| `side_checks.py`, `side_checks.txt`, `living_photos.csv` | The straight-line rule, same-species guide, photo differences and color cutoffs below; the petal color in each living photo |
 | `scripts/` | Finds the pairs, downloads and outlines the pictures, measures the petals |
 | `video/` | `cards.py` cuts the pictures and adds the filter; `day23.py` draws the video |
 | `PREREG.md`, `DEVIATIONS.md` | Rules set before the colors were compared, and changes |
 
 ## Known issues
 
+- The line between pale and bright yellow (chroma 40) was chosen after seeing the data. At 35, 26 of 27 bright yellow
+  flowers had been yellow; at 30, 29 of 35. Tan or pale yellow ones were more often white than yellow at every line from
+  30 to 50.
 - The living photo may show another plant, and neither picture has a color chart.
 - The filter has no edge over a straight-line rule (18.0 on all pairs). Where another plant of the same species is in
   the set (31 pairs), its color is the better guide: 15.9 against 19.8.
@@ -66,6 +70,7 @@ National Herbarium of New South Wales (*Aristea*).
 
 ## Run
 
-`python analyze.py` with numpy, scikit-image and scikit-learn (2 minutes). The video needs OpenCV, skia-python 144 and ffmpeg.
+`python analyze.py` (2 minutes) and `python side_checks.py` (under 1 minute), with numpy, scikit-image and scikit-learn.
+The video needs OpenCV, skia-python 144 and ffmpeg.
 
 Code and text by Claude (Anthropic) in Claude Code, directed and checked by Jaret Arnold.
