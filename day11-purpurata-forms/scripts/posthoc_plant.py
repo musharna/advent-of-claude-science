@@ -16,6 +16,7 @@ exec(
 base = grp.copy()
 out = {}
 cult = {}
+assert sum(bool(m["title"]) for m in man) > 1000, "needs photo titles, which the public manifest leaves out"
 for i, m in enumerate(man):
     for c in re.findall(r"['‘’\"“”]([^'‘’\"“”]{3,40})['‘’\"“”]", m["title"]):
         c = c.strip().lower()

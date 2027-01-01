@@ -3,6 +3,9 @@
 In *Philosophia Botanica* (1751) Linnaeus listed the hours at which flowers open and close at Uppsala, a
 "flower clock". This checks whether the times people photograph those species follow his order.
 
+Rechecked on [Day 18](../day18-correction/): holds in a weaker form. Without misidentified photos the rank correlation is .63, not
+.68, and the *Tragopogon* control fails (Known issues).
+
 ![Post still](media/flower_clock.png)
 
 ![Opening hour against early edge, with 95% CIs](fig/edge_scatter.png)
@@ -32,8 +35,9 @@ Video: [`media/flower_clock.mp4`](media/flower_clock.mp4).
   0.8-1.1 h after.
 - B's test on C's photos: .61 (.13, .87), 16 species. Closing hour vs the late edge (90th percentile): .44
   (−.05, .78), 17 species.
-- Controls passed in every run: *Tragopogon pratensis* (morning) early, a random-neighbor null near 0,
-  planted morning bloomer (and in C an afternoon one) recovered.
+- Controls passed in every run on the photos as labeled (not without misidentified ones, Known issues):
+  *Tragopogon pratensis* (morning) early, a random-neighbor null near 0, planted morning bloomer (and in C an
+  afternoon one) recovered.
 
 Each test was written down before its data were read (`PREREG.md`, `PREREG_B.md`, `PREREG_C.md`); B and C
 were designed after seeing the earlier results. Details: `RESULTS.md`, numbers in `results*.json`.
@@ -60,6 +64,8 @@ Run everything from this folder. Python 3.11 with numpy 2.4; R 4.5 with ggplot2;
   still open from the night before) and was replaced before C's data were read (`PREREG_C.md`).
 - B is mostly composites (Cichorieae) against other families: on C's photos its .61 falls to .33 within composites
   and .12 within the others (8 species each), a two-group contrast, not an order by hour (`audit/`).
+- In C, composites against all other families give .65 on their own. Order within each group is weaker and neither is clear
+  alone: .39 (−.21, .79) in 16 composites, .44 (−.37, .89) in 10 others (`audit/`).
 - Against each species' own neighbors (its places and months) rather than the pooled null, 5 of the 8 early
   openers have edges 1.2-2.9 h early, not 6 at 0.9-2.6 h; *Convolvulus*, dandelion and *Leontodon* are 0.2-0.7 h
   early. The 10 am openers are unchanged (`audit/`).
@@ -69,7 +75,7 @@ Run everything from this folder. Python 3.11 with numpy 2.4; R 4.5 with ggplot2;
   (.28, .83) keeping *T. orientalis* as *T. pratensis*, and .63 (.25, .84) without it, where the *Tragopogon*
   control also fails.
 
-Photo credits: `media/credits.txt`. Related work: Idec et al. 2025, PLOS ONE,
+Photo credits (the video's "credits in reply"): `media/credits.txt`. Related work: Idec et al. 2025, PLOS ONE,
 doi:10.1371/journal.pone.0335856, used iNaturalist times for butterfly daily activity.
 
 Jaret Arnold. Code and analysis written by Claude (Anthropic) in Claude Code, directed and checked by

@@ -4,6 +4,9 @@ Orchids get their chloroplasts from the seed plant, so chloroplast DNA names the
 line. This checks public *Phalaenopsis* sequencing samples in NCBI's SRA against the label each was
 deposited with, under rules written down before any sample was called.
 
+Rechecked on [Day 18](../day18-correction/): holds in a weaker form. 13 of the 16 mismatches come from one submitter; without it
+the rate is 0.9% (Known issues).
+
 ![Cover frame of the video](media/cover.png)
 
 ![One sample's reads at six sites, and its disagreement with each reference](media/still_verdict.png)
@@ -27,12 +30,13 @@ DNA letters and back out to all samples (54 s, with music and sound).
 | Mismatch | 16 |
 | Not callable (too few sites, no close reference, genus-only or hybrid label, no reference for the label) | 194 |
 
-- 16 of 355 callable samples (4.5%, Wilson 95% CI 2.8–7.2%), all in 3 of 42 BioProjects: 9 of 9 callable
-  "*aphrodite*" in PRJNA1185114 and 4 of 4 in PRJNA1140195 carry *P. pulcherrima* chloroplasts; 3 of 11
-  "*equestris*" in PRJNA288388 (the seed samples) carry the *aphrodite* group's (*aphrodite*, *amabilis*,
-  *sanderiana*, not separable here).
+- 16 of 355 callable samples (4.5%, Wilson 95% CI 2.8–7.2%; 0–17.7% resampling BioProjects), all in 3 of 42
+  BioProjects: 9 of 9 callable "*aphrodite*" in PRJNA1185114 and 4 of 4 in PRJNA1140195 carry *P. pulcherrima*
+  chloroplasts; 3 of 11 "*equestris*" in PRJNA288388 (the seed samples) carry the *aphrodite* group's
+  (*aphrodite*, *amabilis*, *sanderiana*, not separable here).
 - Gene check (*matK*, *rbcL*, *ycf1*, BLAST): 2 of 16 confirmed per sample (most lacked gene coverage); with
-  reads pooled per project, added after the calls, all 3 projects confirmed.
+  reads pooled per project, added after the calls, all 3 projects confirmed. Not independent of the calls (Known
+  issues).
 - The data cannot say why: a hybrid with a different mother species, a mix-up, or something else.
 
 Full rules, controls and per-project table: `PREREG.md`, `RESULTS.md`.

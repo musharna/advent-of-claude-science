@@ -3,6 +3,9 @@
 Part 2 of [day 13](../day13-moth-orchid-labels/): the same chloroplast (mother line) check, run on public
 *Dendrobium* sequencing samples in NCBI's SRA, under rules written down before any sample was called.
 
+Rechecked on [Day 18](../day18-correction/): holds, as a lower bound: for *D. officinale* it is at least 20 of 944, not 2 of 926
+(Known issues).
+
 ![Cover frame of the video](media/cover.png)
 
 Video: [`media/video_sound.mp4`](media/video_sound.mp4), 30 s with music and sound.
@@ -29,7 +32,8 @@ Video: [`media/video_sound.mp4`](media/video_sound.mp4), 30 s with music and sou
   *officinale* (or *catenatum*): 2 of 926.
 - 9 of the 24 are one study, PRJNA596360: titled *D. catenatum*, described as three *D. officinale*
   cultivars, its 9 BioSamples labeled *D. nobile*; all 9 chloroplasts read *officinale*.
-- Gene check (*matK*, *rbcL*, *ycf1* consensus, BLAST, part of the pre-set rules): 20 of 24 agree with the call.
+- Gene check (*matK*, *rbcL*, *ycf1* consensus, BLAST, part of the pre-set rules): 20 of 24 agree with the call,
+  but only 4 or 15 of 24 without the panel genomes in the database (Known issues).
 - The data cannot say how the labels got crossed.
 
 Full rules, controls and per-project table: `PREREG.md`, `RESULTS.md`.

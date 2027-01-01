@@ -3,6 +3,9 @@
 Day 7 found a direction in BioCLIP 2's embedding that picks out white animals. This asks whether the model
 still names white animals right, and what helps when it doesn't.
 
+Rechecked on [Day 18](../day18-correction/): holds. With only contiguous-US species on the name list, white hawks are named
+right 52% of the time, not 43% (normal hawks 81%; Known issues).
+
 ![Day 7's white animals: named right, normal vs white photos](figures/before.png)
 
 ![Two fixes compared](figures/two_fixes.png)
@@ -30,8 +33,8 @@ Video: [`video/white_names.mp4`](video/white_names.mp4).
 | house sparrow | .88 | .53 | .67 | .56 |
 | American crow | .63 | .63 | .73 | .83 |
 
-Share named right. White hawks are most often called Hawaiian Hawk (10 of 46), white sparrows Island Canary
-(7 of 45).
+Share named right. White hawks are most often called Hawaiian Hawk (10 of 46), which has no records in the contiguous
+US (Known issues), and white sparrows Island Canary (7 of 45).
 
 - Same-species reference: one extra reference per species, the mean of its white photos by other observers.
   Pooled gain +.085 (95% CI .051 to .123), just under the +.10 set in advance; normal photos .809 → .811.
@@ -63,7 +66,7 @@ Details: `RESULTS_D.md` (normal vs white), `RESULTS_I.md` (general fix), `RESULT
 - `video/src/` reads fonts and photos from local paths.
 - The label set includes Hawaii-only and cage birds (Hawaiian Hawk and Laysan Finch have no records in the
   contiguous US). Limited to species with 10 or more such records, the pooled white-normal gap is .104 (.042 to
-  .167), not .124; white hawks are named right .52 of the time, and their wrong names become Snowy Owl and other
+  .167), not .124; white hawks are named right .52 of the time (normal .81), and their wrong names become Snowy Owl and other
   hawks (`audit/`).
 - The general fix's +.101 rests on those labels: over that limited label set it gains +.075, under the +.10 bar,
   mostly from hawk and crow (+.20 each), with a similar cost to normal photos (.852 → .777) (`audit/`).

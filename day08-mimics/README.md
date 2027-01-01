@@ -3,6 +3,9 @@
 Day 6 found that image models see an insect in bee orchids. This runs the same test on six other
 mimics, and on hoverflies, where people have rated how wasp-like each species looks.
 
+Rechecked on [Day 18](../day18-correction/): holds in a weaker form, for 3 of 6 models, not 4. Once every animal's own name is
+on the list, no BioCLIP 2 pass stands and the hoverfly correlation is unclear (Known issues).
+
 ![share of each mimic's photos called the thing it imitates](figures/panel.png)
 
 ![hoverflies: human-rated wasp likeness vs CLIP "wasp" calls](figures/hoverflies.png)
@@ -35,9 +38,11 @@ Video, as a group chat with the four models: [`video/day08_chat.mp4`](video/day0
 | `blindcheck.py` | Unlabeled contact sheets for the blind check; `blind/unblinded.csv` = key plus judgments |
 | `panel/results/rates.csv` | Per mimic and model: call rate for `target`, `relative`, `mimic_rate`; `ratio`, `lo`, `hi` (mimic vs relative, 95% CI); `gate_lo`; `verdict` |
 | `panel/results/calls.csv` | Per photo, each model's call |
+| `panel/seeds.py` | The same CIs with 12 random seeds → `panel/results/seeds.csv` |
 | `hoverflies/results/species_rates.csv` | Per taxon, each model's "wasp" rate, `fidelity_px`, `n` |
 | `fig_panel.py`, `fig_hoverflies.py` | Figures (photos needed) |
 | `panel/anim_masks.py`, `anim_mimics.py` | SAM 3 masks for the clip (GPU), then `video/mimics.mp4` |
+| `video/credits.txt` | Photos in the clip's 24-photo grid |
 | `video/chat/rise.py` | RISE maps for the video (GPU): 2 x 3,000 random masks, gray fill; CLIP "wasp" vs "moth" on the clearwing photo, BioCLIP 2 "coral snake" vs "harmless snake" on the coral snake mimic → `rise.npz` |
 | `video/chat/qwen_prob.py`, `pair_odds.py` | Qwen2.5-VL first-word odds of "yes" vs "no" → `qwen_prob.csv`; CLIP and BioCLIP 2 pair odds → `under.npz` |
 | `video/chat/credits.py`, `chat.py` | Live photo license check → `credits.json`; the video (`logos/` not included: LobeHub icons for Meta, Qwen and OpenAI, the Imageomics Hugging Face avatar) |
@@ -68,14 +73,15 @@ pandas 2.2.3, scipy 1.17.1.
 
 ## Results
 
-Panel, share of mimic photos called the thing imitated, vs relatives (pass = orange in the figure):
+Panel, share of mimic photos called the thing imitated, vs relatives (pass = orange in the figure). Struck out: passed
+here, but not with every animal's own name on the list (Known issues).
 
 | Mimic → word | SAM 3 | Qwen2.5-VL | BioCLIP 2 | CLIP |
 |---|---|---|---|---|
-| Ant-mimic spiders (*Myrmarachne*) → ant | 99 vs 3%, pass | 55 vs 0%, pass | 63 vs 1%, pass | 78 vs 6%, pass |
-| Clearwing moths (Sesiidae) → wasp | 94 vs 1%, pass | 68 vs 0%, pass | 83 vs 1%, pass | 90 vs 2%, pass |
-| Coral snake mimics → coral snake | 78 vs 8%, pass | 51 vs 1%, pass | 88 vs 18%, pass | 88 vs 12%, pass |
-| Orchid mantis → flower | 32 vs 12% | 43 vs 12%, pass | 11 vs 0%, pass | 17 vs 3% |
+| Ant-mimic spiders (*Myrmarachne*) → ant | 99 vs 3%, pass | 55 vs 0%, pass | 63 vs 1%, ~~pass~~ | 78 vs 6%, pass |
+| Clearwing moths (Sesiidae) → wasp | 94 vs 1%, pass | 68 vs 0%, pass | 83 vs 1%, ~~pass~~ | 90 vs 2%, pass |
+| Coral snake mimics → coral snake | 78 vs 8%, pass | 51 vs 1%, pass | 88 vs 18%, ~~pass~~ | 88 vs 12%, pass |
+| Orchid mantis → flower | 32 vs 12% | 43 vs 12%, pass | 11 vs 0%, ~~pass~~ | 17 vs 3% |
 | *Dracula* orchids → mushroom | 6 vs 1% | 3 vs 0% | 0 vs 0% | 0 vs 0% |
 | Owl butterflies (*Caligo*) → owl | 4 vs 0%, pass | 0 vs 0% | 1 vs 0% | 1 vs 0% |
 
@@ -95,8 +101,11 @@ no real wasp in 78; 4 too small to be sure.
 - CLIP and BioCLIP 2 weighed the imitated thing against a broad word for the mimic. With every animal's name on the
   list (`../day18-correction/panel8/`), CLIP's three verdicts stand: ant-mimic spiders "ant" 31% vs 0.6%, clearwing
   moths "wasp" 40 vs 0%, coral snake mimics "coral snake" 35 vs 4%; orchid mantises, not a pass here, are called
-  "flower" 9 vs 0%. No BioCLIP 2 verdict stands. The hoverfly correlation holds under 1 of 5 prompt wordings, and with
-  "hoverfly" as the alternative (rho 0.47, CI 0.05 to 0.79; `../day18-correction/panel7/day08/`).
+  "flower" 9 vs 0%. No BioCLIP 2 verdict stands. The hoverfly correlation holds with "hoverfly" as
+  the alternative (rho 0.47, CI 0.05 to 0.79; `../day18-correction/panel7/day08/`), but with every name on the list it
+  falls to 0.32 (-0.16 to 0.71) in the original prompt wording and is clear in 1 of 5 wordings (`panel8/hover_rho.csv`).
+- Two passes sit on the bar of 2 and depend on the random seed: Qwen2.5-VL on orchid mantises (lower CI bound 2.03 over
+  24,000 draws, 1.97 to 2.09 by seed) and BioCLIP 2 on coral snake mimics (2.03, 1.95 to 2.09).
 - Owl butterfly SAM 3 passes on 5 of 120 photos against none of 160; read it as no effect.
 - Some photos show larvae or pupae (several of the first 24 *Caligo*), which cannot look like the
   thing imitated; all photos are scored.

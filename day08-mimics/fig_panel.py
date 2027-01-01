@@ -1,5 +1,6 @@
 # Post figure 1: per mimic, an example mimic and real-thing photo, and as bars the share of mimic photos four
-# models call the imitated thing, next to the share for close relatives that don't mimic.
+# models call the imitated thing, next to the share for close relatives that don't mimic. BioCLIP 2's passes are gray:
+# none stands once every animal's own name is on the list (../day18-correction/panel8/).
 # Input: panel/results/rates.csv, panel/examples.csv, panel/photos/. Output: figures/panel.png.
 # Usage: python fig_panel.py
 import pandas as pd
@@ -24,7 +25,7 @@ MODELS = [
 ROWS = [
     ("ant_spider", "Ant-mimic spider", "an ant"),
     ("clearwing", "Clearwing moth", "a wasp"),
-    ("coral_mimic", "Coral snake mimics", "a coral snake"),
+    ("coral_mimic", "Coral snake mimic", "a coral snake"),
     ("orchid_mantis", "Orchid mantis", "a flower"),
     ("dracula", "Dracula orchid", "a mushroom"),
     ("owl_butterfly", "Owl butterfly", "an owl"),
@@ -52,7 +53,7 @@ def bars(x, y, mimic, rel, color, bw=190):
         dr.rectangle([x, y + 30, x + max(bw * rel, 3), y + 38], fill=REL)
 
 
-W, H, top, step, ts = 1800, 1720, 360, 205, 170
+W, H, top, step, ts = 1800, 1810, 360, 205, 170
 cx = [970 + 225 * j for j in range(4)]
 im = Image.new("RGB", (W, H), BG)
 dr = ImageDraw.Draw(im)
@@ -107,7 +108,7 @@ for i, (key, name, word) in enumerate(ROWS):
     )
     for x, (m, _) in zip(cx, MODELS):
         r = R.loc[(key, m)]
-        ok = r.verdict == "PASS"
+        ok = r.verdict == "PASS" and m != "bioclip2"
         dr.text(
             (x, y + 50),
             pct(r.mimic_rate),
@@ -126,12 +127,24 @@ for i, (key, name, word) in enumerate(ROWS):
 fy = top + 6 * step + 10
 dr.text(
     (60, fy),
-    "Orange: called the imitated thing over twice as often as relatives (lower end of the 95% CI; bar set in advance).",
+    "Orange: called the imitated thing over twice as often as relatives (lower end of the 95% CI; rule set in advance).",
     font=F("Regular", 30),
     fill=MUTED,
 )
 dr.text(
     (60, fy + 45),
+    "With every animal's own name on the list (Day 18), CLIP's top three still pass, at 31 to 40%; BioCLIP 2's four passes",
+    font=F("Regular", 30),
+    fill=MUTED,
+)
+dr.text(
+    (60, fy + 90),
+    "fall, so they are gray. SAM 3's owl butterfly pass is 5 of 120 photos: read it as no effect.",
+    font=F("Regular", 30),
+    fill=MUTED,
+)
+dr.text(
+    (60, fy + 135),
     "36 to 120 photos per mimic, about 160 per relative group. Real-thing photos: 80 to 100% for every model.",
     font=F("Regular", 30),
     fill=MUTED,

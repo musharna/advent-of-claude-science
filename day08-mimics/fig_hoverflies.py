@@ -25,8 +25,8 @@ ref = {g: S[S.group == g].clip_l14.mean() for g in ("wasp", "fly")}
 EX = pd.read_csv("hoverflies/examples.csv")
 pct = lambda v: f"{int(100 * v + 0.5)}%"  # half up: 0.925 -> 93%
 
-W, H, D = 1900, 1270, 150  # D: photo diameter
-x0, x1, y0, y1 = 200, 1640, 1080, 360  # plot box: y0 is 0%, y1 is 100%
+W, H, D = 1900, 1320, 150  # D: photo diameter
+x0, x1, y0, y1 = 200, 1640, 1130, 410  # plot box: y0 is 0%, y1 is 100%
 X = lambda v: x0 + 40 + (x1 - x0 - 80) * v  # padded so end dots stay inside
 Y = lambda v: y0 - (y0 - y1) * v
 # photo center offset from the point, and where its name goes; placed by hand to avoid points and lines
@@ -68,7 +68,13 @@ dr.text(
 dr.text((70, 120), "the more often CLIP says “wasp”", font=F("SemiBold", 62), fill=INK)
 dr.text(
     (70, 210),
-    "21 wasp-mimicking hoverfly species. Rank correlation 0.57 (95% CI 0.14 to 0.84).",
+    "Rank correlation 0.57 (95% CI 0.14 to 0.84), choosing among bee, wasp, fly and flower.",
+    font=F("Regular", 36),
+    fill=MUTED,
+)
+dr.text(
+    (70, 256),
+    "With every animal's name on the list it is 0.32 (-0.16 to 0.71), too weak to tell.",
     font=F("Regular", 36),
     fill=MUTED,
 )
@@ -82,7 +88,7 @@ for p in (0, 25, 50, 75, 100):
         (x0 - 20, Y(p / 100)), f"{p}%", font=F("Regular", 30), fill=MUTED, anchor="rm"
     )
 # reference lines end in a photo of the group, in the right margin
-cx = x1 + 125
+cx = x1 + 112
 for g, name, up in (("wasp", "real wasps", False), ("fly", "non-mimic flies", True)):
     y = Y(ref[g])
     for x in range(x0, cx - D // 2, 28):
@@ -93,7 +99,7 @@ for g, name, up in (("wasp", "real wasps", False), ("fly", "non-mimic flies", Tr
         (cx, ty),
         f"{name} {pct(ref[g])}",
         font=F("SemiBold", 28),
-        fill=GRAY,
+        fill=MUTED,
         anchor="mb" if up else "mt",
     )
 pts = {r.taxon: (X(r.fid), Y(r.clip_l14)) for _, r in M.iterrows()}
@@ -111,6 +117,8 @@ for t, ((dx, dy), side) in PHOTO.items():
         "below": ((px, py + D / 2 + 14), "mt"),
         "right": ((px + D / 2 + 18, py), "lm"),
     }[side]
+    b = dr.textbbox(xy, t, font=F("Regular", 30), anchor=a)
+    dr.rectangle([b[0] - 8, b[1] - 4, b[2] + 8, b[3] + 4], fill=BG)
     dr.text(xy, t, font=F("Regular", 30), fill=INK, anchor=a)
 for t, ((dx, dy), a) in TEXT.items():
     x, y = pts[t]
@@ -128,7 +136,7 @@ dr.text(
 )
 dr.text(
     (70, H - 60),
-    "x: human wasp-likeness score, Penney et al., Nature 2012 (scaled over their 31 species). 31 to 40 iNaturalist photos per species.",
+    "x: human wasp-likeness score, Penney et al., Nature 2012 (scaled over their 31 species). 21 species, 31 to 40 iNaturalist photos each.",
     font=F("Regular", 28),
     fill=MUTED,
 )

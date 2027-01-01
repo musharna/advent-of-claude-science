@@ -1,8 +1,8 @@
 """Is the early edge informative beyond the center (mean d)? And does opening predict E once closing is held fixed?"""
-import json, sys, signal
+import json, os, sys, signal
 signal.signal(signal.SIGALRM, lambda *_: (sys.stderr.write("aborting: walltime guard\n"), sys.exit(2))); signal.alarm(120)
 import numpy as np
-sp = json.load(open("/home/mjarnold/advent-of-claude-science/day10-flower-clock/results_c.json"))["species"]
+sp = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../results_c.json")))["species"]
 sp = [s for s in sp if s["open"] is not None]
 rk = lambda x: np.argsort(np.argsort(x)).astype(float)
 sr = lambda a, b: float(np.corrcoef(rk(a), rk(b))[0, 1])

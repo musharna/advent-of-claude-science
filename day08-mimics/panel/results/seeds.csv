@@ -1,0 +1,24 @@
+mimic,model,verdict,lo_min,lo_max,seeds_over_2,lo_pooled
+ant_spider,sam3,PASS,16.0,17.63,12,17.333
+ant_spider,qwen,PASS,inf,inf,12,inf
+ant_spider,bioclip2,PASS,16.0,17.556,12,16.667
+ant_spider,clip_l14,PASS,5.013,5.46,12,5.278
+clearwing,sam3,PASS,31.2,36.667,12,35.667
+clearwing,qwen,PASS,inf,inf,12,inf
+clearwing,bioclip2,PASS,26.333,28.0,12,26.667
+clearwing,clip_l14,PASS,16.0,17.333,12,16.889
+orchid_mantis,sam3,no claim,1.301,1.441,0,1.393
+orchid_mantis,qwen,PASS,1.973,2.087,11,2.033
+orchid_mantis,bioclip2,PASS,inf,inf,12,inf
+orchid_mantis,clip_l14,no claim,1.691,1.833,0,1.702
+dracula,sam3,no claim,0.0,0.0,0,0.0
+dracula,qwen,no claim,0.0,0.0,0,0.0
+dracula,owl,no claim,1.778,2.051,1,1.905
+coral_mimic,sam3,PASS,4.333,4.611,12,4.5
+coral_mimic,qwen,PASS,15.467,17.333,12,16.8
+coral_mimic,bioclip2,PASS,1.946,2.085,9,2.027
+coral_mimic,clip_l14,PASS,4.473,4.718,12,4.615
+owl_butterfly,sam3,PASS,inf,inf,12,inf
+owl_butterfly,owl,PASS,3.467,4.0,12,3.667
+owl_butterfly,bioclip2,no claim,0.0,0.0,0,0.0
+owl_butterfly,clip_l14,no claim,0.0,0.0,0,0.0

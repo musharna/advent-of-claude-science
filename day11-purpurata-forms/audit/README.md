@@ -29,4 +29,5 @@
 ## Verdicts
 - Claim 1 (forms recognized above chance on held-out plants): HOLDS. All four BAs reproduce and sit far above chance. The hard forms are weaker (.53) but still above chance.
 - Claim 2 (gain beyond color): WEAKENED. It holds for lip color (+.23) and intermedia pattern (+.25). For petal the CI crosses 0. For intermedia color it FAILS: a flower-pixel color SVM ties OrchidCLIP (.72 vs .69).
+  With only the two tested names on offer (`two_choice.py`, post hoc), OrchidCLIP gets all 48 *intermedia* color photos right and the SVM .81, or .86 refit on the two (gain CIs .035 to .319 and .035 to .238), so the tie comes from the four untested names.
 - Claim 3 (CONFIRMED for both species): WEAKENED. It rests on a whole-image histogram that can't see a white flower. Against a fair color bar, both species come out UNCLEAR under the study's own rule.
