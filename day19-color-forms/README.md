@@ -22,7 +22,7 @@ Flickr photos whose titles name a color form (alba, coerulea, flava...), tested 
 | `census/census_all.py`, `census_lexicon.py` → `census_*.json` | Form words per species across all AOS species awards |
 | `flickr/` | Round-1 Flickr search (`queries.txt`, `harvest_rest.sh`), title labels, `manifest.csv`, `embed_gpu.py` |
 | `round1/PREREG.md`, `PREREG.sha256` | Tests, bars and controls, with hashes of `PREREG.md` and `score_family.py` |
-| `round1/crawl_aos_family.py`, `manifest_*.py`, `data/` | AOS test set (`data/aos/records.tsv`: award, form, cultivar) and photo lists |
+| `round1/crawl_aos_family.py`, `manifest_*.py`, `data/` | AOS test set (`data/aos/records.tsv`: award ID, form, plant code) and photo lists |
 | `round1/score_family.py` → `results/{planted,null,real}.json`, `preds_*.csv` | Scorer; per-photo calls |
 | `round2/PREREG_r2.md`, `PREREG_r2.sha256` | As above, for `score_r2.py` |
 | `round2/harvest_all.sh`, `label_r2.py`, `lexicon.py`, `manifest_r2.py` | Flickr search, title labels, photo list |
@@ -81,8 +81,10 @@ typical photos a form.
 - One test photo (AOS 82532) is also a training photo, cropped past the near-duplicate check.
 - Round-2 control bars were changed after the controls ran and before the real test was scored: the planted test
   could not show a gap because colors also find planted labels. `PREREG_r2.md` gives both versions.
-- AOS photos and most Flickr photos are all rights reserved: used for analysis, not shown or shared. AOS records here
-  omit exhibitor, photographer and award text.
-- Scripts are as run and read photos, embeddings and model weights from local paths.
+- AOS photos and most Flickr photos are all rights reserved: used for analysis, not shown or shared. Clone names
+  are replaced by plant codes (`c0001`...), and AOS records keep only the award ID and form. `title` in
+  `round2/data/manifest_r2.csv` lists the codes of the plants the Flickr title named, the only part the scorer uses.
+- Scripts are as run and read photos, embeddings and model weights from local paths. Round 1's scorer also reads photo
+  titles and an `images` column, not included: `in_training_title` in its `records.tsv` marks the plants the titles name.
 
 Code and analysis written by Claude (Anthropic) in Claude Code, directed and checked by Jaret Arnold.

@@ -2,7 +2,7 @@
 
 **Correction ([day 18](../day18-correction/)):** the posted claim that they do does not hold. It came from offering only
 two labels, the object or a broad word like "insect". With the animal's own name on the list, only CLIP on inchworms is
-still fooled (11% vs 0%).
+still fooled (11% vs 0%), and that clears the bar in only 2 of 5 prompt wordings.
 
 Part 2 of [day 15](../day15-disguises/): a closer look at masquerade, animals that look like twigs, dead leaves and
 bird droppings. CLIP ViT-L/14 and BioCLIP 2 were asked "a photo of <object>" vs "a photo of <animal>", on disguised

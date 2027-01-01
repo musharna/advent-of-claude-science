@@ -21,13 +21,17 @@ the photo's own taxon.
 
 Fooled (ratio 95% CI low end over 2, and at least 10% of disguised photos) out of 38 systems: CLIP 9 with the full
 list, 15 without each photo's own name; BioCLIP 2 0 and 9. BioCLIP 2's 0 also needs Latin names on the list (6
-fooled without them). Day 8's hoverfly result (more wasp-like species called "wasp" more often) holds under 1 of 5
-prompt wordings.
+fooled without them). With every animal's name on the list, Day 8's hoverfly result for CLIP (more wasp-like species
+called "wasp" more often) holds under 1 of 5 prompt wordings, not the original one (rank correlation 0.32, 95% CI −0.16 to 0.71).
 
 What stands: CLIP takes ant-mimic spiders for ants, clearwing moths for wasps and coral snake mimics for coral snakes
-even when offered their names. What falls: stick insects and dead-leaf mantises (Day 16), bee orchids (Day 6's naming test; its image-only
-and detector results are unaffected), and every BioCLIP 2 "fooled" verdict on Days 8, 15 and 16. The Day 15 fix was
-trained and scored on the two-label question; its results hold only for that question.
+even when offered their names, under all 5 prompt wordings. It also still takes inchworms for twigs (11 vs 0%) and pygmy
+seahorses for coral (26 vs 2%), but that clears the bar under only 2 and 1 of the 5. The other 4 of its 9 are extra wasp and bee mimics from
+Day 15 (`panel2/`). What falls: stick insects and dead-leaf mantises (Day 16), bee orchids (Day 6's naming test; its
+detector results are unaffected, its image-only results are weaker for other reasons, see its Known issues), and every
+BioCLIP 2 "fooled" verdict on Days 8, 15 and 16 in the original wording (ant-mimic spiders and pygmy seahorses still
+pass in 2 of the other 4). The Day 15 fix was trained and scored on the two-label question; its results hold only for
+that question.
 
 ## Audit of days 1-17
 
@@ -60,7 +64,8 @@ embeddings come from the Day 6, 8 and 15 data (not included).
 
 ## Known issues
 
-- Prompt wording changes 13 of 76 system/model verdicts in `panel8/`; dead-leaf mantises are fooled under 0 of 5.
+- Prompt wording changes 11 of 76 system/model verdicts in `panel8/` (13 counting a second name list); dead-leaf
+  mantises are fooled under 0 of 5.
 - CLIP ViT-L/14 was first built with GELU instead of the QuickGELU its weights were trained with (open_clip warns, it
   doesn't fail); numbers here are rerun with QuickGELU.
 - CLIP's control fails for hoverflies with the full list: their fly relatives are named correctly 26% of the time

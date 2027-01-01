@@ -19,7 +19,7 @@ for one of them? Video: [video/day21.mp4](video/day21.mp4)
 | `main/runs.tsv`, `extra/runs.tsv`, `extra/deep/runs.tsv` | Runs and download links |
 | `counts.tsv.gz` | Reads per gene per run; `scripts/pack_counts.py unpack` turns it back into the scorer's input |
 | `bait_ids.txt.gz` | IDs of the 16,594 proteins the reads were searched against, gene class first |
-| `PREREG.md`, `FREEZE*.sha256`, `DEVIATIONS.md` | Rules set before counting, their hashes, and changes |
+| `PREREG.md`, `FREEZE*.sha256`, `DEVIATIONS.md` | Rules, set after a pilot and its audit had covered 5 of the 19 studies; their hashes; changes |
 | `scripts/11_count.py`, `score.py`, `20_analyze.py` | Count reads, score one species, make the result tables |
 | `result_main.txt/.json`, `result_all.txt/.json` | Results: log2 white/colored, colored reads, call, controls |
 | `labels/` | Check of every study's color labels |
@@ -41,11 +41,15 @@ least 4 times less RNA, every white sample below every colored one, at least 10 
 | 3 unclear: 3 to 4.3 times less, but missing the rule | lotus, dogwood, skullcap |
 
 About 1 species would reach the first group by general differences between the two plants alone. The reverse (4 times
-less in the colored flower) never happens. The studies' own papers agree for 12 species, disagree for 3 (skullcap,
-flowering plum, *Rhododendron dauricum*) and do not report it for 4.
+less in the colored flower) never happens. The studies' own papers agree for 12 species, disagree for 2 (flowering
+plum, *Rhododendron dauricum*) and do not report it for 4. For skullcap the paper measures the same drop, about 3 times,
+and calls it lower (`audit/AUDIT.md` counts it as a third disagreement).
 
 ## Known issues
 
+- All 5 scored studies seen before the rules were set came out lower in white; of the 14 new ones, 4 did (29%). Two of
+  the 14, radish (lower) and skullcap (unclear), are species already seen in another study.
+- The rules gave 9 lower and 10 not. Splitting the 10 into 7 and 3 came after the results (`DEVIATIONS.md`).
 - Less RNA is not proof of the cause: published causes include a regulator (potato) and a transporter (cotton).
 - The 19 are published comparisons, not a sample of nature. Only 5 were sampled before the flower opened, and a drop
   can have passed by then.
@@ -59,3 +63,8 @@ flowering plum, *Rhododendron dauricum*) and do not report it for 4.
 python3 scripts/pack_counts.py unpack        # writes about 1.7 GB
 python3 -I scripts/20_analyze.py main        # prints result_main.txt, about 1 minute
 ```
+
+## License
+
+Code: MIT (repository license). `video/day21.mp4`: CC BY-SA 4.0, since 8 of its photos are CC BY-SA. Each photo in
+`photos/`: its own license, in `photos/credits.tsv`.

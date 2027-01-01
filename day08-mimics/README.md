@@ -3,8 +3,9 @@
 Day 6 found that image models see an insect in bee orchids. This runs the same test on six other
 mimics, and on hoverflies, where people have rated how wasp-like each species looks.
 
-Rechecked on [Day 18](../day18-correction/): holds in a weaker form, for 3 of 6 models, not 4. Once every animal's own name is
-on the list, no BioCLIP 2 pass stands and the hoverfly correlation is unclear (Known issues).
+Rechecked on [Day 18](../day18-correction/): holds in a weaker form, for 3 of 6 models, not 4. Once every animal's own
+name is on the list, no BioCLIP 2 pass stands in the original prompt wording and the hoverfly correlation is unclear
+(Known issues).
 
 ![share of each mimic's photos called the thing it imitates](figures/panel.png)
 
@@ -101,8 +102,8 @@ no real wasp in 78; 4 too small to be sure.
 - CLIP and BioCLIP 2 weighed the imitated thing against a broad word for the mimic. With every animal's name on the
   list (`../day18-correction/panel8/`), CLIP's three verdicts stand: ant-mimic spiders "ant" 31% vs 0.6%, clearwing
   moths "wasp" 40 vs 0%, coral snake mimics "coral snake" 35 vs 4%; orchid mantises, not a pass here, are called
-  "flower" 9 vs 0%. No BioCLIP 2 verdict stands. The hoverfly correlation holds with "hoverfly" as
-  the alternative (rho 0.47, CI 0.05 to 0.79; `../day18-correction/panel7/day08/`), but with every name on the list it
+  "flower" 9 vs 0%. No BioCLIP 2 verdict stands in the original prompt wording; ant-mimic spiders pass in 2 of
+  the other 4 (21 and 80% vs 0 and 0.6%). The hoverfly correlation holds with "hoverfly" as the alternative (rho 0.47, CI 0.05 to 0.79; `../day18-correction/panel7/day08/`), but with every name on the list it
   falls to 0.32 (-0.16 to 0.71) in the original prompt wording and is clear in 1 of 5 wordings (`panel8/hover_rho.csv`).
 - Two passes sit on the bar of 2 and depend on the random seed: Qwen2.5-VL on orchid mantises (lower CI bound 2.03 over
   24,000 draws, 1.97 to 2.09 by seed) and BioCLIP 2 on coral snake mimics (2.03, 1.95 to 2.09).

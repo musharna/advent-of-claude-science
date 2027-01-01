@@ -20,7 +20,7 @@ d <- d[order(d$shared, d$taught), ]
 d$lab <- factor(d$lab, levels = d$lab)
 write.csv(d[, c("name", "n", "taught", "own", "shared")], "shared_by_name.csv", row.names = FALSE)
 long <- rbind(data.frame(lab = d$lab, v = d$own, m = "its own species' model"),
-              data.frame(lab = d$lab, v = d$shared, m = "a model that never saw the species"))
+              data.frame(lab = d$lab, v = d$shared, m = "a model trained on the other species"))
 long$m <- factor(long$m, levels = unique(long$m))
 g <- ggplot(d) +
   geom_segment(aes(x = shared, xend = own, y = lab, yend = lab), color = lobelia_cols[["muted"]], linewidth = 0.8) +
@@ -28,13 +28,14 @@ g <- ggplot(d) +
   scale_color_manual(values = setNames(c(lobelia_cols[["accent"]], "#2e8b57"), levels(long$m))) +
   scale_x_continuous(limits = c(0, 1), breaks = seq(0, 1, 0.25), labels = c("0", ".25", ".5", ".75", "1"),
                      expand = expansion(mult = c(0.01, 0.03))) +
+  coord_cartesian(clip = "off") +
   guides(color = guide_legend(nrow = 2)) +
   labs(x = "Judged photos named right", y = NULL,
-       title = "On species it never saw, a shared\nmodel named alba, semialba and yellow",
-       subtitle = "30 species, each tested by a model trained only on the\nothers; \"taught by\" = other species that had the name") +
+       title = "Trained on other species, a shared\nmodel named alba, semialba and yellow",
+       subtitle = "44 species, 30 tested, each left out of training in\nturn; \"taught by\" = how many others had the name") +
   theme_lobelia(base_size = 15) +
   theme(axis.text.y = element_text(size = 14), panel.grid.major.y = element_blank(),
-        plot.title = element_text(face = "bold", size = 22), plot.subtitle = element_text(size = 15),
+        plot.title = element_text(face = "bold", size = 21), plot.subtitle = element_text(size = 15),
         plot.title.position = "plot", axis.title.x = element_text(hjust = 1, size = 14),
         legend.text = element_text(size = 14), legend.location = "plot")
 ggsave("fig_shared.png", g, width = 1080 / 150, height = 1350 / 150, dpi = 150)

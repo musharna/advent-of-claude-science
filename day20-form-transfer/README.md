@@ -112,7 +112,8 @@ sees something beyond color.
 - Labels are title words: 5 of 1,928 alba photos are semi-albas ("s/ alba"), 5 rubra are the clone 'Pérola Rubra'.
 - Sanguinea has no test: no other species in the harvest is labeled sanguinea.
 - Most Flickr photos are all rights reserved: used for analysis, not shown or shared. Scripts read embeddings and
-  photos from local paths (training side from Day 11); embeddings are not included.
+  photos from local paths (training side from Day 11); embeddings are not included. AOS plants in the follow-up carry Day
+  19's plant codes, without award details, so `a4_confounds.py` no longer runs on the shared tables.
 
 ## License
 

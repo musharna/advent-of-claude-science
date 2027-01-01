@@ -1,8 +1,9 @@
 # Day 15: the other ways animals disguise, and can AI learn to see through them?
 
 **Correction ([day 18](../day18-correction/)):** the masquerade headline does not hold. Offered the animal's own name,
-CLIP still calls inchworms and pygmy seahorses the object, and BioCLIP 2 is fooled by none. The fix was trained and
-tested only without those names.
+CLIP still calls inchworms and pygmy seahorses the object (11 vs 0%, 26 vs 2%), but that clears the bar in only 2 and 1
+of 5 prompt wordings. BioCLIP 2 is fooled by none in the original wording. The fix was trained and tested only without
+those names.
 
 Day 8 found that image models fall for mimics of dangerous animals. This tests three other disguises (looking like an
 object, blending in, a fake head), then trains a small fix and asks what it fixes. Video: `video/3_fieldguide.mp4`.
@@ -85,9 +86,10 @@ Birds also take twig-like caterpillars for twigs: Skelhorn et al., Science 327: 
 ## Known issues
 
 - Naming: the object label competed only with a broad word for the animal ("insect"). With every animal's name on the
-  list (`../day18-correction/panel8/`), CLIP still calls inchworms the object (11% vs 0%) but
-  names stick insects 96% of the time (0% "twig"); dead-leaf mantises and bird-dropping spiders drop to 0% (named 97%
-  and 65%), and no BioCLIP 2 verdict stands. Of the `panel2/` mimics, CLIP still falls for robber flies, wasp beetles,
+  list (`../day18-correction/panel8/`), CLIP still calls inchworms the object (11% vs 0%; clears
+  the bar in 2 of 5 prompt wordings) but names stick insects 96% of the time (0% "twig"); dead-leaf mantises and
+  bird-dropping spiders drop to 0% (named 97% and 65%). No BioCLIP 2 verdict stands in the original wording; pygmy
+  seahorses pass in 2 of the other 4 (14 and 11% vs 0%). Of the `panel2/` mimics, CLIP still falls for robber flies, wasp beetles,
   wasp moths and drone flies, not leaf butterflies, hawk moths or snake caterpillars. The fix was trained and scored on
   the two-label question only.
 - False heads: both label passes were done by Claude subagents, not people. Qwen2.5-VL's planned first-word odds were
@@ -102,8 +104,9 @@ Birds also take twig-like caterpillars for twigs: Skelhorn et al., Science 327: 
 - Where relatives are called 0%, any nonzero disguised rate clears the 2x bar (e.g. CLIP geckos, 12 of
   60; BioCLIP 2, 4 of 60). The gecko results rest on one disguised and one relative taxon.
 - CLIP ViT-L/14 was first built with GELU instead of the QuickGELU its weights were trained with (open_clip warns, it
-  doesn't fail); numbers here are rerun with QuickGELU; the posted video `video/3_fieldguide.mp4` shows the old numbers:
-  stick insects "twig" 76%, other insects 4%. The fix still trains on the old fooled list, which includes snake
+  doesn't fail); numbers here are rerun with QuickGELU; videos 1, 3 and 4 show the old numbers: in video 3,
+  stick insects "twig" 76 vs 4% (now 60 vs 0%) and ant-mimic spiders "ant" 70 vs 3% (now 78 vs 6%); in video 4,
+  viceroys "monarch" 73 → 74% (now 45 → 64%). The fix still trains on the old fooled list, which includes snake
   caterpillars (`fixed/fixed_v4.py`); it was not retrained.
 - Scripts read inputs from absolute paths set at the top of each, and call SAM 3 through a local wrapper (`_sam3.py`,
   not included); edit them to rerun. `video/post34_anim.py` run on its own writes earlier versions of videos 3 and 4.
